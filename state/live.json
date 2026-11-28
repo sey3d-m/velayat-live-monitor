@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:53:34.730327+00:00",
+  "updated_at": "2026-11-28T16:54:05.497798+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره تربیت و اخلاق",
-      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46161418786-106",
-      "sequence": 106,
-      "updated_at": "2026-11-28T16:42:47.240268+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ویژگی‌های شخصیت حضرت زهرا (س) و الگوبرداری فرزندان",
       "summary": "در این بخش کارشناس درباره ترسیم سبک زندگی برای فرزندان امروز گفتگو می‌کند و استدلال می‌کند که ویژگی‌های منحصر‌به‌فرد شخصیت حضرت زهرا (س) دلیل بر این نیست که ایشان یک فرد خاص بوده‌اند و باید ابعاد زندگی ایشان برای نسل امروز تبیین شود.",
@@ -68,16 +55,28 @@
       "sequence": 119,
       "updated_at": "2026-11-28T16:47:59.113019+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره برجسته‌ترین الگوی رفتاری حضرت زهرا",
+      "summary": "در این بخش درباره برجسته‌ترین ویژگی حضرت زهرا (س) به عنوان الگو پرسش شد. کارشناس در پاسخ، استقامت، صبر، ایستادگی و حجاب را به عنوان ابعاد برجسته شخصیت ایشان و امانتی برای دیگران مطرح کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46161418786-134",
+      "sequence": 134,
+      "updated_at": "2026-11-28T16:54:05.497774+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 124,
-    "editor_attempts": 114,
-    "editor_withheld": 94,
-    "topics_published": 25,
+    "segments_captured": 135,
+    "segments_transcribed": 125,
+    "editor_attempts": 115,
+    "editor_withheld": 95,
+    "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:53:27.760742+00:00"
+    "last_audio_at": "2026-11-28T16:53:52.820298+00:00"
   }
 }
