@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:20:23.186161+00:00",
+  "updated_at": "2026-11-28T15:21:13.711713+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره لزوم کمک به نیازمندان و خانواده‌های گرفتار",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 120,
-    "editor_attempts": 115,
-    "editor_withheld": 102,
+    "segments_captured": 128,
+    "segments_transcribed": 122,
+    "editor_attempts": 117,
+    "editor_withheld": 104,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:20:17.600347+00:00"
+    "last_audio_at": "2026-11-28T15:21:07.664461+00:00"
   }
 }
