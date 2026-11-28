@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T14:41:55.789230+00:00",
+  "updated_at": "2026-11-28T14:41:56.746596+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -46,6 +46,18 @@
       "sequence": 18,
       "updated_at": "2026-11-28T14:37:34.045286+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم شرعی کمک لوازم خانه یا خواب به نیازمندان و نیت نماز میّت",
+      "summary": "در این بخش، کارشناس به پرسش‌هایی درباره جواز هدیه‌دادن لوازم ظرف یا خوابِ شک‌دار یا لیاقت‌دار به نیازمندان پاسخ می‌دهد. همچنین پرسش دیگری درباره کیفیت نیت و آغاز نماز میّت و نحوه خواندن آن برای میّت مطرح می‌شود که در این قطعه بررسی می‌گردد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46153605079-29",
+      "sequence": 29,
+      "updated_at": "2026-11-28T14:41:56.746577+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -53,7 +65,7 @@
     "segments_transcribed": 26,
     "editor_attempts": 25,
     "editor_withheld": 24,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-28T14:41:50.606010+00:00"
