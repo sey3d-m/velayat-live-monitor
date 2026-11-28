@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:03:56.897350+00:00",
+  "updated_at": "2026-11-28T16:03:59.954921+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک ایام خجسته و روز مادر",
@@ -44,16 +44,29 @@
       "sequence": 5,
       "updated_at": "2026-11-28T16:02:20.297510+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره زمینه خانوادگی گرایش به شعر و ادبیات",
+      "summary": "در این بخش، کارشناس درباره نحوه شکل‌گیری علاقه و استعداد شاعری پرسش می‌کند و به گفته او، خانواده نقش ویژه‌ای در جایگاه کتاب و ادبیات داشته است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "46161418786-9",
+      "sequence": 9,
+      "updated_at": "2026-11-28T16:03:59.954899+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 10,
     "segments_transcribed": 10,
     "editor_attempts": 9,
-    "editor_withheld": 6,
-    "topics_published": 3,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 7,
+    "topics_published": 4,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-11-28T16:03:52.431366+00:00"
   }
 }
