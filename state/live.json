@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:20:24.699492+00:00",
+  "updated_at": "2026-11-28T16:20:41.798046+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره شوق شاعرانه در آستانэ ولادت حضرت زهرا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 51,
-    "segments_transcribed": 50,
-    "editor_attempts": 41,
+    "segments_captured": 52,
+    "segments_transcribed": 51,
+    "editor_attempts": 42,
     "editor_withheld": 35,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:20:19.274329+00:00"
+    "last_audio_at": "2026-11-28T16:20:37.764653+00:00"
   }
 }
