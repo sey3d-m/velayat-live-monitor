@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:21:07.769177+00:00",
+  "updated_at": "2026-11-28T16:21:30.481513+00:00",
   "items": [
     {
       "title": "بررسی توصیف‌های منسوب به جایگاه و شخصیت حضرت زهرا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 52,
-    "editor_attempts": 43,
+    "segments_captured": 54,
+    "segments_transcribed": 53,
+    "editor_attempts": 44,
     "editor_withheld": 37,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:21:02.922799+00:00"
+    "last_audio_at": "2026-11-28T16:21:26.865507+00:00"
   }
 }
