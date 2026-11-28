@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:42:47.240291+00:00",
+  "updated_at": "2026-11-28T16:43:07.616879+00:00",
   "items": [
     {
       "title": "پرسش درباره ویژگی‌ها و خصوصیات حضرت فاطمه زهرا (س)",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 107,
-    "segments_transcribed": 98,
-    "editor_attempts": 88,
+    "segments_captured": 108,
+    "segments_transcribed": 99,
+    "editor_attempts": 89,
     "editor_withheld": 73,
     "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:42:38.326580+00:00"
+    "last_audio_at": "2026-11-28T16:43:03.400054+00:00"
   }
 }
