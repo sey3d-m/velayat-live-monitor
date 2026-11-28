@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "46161418786",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:00:43.952612+00:00",
-  "items": [],
+  "updated_at": "2026-11-28T16:00:45.121357+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تبریک ایام خجسته و روز مادر",
+      "summary": "در این بخش کارشناس برنامه ضمن تبریک این ایام خجسته به دوستداران اهل‌بیت و بینندگان، به طور ویژه این مناسبت را به تمام بانوانی که تاج مادری بر سر دارند تبریک می‌گوید و برای آنان در این روزهای مبارک آرزوی خیر و برکت می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46161418786-1",
+      "sequence": 1,
+      "updated_at": "2026-11-28T16:00:45.121339+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 2,
     "segments_transcribed": 2,
     "editor_attempts": 2,
     "editor_withheld": 1,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
     "last_audio_at": "2026-11-28T16:00:40.915634+00:00"
