@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T14:53:09.404183+00:00",
+  "updated_at": "2026-11-28T14:53:34.147423+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46153605079-18",
-      "sequence": 18,
-      "updated_at": "2026-11-28T14:37:34.045286+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم شرعی کمک لوازم خانه یا خواب به نیازمندان و نیت نماز میّت",
       "summary": "در این بخش، کارشناس به پرسش‌هایی درباره جواز هدیه‌دادن لوازم ظرف یا خوابِ شک‌دار یا لیاقت‌دار به نیازمندان پاسخ می‌دهد. همچنین پرسش دیگری درباره کیفیت نیت و آغاز نماز میّت و نحوه خواندن آن برای میّت مطرح می‌شود که در این قطعه بررسی می‌گردد.",
@@ -69,16 +56,28 @@
       "sequence": 41,
       "updated_at": "2026-11-28T14:46:48.443505+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره احکام رد مظالم و شرایط پرداخت آن به فقیر",
+      "summary": "در این بخش کارشناس درباره احکام رد مظالم توضیح می‌دهد و بیان می‌کند رد مظالم مربوط به زمانی است که انسان مالی از کسی برده و الان دسترسی به صاحبش یا امکان پیدا کردنش وجود ندارد که در این حالت باید از طرف صاحب مال به فقیر صدقه داده شود؛ البته کارشناس اشاره می‌کند که رد مظالم به هر چیزی تعلق نمی‌گیرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46153605079-58",
+      "sequence": 58,
+      "updated_at": "2026-11-28T14:53:34.147405+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 52,
-    "editor_attempts": 49,
-    "editor_withheld": 45,
-    "topics_published": 7,
+    "segments_captured": 59,
+    "segments_transcribed": 53,
+    "editor_attempts": 50,
+    "editor_withheld": 46,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T14:53:03.019173+00:00"
+    "last_audio_at": "2026-11-28T14:53:27.437746+00:00"
   }
 }
