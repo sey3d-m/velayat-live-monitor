@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:40:43.961497+00:00",
+  "updated_at": "2026-11-28T16:41:10.559894+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تطبیق حقوق زنان با فضائل",
-      "summary": "در این بخش کارشناس استدلال می‌کند که حضرت زهرا قابلیت‌های تربیتی لازم را داشته‌اند؛ سپس در ادامه پرسشی مطرح می‌شود که اگر زنان در شرایطی از حقوق طبیعی کنونی مانند حق رانندگی یا رأی دادن محروم باشند، واکنش دنیا چگونه خواهد بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46161418786-73",
-      "sequence": 73,
-      "updated_at": "2026-11-28T16:29:31.939245+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره بازتاب رسانه‌ای احقاق حقوق زنان",
       "summary": "در این بخش کارشناس استدلال می‌کند که اگر کسی حقوق عادی زنان را به آن‌ها بازگرداند، رسانه‌های دنیا با برنامه‌ها و تبلیغات گسترده از آن یاد خواهند کرد. وی به عنوان نمونه به اعطای حق رای به زنان در یک کشور اشاره می‌کند و می‌پرسد رسانه‌ها چه واکنشی نشان می‌دهند.",
@@ -67,16 +55,29 @@
       "sequence": 97,
       "updated_at": "2026-11-28T16:39:14.119556+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46161418786-102",
+      "sequence": 102,
+      "updated_at": "2026-11-28T16:41:10.559877+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 93,
-    "editor_attempts": 84,
-    "editor_withheld": 68,
-    "topics_published": 19,
+    "segments_captured": 103,
+    "segments_transcribed": 94,
+    "editor_attempts": 85,
+    "editor_withheld": 70,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:40:39.958282+00:00"
+    "last_audio_at": "2026-11-28T16:41:05.126248+00:00"
   }
 }
