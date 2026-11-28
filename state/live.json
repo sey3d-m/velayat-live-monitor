@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:09:51.931244+00:00",
+  "updated_at": "2026-11-28T16:10:24.379668+00:00",
   "items": [
     {
       "title": "پرسش درباره دعای فرزنددار شدن و دعا برای ظهور",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 24,
-    "editor_attempts": 19,
-    "editor_withheld": 15,
+    "segments_captured": 26,
+    "segments_transcribed": 26,
+    "editor_attempts": 21,
+    "editor_withheld": 17,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:09:30.723633+00:00"
+    "last_audio_at": "2026-11-28T16:10:17.238787+00:00"
   }
 }
