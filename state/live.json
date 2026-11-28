@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T14:43:33.948105+00:00",
+  "updated_at": "2026-11-28T14:44:24.489192+00:00",
   "items": [
     {
       "title": "پرسش درباره راه‌های ارتباطی و ارسال احکام به شبکه",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 30,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
+    "segments_captured": 36,
+    "segments_transcribed": 32,
+    "editor_attempts": 31,
+    "editor_withheld": 28,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T14:43:28.523703+00:00"
+    "last_audio_at": "2026-11-28T14:44:18.446133+00:00"
   }
 }
