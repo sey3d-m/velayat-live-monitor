@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T14:54:51.594591+00:00",
+  "updated_at": "2026-11-28T14:55:12.822134+00:00",
   "items": [
-    {
-      "title": "پرسش درباره حکم شرعی کمک لوازم خانه یا خواب به نیازمندان و نیت نماز میّت",
-      "summary": "در این بخش، کارشناس به پرسش‌هایی درباره جواز هدیه‌دادن لوازم ظرف یا خوابِ شک‌دار یا لیاقت‌دار به نیازمندان پاسخ می‌دهد. همچنین پرسش دیگری درباره کیفیت نیت و آغاز نماز میّت و نحوه خواندن آن برای میّت مطرح می‌شود که در این قطعه بررسی می‌گردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46153605079-29",
-      "sequence": 29,
-      "updated_at": "2026-11-28T14:41:56.746577+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 58,
       "updated_at": "2026-11-28T14:53:34.147405+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نحوه خواندن نماز جعفر طیار و تسبیحات اربعه",
+      "summary": "در این بخش، درباره نحوه خواندن نماز جعفر طیار و زمان خواندن تسبیحات اربعه پرسش شد. کارشناس در پاسخ بیان کرد که این تسبیحات بعد از نماز نیست و به نظر می‌رسد در روایات نیز به این موضوع اشاره شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46153605079-62",
+      "sequence": 62,
+      "updated_at": "2026-11-28T14:55:12.822113+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 62,
-    "segments_transcribed": 56,
-    "editor_attempts": 53,
-    "editor_withheld": 48,
-    "topics_published": 8,
+    "segments_captured": 63,
+    "segments_transcribed": 57,
+    "editor_attempts": 54,
+    "editor_withheld": 49,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T14:54:41.285737+00:00"
+    "last_audio_at": "2026-11-28T14:55:06.616464+00:00"
   }
 }
