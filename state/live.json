@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T17:02:17.152058+00:00",
+  "updated_at": "2026-11-28T17:03:20.704054+00:00",
   "items": [
     {
       "title": "بررسی اهمیت ارتباط دختران با پدران در ابعاد شخصیتی و آینده",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 156,
-    "segments_transcribed": 146,
-    "editor_attempts": 134,
-    "editor_withheld": 111,
+    "segments_captured": 158,
+    "segments_transcribed": 148,
+    "editor_attempts": 136,
+    "editor_withheld": 113,
     "topics_published": 29,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T17:02:14.055113+00:00"
+    "last_audio_at": "2026-11-28T17:03:03.993369+00:00"
   }
 }
