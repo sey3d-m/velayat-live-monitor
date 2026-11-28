@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:17:54.278044+00:00",
+  "updated_at": "2026-11-28T18:18:45.054064+00:00",
   "items": [
     {
       "title": "بررسی معیارهای تشخیص درستی و نادرستی ادعاها در عصر حاضر",
@@ -35,13 +35,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 110,
-    "editor_attempts": 103,
-    "editor_withheld": 101,
+    "segments_captured": 122,
+    "segments_transcribed": 112,
+    "editor_attempts": 105,
+    "editor_withheld": 103,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T18:17:52.089268+00:00"
+    "last_audio_at": "2026-11-28T18:18:42.051057+00:00"
   }
 }
