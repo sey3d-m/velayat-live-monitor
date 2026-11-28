@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:45:36.562830+00:00",
+  "updated_at": "2026-11-28T16:46:18.666253+00:00",
   "items": [
     {
       "title": "بررسی همراهی حضرت زهرا با پیامبر پس از رحلت حضرت خدیجه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 105,
-    "editor_attempts": 95,
-    "editor_withheld": 77,
+    "segments_captured": 116,
+    "segments_transcribed": 107,
+    "editor_attempts": 97,
+    "editor_withheld": 79,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:45:30.802062+00:00"
+    "last_audio_at": "2026-11-28T16:46:14.408678+00:00"
   }
 }
