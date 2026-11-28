@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:46:18.666253+00:00",
+  "updated_at": "2026-11-28T16:46:44.062636+00:00",
   "items": [
-    {
-      "title": "بررسی همراهی حضرت زهرا با پیامبر پس از رحلت حضرت خدیجه",
-      "summary": "در این بخش کارشناس استدلال می‌کند که حضرت زهرا در دوران نوجوانی و پس از وفات حضرت خدیجه، در تمام سختی‌ها و مشکلات در کنار پیامبر حضور داشته‌اند. به گفته کارشناس، این همراهی و دلسوزی در سال دهم هجری نیز مشاهده می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46161418786-97",
-      "sequence": 97,
-      "updated_at": "2026-11-28T16:39:14.119556+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 108,
       "updated_at": "2026-11-28T16:43:34.287490+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استمرار نگاه جاهلی به دختران در عصر کنونی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که نگاه دوران جاهلیت به دختران و نگرش دست‌دوم به آن‌ها نسبت به جنس مذکر، همچنان در زمان کنونی نیز وجود دارد و دیده می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46161418786-116",
+      "sequence": 116,
+      "updated_at": "2026-11-28T16:46:44.062615+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 107,
-    "editor_attempts": 97,
-    "editor_withheld": 79,
-    "topics_published": 23,
+    "segments_captured": 117,
+    "segments_transcribed": 108,
+    "editor_attempts": 98,
+    "editor_withheld": 80,
+    "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:46:14.408678+00:00"
+    "last_audio_at": "2026-11-28T16:46:38.858454+00:00"
   }
 }
