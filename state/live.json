@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:05:57.081336+00:00",
+  "updated_at": "2026-11-28T15:06:44.746299+00:00",
   "items": [
     {
       "title": "پرسش درباره اعتبار یقین بر اساس مشاهدات ظاهری در سخنان کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 90,
-    "segments_transcribed": 84,
-    "editor_attempts": 80,
-    "editor_withheld": 70,
+    "segments_captured": 92,
+    "segments_transcribed": 86,
+    "editor_attempts": 82,
+    "editor_withheld": 72,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:05:50.599086+00:00"
+    "last_audio_at": "2026-11-28T15:06:39.574169+00:00"
   }
 }
