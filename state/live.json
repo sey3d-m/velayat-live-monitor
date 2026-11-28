@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:42:25.061665+00:00",
+  "updated_at": "2026-11-28T16:42:47.240291+00:00",
   "items": [
-    {
-      "title": "پرسش درباره بازتاب رسانه‌ای احقاق حقوق زنان",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اگر کسی حقوق عادی زنان را به آن‌ها بازگرداند، رسانه‌های دنیا با برنامه‌ها و تبلیغات گسترده از آن یاد خواهند کرد. وی به عنوان نمونه به اعطای حق رای به زنان در یک کشور اشاره می‌کند و می‌پرسد رسانه‌ها چه واکنشی نشان می‌دهند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46161418786-74",
-      "sequence": 74,
-      "updated_at": "2026-11-28T16:29:56.967309+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره ویژگی‌ها و خصوصیات حضرت فاطمه زهرا (س)",
       "summary": "در این بخش پرسشی مطرح شد که چه ویژگی‌ها و خصوصیاتی برای حضرت فاطمه زهرا (سلام‌الله‌علیها) وجود داشته که پیامبر اسلام تعابیر خاصی را برای دختر بزرگوارشان به کار برده‌اند. کارشناس به طرح این پرسش پرداخت و اشاره کرد که در قسمت‌های قبل برنامه نیز به این موضوع اشاره شده بود.",
@@ -68,16 +56,29 @@
       "sequence": 102,
       "updated_at": "2026-11-28T16:41:10.559877+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تربیت و اخلاق",
+      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46161418786-106",
+      "sequence": 106,
+      "updated_at": "2026-11-28T16:42:47.240268+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 97,
-    "editor_attempts": 87,
-    "editor_withheld": 71,
-    "topics_published": 20,
+    "segments_captured": 107,
+    "segments_transcribed": 98,
+    "editor_attempts": 88,
+    "editor_withheld": 73,
+    "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:42:18.529027+00:00"
+    "last_audio_at": "2026-11-28T16:42:38.326580+00:00"
   }
 }
