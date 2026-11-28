@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:36:42.668658+00:00",
+  "updated_at": "2026-11-28T16:37:08.886503+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره مواجهه پیامبر با تفکرات نسل‌در‌نسل نادرست",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که پیامبر اسلام با تفکرات و باورهای نادرستی که نسل‌در‌نسل منتقل شده بود، مواجه بوده است؛ به گفته وی، یکی از مسائل مهم پیامبر در دوران بعثت، تلاش برای تغییر همین تفکرات غلط بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46161418786-61",
-      "sequence": 61,
-      "updated_at": "2026-11-28T16:24:46.092791+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی حدیث قدسی درباره خلقت پیامبر و اهل‌بیت",
       "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس حدیث قدسی، خداوند به خاطر پیامبر (ص) افلاک را آفریده و به خاطر امام علی (ع) پیامبر را و در نهایت به خاطر حضرت فاطمه (س) هر دوی آنها را خلق کرده است.",
@@ -67,16 +55,28 @@
       "sequence": 89,
       "updated_at": "2026-11-28T16:35:55.586881+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ماهیت و تکریم حضرت زهرا",
+      "summary": "در این بخش، کارشناس به پرسش منتسب به سلمان از پیامبر درباره علت احترام بسیار به حضرت زهرا اشاره می‌کند و استدلال می‌کند که پیامبر در پاسخ، از عناوینی مانند حورا و انسیه برای ایشان استفاده کرده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46161418786-92",
+      "sequence": 92,
+      "updated_at": "2026-11-28T16:37:08.886463+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 83,
-    "editor_attempts": 74,
-    "editor_withheld": 60,
-    "topics_published": 17,
+    "segments_captured": 93,
+    "segments_transcribed": 84,
+    "editor_attempts": 75,
+    "editor_withheld": 61,
+    "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:36:38.796214+00:00"
+    "last_audio_at": "2026-11-28T16:37:03.796486+00:00"
   }
 }
