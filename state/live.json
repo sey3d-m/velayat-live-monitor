@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "45865975978",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-11-26",
-  "started_at": "2026-11-26T17:14:52.449854+00:00",
-  "updated_at": "2026-11-26T18:40:02.779745+00:00",
-  "items": [
-    {
-      "title": "بررسی استناد به حکم الهی در گفتار کارشناس",
-      "summary": "در این بخش کارشناس درباره لزوم عمل به دستورات قرآن کریم سخن می‌گوید و استدلال می‌کند که پناه بردن به قرآن و اجرای فرامین آن مایه نجات انسان و روشن شدن راه است. وی در ادامه برای تأکید بر این موضوع به آیه شریفه «وَ مَنْ أَحْسَنُ مِنَ اللَّهِ حُکْماً» استناد کرده و نتیجه می‌گیرد هیچ حکمی زیباتر از حکم خدا نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "45865975978-65",
-      "sequence": 65,
-      "updated_at": "2026-11-26T17:56:12.314687+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نهی قرآن از دوستی با دشمنان",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند به مؤمنان درباره ابراز دوستی نسبت به دشمنان هشدار داده و آن را نشانه جاهلیت و ظلم می‌داند؛ به گفته کارشناس، خداوند ستمگران را هدایت نمی‌کند و این موضوع به عنوان یک تحذیر جدی در قرآن مطرح شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "45865975978-108",
-      "sequence": 108,
-      "updated_at": "2026-11-26T18:13:24.167240+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "45865975978-110",
-      "sequence": 110,
-      "updated_at": "2026-11-26T18:14:13.903142+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی شگفتی‌های اقیانوس‌شناسی در قرآن کریم",
-      "summary": "در این بخش کارشناس استدلال می‌کند که قرآن کریم با جزئیات حیرت‌انگیزی به حقایق اقیانوس‌شناسی پرداخته است؛ حقایقی که به گفته وی، بشر تنها با زیردریایی‌های پیشرفته توانسته است آن‌ها را کشف کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "45865975978-144",
-      "sequence": 144,
-      "updated_at": "2026-11-26T18:27:52.595250+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره شگفتی علمی قرآن و توصیف تاریکی‌ها در اقیانوس‌ها",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که توصیف تاریکی‌ها بر روی هم در قرآن یکی از شگفتی‌های این کتاب است و به گفته وی، فیزیکدانی راز این عبارت درباره نور خورشید را کشف کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "45865975978-151",
-      "sequence": 151,
-      "updated_at": "2026-11-26T18:30:40.355219+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "46153605079",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-11-28",
+  "started_at": "2026-11-28T14:14:39.412430+00:00",
+  "updated_at": "2026-11-28T14:30:00.000267+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 167,
-    "editor_attempts": 159,
-    "editor_withheld": 153,
-    "topics_published": 10,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-26T18:39:51.555694+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
