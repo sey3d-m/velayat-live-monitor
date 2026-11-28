@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:35:55.586896+00:00",
+  "updated_at": "2026-11-28T16:36:42.668658+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره مواجهه پیامبر با تفکرات نسل‌در‌نسل نادرست",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 90,
-    "segments_transcribed": 81,
-    "editor_attempts": 72,
-    "editor_withheld": 59,
+    "segments_captured": 92,
+    "segments_transcribed": 83,
+    "editor_attempts": 74,
+    "editor_withheld": 60,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:35:49.838346+00:00"
+    "last_audio_at": "2026-11-28T16:36:38.796214+00:00"
   }
 }
