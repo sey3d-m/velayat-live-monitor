@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:31:08.254909+00:00",
+  "updated_at": "2026-11-28T15:31:34.891228+00:00",
   "items": [
     {
       "title": "پرسش درباره حد مسح پا و اشکال شرعی افزایش آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 153,
-    "segments_transcribed": 145,
+    "segments_captured": 154,
+    "segments_transcribed": 146,
     "editor_attempts": 133,
     "editor_withheld": 118,
     "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:31:04.073268+00:00"
+    "last_audio_at": "2026-11-28T15:31:29.210415+00:00"
   }
 }
