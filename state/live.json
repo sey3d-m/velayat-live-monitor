@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:13:32.980303+00:00",
+  "updated_at": "2026-11-28T15:13:56.635931+00:00",
   "items": [
     {
       "title": "بررسی شرایط و احکام پرداخت صدقه در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 109,
-    "segments_transcribed": 103,
-    "editor_attempts": 99,
+    "segments_captured": 110,
+    "segments_transcribed": 104,
+    "editor_attempts": 100,
     "editor_withheld": 88,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:13:26.042895+00:00"
+    "last_audio_at": "2026-11-28T15:13:50.916188+00:00"
   }
 }
