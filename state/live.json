@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:54:05.497798+00:00",
+  "updated_at": "2026-11-28T16:54:23.246293+00:00",
   "items": [
     {
       "title": "بررسی ویژگی‌های شخصیت حضرت زهرا (س) و الگوبرداری فرزندان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 135,
-    "segments_transcribed": 125,
-    "editor_attempts": 115,
+    "segments_captured": 136,
+    "segments_transcribed": 126,
+    "editor_attempts": 116,
     "editor_withheld": 95,
     "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:53:52.820298+00:00"
+    "last_audio_at": "2026-11-28T16:54:16.620635+00:00"
   }
 }
