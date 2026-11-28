@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:55:58.394068+00:00",
+  "updated_at": "2026-11-28T16:56:45.506599+00:00",
   "items": [
     {
       "title": "بررسی ویژگی‌های خاص آفرینش حضرت زهرا (س)",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 140,
-    "segments_transcribed": 130,
-    "editor_attempts": 119,
-    "editor_withheld": 98,
+    "segments_captured": 142,
+    "segments_transcribed": 132,
+    "editor_attempts": 121,
+    "editor_withheld": 100,
     "topics_published": 27,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:55:54.345802+00:00"
+    "last_audio_at": "2026-11-28T16:56:39.355350+00:00"
   }
 }
