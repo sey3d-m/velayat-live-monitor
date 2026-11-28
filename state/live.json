@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:20:00.038648+00:00",
+  "updated_at": "2026-11-28T16:20:24.699492+00:00",
   "items": [
-    {
-      "title": "پرسش درباره زمینه خانوادگی گرایش به شعر و ادبیات",
-      "summary": "در این بخش، کارشناس درباره نحوه شکل‌گیری علاقه و استعداد شاعری پرسش می‌کند و به گفته او، خانواده نقش ویژه‌ای در جایگاه کتاب و ادبیات داشته است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "46161418786-9",
-      "sequence": 9,
-      "updated_at": "2026-11-28T16:03:59.954899+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره شوق شاعرانه در آستانэ ولادت حضرت زهرا",
       "summary": "در این بخش، کارشناس از آغاز فعالیت‌های جدی خود در محافل و شعرخوانی یاد می‌کند. وی بیان می‌کند که در شب ولادت حضرت مادر، به دلیل لطف بسیار این بانو، شوق و غریزه شاعرانه در وجود او و دیگر شاعران پدید آمده است.",
@@ -69,16 +56,28 @@
       "sequence": 49,
       "updated_at": "2026-11-28T16:20:00.038627+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره پیام تربیتی نگاه پیامبر (ص) به دختران",
+      "summary": "در این بخش کارشناس پرسش می‌کند که نگاه و جایگاه ویژه پیامبر اسلام (ص) نسبت به دخترانشان چه پیام تربیتی برای امروز ما دارد و چگونه از دوران جاهلی به این تکریم زیبا می‌رسیم.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46161418786-50",
+      "sequence": 50,
+      "updated_at": "2026-11-28T16:20:24.699455+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 49,
-    "editor_attempts": 40,
+    "segments_captured": 51,
+    "segments_transcribed": 50,
+    "editor_attempts": 41,
     "editor_withheld": 35,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:19:54.201520+00:00"
+    "last_audio_at": "2026-11-28T16:20:19.274329+00:00"
   }
 }
