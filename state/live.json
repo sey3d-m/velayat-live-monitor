@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T14:37:16.454938+00:00",
+  "updated_at": "2026-11-28T14:37:34.045312+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -33,16 +33,29 @@
       "sequence": 9,
       "updated_at": "2026-11-28T14:34:03.025992+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46153605079-18",
+      "sequence": 18,
+      "updated_at": "2026-11-28T14:37:34.045286+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 18,
-    "segments_transcribed": 15,
-    "editor_attempts": 14,
-    "editor_withheld": 13,
-    "topics_published": 2,
+    "segments_captured": 19,
+    "segments_transcribed": 16,
+    "editor_attempts": 15,
+    "editor_withheld": 15,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T14:37:02.081755+00:00"
+    "last_audio_at": "2026-11-28T14:37:26.598782+00:00"
   }
 }
