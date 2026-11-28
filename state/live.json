@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:37:08.886503+00:00",
+  "updated_at": "2026-11-28T16:37:32.228561+00:00",
   "items": [
     {
       "title": "بررسی حدیث قدسی درباره خلقت پیامبر و اهل‌بیت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 93,
-    "segments_transcribed": 84,
-    "editor_attempts": 75,
+    "segments_captured": 94,
+    "segments_transcribed": 85,
+    "editor_attempts": 76,
     "editor_withheld": 61,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:37:03.796486+00:00"
+    "last_audio_at": "2026-11-28T16:37:28.300523+00:00"
   }
 }
