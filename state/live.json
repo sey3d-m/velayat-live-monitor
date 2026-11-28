@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:15:38.815149+00:00",
+  "updated_at": "2026-11-28T15:16:08.500714+00:00",
   "items": [
-    {
-      "title": "پرسش درباره اهمیت پرداخت صدقه مستحبی و رفع گرفتاری‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که پرداخت صدقات مستحبی برای دوری از ریا و دور کردن بلاها اهمیت دارد و بر لزوم توجه به این موضوع به ویژه در شرایط دشوار کنونی و گرفتاری نیازمندان تأکید می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46153605079-81",
-      "sequence": 81,
-      "updated_at": "2026-11-28T15:02:47.593967+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره لزوم کمک به نیازمندان و خانواده‌های گرفتار",
       "summary": "در این بخش کارشناس استدلال می‌کند که بخشی از مشکلات و فشارهای اقتصادی ناشی از سوءمدیریت برخی مدیران است. به گفته کارشناس، در مواجهه با این شرایط و فشارهایی که بر افراد وارد می‌شود، باید به اطرافیان، فامیل، همسایه، دوست و آشنایی که گرفتار هستند کمک کرد.",
@@ -67,16 +55,29 @@
       "sequence": 111,
       "updated_at": "2026-11-28T15:14:46.098193+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46153605079-114",
+      "sequence": 114,
+      "updated_at": "2026-11-28T15:16:08.500691+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 108,
-    "editor_attempts": 103,
-    "editor_withheld": 90,
-    "topics_published": 17,
+    "segments_captured": 115,
+    "segments_transcribed": 109,
+    "editor_attempts": 104,
+    "editor_withheld": 92,
+    "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:15:29.667426+00:00"
+    "last_audio_at": "2026-11-28T15:15:53.913446+00:00"
   }
 }
