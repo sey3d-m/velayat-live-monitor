@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:29:56.967330+00:00",
+  "updated_at": "2026-11-28T16:30:20.157844+00:00",
   "items": [
     {
       "title": "بررسی نگاه تکریم‌گونه به بانوان و مبارزه با رسوم جاهلی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 75,
-    "segments_transcribed": 74,
-    "editor_attempts": 65,
+    "segments_captured": 76,
+    "segments_transcribed": 75,
+    "editor_attempts": 66,
     "editor_withheld": 53,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:29:51.143829+00:00"
+    "last_audio_at": "2026-11-28T16:30:16.045403+00:00"
   }
 }
