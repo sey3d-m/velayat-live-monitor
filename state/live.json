@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "46169388765",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:39:33.680459+00:00",
+  "updated_at": "2026-11-28T18:40:29.814249+00:00",
   "items": [
     {
       "title": "پرسش درباره پیام توویدی تصویر پرواز پرنده در طبیعت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 155,
-    "editor_attempts": 148,
-    "editor_withheld": 139,
+    "segments_captured": 175,
+    "segments_transcribed": 156,
+    "editor_attempts": 149,
+    "editor_withheld": 140,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T18:39:28.912913+00:00"
+    "last_audio_at": "2026-11-28T18:39:53.761971+00:00"
   }
 }
