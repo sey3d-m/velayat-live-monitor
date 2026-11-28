@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:28:18.492722+00:00",
+  "updated_at": "2026-11-28T18:28:19.595229+00:00",
   "items": [
     {
       "title": "بررسی معیارهای تشخیص درستی و نادرستی ادعاها در عصر حاضر",
@@ -57,6 +57,18 @@
       "sequence": 129,
       "updated_at": "2026-11-28T18:21:57.474123+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی برابری انسان‌ها و سفر آخرت از دیدگاه کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که همه انسان‌ها اعم از فقیر و غنی یا پادشاه و رعیت با پوششی ساده به خاک سپرده می‌شوند. به گفته وی، دارایی دنیا باقی می‌ماند و انسان تنها با ایمان و اعمال خود وارد سفر آخرت می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46169388765-145",
+      "sequence": 145,
+      "updated_at": "2026-11-28T18:28:19.595212+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -64,7 +76,7 @@
     "segments_transcribed": 133,
     "editor_attempts": 126,
     "editor_withheld": 123,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-28T18:28:15.828091+00:00"
