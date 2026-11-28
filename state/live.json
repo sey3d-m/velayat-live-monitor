@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:30:42.107504+00:00",
+  "updated_at": "2026-11-28T18:31:29.341322+00:00",
   "items": [
     {
       "title": "پرسش درباره ملازمه ذکر یونسیه با زیارت امام زمان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 139,
-    "editor_attempts": 132,
-    "editor_withheld": 127,
+    "segments_captured": 154,
+    "segments_transcribed": 141,
+    "editor_attempts": 134,
+    "editor_withheld": 128,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T18:30:37.376161+00:00"
+    "last_audio_at": "2026-11-28T18:31:26.728037+00:00"
   }
 }
