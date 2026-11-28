@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:28:20.747495+00:00",
+  "updated_at": "2026-11-28T15:29:11.223708+00:00",
   "items": [
     {
       "title": "پرسش درباره تعلق خمس به دستگاه و وسایل خریداری‌شده",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 146,
-    "segments_transcribed": 138,
-    "editor_attempts": 129,
-    "editor_withheld": 116,
+    "segments_captured": 148,
+    "segments_transcribed": 140,
+    "editor_attempts": 130,
+    "editor_withheld": 117,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:28:17.481722+00:00"
+    "last_audio_at": "2026-11-28T15:29:07.809131+00:00"
   }
 }
