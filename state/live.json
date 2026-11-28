@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:24:46.092809+00:00",
+  "updated_at": "2026-11-28T16:25:34.328392+00:00",
   "items": [
     {
       "title": "پرسش درباره پیام تربیتی نگاه پیامبر (ص) به دختران",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 62,
-    "segments_transcribed": 61,
-    "editor_attempts": 52,
-    "editor_withheld": 43,
+    "segments_captured": 64,
+    "segments_transcribed": 63,
+    "editor_attempts": 54,
+    "editor_withheld": 44,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:24:40.057504+00:00"
+    "last_audio_at": "2026-11-28T16:25:30.391827+00:00"
   }
 }
