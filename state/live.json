@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46161418786",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "46169388765",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
-  "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T17:10:05.245126+00:00",
-  "items": [
-    {
-      "title": "بررسی اهمیت ارتباط دختران با پدران در ابعاد شخصیتی و آینده",
-      "summary": "در این بخش درباره اهمیت ارتباط دختران با پدران و تأثیر آن بر ابعاد مختلف شخصیت، روشمندی، تعالیم، جلوگیری از انحرافات فکری و ذهنی و شادابی آنان گفت‌وگو شد. کارشناس استدلال می‌کند که این ارتباط در نقش‌آفرینی مؤثر در زندگی آینده به عنوان همسر و مادری خوب و لذت بردن از زندگی نقش مهمی دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46161418786-119",
-      "sequence": 119,
-      "updated_at": "2026-11-28T16:47:59.113019+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره برجسته‌ترین الگوی رفتاری حضرت زهرا",
-      "summary": "در این بخش درباره برجسته‌ترین ویژگی حضرت زهرا (س) به عنوان الگو پرسش شد. کارشناس در پاسخ، استقامت، صبر، ایستادگی و حجاب را به عنوان ابعاد برجسته شخصیت ایشان و امانتی برای دیگران مطرح کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46161418786-134",
-      "sequence": 134,
-      "updated_at": "2026-11-28T16:54:05.497774+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46161418786-135",
-      "sequence": 135,
-      "updated_at": "2026-11-28T16:54:24.312123+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نقش و استقامت بانوان در مکتب اسلام",
-      "summary": "در این بخش کارشناس به نقش‌آفرینی، پرچم‌داری و ایستادگی بانوان در روزهای سخت اشاره می‌کند و بیان می‌کند که این حضور نشان‌دهنده نوع تربیت زن در مکتب اسلام در بزنگاه‌های مختلف است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46161418786-141",
-      "sequence": 141,
-      "updated_at": "2026-11-28T16:56:46.626804+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی فرصت زندگی در ایران و آشنایی با فرهنگ اسلامی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که زندگی خانواده‌ها در ایران فرصتی برای آشنایی بیشتر با فرهنگ ایرانی و اسلامی فراهم می‌کند. به گفته وی، این شرایط موجب می‌شود افراد بتوانند به عنوان مبلغان خوبی برای دین مبین اسلام فعالیت کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46161418786-143",
-      "sequence": 143,
-      "updated_at": "2026-11-28T16:57:34.450425+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-11-28T17:15:04.461797+00:00",
+  "updated_at": "2026-11-28T17:30:00.000260+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 165,
-    "editor_attempts": 153,
-    "editor_withheld": 131,
-    "topics_published": 29,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T17:09:53.176122+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
