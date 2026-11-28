@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:33:54.240348+00:00",
+  "updated_at": "2026-11-28T18:34:41.052930+00:00",
   "items": [
     {
       "title": "بررسی برابری انسان‌ها و سفر آخرت از دیدگاه کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 147,
-    "editor_attempts": 140,
-    "editor_withheld": 133,
+    "segments_captured": 162,
+    "segments_transcribed": 149,
+    "editor_attempts": 142,
+    "editor_withheld": 134,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T18:33:50.093026+00:00"
+    "last_audio_at": "2026-11-28T18:34:38.670197+00:00"
   }
 }
