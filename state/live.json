@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:21:56.320300+00:00",
+  "updated_at": "2026-11-28T18:21:57.474145+00:00",
   "items": [
     {
       "title": "بررسی معیارهای تشخیص درستی و نادرستی ادعاها در عصر حاضر",
@@ -44,14 +44,27 @@
       "sequence": 127,
       "updated_at": "2026-11-28T18:21:07.767632+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46169388765-129",
+      "sequence": 129,
+      "updated_at": "2026-11-28T18:21:57.474123+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 130,
     "segments_transcribed": 120,
     "editor_attempts": 113,
-    "editor_withheld": 110,
-    "topics_published": 3,
+    "editor_withheld": 111,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-28T18:21:52.956582+00:00"
