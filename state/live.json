@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:03:59.954921+00:00",
+  "updated_at": "2026-11-28T16:04:46.421267+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک ایام خجسته و روز مادر",
@@ -60,13 +60,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 10,
-    "editor_attempts": 9,
-    "editor_withheld": 7,
+    "segments_captured": 12,
+    "segments_transcribed": 12,
+    "editor_attempts": 11,
+    "editor_withheld": 8,
     "topics_published": 4,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-11-28T16:03:52.431366+00:00"
+    "last_audio_at": "2026-11-28T16:04:42.045513+00:00"
   }
 }
