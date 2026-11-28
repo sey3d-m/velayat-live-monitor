@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-11-28T15:32:02+00:00",
+  "updated_at": "2026-11-28T17:03:26+00:00",
   "years": [
     {
       "year": "2026",
       "path": "content-2026.json",
-      "count": 593
+      "count": 600
     }
   ],
-  "total_items": 593
+  "total_items": 600
 }
