@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T14:14:39.412430+00:00",
-  "updated_at": "2026-11-28T15:13:06.526165+00:00",
+  "updated_at": "2026-11-28T15:13:32.980303+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خمس و زکات",
-      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46153605079-79",
-      "sequence": 79,
-      "updated_at": "2026-11-28T15:01:59.164597+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی شرایط و احکام پرداخت صدقه در گفتار کارشناس",
       "summary": "در این بخش کارشناس درباره احکام صدقه استدلال می‌کند که صدقه دادن باید با شرایطی همراه باشد؛ از جمله اینکه مال از راه حلال به‌دست آمده باشد و منت‌گذاری در کار نباشد. همچنین به گفته وی، نیت صدقه باید قربت باشد و پس از پرداخت نیز پشیمانی و پس گرفتن آن جایز نیست.",
@@ -68,16 +55,28 @@
       "sequence": 92,
       "updated_at": "2026-11-28T15:07:10.546195+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکم مسلمان بی‌نماز و پذیرش قرآن",
+      "summary": "در این بخش درباره حکم فردی که نماز نمی‌خواند گفت‌وگو شد. کارشناس استدلال می‌کند که چنین فردی با وجود ترک نماز، کافر محسوب نمی‌شود و همچنان مسلمان است، چرا که قرآن و فاتحان را قبول دارد و امیدوار است وضعیت او بهبود یابد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46153605079-108",
+      "sequence": 108,
+      "updated_at": "2026-11-28T15:13:32.980281+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 102,
-    "editor_attempts": 98,
-    "editor_withheld": 87,
-    "topics_published": 15,
+    "segments_captured": 109,
+    "segments_transcribed": 103,
+    "editor_attempts": 99,
+    "editor_withheld": 88,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T15:13:01.155846+00:00"
+    "last_audio_at": "2026-11-28T15:13:26.042895+00:00"
   }
 }
