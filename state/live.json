@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:39:54.557801+00:00",
+  "updated_at": "2026-11-28T16:40:43.961497+00:00",
   "items": [
     {
       "title": "پرسش درباره تطبیق حقوق زنان با فضائل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 100,
-    "segments_transcribed": 91,
-    "editor_attempts": 82,
-    "editor_withheld": 66,
+    "segments_captured": 102,
+    "segments_transcribed": 93,
+    "editor_attempts": 84,
+    "editor_withheld": 68,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:39:50.518606+00:00"
+    "last_audio_at": "2026-11-28T16:40:39.958282+00:00"
   }
 }
