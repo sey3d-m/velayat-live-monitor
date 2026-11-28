@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:21:06.696097+00:00",
+  "updated_at": "2026-11-28T18:21:07.767655+00:00",
   "items": [
     {
       "title": "بررسی معیارهای تشخیص درستی و نادرستی ادعاها در عصر حاضر",
@@ -32,6 +32,18 @@
       "sequence": 96,
       "updated_at": "2026-11-28T18:08:41.909270+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ملازمه ذکر یونسیه با زیارت امام زمان",
+      "summary": "در این بخش کارشناس به پرسش درباره اینکه آیا قرائت ذکر یونسیه منجر به ملاقات با امام زمان می‌شود پاسخ می‌دهد. به گفته کارشناس، ملازمه‌ای میان این ذکر و زیارت وجود ندارد، اما ذکر یادشده دارای آثار و ثمرات زیادی است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46169388765-127",
+      "sequence": 127,
+      "updated_at": "2026-11-28T18:21:07.767632+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 118,
     "editor_attempts": 111,
     "editor_withheld": 109,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-28T18:21:03.650493+00:00"
