@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-28",
   "started_at": "2026-11-28T15:44:47.746430+00:00",
-  "updated_at": "2026-11-28T16:56:46.626821+00:00",
+  "updated_at": "2026-11-28T16:57:33.393011+00:00",
   "items": [
     {
       "title": "بررسی استمرار نگاه جاهلی به دختران در عصر کنونی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 142,
-    "segments_transcribed": 132,
-    "editor_attempts": 121,
-    "editor_withheld": 100,
+    "segments_captured": 144,
+    "segments_transcribed": 134,
+    "editor_attempts": 123,
+    "editor_withheld": 101,
     "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T16:56:39.355350+00:00"
+    "last_audio_at": "2026-11-28T16:57:28.563785+00:00"
   }
 }
