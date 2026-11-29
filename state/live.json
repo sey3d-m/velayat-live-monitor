@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T14:38:41.231205+00:00",
+  "updated_at": "2026-11-29T14:39:08.106594+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک روز زن و مادر",
@@ -19,16 +19,28 @@
       "sequence": 15,
       "updated_at": "2026-11-29T14:36:21.551967+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقش بانوان در عرصه‌های بصیرتی و رزمایش‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بانوان درس بصیرت را از حضرت زهرا و حضرت زینب سلام‌الله‌علیها آموخته‌اند و به گفته وی، حضور آن‌ها با فرزندان در میدان‌ها، خیابان‌ها و رزمایش‌های سراسر کشور به خوبی در جریان است و امتحان خود را پس می‌دهند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46271702316-22",
+      "sequence": 22,
+      "updated_at": "2026-11-29T14:39:08.106569+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 18,
-    "editor_attempts": 15,
-    "editor_withheld": 13,
-    "topics_published": 1,
+    "segments_captured": 23,
+    "segments_transcribed": 19,
+    "editor_attempts": 16,
+    "editor_withheld": 14,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T14:38:38.927582+00:00"
+    "last_audio_at": "2026-11-29T14:39:04.393305+00:00"
   }
 }
