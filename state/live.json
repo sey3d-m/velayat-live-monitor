@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T15:16:16.354736+00:00",
+  "updated_at": "2026-11-29T15:16:17.494968+00:00",
   "items": [
-    {
-      "title": "بررسی نقش بانوان در عرصه‌های بصیرتی و رزمایش‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بانوان درس بصیرت را از حضرت زهرا و حضرت زینب سلام‌الله‌علیها آموخته‌اند و به گفته وی، حضور آن‌ها با فرزندان در میدان‌ها، خیابان‌ها و رزمایش‌های سراسر کشور به خوبی در جریان است و امتحان خود را پس می‌دهند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46271702316-22",
-      "sequence": 22,
-      "updated_at": "2026-11-29T14:39:08.106569+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی حضور زنان مسلح در رزمایش و پیام آن",
       "summary": "در این بخش کارشناس درباره حضور زنان مسلح در خیابان‌ها و رزمایش‌ها صحبت می‌کند و استدلال می‌کند که این موضوع پیامی دارد و شیرزنان این سرزمین روزها در رزمایش جانفدا و شب‌ها در میادین با پرچم حضور دارند.",
@@ -68,14 +56,27 @@
       "sequence": 95,
       "updated_at": "2026-11-29T15:08:20.828356+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46271702316-115",
+      "sequence": 115,
+      "updated_at": "2026-11-29T15:16:17.494951+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 116,
     "segments_transcribed": 109,
     "editor_attempts": 103,
-    "editor_withheld": 97,
-    "topics_published": 6,
+    "editor_withheld": 98,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-11-29T15:16:13.387806+00:00"
