@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T18:14:35.115907+00:00",
+  "updated_at": "2026-11-29T18:15:01.951655+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46288455444-69",
-      "sequence": 69,
-      "updated_at": "2026-11-29T17:57:52.351163+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مصداق زن در آیه مباهله بر اساس نقل کارشناس",
       "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس اتفاق مفسران شیعه و اهل سنت، در جریان مباهله از میان تمام زنان مؤمن، تنها فاطمه زهرا به عنوان مصداق عبارت «نساؤنا» حضور داشته است و زن دیگری نام برده نشده است.",
@@ -69,16 +56,28 @@
       "sequence": 95,
       "updated_at": "2026-11-29T18:08:12.026954+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مخاطبان آیه اطاعت در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس درباره مخاطبان آیه شریفه پرسش می‌کند و با استناد به فراز آغازین آیه، این نکته را مطرح می‌کند که خطاب این آیه متوجه مؤمنان است و بر اطاعت از خدا، رسول خدا و اولوالامر تأکید می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "46288455444-112",
+      "sequence": 112,
+      "updated_at": "2026-11-29T18:15:01.951634+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 112,
-    "segments_transcribed": 107,
-    "editor_attempts": 83,
-    "editor_withheld": 73,
-    "topics_published": 14,
+    "segments_captured": 113,
+    "segments_transcribed": 108,
+    "editor_attempts": 84,
+    "editor_withheld": 74,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T18:14:30.855048+00:00"
+    "last_audio_at": "2026-11-29T18:14:55.305219+00:00"
   }
 }
