@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T18:07:46.469092+00:00",
+  "updated_at": "2026-11-29T18:08:10.316822+00:00",
   "items": [
     {
       "title": "بررسی استناد آیه مباهله به حضور زنان و فرزندان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 95,
-    "segments_transcribed": 90,
-    "editor_attempts": 68,
+    "segments_captured": 96,
+    "segments_transcribed": 91,
+    "editor_attempts": 69,
     "editor_withheld": 60,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T18:07:39.828166+00:00"
+    "last_audio_at": "2026-11-29T18:08:04.857003+00:00"
   }
 }
