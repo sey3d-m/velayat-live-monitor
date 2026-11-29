@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "46288455444",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T18:39:26.136138+00:00",
+  "updated_at": "2026-11-29T18:40:03.727606+00:00",
   "items": [
     {
       "title": "پرسش درباره شرط رضایت الهی برای تحقق شفاعت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 154,
-    "editor_attempts": 121,
-    "editor_withheld": 107,
+    "segments_captured": 175,
+    "segments_transcribed": 155,
+    "editor_attempts": 122,
+    "editor_withheld": 109,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T18:39:21.327203+00:00"
+    "last_audio_at": "2026-11-29T18:39:46.267878+00:00"
   }
 }
