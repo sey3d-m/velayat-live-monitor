@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T15:16:17.494968+00:00",
+  "updated_at": "2026-11-29T15:16:59.697358+00:00",
   "items": [
     {
       "title": "بررسی حضور زنان مسلح در رزمایش و پیام آن",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 109,
-    "editor_attempts": 103,
-    "editor_withheld": 98,
+    "segments_captured": 118,
+    "segments_transcribed": 111,
+    "editor_attempts": 105,
+    "editor_withheld": 99,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T15:16:13.387806+00:00"
+    "last_audio_at": "2026-11-29T15:16:56.653455+00:00"
   }
 }
