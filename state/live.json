@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46280066385",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "46288455444",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
-  "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T17:10:06.462706+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره الگوگیری از زندگی اهل‌بیت",
-      "summary": "در این بخش کارشناس برنامه، خانم دوکشور زهیری، مادر سه فرزند و دانشگاهی، اشاره می‌کند که در گفت‌وگو درباره زندگی کامل‌ترین زن و مرد عالم هستی تلاش می‌شود تا از سیره آنان درس گرفته شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46280066385-94",
-      "sequence": 94,
-      "updated_at": "2026-11-29T16:37:50.001964+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی اختصاص نداشتن الگوی قرآنی به جنسیت خاص",
-      "summary": "در این بخش کارشناس استدلال می‌کند که الگوهای معرفی‌شده در قرآن مانند حضرت زهرا (س) و امیرالمؤمنین (ع) اختصاص به جنسیت خاصی ندارند، بلکه این الگوها بر اساس آیات قرآن هم برای زنان و هم برای مردان به عنوان خوبان و الگو مطرح شده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-100",
-      "sequence": 100,
-      "updated_at": "2026-11-29T16:40:18.589771+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام زمان",
-      "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46280066385-106",
-      "sequence": 106,
-      "updated_at": "2026-11-29T16:42:39.967406+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره اهدافی از فرش و تربت حرم امام حسین (ع)",
-      "summary": "در این بخش، کارشناس از تقدیم فرش مطهر حرم امام حسین (ع) و تربت آن حضرت به عنوان هدیه از سوی شبکه ولایت در برنامه یاد کرد و به ذکر ویژگی‌های آن پرداخت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-118",
-      "sequence": 118,
-      "updated_at": "2026-11-29T16:47:29.528117+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره تربیت و اخلاق",
-      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46280066385-152",
-      "sequence": 152,
-      "updated_at": "2026-11-29T17:01:02.766697+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-11-29T17:14:47.249693+00:00",
+  "updated_at": "2026-11-29T17:30:00.000411+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 164,
-    "editor_attempts": 158,
-    "editor_withheld": 147,
-    "topics_published": 17,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:09:48.665530+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
