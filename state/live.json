@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T14:42:42.563981+00:00",
+  "updated_at": "2026-11-29T14:42:43.736640+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک روز زن و مادر",
@@ -56,6 +56,18 @@
       "sequence": 27,
       "updated_at": "2026-11-29T14:41:17.089590+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی الگوپذیری از مادران در پایداری بر آرمان‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند افرادی که از مادران جامعه الگوپذیری داشته‌اند، پای آرمان‌ها و ارزش‌های اسلامی ایستادگی کرده‌اند. به گفته وی، نمونه این مقاومت در جنگ‌های دوازده‌روزه، چهل‌روزه و رمزان دیده شده است که با شجاعت از انقلاب و مکتب خود دفاع کرده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46271702316-31",
+      "sequence": 31,
+      "updated_at": "2026-11-29T14:42:43.736617+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -63,7 +75,7 @@
     "segments_transcribed": 28,
     "editor_attempts": 25,
     "editor_withheld": 21,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-11-29T14:42:39.685903+00:00"
