@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:27:26.758642+00:00",
+  "updated_at": "2026-11-29T16:27:50.206612+00:00",
   "items": [
     {
       "title": "بررسی گرامیداشت هفته میلاد حضرت زهرا و روز مادر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 69,
-    "segments_transcribed": 67,
-    "editor_attempts": 65,
+    "segments_captured": 70,
+    "segments_transcribed": 68,
+    "editor_attempts": 66,
     "editor_withheld": 57,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:27:22.915761+00:00"
+    "last_audio_at": "2026-11-29T16:27:46.831578+00:00"
   }
 }
