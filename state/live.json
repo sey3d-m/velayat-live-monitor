@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:51:53.834817+00:00",
+  "updated_at": "2026-11-29T17:52:16.658999+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 55,
-    "segments_transcribed": 52,
-    "editor_attempts": 40,
+    "segments_captured": 56,
+    "segments_transcribed": 53,
+    "editor_attempts": 41,
     "editor_withheld": 36,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:51:47.074989+00:00"
+    "last_audio_at": "2026-11-29T17:52:12.000559+00:00"
   }
 }
