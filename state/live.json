@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T15:24:11.136634+00:00",
+  "updated_at": "2026-11-29T15:24:12.382341+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره تربیت و اخلاق",
-      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46271702316-27",
-      "sequence": 27,
-      "updated_at": "2026-11-29T14:41:17.089590+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی الگوپذیری از مادران در پایداری بر آرمان‌ها",
       "summary": "در این بخش کارشناس استدلال می‌کند افرادی که از مادران جامعه الگوپذیری داشته‌اند، پای آرمان‌ها و ارزش‌های اسلامی ایستادگی کرده‌اند. به گفته وی، نمونه این مقاومت در جنگ‌های دوازده‌روزه، چهل‌روزه و رمزان دیده شده است که با شجاعت از انقلاب و مکتب خود دفاع کرده‌اند.",
@@ -69,14 +56,27 @@
       "sequence": 119,
       "updated_at": "2026-11-29T15:17:50.102072+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46271702316-135",
+      "sequence": 135,
+      "updated_at": "2026-11-29T15:24:12.382323+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 136,
     "segments_transcribed": 129,
     "editor_attempts": 123,
-    "editor_withheld": 116,
-    "topics_published": 8,
+    "editor_withheld": 117,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-11-29T15:24:08.166120+00:00"
