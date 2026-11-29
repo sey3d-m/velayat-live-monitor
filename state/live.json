@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:39:52.547676+00:00",
+  "updated_at": "2026-11-29T16:40:18.589795+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46280066385-65",
-      "sequence": 65,
-      "updated_at": "2026-11-29T16:26:18.392936+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی روش ایجاد آرامش در خانه به روایت کارشناس",
       "summary": "در این بخش کارشناس درباره روش امیرالمؤمنین (ع) در ایجاد آرامش و رفع غبار غم از چهره حضرت زهرا (س) و حاکم بودن آرامش در خانواده سخن می‌گوید و به سبک رفتار ایشان در خانه اشاره می‌کند.",
@@ -69,16 +56,28 @@
       "sequence": 94,
       "updated_at": "2026-11-29T16:37:50.001964+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی اختصاص نداشتن الگوی قرآنی به جنسیت خاص",
+      "summary": "در این بخش کارشناس استدلال می‌کند که الگوهای معرفی‌شده در قرآن مانند حضرت زهرا (س) و امیرالمؤمنین (ع) اختصاص به جنسیت خاصی ندارند، بلکه این الگوها بر اساس آیات قرآن هم برای زنان و هم برای مردان به عنوان خوبان و الگو مطرح شده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-100",
+      "sequence": 100,
+      "updated_at": "2026-11-29T16:40:18.589771+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 100,
-    "segments_transcribed": 90,
-    "editor_attempts": 87,
-    "editor_withheld": 77,
-    "topics_published": 13,
+    "segments_captured": 101,
+    "segments_transcribed": 91,
+    "editor_attempts": 88,
+    "editor_withheld": 78,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:39:49.518427+00:00"
+    "last_audio_at": "2026-11-29T16:40:14.531003+00:00"
   }
 }
