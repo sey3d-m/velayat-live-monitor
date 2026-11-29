@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:42:39.967431+00:00",
+  "updated_at": "2026-11-29T16:43:02.521181+00:00",
   "items": [
     {
       "title": "بررسی نقش آرامش و رضایت در کانون خانواده",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 107,
-    "segments_transcribed": 97,
-    "editor_attempts": 94,
+    "segments_captured": 108,
+    "segments_transcribed": 98,
+    "editor_attempts": 95,
     "editor_withheld": 84,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:42:36.130667+00:00"
+    "last_audio_at": "2026-11-29T16:42:59.955592+00:00"
   }
 }
