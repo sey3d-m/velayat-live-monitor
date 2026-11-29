@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T17:00:37.148828+00:00",
+  "updated_at": "2026-11-29T17:01:02.766724+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46280066385-77",
-      "sequence": 77,
-      "updated_at": "2026-11-29T16:31:02.892529+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره الگوگیری از زندگی اهل‌بیت",
       "summary": "در این بخش کارشناس برنامه، خانم دوکشور زهیری، مادر سه فرزند و دانشگاهی، اشاره می‌کند که در گفت‌وگو درباره زندگی کامل‌ترین زن و مرد عالم هستی تلاش می‌شود تا از سیره آنان درس گرفته شود.",
@@ -69,16 +56,29 @@
       "sequence": 118,
       "updated_at": "2026-11-29T16:47:29.528117+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تربیت و اخلاق",
+      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46280066385-152",
+      "sequence": 152,
+      "updated_at": "2026-11-29T17:01:02.766697+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 142,
-    "editor_attempts": 138,
-    "editor_withheld": 126,
-    "topics_published": 16,
+    "segments_captured": 153,
+    "segments_transcribed": 143,
+    "editor_attempts": 139,
+    "editor_withheld": 128,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:00:33.317208+00:00"
+    "last_audio_at": "2026-11-29T17:00:58.147461+00:00"
   }
 }
