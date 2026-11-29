@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:27:00.866375+00:00",
+  "updated_at": "2026-11-29T16:27:01.900986+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46280066385-41",
-      "sequence": 41,
-      "updated_at": "2026-11-29T16:16:38.916234+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حال و هوای خانه پیامبر (ص) و حضرت خدیجه (س)",
       "summary": "در این بخش کارشناس استدلال می‌کند که ولادت فرزند در این روزها و حال خوب ناشی از آن، یادآور حال و هوای پر از نور، مهر، محبت و صفای خانه پیامبر خاتم (ص) و حضرت خدیجه کبری (س) است.",
@@ -69,6 +56,18 @@
       "sequence": 65,
       "updated_at": "2026-11-29T16:26:18.392936+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی روش ایجاد آرامش در خانه به روایت کارشناس",
+      "summary": "در این بخش کارشناس درباره روش امیرالمؤمنین (ع) در ایجاد آرامش و رفع غبار غم از چهره حضرت زهرا (س) و حاکم بودن آرامش در خانواده سخن می‌گوید و به سبک رفتار ایشان در خانه اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-67",
+      "sequence": 67,
+      "updated_at": "2026-11-29T16:27:01.900969+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 66,
     "editor_attempts": 64,
     "editor_withheld": 57,
-    "topics_published": 9,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-29T16:26:58.162249+00:00"
