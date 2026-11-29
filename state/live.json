@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:36:41.891910+00:00",
+  "updated_at": "2026-11-29T16:37:24.909583+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تسلای خاطر و اعلام اینکه جوانان ایران فرزندان رهبرند",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 82,
-    "editor_attempts": 79,
-    "editor_withheld": 70,
+    "segments_captured": 94,
+    "segments_transcribed": 84,
+    "editor_attempts": 81,
+    "editor_withheld": 72,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:36:38.035385+00:00"
+    "last_audio_at": "2026-11-29T16:37:21.841817+00:00"
   }
 }
