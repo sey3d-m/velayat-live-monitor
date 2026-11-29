@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:43:27.082210+00:00",
+  "updated_at": "2026-11-29T17:44:16.481852+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نزول آیات در مدح و فضیلت اهل‌بیت",
@@ -48,13 +48,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 31,
-    "editor_attempts": 22,
-    "editor_withheld": 20,
+    "segments_captured": 36,
+    "segments_transcribed": 33,
+    "editor_attempts": 24,
+    "editor_withheld": 22,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:43:22.042419+00:00"
+    "last_audio_at": "2026-11-29T17:44:10.732322+00:00"
   }
 }
