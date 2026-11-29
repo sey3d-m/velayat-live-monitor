@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:15:47.658244+00:00",
+  "updated_at": "2026-11-29T16:15:48.798974+00:00",
   "items": [
     {
       "title": "بررسی نقش مادر در شناسایی استعداد فرزند",
@@ -32,6 +32,18 @@
       "sequence": 34,
       "updated_at": "2026-11-29T16:13:51.994484+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ویژگی‌های زندگی و همسرداری حضرت فاطمه (س)",
+      "summary": "در این بخش کارشناس استدلال می‌کند که فاطمه زهرا (س) با وجود نداشتن تجملات دنیوی، زندگی خود را با ایمان و محبت سرشار بنا کرد و به عنوان همسر به خانه قدم گذاشت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-39",
+      "sequence": 39,
+      "updated_at": "2026-11-29T16:15:48.798955+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 38,
     "editor_attempts": 36,
     "editor_withheld": 34,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-29T16:15:45.482952+00:00"
