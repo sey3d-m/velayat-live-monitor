@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:57:08.536379+00:00",
+  "updated_at": "2026-11-29T17:57:51.000792+00:00",
   "items": [
     {
       "title": "پرسش درباره سند و متن زیارت ممتحنه در مفاتیح الجنان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 65,
-    "editor_attempts": 49,
+    "segments_captured": 70,
+    "segments_transcribed": 67,
+    "editor_attempts": 50,
     "editor_withheld": 43,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:57:02.731120+00:00"
+    "last_audio_at": "2026-11-29T17:57:45.912094+00:00"
   }
 }
