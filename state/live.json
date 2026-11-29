@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:48:18.396753+00:00",
+  "updated_at": "2026-11-29T17:49:05.544986+00:00",
   "items": [
     {
       "title": "بررسی جایگاه و مقام معنوی حضرت زهرا در گفتار کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 43,
-    "editor_attempts": 32,
-    "editor_withheld": 29,
+    "segments_captured": 48,
+    "segments_transcribed": 45,
+    "editor_attempts": 33,
+    "editor_withheld": 30,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:48:11.694441+00:00"
+    "last_audio_at": "2026-11-29T17:49:01.040155+00:00"
   }
 }
