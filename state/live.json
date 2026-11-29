@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T14:41:15.801514+00:00",
+  "updated_at": "2026-11-29T14:41:17.089611+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک روز زن و مادر",
@@ -43,14 +43,27 @@
       "sequence": 23,
       "updated_at": "2026-11-29T14:39:33.335364+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تربیت و اخلاق",
+      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46271702316-27",
+      "sequence": 27,
+      "updated_at": "2026-11-29T14:41:17.089590+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 28,
     "segments_transcribed": 24,
     "editor_attempts": 21,
-    "editor_withheld": 17,
-    "topics_published": 3,
+    "editor_withheld": 18,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-11-29T14:41:07.140288+00:00"
