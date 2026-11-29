@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:11:08.937680+00:00",
+  "updated_at": "2026-11-29T16:11:51.101249+00:00",
   "items": [
     {
       "title": "بررسی نقش مادر در شناسایی استعداد فرزند",
@@ -23,13 +23,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 26,
-    "editor_attempts": 24,
-    "editor_withheld": 24,
+    "segments_captured": 30,
+    "segments_transcribed": 28,
+    "editor_attempts": 26,
+    "editor_withheld": 25,
     "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:11:02.360621+00:00"
+    "last_audio_at": "2026-11-29T16:11:45.266297+00:00"
   }
 }
