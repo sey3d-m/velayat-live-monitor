@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "46288455444",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:33:50.548748+00:00",
-  "items": [],
+  "updated_at": "2026-11-29T17:34:17.964548+00:00",
+  "items": [
+    {
+      "title": "گفت‌وگو درباره نزول آیات در مدح و فضیلت اهل‌بیت",
+      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند به خاطر نام اهل‌بیت آیاتی را نازل کرده است و جبرئیل برای مدح آنان از ملکوت آمده است؛ به گفته وی این آیات تمام وجود قرآن شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "46288455444-10",
+      "sequence": 10,
+      "updated_at": "2026-11-29T17:34:17.964530+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 8,
-    "editor_attempts": 4,
-    "editor_withheld": 4,
-    "topics_published": 0,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T17:33:46.471752+00:00"
+    "segments_captured": 11,
+    "segments_transcribed": 9,
+    "editor_attempts": 5,
+    "editor_withheld": 5,
+    "topics_published": 1,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-11-29T17:34:10.767841+00:00"
   }
 }
