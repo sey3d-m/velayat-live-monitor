@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T18:15:01.951655+00:00",
+  "updated_at": "2026-11-29T18:15:24.967620+00:00",
   "items": [
     {
       "title": "بررسی مصداق زن در آیه مباهله بر اساس نقل کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 113,
-    "segments_transcribed": 108,
-    "editor_attempts": 84,
+    "segments_captured": 114,
+    "segments_transcribed": 109,
+    "editor_attempts": 85,
     "editor_withheld": 74,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T18:14:55.305219+00:00"
+    "last_audio_at": "2026-11-29T18:15:20.159249+00:00"
   }
 }
