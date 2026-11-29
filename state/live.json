@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:26:17.377962+00:00",
+  "updated_at": "2026-11-29T16:26:18.392955+00:00",
   "items": [
-    {
-      "title": "پرسش درباره راه ماندگاری زندگی مشترک سخت",
-      "summary": "در این بخش کارشناس با اشاره به شرایط دشوار زندگی و فراهم نبودن آسان نان در کنار محبت، پرسشی را مطرح می‌کند و از بانو یمن می‌خواهد راه ماندگاری چنین زندگی را بیان کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-40",
-      "sequence": 40,
-      "updated_at": "2026-11-29T16:16:14.029984+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,14 +56,27 @@
       "sequence": 54,
       "updated_at": "2026-11-29T16:21:52.761902+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46280066385-65",
+      "sequence": 65,
+      "updated_at": "2026-11-29T16:26:18.392936+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 66,
     "segments_transcribed": 64,
     "editor_attempts": 62,
-    "editor_withheld": 55,
-    "topics_published": 8,
+    "editor_withheld": 56,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-29T16:26:14.653449+00:00"
