@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:21:52.761926+00:00",
+  "updated_at": "2026-11-29T16:22:16.835785+00:00",
   "items": [
     {
       "title": "پرسش درباره راه ماندگاری زندگی مشترک سخت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 55,
-    "segments_transcribed": 53,
-    "editor_attempts": 51,
+    "segments_captured": 56,
+    "segments_transcribed": 54,
+    "editor_attempts": 52,
     "editor_withheld": 45,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:21:49.219848+00:00"
+    "last_audio_at": "2026-11-29T16:22:13.840541+00:00"
   }
 }
