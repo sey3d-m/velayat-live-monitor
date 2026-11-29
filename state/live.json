@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:21:27.114056+00:00",
+  "updated_at": "2026-11-29T16:21:52.761926+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ویژگی‌های زندگی و همسرداری حضرت فاطمه (س)",
-      "summary": "در این بخش کارشناس استدلال می‌کند که فاطمه زهرا (س) با وجود نداشتن تجملات دنیوی، زندگی خود را با ایمان و محبت سرشار بنا کرد و به عنوان همسر به خانه قدم گذاشت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-39",
-      "sequence": 39,
-      "updated_at": "2026-11-29T16:15:48.798955+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره راه ماندگاری زندگی مشترک سخت",
       "summary": "در این بخش کارشناس با اشاره به شرایط دشوار زندگی و فراهم نبودن آسان نان در کنار محبت، پرسشی را مطرح می‌کند و از بانو یمن می‌خواهد راه ماندگاری چنین زندگی را بیان کند.",
@@ -68,16 +56,28 @@
       "sequence": 52,
       "updated_at": "2026-11-29T16:21:03.333174+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تسلای خاطر و اعلام اینکه جوانان ایران فرزندان رهبرند",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که در مواجهه با مصیبت شهادت فرزندان، تمام دختران و پسران ایران‌زمین فرزندان رهبر محسوب می‌شوند و این موضوع مایه تسلای خاطر است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-54",
+      "sequence": 54,
+      "updated_at": "2026-11-29T16:21:52.761902+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 52,
-    "editor_attempts": 50,
-    "editor_withheld": 44,
-    "topics_published": 7,
+    "segments_captured": 55,
+    "segments_transcribed": 53,
+    "editor_attempts": 51,
+    "editor_withheld": 45,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:21:24.404109+00:00"
+    "last_audio_at": "2026-11-29T16:21:49.219848+00:00"
   }
 }
