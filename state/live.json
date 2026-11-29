@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46169388765",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-11-28",
-  "started_at": "2026-11-28T17:15:04.461797+00:00",
-  "updated_at": "2026-11-28T18:40:29.814249+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره پیام توویدی تصویر پرواز پرنده در طبیعت",
-      "summary": "در این بخش درباره پیام توویدی این صحنه پرسش شد. به گفته کارشناس، پروردگار مهربان این تصویر زنده را در طبیعت قرار داده تا یادآوری کند مرگ نیستی و نابودی نیست، بلکه پایان یک مرحله و دری به سوی عالمی بسیار بزرگ‌تر است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46169388765-149",
-      "sequence": 149,
-      "updated_at": "2026-11-28T18:29:57.677172+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی تشکیل بدن انسان از عناصر طبیعت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بدن انسان از عناصری مانند آب، کاربن، اکسیجن، نیتروجن، آهن و کلسیوم ساخته شده که در طبیعت وجود دارند. به گفته وی، این عناصر از راه غذا وارد بدن پدر و مادر می‌شوند و بخشی از آن‌ها در ساختار بدن اثرگذار است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46169388765-151",
-      "sequence": 151,
-      "updated_at": "2026-11-28T18:30:42.107481+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی شباهت حواس محدود انسان به وضعیت جنین در برابر برزخ",
-      "summary": "در این بخش کارشناس استدلال می‌کند که انسان‌ها در دنیا نسبت به توصیفات برزخ و آخرت، همانند جنین در رحم هستند که حواس محدودشان تنها بخشی از جهان را درک می‌کند. به گفته کارشناس، همان‌طور که زندگی در رحم و دنیا محدود است، پس از مرگ وارد مرحله دیگری از هستی می‌شویم.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46169388765-157",
-      "sequence": 157,
-      "updated_at": "2026-11-28T18:33:09.588270+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سرنوشت متفات انسان مؤمن و سرکش در قرآن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که ورود به جهان پس از مرگ برای انسان مؤمن و نیکوکار با زیبایی، نور و نعمت همراه است، در حالی که برای انسان سرکش و بی‌ایمان با تاریکی، حسرت و ندامت مواجه خواهد بود؛ به گفته کارشناس، قرآن کریم این حقیقت را بیان می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46169388765-159",
-      "sequence": 159,
-      "updated_at": "2026-11-28T18:33:54.240330+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره آمادگی برای سفر مرگ و زندگی جاودانه",
-      "summary": "در این بخش کارشناس درباره آمادگی انسان برای سفر مرگ و جهان دیگر سخن می‌گوید و پرسش می‌کند که آیا خود را برای زندگی جاودانه آماده کرده‌ایم یا تمام همّ خود را صرف چند روز زندگی زودگذر دنیا کرده‌ایم.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46169388765-161",
-      "sequence": 161,
-      "updated_at": "2026-11-28T18:34:42.056562+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "46271702316",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-11-29",
+  "started_at": "2026-11-29T14:14:43.024018+00:00",
+  "updated_at": "2026-11-29T14:30:00.000278+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 156,
-    "editor_attempts": 149,
-    "editor_withheld": 140,
-    "topics_published": 10,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-28T18:39:53.761971+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
