@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:37:24.909583+00:00",
+  "updated_at": "2026-11-29T16:37:50.001989+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره تسلای خاطر و اعلام اینکه جوانان ایران فرزندان رهبرند",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که در مواجهه با مصیبت شهادت فرزندان، تمام دختران و پسران ایران‌زمین فرزندان رهبر محسوب می‌شوند و این موضوع مایه تسلای خاطر است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-54",
-      "sequence": 54,
-      "updated_at": "2026-11-29T16:21:52.761902+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 77,
       "updated_at": "2026-11-29T16:31:02.892529+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره الگوگیری از زندگی اهل‌بیت",
+      "summary": "در این بخش کارشناس برنامه، خانم دوکشور زهیری، مادر سه فرزند و دانشگاهی، اشاره می‌کند که در گفت‌وگو درباره زندگی کامل‌ترین زن و مرد عالم هستی تلاش می‌شود تا از سیره آنان درس گرفته شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "46280066385-94",
+      "sequence": 94,
+      "updated_at": "2026-11-29T16:37:50.001964+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 94,
-    "segments_transcribed": 84,
-    "editor_attempts": 81,
-    "editor_withheld": 72,
-    "topics_published": 12,
+    "segments_captured": 95,
+    "segments_transcribed": 85,
+    "editor_attempts": 82,
+    "editor_withheld": 73,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:37:21.841817+00:00"
+    "last_audio_at": "2026-11-29T16:37:45.988389+00:00"
   }
 }
