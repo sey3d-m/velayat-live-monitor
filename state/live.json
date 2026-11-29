@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:40:24.434053+00:00",
+  "updated_at": "2026-11-29T17:40:40.193444+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نزول آیات در مدح و فضیلت اهل‌بیت",
@@ -32,16 +32,29 @@
       "sequence": 15,
       "updated_at": "2026-11-29T17:36:20.570058+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46288455444-26",
+      "sequence": 26,
+      "updated_at": "2026-11-29T17:40:40.193423+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 23,
-    "editor_attempts": 16,
-    "editor_withheld": 14,
-    "topics_published": 2,
+    "segments_captured": 27,
+    "segments_transcribed": 24,
+    "editor_attempts": 17,
+    "editor_withheld": 16,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:40:19.875175+00:00"
+    "last_audio_at": "2026-11-29T17:40:34.819510+00:00"
   }
 }
