@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T18:16:16.180990+00:00",
+  "updated_at": "2026-11-29T18:16:39.506768+00:00",
   "items": [
-    {
-      "title": "پرسش درباره شفاعت فاطمه زهرا (س) و جایگاه آن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که مفهوم شفاعت درباره حضرت فاطمه (س) مطرح است و ایشان برای امت شفاعت و واسطه‌گری می‌کنند. این ادعا به عنوان موضوعی کلامی مطرح شده و کارشناس توضیح می‌دهد که ایشان شفیع امت هستند و واسطه می‌شوند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.82,
-      "id": "46288455444-93",
-      "sequence": 93,
-      "updated_at": "2026-11-29T18:07:33.187664+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 115,
       "updated_at": "2026-11-29T18:16:16.180969+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مبنای حکومتی اوامر پیامبر اسلام",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که اوامر رسول خدا شامل اوامر حکومتی نیز می‌شود؛ زیرا به گفته او، پیامبر به دلیل داشتن ولایت و مقام «اولا به المؤمنین»، صاحب اختیار و صاحب امر و حکومت بر امت است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46288455444-116",
+      "sequence": 116,
+      "updated_at": "2026-11-29T18:16:39.506748+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 111,
-    "editor_attempts": 87,
+    "segments_captured": 117,
+    "segments_transcribed": 112,
+    "editor_attempts": 88,
     "editor_withheld": 76,
-    "topics_published": 16,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T18:16:09.299194+00:00"
+    "last_audio_at": "2026-11-29T18:16:33.452898+00:00"
   }
 }
