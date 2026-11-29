@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:47:03.270096+00:00",
+  "updated_at": "2026-11-29T16:47:29.528143+00:00",
   "items": [
-    {
-      "title": "بررسی نقش آرامش و رضایت در کانون خانواده",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بهترین روش در فضای خانواده ایجاد رضایت و آرامش است؛ به گفته وی، رضایت در آرامش مساوی با خوش‌بختی است و اگر کسی در زندگی احساس آرامش و رضایت‌مندی داشته باشد، این حالت آرامش و خوشنودی را منتقل می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-68",
-      "sequence": 68,
-      "updated_at": "2026-11-29T16:27:26.758605+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 106,
       "updated_at": "2026-11-29T16:42:39.967406+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اهدافی از فرش و تربت حرم امام حسین (ع)",
+      "summary": "در این بخش، کارشناس از تقدیم فرش مطهر حرم امام حسین (ع) و تربت آن حضرت به عنوان هدیه از سوی شبکه ولایت در برنامه یاد کرد و به ذکر ویژگی‌های آن پرداخت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-118",
+      "sequence": 118,
+      "updated_at": "2026-11-29T16:47:29.528117+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 108,
-    "editor_attempts": 105,
-    "editor_withheld": 94,
-    "topics_published": 15,
+    "segments_captured": 119,
+    "segments_transcribed": 109,
+    "editor_attempts": 106,
+    "editor_withheld": 95,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:47:00.778767+00:00"
+    "last_audio_at": "2026-11-29T16:47:25.335694+00:00"
   }
 }
