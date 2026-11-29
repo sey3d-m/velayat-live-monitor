@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:19:49.302618+00:00",
+  "updated_at": "2026-11-29T16:19:50.473151+00:00",
   "items": [
-    {
-      "title": "بررسی نقش مادر در شناسایی استعداد فرزند",
-      "summary": "در این بخش کارشناس استدلال می‌کند که وظیفه مادری فراتر از دوران بارداری و شیردهی است و به توانایی مادر در کشف استعداد فرزند اشاره می‌کند؛ چنان‌که به ماجرای پخش شدن کتاب در مدارس و نقش مادر در شناسایی این استعداد پرداخته شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "46280066385-4",
-      "sequence": 4,
-      "updated_at": "2026-11-29T16:01:51.851245+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی هدیه متبرک حرم امام حسین (ع)",
       "summary": "در این بخش کارشناس درباره هدیه‌ای ارزشمند شامل تکه‌ای از فرش مطهر حرم امام حسین (ع) و مقداری خاک متبرک صحبت می‌کند و ویژگی‌های آن را برمی‌شمارد.",
@@ -69,6 +56,18 @@
       "sequence": 41,
       "updated_at": "2026-11-29T16:16:38.916234+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حال و هوای خانه پیامبر (ص) و حضرت خدیجه (س)",
+      "summary": "در این بخش کارشناس استدلال می‌کند که ولادت فرزند در این روزها و حال خوب ناشی از آن، یادآور حال و هوای پر از نور، مهر، محبت و صفای خانه پیامبر خاتم (ص) و حضرت خدیجه کبری (س) است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-49",
+      "sequence": 49,
+      "updated_at": "2026-11-29T16:19:50.473134+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 48,
     "editor_attempts": 46,
     "editor_withheld": 42,
-    "topics_published": 5,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-29T16:19:46.297684+00:00"
