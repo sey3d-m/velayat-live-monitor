@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:31:01.777360+00:00",
+  "updated_at": "2026-11-29T16:31:02.892547+00:00",
   "items": [
-    {
-      "title": "بررسی گرامیداشت هفته میلاد حضرت زهرا و روز مادر",
-      "summary": "در این بخش کارشناس به مناسبت هفته منتهی به میلاد حضرت زهرا سلام‌الله‌علیها، از گرامی داشته شدن مقام زهرا و اختصاص این روز به تکریم مادران یاد می‌کند و بر گرامیداشت قدم همه مادران به‌ویژه مادران تأکید می‌نماید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-52",
-      "sequence": 52,
-      "updated_at": "2026-11-29T16:21:03.333174+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره تسلای خاطر و اعلام اینکه جوانان ایران فرزندان رهبرند",
       "summary": "در این بخش، کارشناس استدلال می‌کند که در مواجهه با مصیبت شهادت فرزندان، تمام دختران و پسران ایران‌زمین فرزندان رهبر محسوب می‌شوند و این موضوع مایه تسلای خاطر است.",
@@ -68,14 +56,27 @@
       "sequence": 68,
       "updated_at": "2026-11-29T16:27:26.758605+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46280066385-77",
+      "sequence": 77,
+      "updated_at": "2026-11-29T16:31:02.892529+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 78,
     "segments_transcribed": 76,
     "editor_attempts": 74,
-    "editor_withheld": 65,
-    "topics_published": 11,
+    "editor_withheld": 66,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-29T16:30:58.664588+00:00"
