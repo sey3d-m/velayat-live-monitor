@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:51:26.878619+00:00",
+  "updated_at": "2026-11-29T17:51:53.834817+00:00",
   "items": [
-    {
-      "title": "بررسی جایگاه و مقام معنوی حضرت زهرا در گفتار کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که مقام مادر بزرگوار بهشت زیر قدم‌های اوست و اراده الهی بر این بوده که ایشان به عنوان گنج مخفی پروردگار به صورت بانویی بی‌نشان باقی بمانند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46288455444-15",
-      "sequence": 15,
-      "updated_at": "2026-11-29T17:36:20.570058+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 45,
       "updated_at": "2026-11-29T17:48:18.396729+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره پندار نادرست انسان‌ها درباره عدم آزمایش ایمان",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برخی مردم دچار پنداری نادرست هستند و گمان می‌کنند صرفِ ادعای ایمان آوردن، باعث می‌شود تا در آزمایش‌ها و فتنه قرار نگیرند و بدون امتحان رها شوند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46288455444-54",
+      "sequence": 54,
+      "updated_at": "2026-11-29T17:51:53.834794+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 51,
-    "editor_attempts": 39,
-    "editor_withheld": 35,
-    "topics_published": 6,
+    "segments_captured": 55,
+    "segments_transcribed": 52,
+    "editor_attempts": 40,
+    "editor_withheld": 36,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:51:22.311769+00:00"
+    "last_audio_at": "2026-11-29T17:51:47.074989+00:00"
   }
 }
