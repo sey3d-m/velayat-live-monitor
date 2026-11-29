@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:21:03.333197+00:00",
+  "updated_at": "2026-11-29T16:21:27.114056+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ویژگی‌های زندگی و همسرداری حضرت فاطمه (س)",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 51,
-    "editor_attempts": 49,
+    "segments_captured": 54,
+    "segments_transcribed": 52,
+    "editor_attempts": 50,
     "editor_withheld": 44,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:20:59.910037+00:00"
+    "last_audio_at": "2026-11-29T16:21:24.404109+00:00"
   }
 }
