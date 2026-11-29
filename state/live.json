@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46271702316",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "46280066385",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
-  "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T15:40:05.241554+00:00",
-  "items": [
-    {
-      "title": "بررسی موضع رسانه‌های آمریکایی درباره ایران",
-      "summary": "در این بخش کارشناس استدلال می‌کند که رسانه‌هایی مانند نیویورک‌تایمز و سی‌ان‌ان با وجود وابستگی به حزب دموکرات یا جمهوری‌خواه، در دشمنی با ایران تفاوتی با یکدیگر ندارند و به گفته وی، این رسانه‌ها ادعا کرده‌اند که سدهای ایران ارتباطی با مسئله موشک دارد و مطرح کرده‌اند که ایران می‌خواهد اقداماتی انجام دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46271702316-95",
-      "sequence": 95,
-      "updated_at": "2026-11-29T15:08:20.828356+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46271702316-115",
-      "sequence": 115,
-      "updated_at": "2026-11-29T15:16:17.494951+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی دیدگاه کارشناس درباره تهدید دانستن اسرائیل",
-      "summary": "در این بخش کارشناس استدلال می‌کند که رهبر و ولی فقیه کسی است که به حکم شرع و خدا ملتزم است. به گفته وی، رهبری اسرائیل را تهدیدی بالفعل می‌داند و بر همین اساس، سیستم دفاعی خود را به گونه‌ای طراحی می‌کند که بتواند اسرائیل را هدف قرار دهد و در این زمینه اشاره می‌کند که کسی فعلاً فرد دیگری را تهدید نکرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46271702316-119",
-      "sequence": 119,
-      "updated_at": "2026-11-29T15:17:50.102072+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46271702316-135",
-      "sequence": 135,
-      "updated_at": "2026-11-29T15:24:12.382323+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی واژه رعب و آیات مرتبط در قرآن",
-      "summary": "در این بخش، کارشناس درباره واژه «رعب» در برابر دشمن صحبت می‌کند و به عنوان استدلال، به آیه ص و پنج از سوره آل‌عمران درباره افکندن رعب در دل کافران اشاره می‌کند. همچنین به آیه دوازده از سوره انفال برای تبیین این موضوع استدلال می‌کند و نتیجه می‌گیرد که این مفهوم در آیات قرآن مطرح شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46271702316-136",
-      "sequence": 136,
-      "updated_at": "2026-11-29T15:24:38.531982+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-11-29T15:44:56.164291+00:00",
+  "updated_at": "2026-11-29T16:00:00.000243+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 163,
-    "editor_attempts": 145,
-    "editor_withheld": 138,
-    "topics_published": 10,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T15:39:48.056479+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
