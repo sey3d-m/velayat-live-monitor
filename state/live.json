@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T15:10:37.888631+00:00",
+  "updated_at": "2026-11-29T15:11:27.647639+00:00",
   "items": [
     {
       "title": "بررسی نقش بانوان در عرصه‌های بصیرتی و رزمایش‌ها",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 95,
-    "editor_attempts": 89,
-    "editor_withheld": 83,
+    "segments_captured": 104,
+    "segments_transcribed": 97,
+    "editor_attempts": 91,
+    "editor_withheld": 85,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T15:10:35.421286+00:00"
+    "last_audio_at": "2026-11-29T15:11:23.841631+00:00"
   }
 }
