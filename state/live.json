@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:57:52.351184+00:00",
+  "updated_at": "2026-11-29T17:58:17.891492+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46288455444-45",
-      "sequence": 45,
-      "updated_at": "2026-11-29T17:48:18.396729+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره پندار نادرست انسان‌ها درباره عدم آزمایش ایمان",
       "summary": "در این بخش کارشناس استدلال می‌کند که برخی مردم دچار پنداری نادرست هستند و گمان می‌کنند صرفِ ادعای ایمان آوردن، باعث می‌شود تا در آزمایش‌ها و فتنه قرار نگیرند و بدون امتحان رها شوند.",
@@ -69,16 +56,28 @@
       "sequence": 69,
       "updated_at": "2026-11-29T17:57:52.351163+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مصداق زن در آیه مباهله بر اساس نقل کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس اتفاق مفسران شیعه و اهل سنت، در جریان مباهله از میان تمام زنان مؤمن، تنها فاطمه زهرا به عنوان مصداق عبارت «نساؤنا» حضور داشته است و زن دیگری نام برده نشده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46288455444-70",
+      "sequence": 70,
+      "updated_at": "2026-11-29T17:58:17.891465+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 67,
-    "editor_attempts": 50,
+    "segments_captured": 71,
+    "segments_transcribed": 68,
+    "editor_attempts": 51,
     "editor_withheld": 44,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:57:45.912094+00:00"
+    "last_audio_at": "2026-11-29T17:58:10.540465+00:00"
   }
 }
