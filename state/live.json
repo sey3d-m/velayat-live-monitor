@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:45:54.972587+00:00",
+  "updated_at": "2026-11-29T17:45:57.042912+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نزول آیات در مدح و فضیلت اهل‌بیت",
@@ -45,6 +45,18 @@
       "sequence": 26,
       "updated_at": "2026-11-29T17:40:40.193423+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره فلسفه آفرینش زمین و آسمان در شش روز",
+      "summary": "در این بخش، کارشناس به توصیف آفرینش آسمان‌ها و زمین در شش روز و قرار داشتن عرش الهی بر روی آب پیش از پیدایش زمین می‌پردازد. در ادامه، این پرسش مطرح می‌شود که هدف از این آفرینش و پدید آمدن زمین چه بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46288455444-39",
+      "sequence": 39,
+      "updated_at": "2026-11-29T17:45:57.042887+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 37,
     "editor_attempts": 28,
     "editor_withheld": 26,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-29T17:45:49.998738+00:00"
