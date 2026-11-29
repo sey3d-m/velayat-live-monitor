@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:27:01.900986+00:00",
+  "updated_at": "2026-11-29T16:27:26.758642+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حال و هوای خانه پیامبر (ص) و حضرت خدیجه (س)",
-      "summary": "در این بخش کارشناس استدلال می‌کند که ولادت فرزند در این روزها و حال خوب ناشی از آن، یادآور حال و هوای پر از نور، مهر، محبت و صفای خانه پیامبر خاتم (ص) و حضرت خدیجه کبری (س) است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46280066385-49",
-      "sequence": 49,
-      "updated_at": "2026-11-29T16:19:50.473134+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی گرامیداشت هفته میلاد حضرت زهرا و روز مادر",
       "summary": "در این بخش کارشناس به مناسبت هفته منتهی به میلاد حضرت زهرا سلام‌الله‌علیها، از گرامی داشته شدن مقام زهرا و اختصاص این روز به تکریم مادران یاد می‌کند و بر گرامیداشت قدم همه مادران به‌ویژه مادران تأکید می‌نماید.",
@@ -68,16 +56,28 @@
       "sequence": 67,
       "updated_at": "2026-11-29T16:27:01.900969+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقش آرامش و رضایت در کانون خانواده",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بهترین روش در فضای خانواده ایجاد رضایت و آرامش است؛ به گفته وی، رضایت در آرامش مساوی با خوش‌بختی است و اگر کسی در زندگی احساس آرامش و رضایت‌مندی داشته باشد، این حالت آرامش و خوشنودی را منتقل می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46280066385-68",
+      "sequence": 68,
+      "updated_at": "2026-11-29T16:27:26.758605+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 66,
-    "editor_attempts": 64,
+    "segments_captured": 69,
+    "segments_transcribed": 67,
+    "editor_attempts": 65,
     "editor_withheld": 57,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:26:58.162249+00:00"
+    "last_audio_at": "2026-11-29T16:27:22.915761+00:00"
   }
 }
