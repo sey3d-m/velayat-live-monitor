@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T16:41:28.458491+00:00",
+  "updated_at": "2026-11-29T16:42:14.044101+00:00",
   "items": [
     {
       "title": "بررسی روش ایجاد آرامش در خانه به روایت کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 94,
-    "editor_attempts": 91,
-    "editor_withheld": 80,
+    "segments_captured": 106,
+    "segments_transcribed": 96,
+    "editor_attempts": 93,
+    "editor_withheld": 82,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T16:41:22.098835+00:00"
+    "last_audio_at": "2026-11-29T16:42:11.386525+00:00"
   }
 }
