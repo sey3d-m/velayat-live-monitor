@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T15:33:03.470975+00:00",
+  "updated_at": "2026-11-29T15:34:00.662378+00:00",
   "items": [
     {
       "title": "بررسی موضع رسانه‌های آمریکایی درباره ایران",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 148,
-    "editor_attempts": 136,
-    "editor_withheld": 128,
+    "segments_captured": 160,
+    "segments_transcribed": 149,
+    "editor_attempts": 137,
+    "editor_withheld": 129,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T15:33:00.213109+00:00"
+    "last_audio_at": "2026-11-29T15:33:49.883276+00:00"
   }
 }
