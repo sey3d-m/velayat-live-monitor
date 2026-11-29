@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T14:14:43.024018+00:00",
-  "updated_at": "2026-11-29T14:57:12.839964+00:00",
+  "updated_at": "2026-11-29T14:57:48.927554+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک روز زن و مادر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 63,
-    "editor_attempts": 60,
-    "editor_withheld": 56,
+    "segments_captured": 70,
+    "segments_transcribed": 65,
+    "editor_attempts": 62,
+    "editor_withheld": 57,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-11-29T14:56:57.797782+00:00"
+    "last_audio_at": "2026-11-29T14:57:45.933605+00:00"
   }
 }
