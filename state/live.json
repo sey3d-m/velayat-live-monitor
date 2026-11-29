@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T17:46:43.556116+00:00",
+  "updated_at": "2026-11-29T17:47:04.133289+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نزول آیات در مدح و فضیلت اهل‌بیت",
@@ -57,16 +57,28 @@
       "sequence": 39,
       "updated_at": "2026-11-29T17:45:57.042887+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره سند و متن زیارت ممتحنه در مفاتیح الجنان",
+      "summary": "در این بخش درباره زیارت ممتحنه و عبارت «امتحنک الله الذی خلقک قبل أن یخلقک» پرسش شد و کارشناس به وجود این زیارت در کتاب مفاتیح‌الجنان و فراز مربوط به امتحان الهی پیش از آفرینش اشاره کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46288455444-42",
+      "sequence": 42,
+      "updated_at": "2026-11-29T17:47:04.133267+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 39,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
-    "topics_published": 4,
+    "segments_captured": 43,
+    "segments_transcribed": 40,
+    "editor_attempts": 30,
+    "editor_withheld": 27,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:46:39.652039+00:00"
+    "last_audio_at": "2026-11-29T17:46:57.803104+00:00"
   }
 }
