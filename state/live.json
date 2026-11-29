@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-29",
   "started_at": "2026-11-29T15:44:56.164291+00:00",
-  "updated_at": "2026-11-29T17:02:17.096808+00:00",
+  "updated_at": "2026-11-29T17:03:06.247918+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره الگوگیری از زندگی اهل‌بیت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 156,
-    "segments_transcribed": 146,
-    "editor_attempts": 142,
-    "editor_withheld": 130,
+    "segments_captured": 158,
+    "segments_transcribed": 148,
+    "editor_attempts": 144,
+    "editor_withheld": 132,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T17:02:12.394631+00:00"
+    "last_audio_at": "2026-11-29T17:03:01.549323+00:00"
   }
 }
