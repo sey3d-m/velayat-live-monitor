@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T14:55:27.644799+00:00",
+  "updated_at": "2026-11-30T14:55:28.921508+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "audio_grounded_topic",
-      "editor_confidence": 0.0,
-      "id": "46436689832-10",
-      "sequence": 10,
-      "updated_at": "2026-11-30T14:34:24.903652+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره کفایت تقلید از مجتهد پیشین تا انتشار رساله جدید",
       "summary": "در این بخش کارشناс به پرسش درباره فردی می‌پردازد که خود را مقلد رهبر انقلاب معرفی کرده اما اعلام می‌کند تا زمان انتشار رساله جدید، به استفتائات امام پیشین عمل می‌کند و می‌پرسد آیا این رویه کفایت می‌کند یا خیر.",
@@ -69,14 +56,27 @@
       "sequence": 29,
       "updated_at": "2026-11-30T14:41:53.312588+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46436689832-63",
+      "sequence": 63,
+      "updated_at": "2026-11-30T14:55:28.921491+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 64,
     "segments_transcribed": 59,
     "editor_attempts": 58,
-    "editor_withheld": 52,
-    "topics_published": 7,
+    "editor_withheld": 53,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-30T14:55:23.115680+00:00"
