@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46453742678",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "46471006827",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
-  "started_at": "2026-11-30T15:44:47.995174+00:00",
-  "updated_at": "2026-11-30T17:10:04.208746+00:00",
-  "items": [
-    {
-      "title": "بررسی رابطه مشکلات مالی و ناآرامی خانواده در گفتار کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بروز مشکلات مالی و عدم تنظیم انتظارات، موجب ناآرامی در خانواده می‌شود. به گفته وی، مادر ناآرام فرزند ناآرامی تربیت می‌کند که این روند ناآرامی را در جامعه گسترش می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46453742678-112",
-      "sequence": 112,
-      "updated_at": "2026-11-30T16:45:13.306747+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46453742678-116",
-      "sequence": 116,
-      "updated_at": "2026-11-30T16:46:43.872047+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره شیوه تربیت کودکان بر اساس سیره امام حسن (ع)",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بیان حقیقت نیازی به توجه به شمار مخاطبان یا بازخوردهای مجازی ندارد. همچنین درباره چگونگی تربیت کودکان این پرسش مطرح شد که این فرزندان چگونه تربیت شده‌اند و به نقش و جایگاه امام حسن (ع) در این زمینه اشاره شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46453742678-121",
-      "sequence": 121,
-      "updated_at": "2026-11-30T16:48:42.561245+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی الگوگیری از حضرت زهرا در تربیت فرزند",
-      "summary": "در این بخش کارشناس استدلال می‌کند که حضرت زهرا کامل‌ترین الگو برای تربیت فرزند است و فرزندانی تربیت کرده که صدای مجاهدت آن‌ها در تاریخ جریان دارد؛ در این گفتگو پرسیده می‌شود که مادران امروز در تربیت فرزند چه الگویی از ایشان می‌گیرند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46453742678-134",
-      "sequence": 134,
-      "updated_at": "2026-11-30T16:53:59.060012+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46453742678-173",
-      "sequence": 173,
-      "updated_at": "2026-11-30T17:09:33.565183+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-11-30T17:14:50.143787+00:00",
+  "updated_at": "2026-11-30T17:30:00.000302+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 165,
-    "editor_attempts": 160,
-    "editor_withheld": 153,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T17:09:52.105277+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
