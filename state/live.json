@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:09:51.061166+00:00",
+  "updated_at": "2026-11-30T18:09:52.685877+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46471006827-80",
-      "sequence": 80,
-      "updated_at": "2026-11-30T18:02:14.677932+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,6 +56,18 @@
       "sequence": 95,
       "updated_at": "2026-11-30T18:08:20.740351+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به المستدرک حاکم نیشابوری و شرایط بخاری و مسلم",
+      "summary": "در این بخش، کارشناس درباره کتاب المستدرک اثر حاکم نیشابوری صحبت می‌کند و استدلال می‌کند که این کتاب در تکمیل صحیح بخاری و مسلم تدوین شده است؛ به گفته وی، بخاری و مسلم در صدد جمع‌آوری روایاتی بودند که از نظر خودشان صحیح و معتبر محسوب می‌شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46471006827-99",
+      "sequence": 99,
+      "updated_at": "2026-11-30T18:09:52.685855+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 92,
     "editor_attempts": 86,
     "editor_withheld": 71,
-    "topics_published": 18,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-30T18:09:48.106476+00:00"
