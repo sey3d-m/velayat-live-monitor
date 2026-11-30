@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T17:39:32.458329+00:00",
+  "updated_at": "2026-11-30T17:39:52.305542+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولادت حضرت فاطمه زهرا سلام‌الله‌علیها",
@@ -56,16 +56,28 @@
       "sequence": 15,
       "updated_at": "2026-11-30T17:36:20.904251+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ضرورت حفظ تواضع و پرهیز از تحقیر دیگران",
+      "summary": "در این بخش کارشناس استدلال می‌کند که افراد نباید به دلیل داشتن مسئولیت‌های مهم اجتماعی توسط پدر یا بستگانشان، دچار غرور شوند و دیگران را تحقیر کنند؛ به گفته کارشناس، آن بزرگوار نمونه‌ای بارز از حفظ تواضع و دوری از گم کردن خود در چنین شرایطی بودند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46471006827-24",
+      "sequence": 24,
+      "updated_at": "2026-11-30T17:39:52.305514+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 19,
-    "editor_attempts": 17,
-    "editor_withheld": 13,
-    "topics_published": 4,
+    "segments_captured": 25,
+    "segments_transcribed": 20,
+    "editor_attempts": 18,
+    "editor_withheld": 14,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T17:39:29.652681+00:00"
+    "last_audio_at": "2026-11-30T17:39:48.787576+00:00"
   }
 }
