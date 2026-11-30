@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T14:37:53.286251+00:00",
+  "updated_at": "2026-11-30T14:37:55.310552+00:00",
   "items": [
     {
       "title": "بررسی ولادت حضرت زهرا (س) در برنامه زمزم احکام",
@@ -57,6 +57,18 @@
       "sequence": 13,
       "updated_at": "2026-11-30T14:35:29.817920+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نحوه عمل به نظریات فقهی و احتیاط در تقلید",
+      "summary": "در این بخش کارشناس درباره شرایط تقلید و رجوع به نظریات فقهی سخن می‌گوید. به گفته وی، در صورت نبود دسترسی مستقیم و وجود تنها نظریات، وظیفه مکلف در برابر آرای مختلف چیست و آیا باید به احتیاط عمل کرد یا خیر؛ همچنین اشاره می‌شود که پیگیری‌هایی برای انتشار نظرات در جریان است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46436689832-19",
+      "sequence": 19,
+      "updated_at": "2026-11-30T14:37:55.310528+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -64,7 +76,7 @@
     "segments_transcribed": 16,
     "editor_attempts": 16,
     "editor_withheld": 13,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-30T14:37:48.729562+00:00"
