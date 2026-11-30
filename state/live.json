@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T15:08:10.804355+00:00",
+  "updated_at": "2026-11-30T15:09:15.803072+00:00",
   "items": [
     {
       "title": "بررسی سابقه علمی و تدریس درس خارج رهبری",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 86,
-    "editor_attempts": 83,
-    "editor_withheld": 76,
+    "segments_captured": 98,
+    "segments_transcribed": 88,
+    "editor_attempts": 85,
+    "editor_withheld": 78,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T15:08:06.072835+00:00"
+    "last_audio_at": "2026-11-30T15:08:52.195397+00:00"
   }
 }
