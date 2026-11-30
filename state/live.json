@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:15:23.537439+00:00",
+  "updated_at": "2026-11-30T18:16:11.975372+00:00",
   "items": [
     {
       "title": "بررسی استدلال درباره جمله علی مع الحق و مع الحق مع علی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 106,
-    "editor_attempts": 100,
-    "editor_withheld": 84,
+    "segments_captured": 116,
+    "segments_transcribed": 108,
+    "editor_attempts": 102,
+    "editor_withheld": 86,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T18:15:19.350603+00:00"
+    "last_audio_at": "2026-11-30T18:16:09.125467+00:00"
   }
 }
