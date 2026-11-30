@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:37:03.084589+00:00",
+  "updated_at": "2026-11-30T18:37:51.732878+00:00",
   "items": [
     {
       "title": "بررسی استناد به المستدرک حاکم نیشابوری و شرایط بخاری و مسلم",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 168,
-    "segments_transcribed": 153,
-    "editor_attempts": 139,
-    "editor_withheld": 120,
+    "segments_captured": 170,
+    "segments_transcribed": 155,
+    "editor_attempts": 141,
+    "editor_withheld": 122,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T18:37:00.139870+00:00"
+    "last_audio_at": "2026-11-30T18:37:48.967951+00:00"
   }
 }
