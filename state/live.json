@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:21:02.824033+00:00",
+  "updated_at": "2026-11-30T18:21:55.422640+00:00",
   "items": [
     {
       "title": "بررسی حدیث ثقلین و استدلال به جدایی‌ناپذیری قرآن و اهل‌بیت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 128,
-    "segments_transcribed": 120,
-    "editor_attempts": 114,
-    "editor_withheld": 96,
+    "segments_captured": 130,
+    "segments_transcribed": 122,
+    "editor_attempts": 116,
+    "editor_withheld": 98,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T18:20:59.619819+00:00"
+    "last_audio_at": "2026-11-30T18:21:48.701413+00:00"
   }
 }
