@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T15:01:05.192138+00:00",
+  "updated_at": "2026-11-30T15:01:54.197644+00:00",
   "items": [
     {
       "title": "پرسش درباره نحوه عمل به نظریات فقهی و احتیاط در تقلید",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 73,
-    "editor_attempts": 72,
-    "editor_withheld": 66,
+    "segments_captured": 80,
+    "segments_transcribed": 75,
+    "editor_attempts": 74,
+    "editor_withheld": 68,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T15:01:00.525383+00:00"
+    "last_audio_at": "2026-11-30T15:01:49.375683+00:00"
   }
 }
