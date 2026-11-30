@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T17:44:14.805717+00:00",
+  "updated_at": "2026-11-30T17:45:04.703723+00:00",
   "items": [
     {
       "title": "پرسش درباره شبهات مذهبی اهل‌سنت و وهابیت در برنامه زنده",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 31,
-    "editor_attempts": 29,
-    "editor_withheld": 23,
+    "segments_captured": 38,
+    "segments_transcribed": 33,
+    "editor_attempts": 31,
+    "editor_withheld": 25,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T17:44:12.338768+00:00"
+    "last_audio_at": "2026-11-30T17:45:01.066430+00:00"
   }
 }
