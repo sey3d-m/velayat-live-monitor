@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T15:44:47.995174+00:00",
-  "updated_at": "2026-11-30T17:00:40.934293+00:00",
+  "updated_at": "2026-11-30T17:01:33.867078+00:00",
   "items": [
     {
       "title": "پرسش درباره نقش مادران در مواجهه با محتوای رسانه‌ای و فضای مجازی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 142,
-    "editor_attempts": 139,
-    "editor_withheld": 131,
+    "segments_captured": 154,
+    "segments_transcribed": 144,
+    "editor_attempts": 141,
+    "editor_withheld": 133,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T17:00:36.958228+00:00"
+    "last_audio_at": "2026-11-30T17:01:26.001546+00:00"
   }
 }
