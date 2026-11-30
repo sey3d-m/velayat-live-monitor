@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:07:54.857137+00:00",
+  "updated_at": "2026-11-30T18:08:19.145587+00:00",
   "items": [
     {
       "title": "بررسی ادعای نفاق برخی بادیه‌نشینان و اهالی مدینه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 95,
-    "segments_transcribed": 87,
-    "editor_attempts": 81,
+    "segments_captured": 96,
+    "segments_transcribed": 88,
+    "editor_attempts": 82,
     "editor_withheld": 68,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T18:07:51.060448+00:00"
+    "last_audio_at": "2026-11-30T18:08:16.258523+00:00"
   }
 }
