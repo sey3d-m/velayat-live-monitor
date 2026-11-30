@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T17:52:21.036674+00:00",
+  "updated_at": "2026-11-30T17:53:03.474566+00:00",
   "items": [
     {
       "title": "بررسی ضرورت حفظ تواضع و پرهیز از تحقیر دیگران",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 51,
-    "editor_attempts": 48,
-    "editor_withheld": 40,
+    "segments_captured": 58,
+    "segments_transcribed": 53,
+    "editor_attempts": 50,
+    "editor_withheld": 42,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T17:52:17.744345+00:00"
+    "last_audio_at": "2026-11-30T17:53:00.907892+00:00"
   }
 }
