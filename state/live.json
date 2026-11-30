@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46288455444",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-11-29",
-  "started_at": "2026-11-29T17:14:47.249693+00:00",
-  "updated_at": "2026-11-29T18:40:03.727606+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره شرط رضایت الهی برای تحقق شفاعت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که شفاعت تنها با رضایت خداوند صورت می‌گیرد؛ به این معنا که افزون بر پیامبر، اولوالامر و فاطمه زهرا (س)، تحقق شفاعت نیازمند خشنودی پروردگار از شخص مورد نظر است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46288455444-95",
-      "sequence": 95,
-      "updated_at": "2026-11-29T18:08:12.026954+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره مخاطبان آیه اطاعت در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس درباره مخاطبان آیه شریفه پرسش می‌کند و با استناد به فراز آغازین آیه، این نکته را مطرح می‌کند که خطاب این آیه متوجه مؤمنان است و بر اطاعت از خدا، رسول خدا و اولوالامر تأکید می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46288455444-112",
-      "sequence": 112,
-      "updated_at": "2026-11-29T18:15:01.951634+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی دسته‌بندی اوامر رسول خدا",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اوامر رسول خدا دو گونه است؛ برخی از این اوامر در ارتباط با احکام فردی، شریعت، حلال، حرام و واجبات ما است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46288455444-115",
-      "sequence": 115,
-      "updated_at": "2026-11-29T18:16:16.180969+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره مبنای حکومتی اوامر پیامبر اسلام",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که اوامر رسول خدا شامل اوامر حکومتی نیز می‌شود؛ زیرا به گفته او، پیامبر به دلیل داشتن ولایت و مقام «اولا به المؤمنین»، صاحب اختیار و صاحب امر و حکومت بر امت است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46288455444-116",
-      "sequence": 116,
-      "updated_at": "2026-11-29T18:16:39.506748+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره استدلال آیه شریفه درباره تعیین مقام رسالت و جانشینی",
-      "summary": "در این بخش، کارشناس درباره آیه شریفه «الله یعلم حیث یجعل رسالته» استدلال می‌کند که خداوند آگاه است چه کسی شایستگی مقام رسالت را دارد و به همین ترتیب، تعیین جانشین رسول و اولوا الأمر نیز بر اساس همین علم الهی صورت می‌گیرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46288455444-129",
-      "sequence": 129,
-      "updated_at": "2026-11-29T18:21:54.121129+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "46436689832",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-11-30",
+  "started_at": "2026-11-30T14:14:41.396989+00:00",
+  "updated_at": "2026-11-30T14:30:00.000256+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 155,
-    "editor_attempts": 122,
-    "editor_withheld": 109,
-    "topics_published": 18,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-29T18:39:46.267878+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
