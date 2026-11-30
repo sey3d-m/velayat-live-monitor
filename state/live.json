@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T15:44:47.995174+00:00",
-  "updated_at": "2026-11-30T16:00:25.345343+00:00",
+  "updated_at": "2026-11-30T16:00:44.765582+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -23,13 +23,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 1,
-    "segments_transcribed": 1,
-    "editor_attempts": 1,
+    "segments_captured": 2,
+    "segments_transcribed": 2,
+    "editor_attempts": 2,
     "editor_withheld": 1,
     "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-11-30T16:00:16.677480+00:00"
+    "last_audio_at": "2026-11-30T16:00:40.977903+00:00"
   }
 }
