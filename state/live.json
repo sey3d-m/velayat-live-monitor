@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T15:24:10.775691+00:00",
+  "updated_at": "2026-11-30T15:24:36.475665+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46436689832-63",
-      "sequence": 63,
-      "updated_at": "2026-11-30T14:55:28.921491+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 135,
       "updated_at": "2026-11-30T15:24:10.775674+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تعلق خمس به درآمد پس از کسر هزینه‌های زندگی",
+      "summary": "در این بخش، کارشناس درباره نحوه محاسبه خمس پس از تأمین نفقه خانواده و هزینه‌های سالانه سخن می‌گوید. به گفته وی، اگر پس از پرداخت مخارج زندگی چیزی برای انسان باقی نماند، خمس تعلق نمی‌گیرد و تنها در صورت باقی ماندن درآمد، یک‌پنجم آن به عنوان خمس پرداخت می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46436689832-136",
+      "sequence": 136,
+      "updated_at": "2026-11-30T15:24:36.475643+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 126,
-    "editor_attempts": 121,
+    "segments_captured": 137,
+    "segments_transcribed": 127,
+    "editor_attempts": 122,
     "editor_withheld": 114,
-    "topics_published": 12,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T15:24:05.313541+00:00"
+    "last_audio_at": "2026-11-30T15:24:29.911169+00:00"
   }
 }
