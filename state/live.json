@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:00:18.730943+00:00",
+  "updated_at": "2026-11-30T18:01:06.474329+00:00",
   "items": [
     {
       "title": "بررسی استناد به سنن ابن‌ماجه درباره حوادث پس از رحلت پیامبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 71,
-    "editor_attempts": 68,
-    "editor_withheld": 56,
+    "segments_captured": 78,
+    "segments_transcribed": 72,
+    "editor_attempts": 69,
+    "editor_withheld": 58,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T18:00:15.727988+00:00"
+    "last_audio_at": "2026-11-30T18:01:04.968383+00:00"
   }
 }
