@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46436689832",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "46453742678",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-30",
-  "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T15:40:03.905418+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46436689832-66",
-      "sequence": 66,
-      "updated_at": "2026-11-30T14:56:42.569793+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره دکلمه اشعار در توسل به زهرا",
-      "summary": "در این بخش کارشناس با خواندن اشعاری در وصف زهرا، استدلال می‌کند که امید دو دنیا به اوست و در ضربان قلب نیز یاد او جاری است. بر اساس رونوشت، گوینده ابیاتی با مضمون قطره و دریا و ذکر یا زهرا در نوار قلب بیان می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46436689832-85",
-      "sequence": 85,
-      "updated_at": "2026-11-30T15:04:08.966007+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره حکم نماز با لباس مرطوب ناشی از تکان‌خوردن سگ",
-      "summary": "در این بخش کارشناس به پرسش مطرح‌شده درباره امکان خواندن نماز با لباسی که آب بدن سگِ خیس روی آن پاشیده شده است، می‌پردازد و به گفته کارشناس، با توجه به اینکه سگ از نجاسات است، حکم این مسئله بررسی می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "46436689832-129",
-      "sequence": 129,
-      "updated_at": "2026-11-30T15:21:50.045427+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره خمس و زکات",
-      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46436689832-135",
-      "sequence": 135,
-      "updated_at": "2026-11-30T15:24:10.775674+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تعلق خمس به درآمد پس از کسر هزینه‌های زندگی",
-      "summary": "در این بخش، کارشناس درباره نحوه محاسبه خمس پس از تأمین نفقه خانواده و هزینه‌های سالانه سخن می‌گوید. به گفته وی، اگر پس از پرداخت مخارج زندگی چیزی برای انسان باقی نماند، خمس تعلق نمی‌گیرد و تنها در صورت باقی ماندن درآمد، یک‌پنجم آن به عنوان خمس پرداخت می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46436689832-136",
-      "sequence": 136,
-      "updated_at": "2026-11-30T15:24:36.475643+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-11-30T15:44:47.995174+00:00",
+  "updated_at": "2026-11-30T16:00:00.000249+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 157,
-    "editor_attempts": 138,
-    "editor_withheld": 130,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T15:39:46.181789+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
