@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:05:50.378024+00:00",
+  "updated_at": "2026-11-30T18:05:51.985671+00:00",
   "items": [
-    {
-      "title": "پرسش درباره عدم شناسایی قطعی تمامی منافقین",
-      "summary": "در این بخش کارشناس این پرسش را مطرح می‌کند که آیا با وجود مشخص بودن برخی منافقان و عدم احتساب آنان در زمره اصحاب، آیا تمام منافقان جامعه اسلامی به طور کامل شناسایی شده‌اند یا خیر.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46471006827-60",
-      "sequence": 60,
-      "updated_at": "2026-11-30T17:54:18.045903+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حضور منافقان در میان اعراب بادیه‌نشین در سوره توبه",
       "summary": "در این بخش، کارشناس درباره آیات سوره مبارکه توبه استدلال می‌کند که گروهی از اعراب بادیه‌نشین در زمره منافقان بوده‌اند و قرآن کریم به حضور و نقش آنان اشاره کرده است؛ وی در این زمینه به ذکر این سوره استناد می‌کند.",
@@ -68,14 +56,27 @@
       "sequence": 80,
       "updated_at": "2026-11-30T18:02:14.677932+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46471006827-89",
+      "sequence": 89,
+      "updated_at": "2026-11-30T18:05:51.985649+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 90,
     "segments_transcribed": 82,
     "editor_attempts": 76,
-    "editor_withheld": 64,
-    "topics_published": 14,
+    "editor_withheld": 65,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-11-30T18:05:48.041601+00:00"
