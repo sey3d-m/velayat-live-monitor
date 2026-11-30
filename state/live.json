@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T15:44:47.995174+00:00",
-  "updated_at": "2026-11-30T16:38:19.661772+00:00",
+  "updated_at": "2026-11-30T16:38:41.736623+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46453742678-9",
-      "sequence": 9,
-      "updated_at": "2026-11-30T16:03:59.146723+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره تربیت و اخلاق",
       "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 63,
       "updated_at": "2026-11-30T16:25:33.462043+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روش تربیت هوشمندانه در سیره حضرت زهرا (س)",
+      "summary": "در این بخش درباره روش تربیت هوشمندانه در زندگی حضرت فاطمه زهرا (س) گفتگو شد و کارشناس استدلال می‌کند که نتیجه این سبک تربیتی، پرورش چهار فرزند بی‌نظیر و تاریخ‌ساز در عالم تشیع بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46453742678-96",
+      "sequence": 96,
+      "updated_at": "2026-11-30T16:38:41.736604+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 86,
-    "editor_attempts": 83,
+    "segments_captured": 97,
+    "segments_transcribed": 87,
+    "editor_attempts": 84,
     "editor_withheld": 81,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T16:38:17.906395+00:00"
+    "last_audio_at": "2026-11-30T16:38:36.076662+00:00"
   }
 }
