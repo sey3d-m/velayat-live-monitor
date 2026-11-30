@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T14:40:18.439334+00:00",
+  "updated_at": "2026-11-30T14:41:03.870580+00:00",
   "items": [
     {
       "title": "بررسی تبریک میلاد امام حسن مجتبی و ایام مرتبط",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 21,
-    "editor_attempts": 21,
-    "editor_withheld": 17,
+    "segments_captured": 28,
+    "segments_transcribed": 23,
+    "editor_attempts": 23,
+    "editor_withheld": 18,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T14:40:09.955217+00:00"
+    "last_audio_at": "2026-11-30T14:40:59.142897+00:00"
   }
 }
