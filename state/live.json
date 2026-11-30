@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "46436689832",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T14:14:41.396989+00:00",
-  "updated_at": "2026-11-30T14:32:14.727190+00:00",
-  "items": [],
+  "updated_at": "2026-11-30T14:32:48.436907+00:00",
+  "items": [
+    {
+      "title": "بررسی ولادت حضرت زهرا (س) در برنامه زمزم احکام",
+      "summary": "در این بخش از برنامه، کارشناس به مناسبت روز ولادت حضرت صدیقه طاهره فاطمه زهرا (س) اشاره کرده و آن را روزی نورانی و مبارک توصیف می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46436689832-6",
+      "sequence": 6,
+      "updated_at": "2026-11-30T14:32:48.436889+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 2,
-    "editor_attempts": 2,
-    "editor_withheld": 1,
-    "topics_published": 0,
+    "segments_captured": 7,
+    "segments_transcribed": 3,
+    "editor_attempts": 3,
+    "editor_withheld": 2,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-11-30T14:32:11.854667+00:00"
+    "last_audio_at": "2026-11-30T14:32:36.995670+00:00"
   }
 }
