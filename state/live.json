@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-11-30",
   "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T17:37:52.449392+00:00",
+  "updated_at": "2026-11-30T17:38:41.687564+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولادت حضرت فاطمه زهرا سلام‌الله‌علیها",
@@ -59,13 +59,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 20,
-    "segments_transcribed": 15,
-    "editor_attempts": 13,
-    "editor_withheld": 9,
+    "segments_captured": 22,
+    "segments_transcribed": 17,
+    "editor_attempts": 15,
+    "editor_withheld": 11,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T17:37:50.005075+00:00"
+    "last_audio_at": "2026-11-30T17:38:39.291560+00:00"
   }
 }
