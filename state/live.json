@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:16:47.456846+00:00",
+  "updated_at": "2026-12-01T16:17:41.238958+00:00",
   "items": [
     {
       "title": "بررسی نقش حضرت فاطمه در شکستن فضای خفقان به گفته کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 38,
-    "editor_attempts": 37,
-    "editor_withheld": 31,
+    "segments_captured": 44,
+    "segments_transcribed": 40,
+    "editor_attempts": 39,
+    "editor_withheld": 33,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:16:41.363415+00:00"
+    "last_audio_at": "2026-12-01T16:17:24.973745+00:00"
   }
 }
