@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T15:06:24.208744+00:00",
+  "updated_at": "2026-12-01T15:06:47.468048+00:00",
   "items": [
     {
       "title": "بررسی مرز میان گفتگو و اهانت به شخصیت‌ها",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 91,
-    "segments_transcribed": 87,
-    "editor_attempts": 85,
+    "segments_captured": 92,
+    "segments_transcribed": 88,
+    "editor_attempts": 86,
     "editor_withheld": 82,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T15:06:18.546966+00:00"
+    "last_audio_at": "2026-12-01T15:06:43.566547+00:00"
   }
 }
