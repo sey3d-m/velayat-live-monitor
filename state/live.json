@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:25:38.190723+00:00",
+  "updated_at": "2026-12-01T16:25:57.689451+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46682651170-35",
-      "sequence": 35,
-      "updated_at": "2026-12-01T16:14:25.463543+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره زمان اعزام سپاه اسامه در روزهای پایانی عمر پیامبر",
       "summary": "در این بخش درباره زمان اعزام سپاه اسامه در روزهای پایانی عمر پیامبر و حضور نداشتن بیشتر رجال برجسته مدینه پرسش و گفتگو شد. کارشناس استدلال می‌کند که پیامبر اسلام در روزهای آخر عمر خود سپاه عظیمی را به فرماندهی یک جوان هجده ساله به نام اسامه بن زید تدارک دید تا اعزام شوند.",
@@ -68,16 +55,28 @@
       "sequence": 53,
       "updated_at": "2026-12-01T16:21:36.352778+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی احتجاج حضرت با خلیفه اول در مسجد درباره فدک",
+      "summary": "در این بخش کارشناس استدلال می‌کند که حضرت ابتدا نماینده‌ای نزد خلیفه اول فرستاد و چون پذیرفته نشد، شخصاً به مسجد رفت و احتجاج کرد. به گفته کارشناس، در این ماجرا مطرح شد که فدک هدیه رسول خدا بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46682651170-64",
+      "sequence": 64,
+      "updated_at": "2026-12-01T16:25:57.689427+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 64,
-    "segments_transcribed": 60,
-    "editor_attempts": 59,
-    "editor_withheld": 50,
-    "topics_published": 11,
+    "segments_captured": 65,
+    "segments_transcribed": 61,
+    "editor_attempts": 60,
+    "editor_withheld": 51,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:25:31.822448+00:00"
+    "last_audio_at": "2026-12-01T16:25:49.500341+00:00"
   }
 }
