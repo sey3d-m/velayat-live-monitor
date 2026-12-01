@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46682651170",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "46700737409",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
-  "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T17:10:06.949028+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره درخواست بیعت با ابوبکر در نقل تاریخی",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس نقل تاریخی، شخصی نزد ابوبکر رفته و پرسیده است که آیا از فرد متخلف بیعت گرفته نمی‌شود، که منظور همان فرد مورد نظر بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46682651170-130",
-      "sequence": 130,
-      "updated_at": "2026-12-01T16:52:31.579137+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ادعای تاریخی درباره درگیری و بستن گردن امیرالمؤمنین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس برخی نقل‌های تاریخی، در ماجرایی امیرالمؤمنین با افراد درگیر شده و حتی خلیفه دوم را بر زمین زده است؛ و در ادامه ادعا می‌کند که گروه دیگری هجوم آورده و دست‌کم به تعبیر این نقل، طناب به گردن حضرت بسته‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46682651170-133",
-      "sequence": 133,
-      "updated_at": "2026-12-01T16:53:28.109351+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تهدید به نفرین و واکنش امیرالمؤمنین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تهدید به نفرین و پوشیدن پیراهن پیامبر (ص) باعث شد تا امیرالمؤمنین (ع) به سلمان دستور دهد تا مانع شود و بیان می‌کند که مدینه در خطر نفرین قرار داشت. به گفته کارشناس، سلمان به خدمت حضرت زهرا (س) می‌رسد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46682651170-135",
-      "sequence": 135,
-      "updated_at": "2026-12-01T16:54:20.249634+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره دستور امیرالمؤمنین به حضرت فاطمه (س) در نقل کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که پیامبر (ص) مایه رحمت مردم بوده‌اند و سلمان به فاطمه سلام‌الله‌علیها اطلاع می‌دهد که امیرالمؤمنین دستور بازگشت داده است. با شنیدن این فرمان، فاطمه (س) بازمی‌گردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46682651170-136",
-      "sequence": 136,
-      "updated_at": "2026-12-01T16:54:42.965707+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ماجرای ورود به خانه حضرت زهرا و پاسخ منسوب به ابوبکر",
-      "summary": "در این بخش کارشناس استدلال می‌کند که امیرالمؤمنین از ابوبکر پرسید آیا به غنفوز دستور داده بدون اجازه وارد خانه فاطمه شود که ابوبکر پاسخ مثبت داد؛ به گفته گوینده، سپس امیرالمؤمنین فرمود ما فاطمه را در حالی که پدرش رسول خدا را صدا می‌زد کتک زدند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46682651170-137",
-      "sequence": 137,
-      "updated_at": "2026-12-01T16:55:07.180706+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-01T17:14:54.990946+00:00",
+  "updated_at": "2026-12-01T17:30:00.000286+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 166,
-    "editor_attempts": 149,
-    "editor_withheld": 131,
-    "topics_published": 23,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T17:09:49.521148+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
