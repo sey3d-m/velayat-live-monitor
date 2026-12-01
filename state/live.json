@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T14:33:56.367572+00:00",
+  "updated_at": "2026-12-01T14:34:24.545336+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک میلاد و روز مادر در برنامه",
@@ -20,16 +20,29 @@
       "sequence": 6,
       "updated_at": "2026-12-01T14:32:45.796793+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی هنر گفتگو و طرح مسئله در خانواده",
+      "summary": "در این بخش کارشناس برنامه درباره هنر گفتگو در خانواده نکاتی را مطرح می‌کند و استدلال می‌کند که هنگام طرح مسئله نباید پرونده گذشته را دوباره مرور کرد و پیش کشید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "46665064273-10",
+      "sequence": 10,
+      "updated_at": "2026-12-01T14:34:24.545312+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 7,
-    "editor_attempts": 6,
-    "editor_withheld": 5,
-    "topics_published": 1,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-01T14:33:51.396496+00:00"
+    "segments_captured": 11,
+    "segments_transcribed": 8,
+    "editor_attempts": 7,
+    "editor_withheld": 7,
+    "topics_published": 2,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-01T14:34:15.759954+00:00"
   }
 }
