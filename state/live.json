@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:42:19.838399+00:00",
+  "updated_at": "2026-12-01T16:42:47.380443+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46682651170-77",
-      "sequence": 77,
-      "updated_at": "2026-12-01T16:31:12.321630+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ماهیت و انگیزه مطالعه تاریخ در گفتار کارشناس",
       "summary": "در این بخش، کارشناس استدلال می‌کند که تاریخ افسانه نیست؛ بلکه انگیزه‌ای برای شناخت راه خدا، اولیا و سنت‌های الهی است. به گفته وی، تاریخ همچنین نشانه‌ای از قدرت و نصرت خداوند در لحظات خطرناک به‌شمار می‌رود.",
@@ -69,16 +56,28 @@
       "sequence": 100,
       "updated_at": "2026-12-01T16:40:24.538725+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی محور خطبه در دفاع از امیرالمؤمنین و انتقاد از مسیر امت",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که سراسر خطبه مذکور شامل دفاع از امیرالمؤمنین و انتقاد از انحراف مسیر امت و بدعت‌های گذاشته‌شده است. به گفته وی، حضرت پس از ایراد این خطبه به منزل مراجعه کردند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46682651170-106",
+      "sequence": 106,
+      "updated_at": "2026-12-01T16:42:47.380421+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 102,
-    "editor_attempts": 100,
-    "editor_withheld": 87,
-    "topics_published": 17,
+    "segments_captured": 107,
+    "segments_transcribed": 103,
+    "editor_attempts": 101,
+    "editor_withheld": 88,
+    "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:42:15.136756+00:00"
+    "last_audio_at": "2026-12-01T16:42:39.623870+00:00"
   }
 }
