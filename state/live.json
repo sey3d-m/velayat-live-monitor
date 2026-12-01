@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:52:15.735047+00:00",
+  "updated_at": "2026-12-01T17:53:00.634258+00:00",
   "items": [
     {
       "title": "پرسش درباره آیه و وجه جسمانی بشر بودن پیامبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 52,
-    "editor_attempts": 49,
-    "editor_withheld": 42,
+    "segments_captured": 58,
+    "segments_transcribed": 54,
+    "editor_attempts": 51,
+    "editor_withheld": 44,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T17:52:08.334367+00:00"
+    "last_audio_at": "2026-12-01T17:52:57.428840+00:00"
   }
 }
