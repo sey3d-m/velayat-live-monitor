@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T14:49:07.684949+00:00",
+  "updated_at": "2026-12-01T14:50:05.914586+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک میلاد و روز مادر در برنامه",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 45,
-    "editor_attempts": 44,
-    "editor_withheld": 42,
+    "segments_captured": 50,
+    "segments_transcribed": 47,
+    "editor_attempts": 46,
+    "editor_withheld": 44,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T14:49:03.642796+00:00"
+    "last_audio_at": "2026-12-01T14:49:52.989776+00:00"
   }
 }
