@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:54:20.249652+00:00",
+  "updated_at": "2026-12-01T16:54:42.965732+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46682651170-100",
-      "sequence": 100,
-      "updated_at": "2026-12-01T16:40:24.538725+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی محور خطبه در دفاع از امیرالمؤمنین و انتقاد از مسیر امت",
       "summary": "در این بخش، کارشناس استدلال می‌کند که سراسر خطبه مذکور شامل دفاع از امیرالمؤمنین و انتقاد از انحراف مسیر امت و بدعت‌های گذاشته‌شده است. به گفته وی، حضرت پس از ایراد این خطبه به منزل مراجعه کردند.",
@@ -68,16 +55,28 @@
       "sequence": 135,
       "updated_at": "2026-12-01T16:54:20.249634+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دستور امیرالمؤمنین به حضرت فاطمه (س) در نقل کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که پیامبر (ص) مایه رحمت مردم بوده‌اند و سلمان به فاطمه سلام‌الله‌علیها اطلاع می‌دهد که امیرالمؤمنین دستور بازگشت داده است. با شنیدن این فرمان، فاطمه (س) بازمی‌گردد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46682651170-136",
+      "sequence": 136,
+      "updated_at": "2026-12-01T16:54:42.965707+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 131,
-    "editor_attempts": 129,
+    "segments_captured": 137,
+    "segments_transcribed": 132,
+    "editor_attempts": 130,
     "editor_withheld": 113,
-    "topics_published": 21,
+    "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:54:09.405954+00:00"
+    "last_audio_at": "2026-12-01T16:54:34.804093+00:00"
   }
 }
