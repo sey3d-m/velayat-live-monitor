@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:38:45.013946+00:00",
+  "updated_at": "2026-12-01T16:39:32.678965+00:00",
   "items": [
     {
       "title": "بررسی احتجاج حضرت با خلیفه اول در مسجد درباره فدک",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 97,
-    "segments_transcribed": 93,
-    "editor_attempts": 91,
+    "segments_captured": 98,
+    "segments_transcribed": 94,
+    "editor_attempts": 92,
     "editor_withheld": 79,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:38:37.645058+00:00"
+    "last_audio_at": "2026-12-01T16:39:02.755060+00:00"
   }
 }
