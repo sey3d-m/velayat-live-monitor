@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:12:16.307045+00:00",
+  "updated_at": "2026-12-01T18:12:42.138202+00:00",
   "items": [
-    {
-      "title": "پرسش درباره اشکال مشرکان به پیامبر و پاسخ قرآن در گفتار کارشناس",
-      "summary": "در این بخش کارشناس درباره یکی از اشکالات مطرح‌شده از سوی مشرکان به پیامبر اشاره می‌کند و بیان می‌کند که این اشکال در قرآن آمده و جواب آن نیز داده شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46700737409-72",
-      "sequence": 72,
-      "updated_at": "2026-12-01T17:59:04.400961+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی تفاوت علمی و وجودی انسان با واسطه الهی",
       "summary": "در این بخش مطرح شد که هرچند دیگران نیز از ویژگی‌هایی برخوردارند، اما در میان مسائل مختلف غرق نمی‌شوند؛ کارشناس استدلال می‌کند که این تفاوت به دلیل برخورداری آن شخص خاص از اسم و وحی الهی و همچنین علم اختصاصی است که انسان‌های عادی از آن بی‌بهره‌اند.",
@@ -67,16 +55,28 @@
       "sequence": 105,
       "updated_at": "2026-12-01T18:12:16.307027+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نسبت آیه با مفهوم بلاغ مبین در گفت‌وگو",
+      "summary": "در این بخش درباره نسبت یک آیه با مفهوم بلاغ مبین پرسش شد. به گفته کارشناس، بلاغ مبین به معنای بیان اصل توحید، تمایز میان توحید و شرک، و دعوت پیامبر است و ارتباطی با معنای دیگری ندارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46700737409-106",
+      "sequence": 106,
+      "updated_at": "2026-12-01T18:12:42.138179+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 99,
-    "editor_attempts": 94,
+    "segments_captured": 107,
+    "segments_transcribed": 100,
+    "editor_attempts": 95,
     "editor_withheld": 81,
-    "topics_published": 15,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:12:11.056959+00:00"
+    "last_audio_at": "2026-12-01T18:12:36.607211+00:00"
   }
 }
