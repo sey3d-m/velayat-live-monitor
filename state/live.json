@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:57:24.859585+00:00",
+  "updated_at": "2026-12-01T16:58:14.102306+00:00",
   "items": [
     {
       "title": "پرسش درباره درخواست بیعت با ابوبکر در نقل تاریخی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 144,
-    "segments_transcribed": 139,
-    "editor_attempts": 136,
-    "editor_withheld": 117,
+    "segments_captured": 146,
+    "segments_transcribed": 141,
+    "editor_attempts": 137,
+    "editor_withheld": 118,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:57:21.636231+00:00"
+    "last_audio_at": "2026-12-01T16:58:10.781512+00:00"
   }
 }
