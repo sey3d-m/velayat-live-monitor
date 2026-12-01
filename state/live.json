@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:14:25.463563+00:00",
+  "updated_at": "2026-12-01T16:15:07.415477+00:00",
   "items": [
     {
       "title": "پرسش درباره وظیفه و رسالت حضرت زهرا سلام‌الله‌علیها هنگام سکوت امیرالمؤمنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 32,
-    "editor_attempts": 31,
-    "editor_withheld": 27,
+    "segments_captured": 38,
+    "segments_transcribed": 34,
+    "editor_attempts": 33,
+    "editor_withheld": 28,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:14:18.540177+00:00"
+    "last_audio_at": "2026-12-01T16:15:01.193651+00:00"
   }
 }
