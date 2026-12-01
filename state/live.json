@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "46665064273",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T14:32:18.996766+00:00",
-  "items": [],
+  "updated_at": "2026-12-01T14:32:45.796813+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تبریک میلاد و روز مادر در برنامه",
+      "summary": "در این بخش کارشناس برنامه آغاز سخنان خود را به تبریک مناسبت فرارسیدن میلاد و روز زن به مادران و بانوان مخاطب اختصاص داد و سلامت آنان را از خداوند مسئلت کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.95,
+      "editor_mode": "audio_grounded_topic",
+      "id": "46665064273-6",
+      "sequence": 6,
+      "updated_at": "2026-12-01T14:32:45.796793+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 3,
-    "editor_attempts": 2,
-    "editor_withheld": 1,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-01T14:32:14.287424+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 4,
+    "editor_attempts": 3,
+    "editor_withheld": 3,
+    "topics_published": 1,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-01T14:32:37.516759+00:00"
   }
 }
