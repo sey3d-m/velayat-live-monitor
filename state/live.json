@@ -1,19 +1,33 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "46700737409",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:32:11.109558+00:00",
-  "items": [],
+  "updated_at": "2026-12-01T17:32:12.389322+00:00",
+  "items": [
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46700737409-5",
+      "sequence": 5,
+      "updated_at": "2026-12-01T17:32:12.389304+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 6,
     "segments_transcribed": 2,
     "editor_attempts": 1,
-    "editor_withheld": 0,
-    "topics_published": 0,
+    "editor_withheld": 1,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
     "last_audio_at": "2026-12-01T17:32:06.697534+00:00"
