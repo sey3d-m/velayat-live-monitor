@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:18:42.654054+00:00",
+  "updated_at": "2026-12-01T18:19:08.134801+00:00",
   "items": [
-    {
-      "title": "بررسی ادعای اختلاف میان مهاجران و انصار درباره تعیین حاکم",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که پس از رحلت پیامبر (ص) و ضرورت تعیین حاکم، میان خزرجیان و انصار و سپس میان مهاجران و انصار درگیری و اختلاف رخ داده است. به گفته وی، هر گروه برای تصصب مناصب امیر و وزیر ادعاهایی مطرح کرده و به انحای مختلف با یکدیگر به بحث و گفتگو پرداخته‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46700737409-97",
-      "sequence": 97,
-      "updated_at": "2026-12-01T18:09:06.447309+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حدود رسالت پیامبر در بیان توحید و شرک",
       "summary": "در این بخش کارشناس پرسش می‌کند که آیا کار پیامبر فقط بیان توحید و شرک بوده است یا دین عرضه می‌شود و فرد آن را قبول می‌کند یا خیر.",
@@ -67,16 +55,28 @@
       "sequence": 110,
       "updated_at": "2026-12-01T18:14:20.081023+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ضرورت نصب امام و نقش او در امور دینی",
+      "summary": "در این بخش، کارشناس درباره ضرورت تعیین امام توسط پیامبر سخن می‌گوید و استدلال می‌کند که وجود امام برای رتق و فتق امور دینی و پاسخ به نیازهای دین لازم است، و این پرسش را مطرح می‌کند که چرا برخی منکر نیاز به امام هستند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "46700737409-122",
+      "sequence": 122,
+      "updated_at": "2026-12-01T18:19:08.134779+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 115,
-    "editor_attempts": 110,
-    "editor_withheld": 94,
-    "topics_published": 17,
+    "segments_captured": 123,
+    "segments_transcribed": 116,
+    "editor_attempts": 111,
+    "editor_withheld": 95,
+    "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:18:38.536844+00:00"
+    "last_audio_at": "2026-12-01T18:19:02.742895+00:00"
   }
 }
