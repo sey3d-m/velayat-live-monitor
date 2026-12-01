@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:43:25.780445+00:00",
+  "updated_at": "2026-12-01T17:43:53.612410+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -57,16 +57,28 @@
       "sequence": 27,
       "updated_at": "2026-12-01T17:40:58.785294+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی دلایل کلامی ضرورت وجود حجت خدا و اطاعت مطلق",
+      "summary": "در این بخش کارشناس استدلال می‌کند که دلایل اثبات حجت خدا از نوع کلامی است و به مسئله زوگی ارتباطی ندارد؛ بر اساس این دیدگاه، اگر این حجت‌ها فراموش شوند، امور دین دچار اختلال خواهد شد، چنان‌که اطاعت از خدا و رسول به صورت مطلق امر شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "46700737409-34",
+      "sequence": 34,
+      "updated_at": "2026-12-01T17:43:53.612387+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 30,
-    "editor_attempts": 27,
-    "editor_withheld": 24,
-    "topics_published": 4,
+    "segments_captured": 35,
+    "segments_transcribed": 31,
+    "editor_attempts": 28,
+    "editor_withheld": 25,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T17:43:22.180595+00:00"
+    "last_audio_at": "2026-12-01T17:43:46.176333+00:00"
   }
 }
