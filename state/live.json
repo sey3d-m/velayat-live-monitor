@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:20:04.237128+00:00",
+  "updated_at": "2026-12-01T16:20:44.130896+00:00",
   "items": [
     {
       "title": "پرسش درباره مجرای فدک و درآمد آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 46,
-    "editor_attempts": 45,
-    "editor_withheld": 38,
+    "segments_captured": 52,
+    "segments_transcribed": 48,
+    "editor_attempts": 47,
+    "editor_withheld": 39,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:19:55.768377+00:00"
+    "last_audio_at": "2026-12-01T16:20:38.259111+00:00"
   }
 }
