@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:33:51.092749+00:00",
+  "updated_at": "2026-12-01T17:34:14.390996+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -33,16 +33,28 @@
       "sequence": 9,
       "updated_at": "2026-12-01T17:33:51.092724+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم بشریت و ویژگی‌های جسمانی و روحانی در گفتار کارشناس",
+      "summary": "در این بخش کارشناس درباره آیه «إنّما أنا بشر مثلکم» استدلال می‌کند که این مفهومِ مثلیت بسیار مهم است؛ به این معنا که پیامبر از تمام اوصاف جسمانی، روحانی، مغز، فکر و روحی که در آدمیان سراغ داریم، برخوردار است و در این زمینه تفاوتی با دیگر انسان‌ها ندارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46700737409-10",
+      "sequence": 10,
+      "updated_at": "2026-12-01T17:34:14.390974+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 6,
-    "editor_attempts": 5,
+    "segments_captured": 11,
+    "segments_transcribed": 7,
+    "editor_attempts": 6,
     "editor_withheld": 5,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-01T17:33:44.580963+00:00"
+    "last_audio_at": "2026-12-01T17:34:09.591666+00:00"
   }
 }
