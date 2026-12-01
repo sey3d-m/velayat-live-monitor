@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:44:14.543276+00:00",
+  "updated_at": "2026-12-01T17:44:40.481444+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46700737409-5",
-      "sequence": 5,
-      "updated_at": "2026-12-01T17:32:12.389304+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد کارشناس به آیه قل انما انا بشر مثلکم",
       "summary": "در این بخش، کارشناس درباره آیه «قل انما انا بشر مثلکم» گفتگو می‌کند و استدلال می‌کند که این وصفی است که پیامبر در قرآن درباره خود بیان کرده و با کلمه قل آغاز می‌شود.",
@@ -69,16 +56,28 @@
       "sequence": 34,
       "updated_at": "2026-12-01T17:43:53.612387+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حجیت اقوال و افعال پیامبر بر اساس آیه «ما آتاکم الرسول»",
+      "summary": "در این بخش، کارشناس درباره نحوه استناد به آیه «ما آتاکم الرسول» پرسش و استدلال می‌کند که اقوال، افعال و سیره پیامبر اسلام حجت و قابل پیروی است و باید از آن تبعیت کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46700737409-36",
+      "sequence": 36,
+      "updated_at": "2026-12-01T17:44:40.481422+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 32,
-    "editor_attempts": 29,
-    "editor_withheld": 25,
-    "topics_published": 5,
+    "segments_captured": 37,
+    "segments_transcribed": 33,
+    "editor_attempts": 30,
+    "editor_withheld": 26,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T17:44:10.832743+00:00"
+    "last_audio_at": "2026-12-01T17:44:35.734393+00:00"
   }
 }
