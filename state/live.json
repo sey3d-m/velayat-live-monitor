@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:36:16.097005+00:00",
+  "updated_at": "2026-12-01T18:37:06.247585+00:00",
   "items": [
     {
       "title": "پرسش درباره لزوم تبیین جزئیات قرآن توسط پیامبر با نمونه زکات",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 166,
-    "segments_transcribed": 144,
-    "editor_attempts": 137,
-    "editor_withheld": 119,
+    "segments_captured": 168,
+    "segments_transcribed": 146,
+    "editor_attempts": 138,
+    "editor_withheld": 120,
     "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:36:12.075349+00:00"
+    "last_audio_at": "2026-12-01T18:37:00.645677+00:00"
   }
 }
