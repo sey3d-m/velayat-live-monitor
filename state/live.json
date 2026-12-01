@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:19:08.134801+00:00",
+  "updated_at": "2026-12-01T18:19:24.674978+00:00",
   "items": [
     {
       "title": "پرسش درباره حدود رسالت پیامبر در بیان توحید و شرک",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 123,
-    "segments_transcribed": 116,
-    "editor_attempts": 111,
+    "segments_captured": 124,
+    "segments_transcribed": 117,
+    "editor_attempts": 112,
     "editor_withheld": 95,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:19:02.742895+00:00"
+    "last_audio_at": "2026-12-01T18:19:21.447739+00:00"
   }
 }
