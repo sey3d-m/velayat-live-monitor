@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T14:37:06.009744+00:00",
+  "updated_at": "2026-12-01T14:37:07.546871+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک میلاد و روز مادر در برنامه",
@@ -46,6 +46,18 @@
       "sequence": 15,
       "updated_at": "2026-12-01T14:36:27.476128+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مرز میان گفتگو و اهانت به شخصیت‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تاختن به شخصیت افراد و تبدیل گفتگو به کینه و قهر، با تعریف واقعی گفتگو در قرآن کریم منافات دارد و روش صحیح گفتگوی قرآنی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46665064273-17",
+      "sequence": 17,
+      "updated_at": "2026-12-01T14:37:07.546855+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -53,7 +65,7 @@
     "segments_transcribed": 15,
     "editor_attempts": 14,
     "editor_withheld": 13,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-01T14:37:02.262317+00:00"
