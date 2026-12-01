@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T15:02:23.992899+00:00",
+  "updated_at": "2026-12-01T15:02:46.527013+00:00",
   "items": [
     {
       "title": "بررسی هنر گفتگو و طرح مسئله در خانواده",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 81,
-    "segments_transcribed": 77,
-    "editor_attempts": 75,
+    "segments_captured": 82,
+    "segments_transcribed": 78,
+    "editor_attempts": 76,
     "editor_withheld": 74,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T15:02:17.789099+00:00"
+    "last_audio_at": "2026-12-01T15:02:42.701913+00:00"
   }
 }
