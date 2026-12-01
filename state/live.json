@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:33:47.645083+00:00",
+  "updated_at": "2026-12-01T17:33:51.092749+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -20,16 +20,29 @@
       "sequence": 5,
       "updated_at": "2026-12-01T17:32:12.389304+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد کارشناس به آیه قل انما انا بشر مثلکم",
+      "summary": "در این بخش، کارشناس درباره آیه «قل انما انا بشر مثلکم» گفتگو می‌کند و استدلال می‌کند که این وصفی است که پیامبر در قرآن درباره خود بیان کرده و با کلمه قل آغاز می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "46700737409-9",
+      "sequence": 9,
+      "updated_at": "2026-12-01T17:33:51.092724+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 10,
     "segments_transcribed": 6,
     "editor_attempts": 5,
-    "editor_withheld": 4,
-    "topics_published": 1,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 5,
+    "topics_published": 2,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-12-01T17:33:44.580963+00:00"
   }
 }
