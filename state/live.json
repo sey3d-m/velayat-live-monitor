@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:39:58.534477+00:00",
+  "updated_at": "2026-12-01T16:40:24.538749+00:00",
   "items": [
-    {
-      "title": "بررسی احتجاج حضرت با خلیفه اول در مسجد درباره فدک",
-      "summary": "در این بخش کارشناس استدلال می‌کند که حضرت ابتدا نماینده‌ای نزد خلیفه اول فرستاد و چون پذیرفته نشد، شخصاً به مسجد رفت و احتجاج کرد. به گفته کارشناس، در این ماجرا مطرح شد که فدک هدیه رسول خدا بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46682651170-64",
-      "sequence": 64,
-      "updated_at": "2026-12-01T16:25:57.689427+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,29 @@
       "sequence": 96,
       "updated_at": "2026-12-01T16:38:45.013920+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46682651170-100",
+      "sequence": 100,
+      "updated_at": "2026-12-01T16:40:24.538725+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 100,
-    "segments_transcribed": 96,
-    "editor_attempts": 94,
-    "editor_withheld": 81,
-    "topics_published": 16,
+    "segments_captured": 101,
+    "segments_transcribed": 97,
+    "editor_attempts": 95,
+    "editor_withheld": 83,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:39:52.350703+00:00"
+    "last_audio_at": "2026-12-01T16:40:16.861224+00:00"
   }
 }
