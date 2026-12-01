@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:13:33.978412+00:00",
+  "updated_at": "2026-12-01T16:14:24.142411+00:00",
   "items": [
     {
       "title": "بررسی مقطع تاریخی و مدت عمر حضرت زهرا پس از پیامبر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 30,
-    "editor_attempts": 29,
-    "editor_withheld": 24,
+    "segments_captured": 36,
+    "segments_transcribed": 32,
+    "editor_attempts": 31,
+    "editor_withheld": 26,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:13:28.389830+00:00"
+    "last_audio_at": "2026-12-01T16:14:18.540177+00:00"
   }
 }
