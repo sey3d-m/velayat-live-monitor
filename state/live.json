@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:34:47.947927+00:00",
+  "updated_at": "2026-12-01T16:35:11.048204+00:00",
   "items": [
     {
       "title": "پرسش درباره تطبیق آیه اطعام بر اهل‌بیت و اختلاف در مدت آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 87,
-    "segments_transcribed": 83,
-    "editor_attempts": 81,
+    "segments_captured": 88,
+    "segments_transcribed": 84,
+    "editor_attempts": 82,
     "editor_withheld": 71,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:34:40.788305+00:00"
+    "last_audio_at": "2026-12-01T16:35:05.646808+00:00"
   }
 }
