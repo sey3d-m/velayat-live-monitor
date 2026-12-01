@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:17:53.719073+00:00",
+  "updated_at": "2026-12-01T18:18:42.654054+00:00",
   "items": [
     {
       "title": "بررسی ادعای اختلاف میان مهاجران و انصار درباره تعیین حاکم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 113,
-    "editor_attempts": 108,
-    "editor_withheld": 92,
+    "segments_captured": 122,
+    "segments_transcribed": 115,
+    "editor_attempts": 110,
+    "editor_withheld": 94,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:17:48.967365+00:00"
+    "last_audio_at": "2026-12-01T18:18:38.536844+00:00"
   }
 }
