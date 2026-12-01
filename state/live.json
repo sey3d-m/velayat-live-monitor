@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:07:08.198849+00:00",
+  "updated_at": "2026-12-01T16:07:48.849297+00:00",
   "items": [
     {
       "title": "بررسی سیره سیاسی حضرت زهرا در برنامه زنده",
@@ -45,16 +45,28 @@
       "sequence": 16,
       "updated_at": "2026-12-01T16:06:46.060577+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقش حضرت فاطمه در شکستن فضای خفقان به گفته کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که ایستادگی و مقاومت حضرت فاطمه، از جمله خطبه‌ها، سخنان رسا و پیگیری فدک، موجب شکستن فضای خفقان و استواری مکتب اهل‌بیت شده است؛ به طوری که به گفته وی اگر این پایداری نبود، دستاوردی از این مکتب به دست نمی‌آمد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46682651170-18",
+      "sequence": 18,
+      "updated_at": "2026-12-01T16:07:48.849273+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 18,
-    "segments_transcribed": 14,
-    "editor_attempts": 13,
-    "editor_withheld": 11,
-    "topics_published": 3,
+    "segments_captured": 19,
+    "segments_transcribed": 15,
+    "editor_attempts": 14,
+    "editor_withheld": 12,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:07:02.450679+00:00"
+    "last_audio_at": "2026-12-01T16:07:26.581048+00:00"
   }
 }
