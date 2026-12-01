@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T17:58:42.794632+00:00",
+  "updated_at": "2026-12-01T17:59:04.400985+00:00",
   "items": [
-    {
-      "title": "پرسش درباره حجیت اقوال و افعال پیامبر بر اساس آیه «ما آتاکم الرسول»",
-      "summary": "در این بخش، کارشناس درباره نحوه استناد به آیه «ما آتاکم الرسول» پرسش و استدلال می‌کند که اقوال، افعال و سیره پیامبر اسلام حجت و قابل پیروی است و باید از آن تبعیت کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46700737409-36",
-      "sequence": 36,
-      "updated_at": "2026-12-01T17:44:40.481422+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استدلال کارشناس درباره آیه نفی سخن از روی هوا برای پیامبر",
       "summary": "در این بخش کارشناس درباره پیامبر اسلام به آیه «وما یندقوعان الهوان» استناد می‌کند و با تکیه بر حرف «ما» به عنوان ادات نافیه توضیح می‌دهد که سخن گفتن آن حضرت از روی هوا و هوس نبوده است و دلیل آن در ادامه آیات ذکر می‌شود.",
@@ -67,16 +55,28 @@
       "sequence": 62,
       "updated_at": "2026-12-01T17:54:59.895044+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره اشکال مشرکان به پیامبر و پاسخ قرآن در گفتار کارشناس",
+      "summary": "در این بخش کارشناس درباره یکی از اشکالات مطرح‌شده از سوی مشرکان به پیامبر اشاره می‌کند و بیان می‌کند که این اشکال در قرآن آمده و جواب آن نیز داده شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46700737409-72",
+      "sequence": 72,
+      "updated_at": "2026-12-01T17:59:04.400961+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 68,
-    "editor_attempts": 65,
-    "editor_withheld": 56,
-    "topics_published": 10,
+    "segments_captured": 73,
+    "segments_transcribed": 69,
+    "editor_attempts": 66,
+    "editor_withheld": 57,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T17:58:34.310017+00:00"
+    "last_audio_at": "2026-12-01T17:58:58.992547+00:00"
   }
 }
