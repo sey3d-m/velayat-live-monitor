@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:52:22.589794+00:00",
+  "updated_at": "2026-12-01T16:52:31.579158+00:00",
   "items": [
-    {
-      "title": "بررسی ماهیت و انگیزه مطالعه تاریخ در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که تاریخ افسانه نیست؛ بلکه انگیزه‌ای برای شناخت راه خدا، اولیا و سنت‌های الهی است. به گفته وی، تاریخ همچنین نشانه‌ای از قدرت و نصرت خداوند در لحظات خطرناک به‌شمار می‌رود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46682651170-86",
-      "sequence": 86,
-      "updated_at": "2026-12-01T16:34:47.947905+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مفهوم تاریخی جایگاه ریحانه‌ها",
       "summary": "در این بخش کارشناس استدلال می‌کند که تاریخ ریحانه‌ها شامل دخترانی که ام‌ابیها بودند، همسرانی که یار و همراه بودند و مادرانی که شهیدپرور بودند، می‌شود. به گفته کارشناس، تاریخ افسانه نیست بلکه اندازه‌گیری ظرفیت انسان‌ها در این دنیاست.",
@@ -68,16 +56,28 @@
       "sequence": 106,
       "updated_at": "2026-12-01T16:42:47.380421+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره درخواست بیعت با ابوبکر در نقل تاریخی",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس نقل تاریخی، شخصی نزد ابوبکر رفته و پرسیده است که آیا از فرد متخلف بیعت گرفته نمی‌شود، که منظور همان فرد مورد نظر بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "46682651170-130",
+      "sequence": 130,
+      "updated_at": "2026-12-01T16:52:31.579137+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 125,
-    "editor_attempts": 123,
+    "segments_captured": 131,
+    "segments_transcribed": 126,
+    "editor_attempts": 124,
     "editor_withheld": 110,
-    "topics_published": 18,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:51:51.844641+00:00"
+    "last_audio_at": "2026-12-01T16:52:24.023070+00:00"
   }
 }
