@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:23:30.082691+00:00",
+  "updated_at": "2026-12-01T18:23:56.758629+00:00",
   "items": [
-    {
-      "title": "پرسش درباره نسبت آیه با مفهوم بلاغ مبین در گفت‌وگو",
-      "summary": "در این بخش درباره نسبت یک آیه با مفهوم بلاغ مبین پرسش شد. به گفته کارشناس، بلاغ مبین به معنای بیان اصل توحید، تمایز میان توحید و شرک، و دعوت پیامبر است و ارتباطی با معنای دیگری ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46700737409-106",
-      "sequence": 106,
-      "updated_at": "2026-12-01T18:12:42.138179+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره لزوم تبیین جزئیات قرآن توسط پیامبر با نمونه زکات",
       "summary": "در این بخش کارشناس استدلال می‌کند که قرآن کریم به کلیات می‌پردازد و تبیین جزئیات و احکام آن، مانند تعیین مصادیق و مقدار زکات، نیازمند حضور و بیان پیامبر است.",
@@ -68,16 +56,29 @@
       "sequence": 129,
       "updated_at": "2026-12-01T18:21:53.368142+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46700737409-134",
+      "sequence": 134,
+      "updated_at": "2026-12-01T18:23:56.758608+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 127,
-    "editor_attempts": 122,
-    "editor_withheld": 104,
-    "topics_published": 20,
+    "segments_captured": 135,
+    "segments_transcribed": 128,
+    "editor_attempts": 123,
+    "editor_withheld": 106,
+    "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:23:26.998862+00:00"
+    "last_audio_at": "2026-12-01T18:23:51.223283+00:00"
   }
 }
