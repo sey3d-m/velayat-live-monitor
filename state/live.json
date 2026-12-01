@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T14:15:50.283758+00:00",
-  "updated_at": "2026-12-01T15:13:15.549502+00:00",
+  "updated_at": "2026-12-01T15:13:29.666382+00:00",
   "items": [
-    {
-      "title": "بررسی مرز میان گفتگو و اهانت به شخصیت‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تاختن به شخصیت افراد و تبدیل گفتگو به کینه و قهر، با تعریف واقعی گفتگو در قرآن کریم منافات دارد و روش صحیح گفتگوی قرآنی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46665064273-17",
-      "sequence": 17,
-      "updated_at": "2026-12-01T14:37:07.546855+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 90,
       "updated_at": "2026-12-01T15:06:24.208723+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ضرورت مراجعه به روانشناس بالینی برای افراد ترک‌کننده",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برای موضوع ترک اعتیاد، حضور فرد متخصص ضرورت دارد. به گفته وی، فرد پس از ابراز تمایل به ترک، باید ابتدا به یک روانشناس بالینی مراجعه کند تا وضعیت روحی‌اش بررسی و مستقر شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46665064273-108",
+      "sequence": 108,
+      "updated_at": "2026-12-01T15:13:29.666360+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 104,
-    "editor_attempts": 101,
+    "segments_captured": 109,
+    "segments_transcribed": 105,
+    "editor_attempts": 102,
     "editor_withheld": 98,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T15:13:06.583054+00:00"
+    "last_audio_at": "2026-12-01T15:13:25.317509+00:00"
   }
 }
