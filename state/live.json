@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:51:10.323632+00:00",
+  "updated_at": "2026-12-01T16:52:22.589794+00:00",
   "items": [
     {
       "title": "بررسی ماهیت و انگیزه مطالعه تاریخ در گفتار کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 128,
-    "segments_transcribed": 124,
-    "editor_attempts": 122,
-    "editor_withheld": 108,
+    "segments_captured": 130,
+    "segments_transcribed": 125,
+    "editor_attempts": 123,
+    "editor_withheld": 110,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:51:01.471242+00:00"
+    "last_audio_at": "2026-12-01T16:51:51.844641+00:00"
   }
 }
