@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:21:52.222996+00:00",
+  "updated_at": "2026-12-01T18:21:53.368159+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استدلال قرآنی پیرامون اختیارت داوری پیامبر (ص)",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس آیه ناظر بر داوری، پیامبر (ص) مأمور به قضاوت و حکومت میان مردم بوده است. به گفته وی، این حکم شامل داوری، غزوات و حکومت می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46700737409-105",
-      "sequence": 105,
-      "updated_at": "2026-12-01T18:12:16.307027+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره نسبت آیه با مفهوم بلاغ مبین در گفت‌وگو",
       "summary": "در این بخش درباره نسبت یک آیه با مفهوم بلاغ مبین پرسش شد. به گفته کارشناس، بلاغ مبین به معنای بیان اصل توحید، تمایز میان توحید و شرک، و دعوت پیامبر است و ارتباطی با معنای دیگری ندارد.",
@@ -67,14 +55,27 @@
       "sequence": 123,
       "updated_at": "2026-12-01T18:19:25.974420+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "46700737409-129",
+      "sequence": 129,
+      "updated_at": "2026-12-01T18:21:53.368142+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 130,
     "segments_transcribed": 123,
     "editor_attempts": 118,
-    "editor_withheld": 100,
-    "topics_published": 19,
+    "editor_withheld": 101,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-01T18:21:48.349438+00:00"
