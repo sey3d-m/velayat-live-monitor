@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:36:48.087271+00:00",
+  "updated_at": "2026-12-01T16:37:33.774222+00:00",
   "items": [
     {
       "title": "پرسش درباره اولویت‌بندی فامیل فقیر در پرداخت زکات فطره",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 88,
-    "editor_attempts": 86,
-    "editor_withheld": 74,
+    "segments_captured": 94,
+    "segments_transcribed": 90,
+    "editor_attempts": 88,
+    "editor_withheld": 76,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:36:38.796052+00:00"
+    "last_audio_at": "2026-12-01T16:37:28.489619+00:00"
   }
 }
