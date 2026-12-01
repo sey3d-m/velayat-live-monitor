@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46471006827",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-11-30",
-  "started_at": "2026-11-30T17:14:50.143787+00:00",
-  "updated_at": "2026-11-30T18:40:04.438550+00:00",
-  "items": [
-    {
-      "title": "بررسی استناد به المستدرک حاکم نیشابوری و شرایط بخاری و مسلم",
-      "summary": "در این بخش، کارشناس درباره کتاب المستدرک اثر حاکم نیشابوری صحبت می‌کند و استدلال می‌کند که این کتاب در تکمیل صحیح بخاری و مسلم تدوین شده است؛ به گفته وی، بخاری و مسلم در صدد جمع‌آوری روایاتی بودند که از نظر خودشان صحیح و معتبر محسوب می‌شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46471006827-99",
-      "sequence": 99,
-      "updated_at": "2026-11-30T18:09:52.685855+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46471006827-105",
-      "sequence": 105,
-      "updated_at": "2026-11-30T18:12:19.320560+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نقل بخاری درباره ماجرای سقیفه و قبایل اوس و خزرج",
-      "summary": "در این بخش، کارشناس درباره نقش قبایل اوس و خزرج در ماجرای سقیفه سخن می‌گوید. به گفته وی، سعد بن عباده به عنوان سرگروه قبیله خزرج مطرح بوده و او اشاره می‌کند که بخاری در کتاب خود داستان سقیفه را نقل کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46471006827-117",
-      "sequence": 117,
-      "updated_at": "2026-11-30T18:17:03.819096+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره فراموش‌شدن یا به فراموشی سپرده‌شدن واقعه غدیر",
-      "summary": "در این بخش، کارشناس این پرسش را مطرح می‌کند که آیا واقعه غدیر فراموش شده یا به فراموشی سپرده شده بود. وی در این استدلال به روایتی منتسب به صحیح بخاری اشاره می‌کند که بر اساس آن، افرادی چون ابوعبیده و ابوبکر در جریان سقیفه حضور داشته و سخنانی شنیده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46471006827-119",
-      "sequence": 119,
-      "updated_at": "2026-11-30T18:17:53.811523+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی حکم شرعی و جایگاه استخاره در امور مباح",
-      "summary": "در این بخش کارشناس استدلال می‌کند کارهایی که حکم شرعی مشخصی مانند حلال، حرام یا واجب ندارند و از نظر عقلی نیز روشن هستند نیازی به استخاره ندارند و باید در آن‌ها مشورت کرد. بر اساس این گفتار، مواردی که پس از مشورت نیز تکلیف آن‌ها روشن نمی‌شود ممکن است نیازمند استخاره باشند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46471006827-138",
-      "sequence": 138,
-      "updated_at": "2026-11-30T18:25:28.527703+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "46665064273",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-01",
+  "started_at": "2026-12-01T14:15:50.283758+00:00",
+  "updated_at": "2026-12-01T14:30:00.000289+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 158,
-    "editor_attempts": 143,
-    "editor_withheld": 125,
-    "topics_published": 23,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-11-30T18:39:46.379586+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
