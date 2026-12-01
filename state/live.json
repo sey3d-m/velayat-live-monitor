@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:04:57.012944+00:00",
+  "updated_at": "2026-12-01T18:05:48.019611+00:00",
   "items": [
     {
       "title": "پرسش درباره استمرار نزول قرآن و افزایش علم پیامبر در کهولت سن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 83,
-    "editor_attempts": 79,
+    "segments_captured": 90,
+    "segments_transcribed": 84,
+    "editor_attempts": 80,
     "editor_withheld": 69,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:04:55.410979+00:00"
+    "last_audio_at": "2026-12-01T18:05:44.499200+00:00"
   }
 }
