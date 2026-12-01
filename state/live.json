@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:26:20.135609+00:00",
+  "updated_at": "2026-12-01T16:27:09.270047+00:00",
   "items": [
     {
       "title": "پرسش درباره زمان اعزام سپاه اسامه در روزهای پایانی عمر پیامبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 62,
-    "editor_attempts": 61,
-    "editor_withheld": 51,
+    "segments_captured": 68,
+    "segments_transcribed": 64,
+    "editor_attempts": 63,
+    "editor_withheld": 53,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:26:14.161092+00:00"
+    "last_audio_at": "2026-12-01T16:27:02.906331+00:00"
   }
 }
