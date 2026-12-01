@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T17:14:54.990946+00:00",
-  "updated_at": "2026-12-01T18:12:42.138202+00:00",
+  "updated_at": "2026-12-01T18:13:04.205028+00:00",
   "items": [
     {
       "title": "بررسی تفاوت علمی و وجودی انسان با واسطه الهی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 107,
-    "segments_transcribed": 100,
-    "editor_attempts": 95,
+    "segments_captured": 108,
+    "segments_transcribed": 101,
+    "editor_attempts": 96,
     "editor_withheld": 81,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T18:12:36.607211+00:00"
+    "last_audio_at": "2026-12-01T18:13:00.325285+00:00"
   }
 }
