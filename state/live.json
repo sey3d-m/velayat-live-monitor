@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-01",
   "started_at": "2026-12-01T15:44:52.772551+00:00",
-  "updated_at": "2026-12-01T16:08:02.856094+00:00",
+  "updated_at": "2026-12-01T16:08:47.985653+00:00",
   "items": [
     {
       "title": "بررسی سیره سیاسی حضرت زهرا در برنامه زنده",
@@ -60,13 +60,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 20,
-    "segments_transcribed": 16,
-    "editor_attempts": 15,
-    "editor_withheld": 12,
+    "segments_captured": 22,
+    "segments_transcribed": 18,
+    "editor_attempts": 17,
+    "editor_withheld": 14,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-01T16:07:52.341446+00:00"
+    "last_audio_at": "2026-12-01T16:08:42.073581+00:00"
   }
 }
