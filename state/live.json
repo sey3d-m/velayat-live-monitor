@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T17:00:24.777056+00:00",
+  "updated_at": "2026-12-02T17:00:41.660522+00:00",
   "items": [
     {
       "title": "بررسی دیدگاه مارکس درباره دین به عنوان افیون توده‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 151,
-    "segments_transcribed": 139,
+    "segments_captured": 152,
+    "segments_transcribed": 140,
     "editor_attempts": 127,
     "editor_withheld": 112,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T17:00:13.252933+00:00"
+    "last_audio_at": "2026-12-02T17:00:38.376800+00:00"
   }
 }
