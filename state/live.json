@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T14:14:58.146466+00:00",
-  "updated_at": "2026-12-02T15:09:04.489871+00:00",
+  "updated_at": "2026-12-02T15:09:05.897969+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "46900268499-38",
-      "sequence": 38,
-      "updated_at": "2026-12-02T14:45:36.673348+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,6 +57,18 @@
       "sequence": 93,
       "updated_at": "2026-12-02T15:07:28.503342+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره محاسبه سال خمسی و وضعیت پول نقد اضافی",
+      "summary": "در این بخش کارشناس به بررسی وضعیت محاسبه سال خمسی می‌پردازد و استدلال می‌کند که اگر پیش از رسیدن سال خمسی، هزینه‌های زندگی پرداخت شود، در سر سال خمسی ممکن است مقداری پول نقد اضافی یا وسایل مصرفی باقی بماند که حکم خاص خود را دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.82,
+      "id": "46900268499-97",
+      "sequence": 97,
+      "updated_at": "2026-12-02T15:09:05.897951+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -77,7 +76,7 @@
     "segments_transcribed": 93,
     "editor_attempts": 90,
     "editor_withheld": 84,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-02T15:08:57.952590+00:00"
