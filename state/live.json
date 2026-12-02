@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:36:46.847036+00:00",
+  "updated_at": "2026-12-02T16:37:33.748857+00:00",
   "items": [
     {
       "title": "بررسی روایات مختلف درباره طلب علم در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 81,
-    "editor_attempts": 76,
-    "editor_withheld": 66,
+    "segments_captured": 94,
+    "segments_transcribed": 83,
+    "editor_attempts": 78,
+    "editor_withheld": 68,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:36:39.055725+00:00"
+    "last_audio_at": "2026-12-02T16:37:28.335357+00:00"
   }
 }
