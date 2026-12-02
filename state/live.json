@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:15:10.177642+00:00",
+  "updated_at": "2026-12-02T16:15:11.892263+00:00",
   "items": [
     {
       "title": "بررسی نسبت دینداری با روحیه مسئولیت‌پذیری اجتماعی",
@@ -19,6 +19,18 @@
       "sequence": 21,
       "updated_at": "2026-12-02T16:08:47.978925+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی وضعیت مصرف‌گرایی کشور در دوران حکومت پهلوی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مسئله اصلی یک‌سویه شدن امور است و به عنوان نمونه بیان می‌کند در زمانی که رژیم پهلوی در کشور حاکم بود، ایران به کشوری کاملاً مصرف‌کننده تبدیل شده بود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46918224367-37",
+      "sequence": 37,
+      "updated_at": "2026-12-02T16:15:11.892244+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -26,7 +38,7 @@
     "segments_transcribed": 34,
     "editor_attempts": 33,
     "editor_withheld": 31,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-02T16:15:05.263784+00:00"
