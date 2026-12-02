@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:30:22.176589+00:00",
+  "updated_at": "2026-12-02T16:31:12.386944+00:00",
   "items": [
     {
       "title": "بررسی جریان نهضت نرم‌افزاری و مصرف‌گرایی فکری",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 72,
-    "editor_attempts": 68,
-    "editor_withheld": 59,
+    "segments_captured": 78,
+    "segments_transcribed": 74,
+    "editor_attempts": 70,
+    "editor_withheld": 61,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:30:17.630768+00:00"
+    "last_audio_at": "2026-12-02T16:31:07.404455+00:00"
   }
 }
