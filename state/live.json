@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46900268499",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "46918224367",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
-  "started_at": "2026-12-02T14:14:58.146466+00:00",
-  "updated_at": "2026-12-02T15:40:17.226562+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره کیفیت و ترتیب شست‌وشو در غسل ارتماسی و ترتیبی",
-      "summary": "در این بخش، کارشناس درباره تفاوت غسل ترتیبی و ارتماسی توضیح می‌دهد؛ به گفته وی، در غسل ترتیبی اعضای بدن به ترتیب شامل سر و گردن، سپس بنا بر احتیاط طرف راست و در نهایت نیمه چپ شسته می‌شود، در حالی که در غسل ارتماسی کل بدن به یکباره در آب فرو می‌رود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46900268499-79",
-      "sequence": 79,
-      "updated_at": "2026-12-02T15:01:56.492512+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نحوه محاسبه خمس در درآمد سالانه جدید",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برای محاسبه خمس در سال جدید، علاوه بر بره‌های حاصل از کسب، درآمدها و پس‌اندازهای دیگر نیز محاسبه شده و پس از کسر مبالغ اضافه، خمس آن پرداخت می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46900268499-93",
-      "sequence": 93,
-      "updated_at": "2026-12-02T15:07:28.503342+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره محاسبه سال خمسی و وضعیت پول نقد اضافی",
-      "summary": "در این بخش کارشناس به بررسی وضعیت محاسبه سال خمسی می‌پردازد و استدلال می‌کند که اگر پیش از رسیدن سال خمسی، هزینه‌های زندگی پرداخت شود، در سر سال خمسی ممکن است مقداری پول نقد اضافی یا وسایل مصرفی باقی بماند که حکم خاص خود را دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.82,
-      "id": "46900268499-97",
-      "sequence": 97,
-      "updated_at": "2026-12-02T15:09:05.897951+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره وضعیت بیمار بستری و درخواست دعا از بینندگان",
-      "summary": "در این بخش، کارشناس به درخواست یکی از بینندگان مقیم آمریکا اشاره می‌کند که پس از بازگشت به ایران در یکی از بیمارستان‌های تهران بستری شده است. به گفته کارشناس، این بیننده تقاضا کرده است تا مخاطبان برای سلامتی و شفای او دعا کنند و همچنین از همسر وی نیز یاد شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46900268499-136",
-      "sequence": 136,
-      "updated_at": "2026-12-02T15:24:39.508180+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی عبارت زیارت‌نامه و پاداش صبر در راه خدا",
-      "summary": "در این بخش از برنامه، کارشناس به بررسی عباراتی از زیارت‌نامه می‌پردازد و به گفته وی، اقامه حدود الهی، تلاوت کتاب خدا و صبر بر آزار و اذیت‌ها در مسیر الهی مورد اشاره قرار گرفته و بر بیزاری از دشمنان اهل‌بیت و تقرب به واسطه ولایت آن‌ها تأکید می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46900268499-145",
-      "sequence": 145,
-      "updated_at": "2026-12-02T15:28:11.495661+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-02T15:44:59.662636+00:00",
+  "updated_at": "2026-12-02T16:00:00.000291+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 165,
-    "editor_attempts": 146,
-    "editor_withheld": 138,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T15:39:48.060953+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
