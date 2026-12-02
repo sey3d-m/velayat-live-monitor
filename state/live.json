@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T14:14:58.146466+00:00",
-  "updated_at": "2026-12-02T15:00:27.832601+00:00",
+  "updated_at": "2026-12-02T15:01:05.413591+00:00",
   "items": [
     {
       "title": "پرسش درباره تعلق خمس به پس‌انداز مسکن",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 72,
-    "editor_attempts": 69,
-    "editor_withheld": 65,
+    "segments_captured": 78,
+    "segments_transcribed": 74,
+    "editor_attempts": 71,
+    "editor_withheld": 67,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T15:00:10.488003+00:00"
+    "last_audio_at": "2026-12-02T15:00:59.420853+00:00"
   }
 }
