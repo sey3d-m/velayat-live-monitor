@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T17:05:26.099674+00:00",
+  "updated_at": "2026-12-02T17:06:14.902244+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره نقش تاریخ انبیا و مبارزه با مرفهین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 164,
-    "segments_transcribed": 152,
+    "segments_captured": 166,
+    "segments_transcribed": 153,
     "editor_attempts": 133,
-    "editor_withheld": 116,
+    "editor_withheld": 117,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T17:05:22.681189+00:00"
+    "last_audio_at": "2026-12-02T17:06:11.318543+00:00"
   }
 }
