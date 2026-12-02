@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:45:36.065231+00:00",
+  "updated_at": "2026-12-02T16:46:19.969021+00:00",
   "items": [
     {
       "title": "بررسی تأثیر باورها بر اعتماد به نفس ملت‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 103,
-    "editor_attempts": 96,
-    "editor_withheld": 84,
+    "segments_captured": 116,
+    "segments_transcribed": 105,
+    "editor_attempts": 98,
+    "editor_withheld": 86,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:45:31.401815+00:00"
+    "last_audio_at": "2026-12-02T16:46:15.363680+00:00"
   }
 }
