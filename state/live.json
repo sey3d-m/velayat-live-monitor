@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "46918224367",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:08:46.516256+00:00",
-  "items": [],
+  "updated_at": "2026-12-02T16:08:47.978947+00:00",
+  "items": [
+    {
+      "title": "بررسی نسبت دینداری با روحیه مسئولیت‌پذیری اجتماعی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که حقیقت دینداری در داشتن روحیه مسئولیت‌پذیری اجتماعی معنا می‌شود؛ به طوری که انسان از آغاز برنامه‌های روزانه خود به دیگران نیز توجه داشته باشد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46918224367-21",
+      "sequence": 21,
+      "updated_at": "2026-12-02T16:08:47.978925+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 22,
     "segments_transcribed": 18,
     "editor_attempts": 18,
     "editor_withheld": 17,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-02T16:08:41.394462+00:00"
