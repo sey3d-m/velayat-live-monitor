@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:21:32.562003+00:00",
+  "updated_at": "2026-12-02T16:21:33.963759+00:00",
   "items": [
     {
       "title": "بررسی نسبت دینداری با روحیه مسئولیت‌پذیری اجتماعی",
@@ -55,6 +55,18 @@
       "sequence": 49,
       "updated_at": "2026-12-02T16:20:05.554861+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی روایات مختلف درباره طلب علم در گفتار کارشناس",
+      "summary": "در این بخش کارشناس به نقل روایت‌های گوناگون درباره طلب علم پرداخته و عبارت‌هایی مانند فریضه بودن طلب علم برای هر مسلمان و عبارت‌های دیگری در این زمینه را به عنوان نمونه‌های مختلف مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46918224367-53",
+      "sequence": 53,
+      "updated_at": "2026-12-02T16:21:33.963738+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -62,7 +74,7 @@
     "segments_transcribed": 50,
     "editor_attempts": 49,
     "editor_withheld": 44,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-02T16:21:27.833588+00:00"
