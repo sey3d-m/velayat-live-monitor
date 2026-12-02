@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:12:47.042679+00:00",
+  "updated_at": "2026-12-02T16:13:42.033614+00:00",
   "items": [
     {
       "title": "بررسی نسبت دینداری با روحیه مسئولیت‌پذیری اجتماعی",
@@ -22,13 +22,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 28,
-    "editor_attempts": 27,
-    "editor_withheld": 25,
+    "segments_captured": 34,
+    "segments_transcribed": 30,
+    "editor_attempts": 29,
+    "editor_withheld": 27,
     "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:12:42.653229+00:00"
+    "last_audio_at": "2026-12-02T16:13:27.631553+00:00"
   }
 }
