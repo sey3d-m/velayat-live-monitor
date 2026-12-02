@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:54:20.687226+00:00",
+  "updated_at": "2026-12-02T16:55:10.194696+00:00",
   "items": [
     {
       "title": "بررسی دیدگاه‌های متعارض منفی درباره دین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 125,
-    "editor_attempts": 118,
-    "editor_withheld": 103,
+    "segments_captured": 138,
+    "segments_transcribed": 127,
+    "editor_attempts": 120,
+    "editor_withheld": 105,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:54:15.344014+00:00"
+    "last_audio_at": "2026-12-02T16:55:04.178739+00:00"
   }
 }
