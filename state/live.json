@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:46:45.328427+00:00",
+  "updated_at": "2026-12-02T16:47:08.112845+00:00",
   "items": [
     {
       "title": "پرسش درباره هدف دین در ایجاد مناصبات سالم و استقلال انسان‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 117,
-    "segments_transcribed": 106,
-    "editor_attempts": 99,
+    "segments_captured": 118,
+    "segments_transcribed": 107,
+    "editor_attempts": 100,
     "editor_withheld": 87,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:46:38.513296+00:00"
+    "last_audio_at": "2026-12-02T16:47:03.676787+00:00"
   }
 }
