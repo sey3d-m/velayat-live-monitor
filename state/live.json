@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "46918224367",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T17:09:25.557769+00:00",
+  "updated_at": "2026-12-02T17:10:04.751991+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره نقش تاریخ انبیا و مبارزه با مرفهین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 160,
+    "segments_captured": 175,
+    "segments_transcribed": 161,
     "editor_attempts": 137,
-    "editor_withheld": 120,
+    "editor_withheld": 121,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T17:09:22.288015+00:00"
+    "last_audio_at": "2026-12-02T17:09:46.870898+00:00"
   }
 }
