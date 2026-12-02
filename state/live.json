@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T14:14:58.146466+00:00",
-  "updated_at": "2026-12-02T14:41:55.937338+00:00",
+  "updated_at": "2026-12-02T14:41:57.095439+00:00",
   "items": [
     {
       "title": "پرسش درباره دعا برای پیروزی جبهه حق و انتقال به بخش سوالات شرعی",
@@ -32,6 +32,18 @@
       "sequence": 17,
       "updated_at": "2026-12-02T14:37:26.837856+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ادعای کارشناس درباره نقش طلا به عنوان سرمایه در گردش",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تعبیر عدم وجود سرمایه برای خرید طلا درست نیست؛ به گفته کارشناس، طلا مانند سرمایه در گردش عمل می‌کند و زرگر طلا را می‌خرد و می‌فروشد تا از افت ارزش پول جلوگیری شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.82,
+      "id": "46900268499-29",
+      "sequence": 29,
+      "updated_at": "2026-12-02T14:41:57.095420+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 27,
     "editor_attempts": 27,
     "editor_withheld": 25,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-02T14:41:49.866666+00:00"
