@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:20:00.024321+00:00",
+  "updated_at": "2026-12-02T16:20:05.554883+00:00",
   "items": [
     {
       "title": "بررسی نسبت دینداری با روحیه مسئولیت‌پذیری اجتماعی",
@@ -43,6 +43,18 @@
       "sequence": 38,
       "updated_at": "2026-12-02T16:15:39.620877+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی جریان نهضت نرم‌افزاری و مصرف‌گرایی فکری",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که جریان نهضت نرم‌افزاری بر این اساس شکل گرفته است که مصرف در دانشگاه صرفاً محدود به مصرف کالایی نیست؛ بلکه خطرناک‌ترین نوع مصرف‌گرایی، مصرف فکر، اندیشه و علم به شمار می‌رود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46918224367-49",
+      "sequence": 49,
+      "updated_at": "2026-12-02T16:20:05.554861+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -50,7 +62,7 @@
     "segments_transcribed": 46,
     "editor_attempts": 45,
     "editor_withheld": 41,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-02T16:19:55.157016+00:00"
