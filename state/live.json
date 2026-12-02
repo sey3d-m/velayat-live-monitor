@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:28:43.533854+00:00",
+  "updated_at": "2026-12-02T16:29:33.059687+00:00",
   "items": [
     {
       "title": "بررسی چرایی وابستگی کشاورزی و واردات گندم از آمریکا",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 68,
-    "editor_attempts": 64,
-    "editor_withheld": 56,
+    "segments_captured": 74,
+    "segments_transcribed": 70,
+    "editor_attempts": 66,
+    "editor_withheld": 58,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:28:39.316715+00:00"
+    "last_audio_at": "2026-12-02T16:29:28.191539+00:00"
   }
 }
