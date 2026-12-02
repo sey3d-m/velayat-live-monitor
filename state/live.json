@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T14:14:58.146466+00:00",
-  "updated_at": "2026-12-02T14:36:23.706141+00:00",
+  "updated_at": "2026-12-02T14:37:25.592451+00:00",
   "items": [
     {
       "title": "پرسش درباره دعا برای پیروزی جبهه حق و انتقال به بخش سوالات شرعی",
@@ -22,13 +22,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 13,
-    "editor_attempts": 13,
-    "editor_withheld": 11,
+    "segments_captured": 18,
+    "segments_transcribed": 15,
+    "editor_attempts": 15,
+    "editor_withheld": 13,
     "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T14:36:17.986048+00:00"
+    "last_audio_at": "2026-12-02T14:37:00.563255+00:00"
   }
 }
