@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T16:25:33.019229+00:00",
+  "updated_at": "2026-12-02T16:25:58.844903+00:00",
   "items": [
-    {
-      "title": "بررسی وضعیت مصرف‌گرایی کشور در دوران حکومت پهلوی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که مسئله اصلی یک‌سویه شدن امور است و به عنوان نمونه بیان می‌کند در زمانی که رژیم پهلوی در کشور حاکم بود، ایران به کشوری کاملاً مصرف‌کننده تبدیل شده بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46918224367-37",
-      "sequence": 37,
-      "updated_at": "2026-12-02T16:15:11.892244+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی چرایی وابستگی کشاورزی و واردات گندم از آمریکا",
       "summary": "در این بخش کارشناس استدلال می‌کند که با وجود زمین‌های کشاورزی و منابع آب فراوان، گندم از آمریکا وارد می‌شد. به گفته وی، دلیل این امر طراحی کشور برای مصرف‌کنندگی و وابستگی بوده است.",
@@ -67,16 +55,28 @@
       "sequence": 56,
       "updated_at": "2026-12-02T16:22:48.446171+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تأثیر باورها بر اعتماد به نفس ملت‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برخی باورها اعتماد به نفس را در ملت‌ها ضعیف کرده است؛ از این رو، جامعه سالم نیازمند خودشناسی و خودپندار است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "46918224367-64",
+      "sequence": 64,
+      "updated_at": "2026-12-02T16:25:58.844883+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 64,
-    "segments_transcribed": 60,
-    "editor_attempts": 58,
-    "editor_withheld": 51,
-    "topics_published": 6,
+    "segments_captured": 65,
+    "segments_transcribed": 61,
+    "editor_attempts": 59,
+    "editor_withheld": 52,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T16:25:27.689871+00:00"
+    "last_audio_at": "2026-12-02T16:25:52.619164+00:00"
   }
 }
