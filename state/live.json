@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-02",
   "started_at": "2026-12-02T14:14:58.146466+00:00",
-  "updated_at": "2026-12-02T14:58:02.619605+00:00",
+  "updated_at": "2026-12-02T14:58:42.162131+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره نقش طلا به عنوان سرمایه در گردش",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 66,
-    "editor_attempts": 64,
-    "editor_withheld": 60,
+    "segments_captured": 72,
+    "segments_transcribed": 68,
+    "editor_attempts": 65,
+    "editor_withheld": 61,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T14:57:44.342947+00:00"
+    "last_audio_at": "2026-12-02T14:58:36.248757+00:00"
   }
 }
