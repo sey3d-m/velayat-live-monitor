@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T15:08:27.810857+00:00",
+  "updated_at": "2026-12-03T15:08:53.917900+00:00",
   "items": [
-    {
-      "title": "بررسی مرگ ابوبکر با استناد به متون اهل سنت",
-      "summary": "در این بخش کارشناس اشاره می‌کند که حکومت در دست حاکمان وقت بوده و عقیده اهل سنت درباره خلافت برای خودشان محترم است. سپس بیان می‌کند که چند نکته درباره مرگ ابوبکر در تاریخ ۲۲ جمادی‌الثانی با استناد به خود متون اهل سنت ارائه خواهد کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "47124353431-4",
-      "sequence": 4,
-      "updated_at": "2026-12-03T14:39:22.637760+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره شواهد رحلت پیامبر در کتاب سید جعفر مرتضی",
       "summary": "در این بخش کارشناس به کتاب ۳۵ جلدی «صحیح سیره نبی اعظم» اثر سید جعفر مرتضی عاملی اشاره می‌کند و بیان می‌کند که ایشان هنگام بحث درباره رحلت پیامبر گرامی اسلام، شواهدی را در این زمینه مطرح می‌کند.",
@@ -71,16 +58,29 @@
       "sequence": 65,
       "updated_at": "2026-12-03T15:03:44.350529+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47124353431-78",
+      "sequence": 78,
+      "updated_at": "2026-12-03T15:08:53.917872+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 73,
-    "editor_attempts": 70,
-    "editor_withheld": 67,
-    "topics_published": 6,
+    "segments_captured": 79,
+    "segments_transcribed": 74,
+    "editor_attempts": 71,
+    "editor_withheld": 69,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T15:08:23.900631+00:00"
+    "last_audio_at": "2026-12-03T15:08:48.108340+00:00"
   }
 }
