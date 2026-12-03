@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T15:03:35.800887+00:00",
+  "updated_at": "2026-12-03T15:03:44.350557+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
-      "summary": "در این بخش، کارشناس به پرسش بیننده‌ای از شیراز درباره تاریخ وفات ابوبکر در بیست‌ودوم جمادی‌الثانی و نام پدر او یعنی ابوقحافه پاسخ می‌دهد و به نادر بودن ذکر این نام در برخی منابع اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47124353431-0",
-      "sequence": 0,
-      "updated_at": "2026-12-03T14:37:52.752062+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مرگ ابوبکر با استناد به متون اهل سنت",
       "summary": "در این بخش کارشناس اشاره می‌کند که حکومت در دست حاکمان وقت بوده و عقیده اهل سنت درباره خلافت برای خودشان محترم است. سپس بیان می‌کند که چند نکته درباره مرگ ابوبکر در تاریخ ۲۲ جمادی‌الثانی با استناد به خود متون اهل سنت ارائه خواهد کرد.",
@@ -70,14 +58,27 @@
       "sequence": 36,
       "updated_at": "2026-12-03T14:52:02.499116+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47124353431-65",
+      "sequence": 65,
+      "updated_at": "2026-12-03T15:03:44.350529+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 66,
     "segments_transcribed": 65,
     "editor_attempts": 63,
-    "editor_withheld": 60,
-    "topics_published": 5,
+    "editor_withheld": 61,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-03T15:03:33.126558+00:00"
