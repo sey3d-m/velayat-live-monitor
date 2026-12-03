@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T17:14:45.187294+00:00",
-  "updated_at": "2026-12-03T18:19:23.520004+00:00",
+  "updated_at": "2026-12-03T18:20:12.795038+00:00",
   "items": [
     {
       "title": "پرسش درباره اثر گناه و صیقل قلب در کلام کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 120,
-    "editor_attempts": 111,
-    "editor_withheld": 105,
+    "segments_captured": 126,
+    "segments_transcribed": 122,
+    "editor_attempts": 113,
+    "editor_withheld": 107,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T18:19:20.522994+00:00"
+    "last_audio_at": "2026-12-03T18:20:09.464729+00:00"
   }
 }
