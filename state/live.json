@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:08:42.095930+00:00",
+  "updated_at": "2026-12-03T16:09:05.487586+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -32,16 +32,29 @@
       "sequence": 19,
       "updated_at": "2026-12-03T16:07:59.913516+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47142142544-22",
+      "sequence": 22,
+      "updated_at": "2026-12-03T16:09:05.487560+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 21,
-    "editor_attempts": 20,
-    "editor_withheld": 18,
-    "topics_published": 2,
+    "segments_captured": 23,
+    "segments_transcribed": 22,
+    "editor_attempts": 21,
+    "editor_withheld": 20,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:08:35.755315+00:00"
+    "last_audio_at": "2026-12-03T16:08:59.659495+00:00"
   }
 }
