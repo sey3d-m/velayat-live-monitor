@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:27:07.303244+00:00",
+  "updated_at": "2026-12-03T16:27:50.408606+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 67,
-    "editor_attempts": 65,
-    "editor_withheld": 62,
+    "segments_captured": 70,
+    "segments_transcribed": 69,
+    "editor_attempts": 67,
+    "editor_withheld": 64,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:27:04.229478+00:00"
+    "last_audio_at": "2026-12-03T16:27:47.382585+00:00"
   }
 }
