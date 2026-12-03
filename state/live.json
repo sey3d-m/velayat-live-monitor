@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T17:14:45.187294+00:00",
-  "updated_at": "2026-12-03T17:43:27.936312+00:00",
+  "updated_at": "2026-12-03T17:43:32.220817+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -45,6 +45,18 @@
       "sequence": 22,
       "updated_at": "2026-12-03T17:39:32.753787+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره اثر گناه و صیقل قلب در کلام کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تکرار گناه موجب تاریکی قلب شده و مانع دیدن نور خدا می‌شود، در حالی که ترک گناه قلب را صیقلی و نورانی کرده و تجلیات الهی را در آن منعکس می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47160036161-33",
+      "sequence": 33,
+      "updated_at": "2026-12-03T17:43:32.220793+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 33,
     "editor_attempts": 29,
     "editor_withheld": 27,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-03T17:43:25.248363+00:00"
