@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:43:52.147911+00:00",
+  "updated_at": "2026-12-03T16:44:03.671691+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47142142544-22",
-      "sequence": 22,
-      "updated_at": "2026-12-03T16:09:05.487560+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره وجود فرزند برای امام حسن عسکری و ادعای عقیم بودن",
       "summary": "در این بخش، کارشناس ادعا می‌کند که امام حسن عسکری فرزندی نداشته و عقیم بوده است؛ بر همین اساس، او نسبت دادن فرزند به ایشان را جرمی نادرست می‌داند و درباره عدم وجود مهدی سخن می‌گوید.",
@@ -69,6 +56,18 @@
       "sequence": 108,
       "updated_at": "2026-12-03T16:43:29.912331+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره قدرت خدا بر طول عمر و رزق",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اگر خداوند قدرت و حکمت بالغه دارد تا انسانی را بیش از هزار سال زنده نگه دارد، تأمین روزی او مسئله‌ای نیست و زنده نگه داشتن انسان به قدرت بیشتری نیاز دارد تا تأمین روزی او.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47142142544-109",
+      "sequence": 109,
+      "updated_at": "2026-12-03T16:44:03.671666+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 107,
     "editor_attempts": 101,
     "editor_withheld": 96,
-    "topics_published": 7,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-03T16:43:49.394173+00:00"
