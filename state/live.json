@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T14:41:11.499390+00:00",
+  "updated_at": "2026-12-03T14:41:57.285004+00:00",
   "items": [
     {
       "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
@@ -45,16 +45,29 @@
       "sequence": 7,
       "updated_at": "2026-12-03T14:40:41.454902+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی محل دفن پیامبر و وصیت ابوبکر",
+      "summary": "در این بخش کارشناس استدلال می‌کند که پیامبر در حجره خودشان دفن شده‌اند نه حجره عایشه، و ادعا می‌کند که بعداً عایشه دیوار را خراب کرده و آن را به حجره خود ملحق کرده است؛ همچنین بیان می‌شود که ابوبکر وصیت کرده در کنار پیامبر دفن شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47124353431-10",
+      "sequence": 10,
+      "updated_at": "2026-12-03T14:41:57.284975+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 9,
-    "editor_attempts": 9,
-    "editor_withheld": 7,
-    "topics_published": 3,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-03T14:41:09.302328+00:00"
+    "segments_captured": 11,
+    "segments_transcribed": 10,
+    "editor_attempts": 10,
+    "editor_withheld": 9,
+    "topics_published": 4,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-03T14:41:33.843075+00:00"
   }
 }
