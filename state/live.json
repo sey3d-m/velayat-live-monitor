@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:55:04.531388+00:00",
+  "updated_at": "2026-12-03T16:55:29.883217+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47142142544-56",
-      "sequence": 56,
-      "updated_at": "2026-12-03T16:22:45.562527+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره اکراه در ایمان و اراده الهی",
       "summary": "در این بخش، کارشناس درباره آیه اکراه و این موضوع که آیا خداوند مردم را به ایمان آوردن وادار می‌کند یا خیر، استدلال می‌کند که اگر اراده الهی بر این بود، همه را مؤمن قرار می‌داد؛ اما این سنت خدا نیست و خطاب به پیامبر (ص) نیز چنین دستوری صادر نشده است.",
@@ -69,16 +56,29 @@
       "sequence": 122,
       "updated_at": "2026-12-03T16:49:07.430048+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47142142544-138",
+      "sequence": 138,
+      "updated_at": "2026-12-03T16:55:29.883193+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 135,
-    "editor_attempts": 128,
-    "editor_withheld": 122,
-    "topics_published": 9,
+    "segments_captured": 139,
+    "segments_transcribed": 136,
+    "editor_attempts": 129,
+    "editor_withheld": 124,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:55:00.779619+00:00"
+    "last_audio_at": "2026-12-03T16:55:25.888949+00:00"
   }
 }
