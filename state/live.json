@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T15:06:08.407629+00:00",
+  "updated_at": "2026-12-03T15:06:46.448694+00:00",
   "items": [
     {
       "title": "بررسی مرگ ابوبکر با استناد به متون اهل سنت",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 71,
+    "segments_captured": 74,
+    "segments_transcribed": 72,
     "editor_attempts": 69,
-    "editor_withheld": 66,
+    "editor_withheld": 67,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T15:06:01.971123+00:00"
+    "last_audio_at": "2026-12-03T15:06:45.086307+00:00"
   }
 }
