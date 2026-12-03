@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T14:54:09.284192+00:00",
+  "updated_at": "2026-12-03T14:54:52.402125+00:00",
   "items": [
     {
       "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 41,
-    "editor_attempts": 39,
-    "editor_withheld": 36,
+    "segments_captured": 44,
+    "segments_transcribed": 43,
+    "editor_attempts": 41,
+    "editor_withheld": 38,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T14:54:00.362798+00:00"
+    "last_audio_at": "2026-12-03T14:54:49.641471+00:00"
   }
 }
