@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T14:38:49.661503+00:00",
+  "updated_at": "2026-12-03T14:39:22.637789+00:00",
   "items": [
     {
       "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
@@ -19,16 +19,29 @@
       "sequence": 0,
       "updated_at": "2026-12-03T14:37:52.752062+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مرگ ابوبکر با استناد به متون اهل سنت",
+      "summary": "در این بخش کارشناس اشاره می‌کند که حکومت در دست حاکمان وقت بوده و عقیده اهل سنت درباره خلافت برای خودشان محترم است. سپس بیان می‌کند که چند نکته درباره مرگ ابوبکر در تاریخ ۲۲ جمادی‌الثانی با استناد به خود متون اهل سنت ارائه خواهد کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47124353431-4",
+      "sequence": 4,
+      "updated_at": "2026-12-03T14:39:22.637760+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 4,
-    "segments_transcribed": 3,
-    "editor_attempts": 3,
-    "editor_withheld": 1,
-    "topics_published": 1,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-03T14:38:46.550350+00:00"
+    "segments_captured": 5,
+    "segments_transcribed": 4,
+    "editor_attempts": 4,
+    "editor_withheld": 3,
+    "topics_published": 2,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-03T14:39:12.016830+00:00"
   }
 }
