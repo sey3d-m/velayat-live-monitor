@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T15:22:44.039385+00:00",
+  "updated_at": "2026-12-03T15:22:51.836045+00:00",
   "items": [
-    {
-      "title": "بررسی اعتراضیه ادعایی درباره کیفیت دفن شبانه حضرت زهرا",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که اگر دفن شبانه در آن زمان مرسوم بود، اعتراضی صورت نمی‌گرفت؛ به گفته وی، اعتراض خلیفه دوم به نحوه دفن و نماز خواندن بر آن حضرت، شاهدی بر این مدعا است. این گزارش صرفاً به بیان ادعای مطرح‌شده در برنامه می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47124353431-36",
-      "sequence": 36,
-      "updated_at": "2026-12-03T14:52:02.499116+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,14 +57,27 @@
       "sequence": 84,
       "updated_at": "2026-12-03T15:11:15.443208+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47124353431-113",
+      "sequence": 113,
+      "updated_at": "2026-12-03T15:22:51.836028+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 114,
     "segments_transcribed": 109,
     "editor_attempts": 105,
-    "editor_withheld": 100,
-    "topics_published": 9,
+    "editor_withheld": 101,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-03T15:22:41.711039+00:00"
