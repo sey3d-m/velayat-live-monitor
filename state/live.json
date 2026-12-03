@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T17:14:45.187294+00:00",
-  "updated_at": "2026-12-03T17:48:15.317451+00:00",
+  "updated_at": "2026-12-03T17:48:49.265371+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -57,16 +57,28 @@
       "sequence": 33,
       "updated_at": "2026-12-03T17:43:32.220793+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی انگیزه الهی از دین‌داری انسان",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند سبحان نیازی به دین‌داری بشر ندارد، بلکه بر اساس مهربانی بی‌نهایت خود می‌خواهد انسان‌ها تجلی صفات الهی و روشنایی‌بخش رحمانیت او شوند. به گفته کارشناس، مهربانی خداوند اصلاً قابل تصور نیست و این هدف اساس دین‌داری انسان را شکل می‌دهد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47160036161-46",
+      "sequence": 46,
+      "updated_at": "2026-12-03T17:48:49.265348+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 45,
-    "editor_attempts": 40,
-    "editor_withheld": 37,
-    "topics_published": 4,
+    "segments_captured": 47,
+    "segments_transcribed": 46,
+    "editor_attempts": 41,
+    "editor_withheld": 38,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T17:48:12.389072+00:00"
+    "last_audio_at": "2026-12-03T17:48:36.535113+00:00"
   }
 }
