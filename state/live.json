@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:36:40.800171+00:00",
+  "updated_at": "2026-12-03T16:37:30.485112+00:00",
   "items": [
     {
       "title": "بررسی قطعی بودن جنگ آخرالزمان در ادیان مختلف",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 89,
-    "editor_attempts": 83,
-    "editor_withheld": 79,
+    "segments_captured": 94,
+    "segments_transcribed": 91,
+    "editor_attempts": 85,
+    "editor_withheld": 81,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:36:38.180826+00:00"
+    "last_audio_at": "2026-12-03T16:37:28.003684+00:00"
   }
 }
