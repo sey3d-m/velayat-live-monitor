@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T14:40:29.069767+00:00",
+  "updated_at": "2026-12-03T14:40:41.454933+00:00",
   "items": [
     {
       "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
@@ -32,16 +32,29 @@
       "sequence": 4,
       "updated_at": "2026-12-03T14:39:22.637760+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره شواهد رحلت پیامبر در کتاب سید جعفر مرتضی",
+      "summary": "در این بخش کارشناس به کتاب ۳۵ جلدی «صحیح سیره نبی اعظم» اثر سید جعفر مرتضی عاملی اشاره می‌کند و بیان می‌کند که ایشان هنگام بحث درباره رحلت پیامبر گرامی اسلام، شواهدی را در این زمینه مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47124353431-7",
+      "sequence": 7,
+      "updated_at": "2026-12-03T14:40:41.454902+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 8,
     "segments_transcribed": 7,
     "editor_attempts": 7,
-    "editor_withheld": 5,
-    "topics_published": 2,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 6,
+    "topics_published": 3,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-12-03T14:40:26.533184+00:00"
   }
 }
