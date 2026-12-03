@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T14:51:35.211051+00:00",
+  "updated_at": "2026-12-03T14:52:02.499131+00:00",
   "items": [
     {
       "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
@@ -58,16 +58,28 @@
       "sequence": 10,
       "updated_at": "2026-12-03T14:41:57.284975+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی اعتراضیه ادعایی درباره کیفیت دفن شبانه حضرت زهرا",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که اگر دفن شبانه در آن زمان مرسوم بود، اعتراضی صورت نمی‌گرفت؛ به گفته وی، اعتراض خلیفه دوم به نحوه دفن و نماز خواندن بر آن حضرت، شاهدی بر این مدعا است. این گزارش صرفاً به بیان ادعای مطرح‌شده در برنامه می‌پردازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47124353431-36",
+      "sequence": 36,
+      "updated_at": "2026-12-03T14:52:02.499116+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 35,
-    "editor_attempts": 33,
-    "editor_withheld": 31,
-    "topics_published": 4,
+    "segments_captured": 37,
+    "segments_transcribed": 36,
+    "editor_attempts": 34,
+    "editor_withheld": 32,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T14:51:32.634034+00:00"
+    "last_audio_at": "2026-12-03T14:51:57.768807+00:00"
   }
 }
