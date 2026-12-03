@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "46918224367",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
-  "program_date": "2026-12-02",
-  "started_at": "2026-12-02T15:44:59.662636+00:00",
-  "updated_at": "2026-12-02T17:10:04.751991+00:00",
-  "items": [
-    {
-      "title": "بررسی ادعای کارشناس درباره نقش تاریخ انبیا و مبارزه با مرفهین",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که برخلاف دیدگاه‌هایی که دین را افیون توده‌ها می‌دانند، تاریخ انبیا سراسر مبارزه با قدرت‌طلبان و مرفهین بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46918224367-116",
-      "sequence": 116,
-      "updated_at": "2026-12-02T16:46:45.328405+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی هزینه‌های مقاومت و وضعیت مردم غزه در کلام کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که ایستادگی و مقاومت دارای هزینه و مشکلات است. به گفته کارشناس، اگر قرار بود معنای تسلیم حاکم باشد، مردم غزه با وجود قرار داشتن در دهان شیر باید کاملاً تسلیم می‌بودند، اما اتفاقاً عامل دیگری در برابر اسرائیل و آن جمعیت وجود دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46918224367-120",
-      "sequence": 120,
-      "updated_at": "2026-12-02T16:48:24.905900+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی تطابق واقعیت تاریخی با دیدگاه مارکس بر اساس دیدگاه علی‌الوردی",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که با وجود سختی‌ها و دشواری‌ها، عامل دینی پابرجا مانده و به همین دلیل، واقعیت تاریخی برخلاف دیدگاه مارکس است؛ همچنین در ادامه به تعبیری از آقای علی‌الوردی اشاره می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "46918224367-121",
-      "sequence": 121,
-      "updated_at": "2026-12-02T16:48:47.848336+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به آیات بیعت و تخلف اعراب",
-      "summary": "در این بخش کارشناس برای تبیین موضوع به آیاتی از قرآن درباره بیعت و تخلف برخی اعراب استناد می‌کند و بر اساس این آیات، ادعاهایی را درباره پاداش وفا‌کنندگان و توجیهات مخلفان مطرح می‌سازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46918224367-150",
-      "sequence": 150,
-      "updated_at": "2026-12-02T17:00:24.777033+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به آیه بیعت رضوان در برنامه",
-      "summary": "در این بخش، کارشناس برای تبیین موضوع به قرائت آیه‌ای درباره مؤمنان و بیعت زیر درخت استناد می‌کند و با اشاره به نزول سکینه بر آن‌ها، از وقوع فتح قریب و دستاوردهای دیگر سخن می‌گوید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "46918224367-161",
-      "sequence": 161,
-      "updated_at": "2026-12-02T17:04:57.964189+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "47124353431",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-03",
+  "started_at": "2026-12-03T14:37:21.538838+00:00",
+  "updated_at": "2026-12-03T14:37:22.529243+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 137,
-    "editor_withheld": 121,
-    "topics_published": 16,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-02T17:09:46.870898+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
