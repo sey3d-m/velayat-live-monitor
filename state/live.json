@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:22:18.076432+00:00",
+  "updated_at": "2026-12-03T16:22:45.562552+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -57,16 +57,29 @@
       "sequence": 42,
       "updated_at": "2026-12-03T16:17:13.199468+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47142142544-56",
+      "sequence": 56,
+      "updated_at": "2026-12-03T16:22:45.562527+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 55,
-    "editor_attempts": 54,
-    "editor_withheld": 51,
-    "topics_published": 4,
+    "segments_captured": 57,
+    "segments_transcribed": 56,
+    "editor_attempts": 55,
+    "editor_withheld": 53,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:22:14.904250+00:00"
+    "last_audio_at": "2026-12-03T16:22:39.801863+00:00"
   }
 }
