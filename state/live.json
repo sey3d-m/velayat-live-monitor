@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "starting",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "47124353431",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T14:37:22.529243+00:00",
-  "items": [],
+  "updated_at": "2026-12-03T14:37:52.752079+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تاریخ درگذشت ابوبکر و نام پدر او",
+      "summary": "در این بخش، کارشناس به پرسش بیننده‌ای از شیراز درباره تاریخ وفات ابوبکر در بیست‌ودوم جمادی‌الثانی و نام پدر او یعنی ابوقحافه پاسخ می‌دهد و به نادر بودن ذکر این نام در برخی منابع اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47124353431-0",
+      "sequence": 0,
+      "updated_at": "2026-12-03T14:37:52.752062+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 0,
-    "segments_transcribed": 0,
-    "editor_attempts": 0,
+    "segments_captured": 1,
+    "segments_transcribed": 1,
+    "editor_attempts": 1,
     "editor_withheld": 0,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": null
+    "last_audio_at": "2026-12-03T14:37:39.044176+00:00"
   }
 }
