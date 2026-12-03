@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:45:31.163580+00:00",
+  "updated_at": "2026-12-03T16:46:13.956520+00:00",
   "items": [
     {
       "title": "پرسش درباره وجود فرزند برای امام حسن عسکری و ادعای عقیم بودن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 111,
-    "editor_attempts": 105,
-    "editor_withheld": 99,
+    "segments_captured": 116,
+    "segments_transcribed": 113,
+    "editor_attempts": 107,
+    "editor_withheld": 101,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:45:28.212257+00:00"
+    "last_audio_at": "2026-12-03T16:46:11.019962+00:00"
   }
 }
