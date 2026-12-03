@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T15:20:24.613137+00:00",
+  "updated_at": "2026-12-03T15:21:11.758328+00:00",
   "items": [
     {
       "title": "بررسی اعتراضیه ادعایی درباره کیفیت دفن شبانه حضرت زهرا",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 103,
-    "editor_attempts": 99,
-    "editor_withheld": 94,
+    "segments_captured": 110,
+    "segments_transcribed": 105,
+    "editor_attempts": 101,
+    "editor_withheld": 96,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T15:20:20.064419+00:00"
+    "last_audio_at": "2026-12-03T15:21:08.702599+00:00"
   }
 }
