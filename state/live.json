@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "47142142544",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "47160036161",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-03",
-  "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T17:10:07.175345+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره اکراه در ایمان و اراده الهی",
-      "summary": "در این بخش، کارشناس درباره آیه اکراه و این موضوع که آیا خداوند مردم را به ایمان آوردن وادار می‌کند یا خیر، استدلال می‌کند که اگر اراده الهی بر این بود، همه را مؤمن قرار می‌داد؛ اما این سنت خدا نیست و خطاب به پیامبر (ص) نیز چنین دستوری صادر نشده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47142142544-79",
-      "sequence": 79,
-      "updated_at": "2026-12-03T16:31:52.428878+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره کیفیت و چگونگی زندگی امام زمان در دوران غیبت",
-      "summary": "در این بخش درباره چگونگی زندگی و حضور امام زمان در دوران غیبت پرسش شد. کارشناس بیان می‌کند که اگرچه از جزئیات آن آگاهی کامل نداریم، اما اصل زنده بودن ایشان قطعی است و برای اثبات و روشن شدن این مطلب، به آیاتی از قرآن کریم استناد و استدلال می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47142142544-108",
-      "sequence": 108,
-      "updated_at": "2026-12-03T16:43:29.912331+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره قدرت خدا بر طول عمر و رزق",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اگر خداوند قدرت و حکمت بالغه دارد تا انسانی را بیش از هزار سال زنده نگه دارد، تأمین روزی او مسئله‌ای نیست و زنده نگه داشتن انسان به قدرت بیشتری نیاز دارد تا تأمین روزی او.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47142142544-109",
-      "sequence": 109,
-      "updated_at": "2026-12-03T16:44:03.671666+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47142142544-122",
-      "sequence": 122,
-      "updated_at": "2026-12-03T16:49:07.430048+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47142142544-138",
-      "sequence": 138,
-      "updated_at": "2026-12-03T16:55:29.883193+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-03T17:14:45.187294+00:00",
+  "updated_at": "2026-12-03T17:30:00.000270+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 159,
-    "editor_attempts": 139,
-    "editor_withheld": 134,
-    "topics_published": 10,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T17:09:43.900591+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
