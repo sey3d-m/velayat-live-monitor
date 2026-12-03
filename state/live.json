@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:57:31.743202+00:00",
+  "updated_at": "2026-12-03T16:58:13.778951+00:00",
   "items": [
     {
       "title": "پرسش درباره اکراه در ایمان و اراده الهی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 144,
-    "segments_transcribed": 141,
-    "editor_attempts": 133,
-    "editor_withheld": 128,
+    "segments_captured": 146,
+    "segments_transcribed": 142,
+    "editor_attempts": 134,
+    "editor_withheld": 129,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:57:29.673018+00:00"
+    "last_audio_at": "2026-12-03T16:58:12.305201+00:00"
   }
 }
