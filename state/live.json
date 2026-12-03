@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T14:37:21.538838+00:00",
-  "updated_at": "2026-12-03T15:10:05.145115+00:00",
+  "updated_at": "2026-12-03T15:10:45.404123+00:00",
   "items": [
-    {
-      "title": "پرسش درباره شواهد رحلت پیامبر در کتاب سید جعفر مرتضی",
-      "summary": "در این بخش کارشناس به کتاب ۳۵ جلدی «صحیح سیره نبی اعظم» اثر سید جعفر مرتضی عاملی اشاره می‌کند و بیان می‌کند که ایشان هنگام بحث درباره رحلت پیامبر گرامی اسلام، شواهدی را در این زمینه مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "47124353431-7",
-      "sequence": 7,
-      "updated_at": "2026-12-03T14:40:41.454902+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی محل دفن پیامبر و وصیت ابوبکر",
       "summary": "در این بخش کارشناس استدلال می‌کند که پیامبر در حجره خودشان دفن شده‌اند نه حجره عایشه، و ادعا می‌کند که بعداً عایشه دیوار را خراب کرده و آن را به حجره خود ملحق کرده است؛ همچنین بیان می‌شود که ابوبکر وصیت کرده در کنار پیامبر دفن شود.",
@@ -71,16 +58,28 @@
       "sequence": 78,
       "updated_at": "2026-12-03T15:08:53.917872+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره چرایی عدم قصاص قاتلان عثمان در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس به پرسش مطرح‌شده درباره چرایی عدم قصاص قاتلان عثمان می‌پردازد. وی استدلال می‌کند که این افراد در زمان عمر و عثمان ولایتی نداشته و شکایتی هم مطرح نکرده بودند، و در ادامه ادعا می‌کند که این افراد به دنبال کسب مقام بوده و در زمان عمر مقام دریافت کرده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47124353431-82",
+      "sequence": 82,
+      "updated_at": "2026-12-03T15:10:45.404096+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 82,
-    "segments_transcribed": 77,
-    "editor_attempts": 73,
-    "editor_withheld": 70,
-    "topics_published": 7,
+    "segments_captured": 83,
+    "segments_transcribed": 78,
+    "editor_attempts": 74,
+    "editor_withheld": 71,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T15:10:01.725191+00:00"
+    "last_audio_at": "2026-12-03T15:10:26.522054+00:00"
   }
 }
