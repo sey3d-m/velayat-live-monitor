@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T17:14:45.187294+00:00",
-  "updated_at": "2026-12-03T17:54:39.880029+00:00",
+  "updated_at": "2026-12-03T17:55:28.597277+00:00",
   "items": [
     {
       "title": "پرسش درباره انگیزه خصومت و یادآوری هجرت مسلمانان همراه پیامبر",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 62,
-    "segments_transcribed": 61,
-    "editor_attempts": 55,
-    "editor_withheld": 51,
+    "segments_captured": 64,
+    "segments_transcribed": 63,
+    "editor_attempts": 57,
+    "editor_withheld": 53,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T17:54:36.289294+00:00"
+    "last_audio_at": "2026-12-03T17:55:25.893448+00:00"
   }
 }
