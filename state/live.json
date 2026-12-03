@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T15:44:52.660658+00:00",
-  "updated_at": "2026-12-03T16:16:38.640413+00:00",
+  "updated_at": "2026-12-03T16:17:13.199491+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -45,16 +45,28 @@
       "sequence": 22,
       "updated_at": "2026-12-03T16:09:05.487560+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره وجود فرزند برای امام حسن عسکری و ادعای عقیم بودن",
+      "summary": "در این بخش، کارشناس ادعا می‌کند که امام حسن عسکری فرزندی نداشته و عقیم بوده است؛ بر همین اساس، او نسبت دادن فرزند به ایشان را جرمی نادرست می‌داند و درباره عدم وجود مهدی سخن می‌گوید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47142142544-42",
+      "sequence": 42,
+      "updated_at": "2026-12-03T16:17:13.199468+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 41,
-    "editor_attempts": 40,
-    "editor_withheld": 38,
-    "topics_published": 3,
+    "segments_captured": 43,
+    "segments_transcribed": 42,
+    "editor_attempts": 41,
+    "editor_withheld": 39,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T16:16:35.664945+00:00"
+    "last_audio_at": "2026-12-03T16:17:00.416232+00:00"
   }
 }
