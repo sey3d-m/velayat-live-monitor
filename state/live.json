@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-03",
   "started_at": "2026-12-03T17:14:45.187294+00:00",
-  "updated_at": "2026-12-03T18:17:49.658185+00:00",
+  "updated_at": "2026-12-03T18:18:15.188588+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47160036161-22",
-      "sequence": 22,
-      "updated_at": "2026-12-03T17:39:32.753787+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره اثر گناه و صیقل قلب در کلام کارشناس",
       "summary": "در این بخش کارشناس استدلال می‌کند که تکرار گناه موجب تاریکی قلب شده و مانع دیدن نور خدا می‌شود، در حالی که ترک گناه قلب را صیقلی و نورانی کرده و تجلیات الهی را در آن منعکس می‌کند.",
@@ -69,16 +56,28 @@
       "sequence": 107,
       "updated_at": "2026-12-03T18:13:03.395092+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره انگشتر امام علی و ارزش آن",
+      "summary": "در این بخش، کارشناس به این پرسش می‌پردازد که چگونه با وجود زهد امام علی (ع)، انگشتری در دست ایشان بوده که به گفته برخی، ارزش آن به اندازه تمام خراج شامات ارزیابی شده است. این مسئله به عنوان یک پرسش و ابهام مطرح می‌شود و گزارشگر آن را به عنوان یک ادعا بدون تأیید قطعی نقل می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47160036161-120",
+      "sequence": 120,
+      "updated_at": "2026-12-03T18:18:15.188562+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 116,
-    "editor_attempts": 107,
-    "editor_withheld": 102,
-    "topics_published": 7,
+    "segments_captured": 121,
+    "segments_transcribed": 117,
+    "editor_attempts": 108,
+    "editor_withheld": 103,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T18:17:47.185811+00:00"
+    "last_audio_at": "2026-12-03T18:18:07.358598+00:00"
   }
 }
