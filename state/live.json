@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:28:27.879328+00:00",
+  "updated_at": "2026-12-05T16:28:41.052446+00:00",
   "items": [
     {
       "title": "پرسش درباره نتیجه شرط عدم وفای به عهد در کلام کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 71,
-    "segments_transcribed": 68,
-    "editor_attempts": 67,
+    "segments_captured": 72,
+    "segments_transcribed": 69,
+    "editor_attempts": 68,
     "editor_withheld": 58,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:28:13.893651+00:00"
+    "last_audio_at": "2026-12-05T16:28:38.172786+00:00"
   }
 }
