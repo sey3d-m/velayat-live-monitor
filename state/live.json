@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T17:08:37.548645+00:00",
+  "updated_at": "2026-12-05T17:09:27.221305+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال کارشناس درباره تمثیل درخت و فرزندان ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 172,
-    "segments_transcribed": 165,
-    "editor_attempts": 146,
-    "editor_withheld": 120,
+    "segments_captured": 174,
+    "segments_transcribed": 167,
+    "editor_attempts": 147,
+    "editor_withheld": 121,
     "topics_published": 29,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T17:08:35.825835+00:00"
+    "last_audio_at": "2026-12-05T17:09:25.622504+00:00"
   }
 }
