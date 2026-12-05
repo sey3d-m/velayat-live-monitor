@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:19:52.028166+00:00",
+  "updated_at": "2026-12-05T16:20:40.553993+00:00",
   "items": [
     {
       "title": "بررسی ملاک برتری و برگزیدگی انسان‌ها نزد خداوند در قرآن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 47,
-    "editor_attempts": 46,
-    "editor_withheld": 38,
+    "segments_captured": 52,
+    "segments_transcribed": 49,
+    "editor_attempts": 48,
+    "editor_withheld": 40,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:19:48.938498+00:00"
+    "last_audio_at": "2026-12-05T16:20:38.207539+00:00"
   }
 }
