@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:11:34.696272+00:00",
+  "updated_at": "2026-12-05T15:12:18.654452+00:00",
   "items": [
     {
       "title": "پرسش درباره تکلیف روزه در صورت شک و فراموشی دوران بارداری و شیردهی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 100,
-    "editor_attempts": 95,
-    "editor_withheld": 86,
+    "segments_captured": 106,
+    "segments_transcribed": 102,
+    "editor_attempts": 97,
+    "editor_withheld": 88,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T15:11:28.724694+00:00"
+    "last_audio_at": "2026-12-05T15:12:12.254296+00:00"
   }
 }
