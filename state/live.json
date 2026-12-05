@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:04:28.348673+00:00",
+  "updated_at": "2026-12-05T15:05:06.520084+00:00",
   "items": [
     {
       "title": "بررسی تعلق خمس به شمش طلا و سود سرمایه",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 82,
-    "editor_attempts": 80,
+    "segments_captured": 88,
+    "segments_transcribed": 84,
+    "editor_attempts": 81,
     "editor_withheld": 73,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T15:04:16.411918+00:00"
+    "last_audio_at": "2026-12-05T15:05:01.252224+00:00"
   }
 }
