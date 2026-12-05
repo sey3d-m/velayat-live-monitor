@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "47537903105",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:03:05.639948+00:00",
-  "items": [],
+  "updated_at": "2026-12-05T16:03:34.511469+00:00",
+  "items": [
+    {
+      "title": "بررسی مبانی مسیحیت صهیونیستی و نگاه تقدس‌گرایانه",
+      "summary": "در این بخش، کارشناس پس از اشاره به گذر از تاریخچه، ماهیت، اهداف و ابزار نفوذ جریان مسیحیت صهیونیست در جوامع، وارد بحث بررسی مبانی این جریان شده و به عنوان اولین مبنا، نگاه تقدس‌گرایانه را مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47537903105-8",
+      "sequence": 8,
+      "updated_at": "2026-12-05T16:03:34.511442+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 8,
-    "segments_transcribed": 5,
-    "editor_attempts": 4,
-    "editor_withheld": 3,
-    "topics_published": 0,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-05T16:03:01.747252+00:00"
+    "segments_captured": 9,
+    "segments_transcribed": 6,
+    "editor_attempts": 5,
+    "editor_withheld": 5,
+    "topics_published": 1,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-05T16:03:25.802751+00:00"
   }
 }
