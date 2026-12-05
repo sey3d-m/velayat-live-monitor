@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:05:32.578778+00:00",
+  "updated_at": "2026-12-05T16:05:35.833623+00:00",
   "items": [
     {
       "title": "بررسی مبانی مسیحیت صهیونیستی و نگاه تقدس‌گرایانه",
@@ -32,6 +32,18 @@
       "sequence": 11,
       "updated_at": "2026-12-05T16:04:44.414986+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی انتخابی و نسبی بودن تقدس در متون کتاب مقدسی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که پس از بررسی متون کتاب مقدسی یهودی و مسیحی، نتیجه کاملاً برعکس بوده و برگزیدگی و تقدس قوم بنی‌اسرائیل مطلق نیست و ذاتی آن‌ها محسوب نمی‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47537903105-13",
+      "sequence": 13,
+      "updated_at": "2026-12-05T16:05:35.833593+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 11,
     "editor_attempts": 10,
     "editor_withheld": 8,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-05T16:05:28.794486+00:00"
