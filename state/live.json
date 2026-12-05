@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T18:29:56.328482+00:00",
+  "updated_at": "2026-12-05T18:30:21.540894+00:00",
   "items": [
-    {
-      "title": "پرسش درباره چرایی استفاده از واژه نشوز در قرآن درباره زنان",
-      "summary": "در این بخش کارشناس به پرسشی درباره چرایی استفاده از واژه تند در برابر زنان در قرآن پاسخ می‌دهد و بیان می‌کند که این پرسش بارها پاسخ داده شده است. همچنین به معنای لغوی واژه نشوز و ارتباط آن با مسائل خانواده اشاره می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47546639378-89",
-      "sequence": 89,
-      "updated_at": "2026-12-05T18:05:57.451455+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 149,
       "updated_at": "2026-12-05T18:29:56.328464+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی فلسفه آفرینش و فرصت زندگی برای بندگی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند بی‌نیاز از هستی است، اما از سر محبت به انسان فرصت زندگی داده است تا با بندگی و شکرگزاری به کمال برسد و از غفلت برحذر باشد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47546639378-150",
+      "sequence": 150,
+      "updated_at": "2026-12-05T18:30:21.540873+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 140,
-    "editor_attempts": 128,
+    "segments_captured": 151,
+    "segments_transcribed": 141,
+    "editor_attempts": 129,
     "editor_withheld": 124,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T18:29:49.889204+00:00"
+    "last_audio_at": "2026-12-05T18:30:15.166157+00:00"
   }
 }
