@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:55:12.657151+00:00",
+  "updated_at": "2026-12-05T14:55:37.364200+00:00",
   "items": [
     {
       "title": "پرسش درباره تعلق خمس به لباس خریداری‌شده برای استفاده در آینده",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 63,
-    "segments_transcribed": 59,
-    "editor_attempts": 59,
+    "segments_captured": 64,
+    "segments_transcribed": 60,
+    "editor_attempts": 60,
     "editor_withheld": 56,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:55:04.378499+00:00"
+    "last_audio_at": "2026-12-05T14:55:28.843632+00:00"
   }
 }
