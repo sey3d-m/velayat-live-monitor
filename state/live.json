@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "47529362400",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "47537903105",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
-  "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:40:03.371030+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47529362400-95",
-      "sequence": 95,
-      "updated_at": "2026-12-05T15:08:24.236713+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره حکم وضو و تیمم در صورت ضرر داشتن آب برای چشم",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اگر آب برای چشم ضرر داشته باشد، جای وضو جبیره نیست و باید تیمم کرد. به گفته کارشناس، اگر فردی با وجود ضرر آب، وضو جبیره گرفته و نماز خوانده باشد، بر اساس احتیاط باید پس از بهبودی نمازهای خود را قضا کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47529362400-99",
-      "sequence": 99,
-      "updated_at": "2026-12-05T15:10:00.857637+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره صحت نماز ناشنوایان و نحوه اقامه آن با اشاره",
-      "summary": "در این بخش درباره چگونگی اقامه نماز توسط افراد ناشنوا پرسش و گفتگو شد. کارشناس استدلال می‌کند که تکلیف این افراد مشخص است و نماز خود را با اشاره لب به جا می‌آورند و صحت آن مورد تأیید است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47529362400-117",
-      "sequence": 117,
-      "updated_at": "2026-12-05T15:17:07.205516+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره نماز جماعت",
-      "summary": "در این بخش از برنامه، موضوع «نماز جماعت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47529362400-126",
-      "sequence": 126,
-      "updated_at": "2026-12-05T15:20:43.507218+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره نحوه محاسبه خمس سرمایه و سود فروش کالا",
-      "summary": "در این بخش درباره نحوه محاسبه خمس سرمایه و سود حاصل از فروش کالا پرسش شد. کارشناس استدلال می‌کند که هنگام فروش طلا یا کالا، باید فاکتور خرید و قیمت فروش بررسی شود تا مشخص گردد چه میزان سود به دست آمده و آیا بر روی این سود مصرف‌نشده سال خمسی گذشته است یا خیر.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47529362400-136",
-      "sequence": 136,
-      "updated_at": "2026-12-05T15:24:51.280195+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-05T15:44:38.342563+00:00",
+  "updated_at": "2026-12-05T16:00:00.000329+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 160,
-    "editor_attempts": 144,
-    "editor_withheld": 134,
-    "topics_published": 18,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T15:39:51.486654+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
