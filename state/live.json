@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T18:29:05.874198+00:00",
+  "updated_at": "2026-12-05T18:29:31.962859+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47546639378-68",
-      "sequence": 68,
-      "updated_at": "2026-12-05T17:57:41.155701+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,28 @@
       "sequence": 98,
       "updated_at": "2026-12-05T18:09:33.723658+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال تدبیر واحد و آیه قرب در اداره جهان",
+      "summary": "در این بخش، کارشناس استدلال می‌کند خدایی که میلیاردها کهکشان را مدیریت کرده و روزی‌رسان موجودات است، مدبر واحد است؛ و در این راستا به آیه شریفه «نحن اقرب الیه من حبل الورید» استناد می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47546639378-148",
+      "sequence": 148,
+      "updated_at": "2026-12-05T18:29:31.962838+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 148,
-    "segments_transcribed": 138,
-    "editor_attempts": 126,
-    "editor_withheld": 123,
-    "topics_published": 8,
+    "segments_captured": 149,
+    "segments_transcribed": 139,
+    "editor_attempts": 127,
+    "editor_withheld": 124,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T18:29:01.098551+00:00"
+    "last_audio_at": "2026-12-05T18:29:25.872761+00:00"
   }
 }
