@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:06:22.781530+00:00",
+  "updated_at": "2026-12-05T16:06:45.307749+00:00",
   "items": [
-    {
-      "title": "بررسی مبانی مسیحیت صهیونیستی و نگاه تقدس‌گرایانه",
-      "summary": "در این بخش، کارشناس پس از اشاره به گذر از تاریخچه، ماهیت، اهداف و ابزار نفوذ جریان مسیحیت صهیونیست در جوامع، وارد بحث بررسی مبانی این جریان شده و به عنوان اولین مبنا، نگاه تقدس‌گرایانه را مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "47537903105-8",
-      "sequence": 8,
-      "updated_at": "2026-12-05T16:03:34.511442+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره ادعای قداست ذاتی قوم بنی‌اسرائیل در کتاب مقدس",
       "summary": "در این بخش، کارشناس به بررسی ادعای مطرح‌شده درباره قداست ذاتی و فارغ از ایمان بودن افراد یهودی و بنی‌اسرائیل می‌پردازد. به گفته کارشناس، این تفکر و ادعا با ارجاع به ادله و کتاب مقدس بررسی می‌شود تا مشخص شود ریشه این سخن کجاست.",
@@ -68,16 +55,28 @@
       "sequence": 15,
       "updated_at": "2026-12-05T16:06:22.781501+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استنادها و متن‌شناسی در گفتار کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که با بررسی بدون تقطیر و تحریف متون مورد استناد، مشخص شد که این متون موضوع دیگری را مطرح کرده و گزاره مشروط دیگری را بیان می‌کنند و این امر اختصاص به نژاد ندارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47537903105-16",
+      "sequence": 16,
+      "updated_at": "2026-12-05T16:06:45.307721+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 13,
-    "editor_attempts": 12,
+    "segments_captured": 17,
+    "segments_transcribed": 14,
+    "editor_attempts": 13,
     "editor_withheld": 8,
-    "topics_published": 5,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:06:17.098801+00:00"
+    "last_audio_at": "2026-12-05T16:06:35.883342+00:00"
   }
 }
