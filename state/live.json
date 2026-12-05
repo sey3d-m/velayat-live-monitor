@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "47160036161",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-03",
-  "started_at": "2026-12-03T17:14:45.187294+00:00",
-  "updated_at": "2026-12-03T18:40:05.736239+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره اثر گناه و صیقل قلب در کلام کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تکرار گناه موجب تاریکی قلب شده و مانع دیدن نور خدا می‌شود، در حالی که ترک گناه قلب را صیقلی و نورانی کرده و تجلیات الهی را در آن منعکس می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47160036161-33",
-      "sequence": 33,
-      "updated_at": "2026-12-03T17:43:32.220793+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی انگیزه الهی از دین‌داری انسان",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند سبحان نیازی به دین‌داری بشر ندارد، بلکه بر اساس مهربانی بی‌نهایت خود می‌خواهد انسان‌ها تجلی صفات الهی و روشنایی‌بخش رحمانیت او شوند. به گفته کارشناس، مهربانی خداوند اصلاً قابل تصور نیست و این هدف اساس دین‌داری انسان را شکل می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47160036161-46",
-      "sequence": 46,
-      "updated_at": "2026-12-03T17:48:49.265348+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47160036161-59",
-      "sequence": 59,
-      "updated_at": "2026-12-03T17:54:11.825988+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ابیات مرتبط با توصیف بهشت و تمسک به اهل‌بیت",
-      "summary": "در این بخش، کارشناس درباره ابیاتی در توصیف نعمت‌های بهشتی مانند جوی لب و سریر، می و انگبین و چشمه شیر سخن می‌گوید و استدلال می‌کند که بر اساس این مفاهیم، برای رسیدن به سرای دیگر باید در نزد نبی یا علی جای گرفت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47160036161-107",
-      "sequence": 107,
-      "updated_at": "2026-12-03T18:13:03.395092+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره انگشتر امام علی و ارزش آن",
-      "summary": "در این بخش، کارشناس به این پرسش می‌پردازد که چگونه با وجود زهد امام علی (ع)، انگشتری در دست ایشان بوده که به گفته برخی، ارزش آن به اندازه تمام خراج شامات ارزیابی شده است. این مسئله به عنوان یک پرسش و ابهام مطرح می‌شود و گزارشگر آن را به عنوان یک ادعا بدون تأیید قطعی نقل می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47160036161-120",
-      "sequence": 120,
-      "updated_at": "2026-12-03T18:18:15.188562+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "47529362400",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-05",
+  "started_at": "2026-12-05T14:14:39.469217+00:00",
+  "updated_at": "2026-12-05T14:30:00.000326+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 151,
-    "editor_attempts": 136,
-    "editor_withheld": 131,
-    "topics_published": 8,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-03T18:39:48.932448+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
