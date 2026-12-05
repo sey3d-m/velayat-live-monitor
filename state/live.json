@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:30:20.172680+00:00",
+  "updated_at": "2026-12-05T16:31:03.028901+00:00",
   "items": [
     {
       "title": "بررسی تعبیر کنایی خرامیدن خداوند در متن مورد بحث",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 73,
-    "editor_attempts": 72,
-    "editor_withheld": 60,
+    "segments_captured": 78,
+    "segments_transcribed": 75,
+    "editor_attempts": 74,
+    "editor_withheld": 62,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:30:16.416710+00:00"
+    "last_audio_at": "2026-12-05T16:30:59.946602+00:00"
   }
 }
