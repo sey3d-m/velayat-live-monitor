@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:52:23.952973+00:00",
+  "updated_at": "2026-12-05T14:53:06.496520+00:00",
   "items": [
     {
       "title": "پرسش درباره دو واقعه بزرگ و امید به پیروزی‌های بیشتر",
@@ -75,13 +75,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 52,
-    "editor_attempts": 52,
-    "editor_withheld": 49,
+    "segments_captured": 58,
+    "segments_transcribed": 54,
+    "editor_attempts": 54,
+    "editor_withheld": 51,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:52:17.498698+00:00"
+    "last_audio_at": "2026-12-05T14:53:01.162686+00:00"
   }
 }
