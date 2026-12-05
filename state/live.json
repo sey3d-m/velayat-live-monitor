@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:02:44.611990+00:00",
+  "updated_at": "2026-12-05T15:02:48.643556+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47529362400-38",
-      "sequence": 38,
-      "updated_at": "2026-12-05T14:45:36.914757+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,6 +56,18 @@
       "sequence": 78,
       "updated_at": "2026-12-05T15:01:32.221334+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره محاسبه حکم روزه بارداری و شیردهی در ماه رمضان",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که لزوماً نباید زایمان در ماه رمضان رخ داده باشد؛ بلکه ممکن است دوران بارداری یا شیردهی با این ماه مبارک تداخل داشته باشد. به گفته کارشناس، حکم مربوط به عدم گرفتن روزه در این شرایط به دلیل بارداری یا شیردهی است و باید بررسی شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47529362400-81",
+      "sequence": 81,
+      "updated_at": "2026-12-05T15:02:48.643533+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 78,
     "editor_attempts": 76,
     "editor_withheld": 70,
-    "topics_published": 11,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-05T15:02:38.144997+00:00"
