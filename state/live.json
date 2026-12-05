@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:44:44.693158+00:00",
+  "updated_at": "2026-12-05T16:45:31.036922+00:00",
   "items": [
     {
       "title": "پرسش درباره استناد کارشناس به آیه چهارم سوره اسراء درباره فساد در زمین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 112,
-    "segments_transcribed": 108,
-    "editor_attempts": 107,
-    "editor_withheld": 90,
+    "segments_captured": 114,
+    "segments_transcribed": 110,
+    "editor_attempts": 109,
+    "editor_withheld": 91,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:44:38.551109+00:00"
+    "last_audio_at": "2026-12-05T16:45:27.751141+00:00"
   }
 }
