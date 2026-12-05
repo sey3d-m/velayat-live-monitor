@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:10:15.578875+00:00",
+  "updated_at": "2026-12-05T16:10:16.857768+00:00",
   "items": [
-    {
-      "title": "بررسی انتخابی و نسبی بودن تقدس در متون کتاب مقدسی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که پس از بررسی متون کتاب مقدسی یهودی و مسیحی، نتیجه کاملاً برعکس بوده و برگزیدگی و تقدس قوم بنی‌اسرائیل مطلق نیست و ذاتی آن‌ها محسوب نمی‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47537903105-13",
-      "sequence": 13,
-      "updated_at": "2026-12-05T16:05:35.833593+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی شرطی بودن برگزیدگی در کتاب مقدس",
       "summary": "در این بخش کارشناس استدلال می‌کند که برگزیدگی و دوستی الهی در کتاب مقدس به نژاد بنی‌اسرائیل اختصاص ندارد، بلکه مشروط به رعایت احکام و تقوای الهی است.",
@@ -67,14 +55,27 @@
       "sequence": 18,
       "updated_at": "2026-12-05T16:07:30.428820+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47537903105-25",
+      "sequence": 25,
+      "updated_at": "2026-12-05T16:10:16.857747+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 26,
     "segments_transcribed": 23,
     "editor_attempts": 22,
-    "editor_withheld": 15,
-    "topics_published": 7,
+    "editor_withheld": 16,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-05T16:10:12.492421+00:00"
