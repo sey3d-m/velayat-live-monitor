@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "47537903105",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T17:09:27.221305+00:00",
+  "updated_at": "2026-12-05T17:10:01.934615+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال کارشناس درباره تمثیل درخت و فرزندان ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 167,
-    "editor_attempts": 147,
-    "editor_withheld": 121,
+    "segments_captured": 175,
+    "segments_transcribed": 168,
+    "editor_attempts": 148,
+    "editor_withheld": 122,
     "topics_published": 29,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T17:09:25.622504+00:00"
+    "last_audio_at": "2026-12-05T17:09:49.834955+00:00"
   }
 }
