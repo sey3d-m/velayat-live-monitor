@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:27:10.502573+00:00",
+  "updated_at": "2026-12-05T16:27:52.699128+00:00",
   "items": [
     {
       "title": "بررسی استنادها و متن‌شناسی در گفتار کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 65,
-    "editor_attempts": 64,
-    "editor_withheld": 55,
+    "segments_captured": 70,
+    "segments_transcribed": 67,
+    "editor_attempts": 66,
+    "editor_withheld": 57,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:27:00.335728+00:00"
+    "last_audio_at": "2026-12-05T16:27:49.137863+00:00"
   }
 }
