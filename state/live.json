@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:35:29.183463+00:00",
+  "updated_at": "2026-12-05T16:35:51.738857+00:00",
   "items": [
     {
       "title": "پرسش درباره توبه‌نکردن حقیقی بنی‌اسراییل و نگهداری مجسمه در بیابان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 89,
-    "segments_transcribed": 86,
-    "editor_attempts": 85,
+    "segments_captured": 90,
+    "segments_transcribed": 87,
+    "editor_attempts": 86,
     "editor_withheld": 72,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:35:24.547486+00:00"
+    "last_audio_at": "2026-12-05T16:35:48.474740+00:00"
   }
 }
