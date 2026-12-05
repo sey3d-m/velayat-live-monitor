@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:45:12.423099+00:00",
+  "updated_at": "2026-12-05T14:45:36.914780+00:00",
   "items": [
-    {
-      "title": "بررسی وضعیت بحرانی زندگی چادرنشینان در شرایط سیل",
-      "summary": "در این بخش کارشناس استدلال می‌کند که چادرنشینان به دلیل نداشتن مسکن مناسب و وقوع بارندگی و سیل، با وضعیت بحرانی و دشواری در زندگی مواجه هستند. به گفته کارشناس، خانه‌های محقر چادری آن‌ها دچار آب‌گرفتگی می‌شود و با وجود این شرایط سخت، کسی به یاری آن‌ها نمی‌شود و دنیا در برابر این وضعیت سکوت کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47529362400-9",
-      "sequence": 9,
-      "updated_at": "2026-12-05T14:33:59.607754+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره آدرس صفحه رسمی احکام در اینستاگرام",
       "summary": "در این بخش کارشناس به معرفی صفحه مجازی مجموعه پرداخت و اعلام کرد آدرس رسمی صفحه اینستاگرام احکام با مشخصه مشخص در دسترس مخاطبان است تا سوالات شرعی و احکام خود را برای دریافت پاسخ در اولین فرصت ارسال کنند.",
@@ -70,16 +58,29 @@
       "sequence": 22,
       "updated_at": "2026-12-05T14:39:10.684948+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47529362400-38",
+      "sequence": 38,
+      "updated_at": "2026-12-05T14:45:36.914757+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 38,
-    "segments_transcribed": 34,
-    "editor_attempts": 34,
-    "editor_withheld": 31,
-    "topics_published": 6,
+    "segments_captured": 39,
+    "segments_transcribed": 35,
+    "editor_attempts": 35,
+    "editor_withheld": 33,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:45:01.505382+00:00"
+    "last_audio_at": "2026-12-05T14:45:25.547240+00:00"
   }
 }
