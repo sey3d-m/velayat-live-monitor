@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:18:15.612205+00:00",
+  "updated_at": "2026-12-05T15:18:46.049248+00:00",
   "items": [
     {
       "title": "پرسش درباره محاسبه حکم روزه بارداری و شیردهی در ماه رمضان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 116,
-    "editor_attempts": 110,
-    "editor_withheld": 101,
+    "segments_captured": 122,
+    "segments_transcribed": 118,
+    "editor_attempts": 112,
+    "editor_withheld": 102,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T15:17:49.961777+00:00"
+    "last_audio_at": "2026-12-05T15:18:39.403480+00:00"
   }
 }
