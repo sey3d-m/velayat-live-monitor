@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:11:20.037605+00:00",
+  "updated_at": "2026-12-05T16:11:31.253646+00:00",
   "items": [
-    {
-      "title": "بررسی شرطی بودن برگزیدگی در کتاب مقدس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برگزیدگی و دوستی الهی در کتاب مقدس به نژاد بنی‌اسرائیل اختصاص ندارد، بلکه مشروط به رعایت احکام و تقوای الهی است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47537903105-14",
-      "sequence": 14,
-      "updated_at": "2026-12-05T16:05:58.797005+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ملاک برتری و برگزیدگی انسان‌ها نزد خداوند در قرآن",
       "summary": "در این بخش کارشناس استدلال می‌کند که رعایت عهد و پیمان الهی موجب قرار گرفتن اقوام زمین در مشمول انتخاب و تقدیس الهی می‌شود. به گفته وی، قرآن کریم در این باره می‌فرماید که ملاک برتری و برگزیدگی نزد خداوند متعال تقوا است.",
@@ -68,16 +56,28 @@
       "sequence": 25,
       "updated_at": "2026-12-05T16:10:16.857747+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تعبیر کنایی خرامیدن خداوند در متن مورد بحث",
+      "summary": "در این بخش، کارشناس درباره عبارت «در میان شما خواهم خرامید» سخن می‌گوید و استدلال می‌کند که این تعبیر استعمالی کنایی است، زیرا به گفته وی خداوند راه نمی‌رود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "47537903105-28",
+      "sequence": 28,
+      "updated_at": "2026-12-05T16:11:31.253618+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 25,
-    "editor_attempts": 24,
-    "editor_withheld": 17,
-    "topics_published": 8,
+    "segments_captured": 29,
+    "segments_transcribed": 26,
+    "editor_attempts": 25,
+    "editor_withheld": 18,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:11:01.876318+00:00"
+    "last_audio_at": "2026-12-05T16:11:26.227230+00:00"
   }
 }
