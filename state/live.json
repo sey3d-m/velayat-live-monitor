@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:33:31.093541+00:00",
+  "updated_at": "2026-12-05T16:33:57.965127+00:00",
   "items": [
-    {
-      "title": "پرسش درباره مکان حوریب و واقعه گوساله‌پرستی در تورات",
-      "summary": "در این بخش کارشناس درباره مکان حوریب و نسبت آن با تورات حضرت موسی پرسش مطرح می‌کند و استدلال می‌کند که بر اساس متن، تأخیر در بازگشت موجب خشم خداوند و گرایش به گوساله‌پرستی شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47537903105-65",
-      "sequence": 65,
-      "updated_at": "2026-12-05T16:26:25.724382+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره گردنکشی بنی‌اسرائیل و گوساله‌پرستی در کوه هوریب",
       "summary": "در این بخش، کارشناس استدلال می‌کند که بنی‌اسرائیل قومی گردنکش بوده‌اند و قرآن به این فساد و سرکشی اشاره کرده است. وی همچنین مطرح می‌کند که این قوم در کوه هوریب به گوساله‌پرستی روی آوردند و سپس توبه کرده و از آن دست کشیدند.",
@@ -67,16 +55,29 @@
       "sequence": 82,
       "updated_at": "2026-12-05T16:33:06.240857+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47537903105-84",
+      "sequence": 84,
+      "updated_at": "2026-12-05T16:33:57.965100+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 84,
-    "segments_transcribed": 81,
-    "editor_attempts": 80,
-    "editor_withheld": 67,
-    "topics_published": 14,
+    "segments_captured": 85,
+    "segments_transcribed": 82,
+    "editor_attempts": 81,
+    "editor_withheld": 69,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:33:27.448412+00:00"
+    "last_audio_at": "2026-12-05T16:33:52.354862+00:00"
   }
 }
