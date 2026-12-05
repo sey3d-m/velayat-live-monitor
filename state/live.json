@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T18:07:37.862908+00:00",
+  "updated_at": "2026-12-05T18:07:39.416771+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره تربیت و اخلاق",
-      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47546639378-19",
-      "sequence": 19,
-      "updated_at": "2026-12-05T17:38:00.075771+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره مصداق اسراف و گناه اشاره‌شده در گفت‌وگو",
       "summary": "در این بخش، کارشناس درباره درگیر شدن اندیشه انسان در مسائل مختلف و مصلحت بودن آن پرسشی مطرح می‌کند. همچنین در ادامه، به سخنان ارائه‌شده درباره گناهی که به عنوان اسراف به آن اشاره شده است، پرداخته می‌شود و این مسئله مورد بحث قرار می‌گیرد.",
@@ -70,14 +57,27 @@
       "sequence": 89,
       "updated_at": "2026-12-05T18:05:57.451455+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47546639378-93",
+      "sequence": 93,
+      "updated_at": "2026-12-05T18:07:39.416753+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 94,
     "segments_transcribed": 86,
     "editor_attempts": 79,
-    "editor_withheld": 76,
-    "topics_published": 6,
+    "editor_withheld": 77,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-05T18:07:28.968164+00:00"
