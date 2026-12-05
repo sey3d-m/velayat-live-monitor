@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T17:52:23.461957+00:00",
+  "updated_at": "2026-12-05T17:53:08.575508+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره اهمیت تعلیم و تعلم به عنوان هدف پیامبران",
@@ -48,13 +48,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 51,
-    "editor_attempts": 47,
-    "editor_withheld": 45,
+    "segments_captured": 58,
+    "segments_transcribed": 53,
+    "editor_attempts": 49,
+    "editor_withheld": 47,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T17:52:12.747648+00:00"
+    "last_audio_at": "2026-12-05T17:53:02.234964+00:00"
   }
 }
