@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:37:23.949357+00:00",
+  "updated_at": "2026-12-05T14:37:41.688919+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زنده زمزم احکام",
@@ -57,16 +57,29 @@
       "sequence": 15,
       "updated_at": "2026-12-05T14:36:24.700518+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تعلق خمس به لباس خریداری‌شده برای استفاده در آینده",
+      "summary": "در این بخش، درباره حکم تعلق خمس به لباسی که به قصد پوشیدن در مراسمی مانند عروسی خریداری شده اما استفاده نشده است، پرسش مطرح شد. گوینده اشاره کرد که پس از تماشای برنامه، در این زمینه آگاه‌تر شده است؛ اما درباره اینکه آیا به چنین لباسی خمس تعلق می‌گیرد یا خیر، ابهاماتی وجود دارد و پرسش خود را مطرح کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47529362400-18",
+      "sequence": 18,
+      "updated_at": "2026-12-05T14:37:41.688895+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 18,
-    "segments_transcribed": 14,
-    "editor_attempts": 14,
-    "editor_withheld": 11,
-    "topics_published": 4,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-05T14:37:00.752698+00:00"
+    "segments_captured": 19,
+    "segments_transcribed": 15,
+    "editor_attempts": 15,
+    "editor_withheld": 13,
+    "topics_published": 5,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-05T14:37:24.952903+00:00"
   }
 }
