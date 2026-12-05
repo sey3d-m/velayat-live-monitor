@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:03:34.511469+00:00",
+  "updated_at": "2026-12-05T16:03:54.074126+00:00",
   "items": [
     {
       "title": "بررسی مبانی مسیحیت صهیونیستی و نگاه تقدس‌گرایانه",
@@ -23,13 +23,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 9,
-    "segments_transcribed": 6,
-    "editor_attempts": 5,
+    "segments_captured": 10,
+    "segments_transcribed": 7,
+    "editor_attempts": 6,
     "editor_withheld": 5,
     "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:03:25.802751+00:00"
+    "last_audio_at": "2026-12-05T16:03:50.781207+00:00"
   }
 }
