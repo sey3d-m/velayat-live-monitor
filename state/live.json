@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:48:16.449125+00:00",
+  "updated_at": "2026-12-05T14:49:08.198489+00:00",
   "items": [
     {
       "title": "پرسش درباره آدرس صفحه رسمی احکام در اینستاگرام",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 42,
-    "editor_attempts": 42,
-    "editor_withheld": 39,
+    "segments_captured": 48,
+    "segments_transcribed": 44,
+    "editor_attempts": 44,
+    "editor_withheld": 41,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:48:11.767929+00:00"
+    "last_audio_at": "2026-12-05T14:49:01.905005+00:00"
   }
 }
