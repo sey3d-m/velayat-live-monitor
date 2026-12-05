@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:09:26.255716+00:00",
+  "updated_at": "2026-12-05T15:09:58.865239+00:00",
   "items": [
     {
       "title": "پرسش درباره تعلق خمس به سرمایه در گردش و طلا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 98,
-    "segments_transcribed": 94,
-    "editor_attempts": 90,
-    "editor_withheld": 82,
+    "segments_captured": 100,
+    "segments_transcribed": 96,
+    "editor_attempts": 91,
+    "editor_withheld": 83,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T15:09:00.813788+00:00"
+    "last_audio_at": "2026-12-05T15:09:49.811073+00:00"
   }
 }
