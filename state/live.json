@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:40:41.393703+00:00",
+  "updated_at": "2026-12-05T16:41:30.989339+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره سرکشی بنی‌اسرائیل و گوساله‌پرستی در کوه هوریب",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 99,
-    "editor_attempts": 98,
-    "editor_withheld": 82,
+    "segments_captured": 104,
+    "segments_transcribed": 101,
+    "editor_attempts": 100,
+    "editor_withheld": 84,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:40:38.455899+00:00"
+    "last_audio_at": "2026-12-05T16:41:27.854775+00:00"
   }
 }
