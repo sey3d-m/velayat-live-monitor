@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T17:07:05.494602+00:00",
+  "updated_at": "2026-12-05T17:07:54.336082+00:00",
   "items": [
     {
       "title": "بررسی تمثیل درخت و میوه در انتساب به نسل ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 168,
-    "segments_transcribed": 161,
-    "editor_attempts": 144,
-    "editor_withheld": 119,
+    "segments_captured": 170,
+    "segments_transcribed": 163,
+    "editor_attempts": 145,
+    "editor_withheld": 120,
     "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T17:07:03.810148+00:00"
+    "last_audio_at": "2026-12-05T17:07:52.583068+00:00"
   }
 }
