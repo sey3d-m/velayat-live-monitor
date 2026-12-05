@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:43:34.677861+00:00",
+  "updated_at": "2026-12-05T14:44:17.457655+00:00",
   "items": [
     {
       "title": "بررسی وضعیت بحرانی زندگی چادرنشینان در شرایط سیل",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 30,
-    "editor_attempts": 30,
-    "editor_withheld": 27,
+    "segments_captured": 36,
+    "segments_transcribed": 32,
+    "editor_attempts": 32,
+    "editor_withheld": 29,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:43:28.889259+00:00"
+    "last_audio_at": "2026-12-05T14:44:12.110875+00:00"
   }
 }
