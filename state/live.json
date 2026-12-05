@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:49:08.198489+00:00",
+  "updated_at": "2026-12-05T14:49:34.546542+00:00",
   "items": [
-    {
-      "title": "پرسش درباره آدرس صفحه رسمی احکام در اینستاگرام",
-      "summary": "در این بخش کارشناس به معرفی صفحه مجازی مجموعه پرداخت و اعلام کرد آدرس رسمی صفحه اینستاگرام احکام با مشخصه مشخص در دسترس مخاطبان است تا سوالات شرعی و احکام خود را برای دریافت پاسخ در اولین فرصت ارسال کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47529362400-12",
-      "sequence": 12,
-      "updated_at": "2026-12-05T14:35:18.887024+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره دو واقعه بزرگ و امید به پیروزی‌های بیشتر",
       "summary": "در این بخش، کارشناس با اشاره به سخنان آقای اسماعیلی، بیان می‌کند که امروز دو واقعه بسیار بزرگ رخ داده است. به گفته وی، این رویدادها جرقه‌ و طلیعه‌ای برای پیروزی‌های بهتر و بیشتر به شمار می‌رود و ابراز امیدواری می‌کند که با توسل به حضرت زهرا (س) خبرهای بهتری شنیده شود.",
@@ -71,16 +59,29 @@
       "sequence": 38,
       "updated_at": "2026-12-05T14:45:36.914757+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47529362400-48",
+      "sequence": 48,
+      "updated_at": "2026-12-05T14:49:34.546520+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 44,
-    "editor_attempts": 44,
-    "editor_withheld": 41,
-    "topics_published": 7,
+    "segments_captured": 49,
+    "segments_transcribed": 45,
+    "editor_attempts": 45,
+    "editor_withheld": 43,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:49:01.905005+00:00"
+    "last_audio_at": "2026-12-05T14:49:26.320205+00:00"
   }
 }
