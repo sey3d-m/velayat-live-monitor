@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:34:19.004169+00:00",
+  "updated_at": "2026-12-05T16:35:03.212631+00:00",
   "items": [
     {
       "title": "پرسش درباره گردنکشی بنی‌اسرائیل و گوساله‌پرستی در کوه هوریب",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 83,
-    "editor_attempts": 82,
-    "editor_withheld": 69,
+    "segments_captured": 88,
+    "segments_transcribed": 85,
+    "editor_attempts": 84,
+    "editor_withheld": 71,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:34:16.222158+00:00"
+    "last_audio_at": "2026-12-05T16:35:00.267737+00:00"
   }
 }
