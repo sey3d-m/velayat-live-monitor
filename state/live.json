@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T15:20:21.437918+00:00",
+  "updated_at": "2026-12-05T15:20:43.507241+00:00",
   "items": [
-    {
-      "title": "پرسش درباره محاسبه حکم روزه بارداری و شیردهی در ماه رمضان",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که لزوماً نباید زایمان در ماه رمضان رخ داده باشد؛ بلکه ممکن است دوران بارداری یا شیردهی با این ماه مبارک تداخل داشته باشد. به گفته کارشناس، حکم مربوط به عدم گرفتن روزه در این شرایط به دلیل بارداری یا شیردهی است و باید بررسی شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47529362400-81",
-      "sequence": 81,
-      "updated_at": "2026-12-05T15:02:48.643533+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی حکم لمس و معاینه پزشک نامحرم",
       "summary": "در این بخش درباره حکم لمس و معاینه توسط پزشک نامحرم مطرح شد که به گفته کارشناس، اگر ضرورت یا شرایط اورژانسی باشد یا پزشک همجنس در دسترس نباشد، معاینه بدون نگاه و لمس حرام انجام شود یا پزشک باید با دستکش یا از روی لباس فشار را بگیرد؛ این مسائل در شرایط خاص بررسی شد.",
@@ -68,16 +56,29 @@
       "sequence": 117,
       "updated_at": "2026-12-05T15:17:07.205516+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز جماعت",
+      "summary": "در این بخش از برنامه، موضوع «نماز جماعت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47529362400-126",
+      "sequence": 126,
+      "updated_at": "2026-12-05T15:20:43.507218+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 122,
-    "editor_attempts": 115,
-    "editor_withheld": 105,
-    "topics_published": 16,
+    "segments_captured": 127,
+    "segments_transcribed": 123,
+    "editor_attempts": 116,
+    "editor_withheld": 107,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T15:20:12.323146+00:00"
+    "last_audio_at": "2026-12-05T15:20:36.525162+00:00"
   }
 }
