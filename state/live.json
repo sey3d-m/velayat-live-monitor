@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:51:07.276656+00:00",
+  "updated_at": "2026-12-05T16:51:57.292129+00:00",
   "items": [
     {
       "title": "پرسش درباره مفاد عبارات کتب مقدس پیرامون فساد آخرالزمان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 128,
-    "segments_transcribed": 124,
-    "editor_attempts": 121,
-    "editor_withheld": 100,
+    "segments_captured": 130,
+    "segments_transcribed": 126,
+    "editor_attempts": 123,
+    "editor_withheld": 102,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:51:04.292791+00:00"
+    "last_audio_at": "2026-12-05T16:51:53.906959+00:00"
   }
 }
