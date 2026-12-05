@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T18:08:18.263631+00:00",
+  "updated_at": "2026-12-05T18:09:06.953388+00:00",
   "items": [
     {
       "title": "پرسش درباره مصداق اسراف و گناه اشاره‌شده در گفت‌وگو",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 88,
-    "editor_attempts": 81,
-    "editor_withheld": 78,
+    "segments_captured": 98,
+    "segments_transcribed": 90,
+    "editor_attempts": 83,
+    "editor_withheld": 80,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T18:08:12.491017+00:00"
+    "last_audio_at": "2026-12-05T18:09:01.526098+00:00"
   }
 }
