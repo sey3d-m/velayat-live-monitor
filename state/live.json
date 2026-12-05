@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:38:49.865221+00:00",
+  "updated_at": "2026-12-05T14:39:10.684970+00:00",
   "items": [
-    {
-      "title": "پرسش درباره احکام شرعی در برنامه زنده زمزم احکام",
-      "summary": "در این بخش از برنامه زنده زمزم احکام شبکه جهانی ولایت، به پاسخگویی به سوالات شرعی و احکام مخاطبان پرداخته می‌شود و گوینده به استقامت نیروهای مسلح و ملت ایران اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "47529362400-6",
-      "sequence": 6,
-      "updated_at": "2026-12-05T14:32:47.258579+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی وضعیت بحرانی زندگی چادرنشینان در شرایط سیل",
       "summary": "در این بخش کارشناس استدلال می‌کند که چادرنشینان به دلیل نداشتن مسکن مناسب و وقوع بارندگی و سیل، با وضعیت بحرانی و دشواری در زندگی مواجه هستند. به گفته کارشناس، خانه‌های محقر چادری آن‌ها دچار آب‌گرفتگی می‌شود و با وجود این شرایط سخت، کسی به یاری آن‌ها نمی‌شود و دنیا در برابر این وضعیت سکوت کرده است.",
@@ -70,16 +57,29 @@
       "sequence": 18,
       "updated_at": "2026-12-05T14:37:41.688895+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47529362400-22",
+      "sequence": 22,
+      "updated_at": "2026-12-05T14:39:10.684948+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 18,
-    "editor_attempts": 18,
-    "editor_withheld": 15,
-    "topics_published": 5,
+    "segments_captured": 23,
+    "segments_transcribed": 19,
+    "editor_attempts": 19,
+    "editor_withheld": 17,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T14:38:38.514294+00:00"
+    "last_audio_at": "2026-12-05T14:39:02.858677+00:00"
   }
 }
