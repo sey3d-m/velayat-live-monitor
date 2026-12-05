@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:32:41.390171+00:00",
+  "updated_at": "2026-12-05T16:33:06.240883+00:00",
   "items": [
-    {
-      "title": "بررسی تعبیر کنایی خرامیدن خداوند در متن مورد بحث",
-      "summary": "در این بخش، کارشناس درباره عبارت «در میان شما خواهم خرامید» سخن می‌گوید و استدلال می‌کند که این تعبیر استعمالی کنایی است، زیرا به گفته وی خداوند راه نمی‌رود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "47537903105-28",
-      "sequence": 28,
-      "updated_at": "2026-12-05T16:11:31.253618+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره مکان حوریب و واقعه گوساله‌پرستی در تورات",
       "summary": "در این بخش کارشناس درباره مکان حوریب و نسبت آن با تورات حضرت موسی پرسش مطرح می‌کند و استدلال می‌کند که بر اساس متن، تأخیر در بازگشت موجب خشم خداوند و گرایش به گوساله‌پرستی شده است.",
@@ -67,16 +55,28 @@
       "sequence": 73,
       "updated_at": "2026-12-05T16:29:36.870639+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ادعای کارشناس درباره سرکشی بنی‌اسرائیل و گوساله‌پرستی در کوه هوریب",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که بنی‌اسرائیل حتی در زمان حیات پیامبر خود نیز دچار سرکشی بوده و به گفته وی، نمونه بارز آن گوساله‌پرستی این قوم در کوه هوریب پس از آن واقعه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47537903105-82",
+      "sequence": 82,
+      "updated_at": "2026-12-05T16:33:06.240857+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 82,
-    "segments_transcribed": 79,
-    "editor_attempts": 78,
-    "editor_withheld": 66,
-    "topics_published": 13,
+    "segments_captured": 83,
+    "segments_transcribed": 80,
+    "editor_attempts": 79,
+    "editor_withheld": 67,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:32:37.853599+00:00"
+    "last_audio_at": "2026-12-05T16:33:02.619136+00:00"
   }
 }
