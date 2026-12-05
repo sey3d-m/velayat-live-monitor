@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T15:44:38.342563+00:00",
-  "updated_at": "2026-12-05T16:59:49.071134+00:00",
+  "updated_at": "2026-12-05T17:00:39.016679+00:00",
   "items": [
     {
       "title": "بررسی استدلال دوم درباره قوم برگزیده و استناد به جایگاه ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 144,
-    "editor_attempts": 136,
-    "editor_withheld": 113,
+    "segments_captured": 152,
+    "segments_transcribed": 146,
+    "editor_attempts": 137,
+    "editor_withheld": 114,
     "topics_published": 25,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T16:59:47.500354+00:00"
+    "last_audio_at": "2026-12-05T17:00:37.298884+00:00"
   }
 }
