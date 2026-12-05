@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T18:09:06.953388+00:00",
+  "updated_at": "2026-12-05T18:09:33.723681+00:00",
   "items": [
-    {
-      "title": "پرسش درباره مصداق اسراف و گناه اشاره‌شده در گفت‌وگو",
-      "summary": "در این بخش، کارشناس درباره درگیر شدن اندیشه انسان در مسائل مختلف و مصلحت بودن آن پرسشی مطرح می‌کند. همچنین در ادامه، به سخنان ارائه‌شده درباره گناهی که به عنوان اسراف به آن اشاره شده است، پرداخته می‌شود و این مسئله مورد بحث قرار می‌گیرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "47546639378-27",
-      "sequence": 27,
-      "updated_at": "2026-12-05T17:41:07.300749+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره زیارت",
       "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,29 @@
       "sequence": 93,
       "updated_at": "2026-12-05T18:07:39.416753+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47546639378-98",
+      "sequence": 98,
+      "updated_at": "2026-12-05T18:09:33.723658+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 98,
-    "segments_transcribed": 90,
-    "editor_attempts": 83,
-    "editor_withheld": 80,
-    "topics_published": 7,
+    "segments_captured": 99,
+    "segments_transcribed": 91,
+    "editor_attempts": 84,
+    "editor_withheld": 82,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-05T18:09:01.526098+00:00"
+    "last_audio_at": "2026-12-05T18:09:26.431747+00:00"
   }
 }
