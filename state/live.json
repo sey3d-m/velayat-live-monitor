@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "47546639378",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T17:14:45.828206+00:00",
-  "updated_at": "2026-12-05T17:33:57.693505+00:00",
-  "items": [],
+  "updated_at": "2026-12-05T17:34:27.674865+00:00",
+  "items": [
+    {
+      "title": "گفت‌وگو درباره اهمیت تعلیم و تعلم به عنوان هدف پیامبران",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تعلیم و تعلم از عبادات بسیار خوب است و هدف پیامبران نیز تحقق همین تعلیم و تربیت بوده است. در گفت‌وگو به این نکته اشاره شد که پیامبران برای این امر آمده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47546639378-10",
+      "sequence": 10,
+      "updated_at": "2026-12-05T17:34:27.674844+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 5,
-    "editor_attempts": 3,
-    "editor_withheld": 2,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-05T17:33:52.608955+00:00"
+    "segments_captured": 11,
+    "segments_transcribed": 6,
+    "editor_attempts": 4,
+    "editor_withheld": 4,
+    "topics_published": 1,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-05T17:34:17.112678+00:00"
   }
 }
