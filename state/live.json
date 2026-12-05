@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:36:17.624155+00:00",
+  "updated_at": "2026-12-05T14:36:24.700542+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زنده زمزم احکام",
@@ -44,16 +44,29 @@
       "sequence": 12,
       "updated_at": "2026-12-05T14:35:18.887024+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دو واقعه بزرگ و امید به پیروزی‌های بیشتر",
+      "summary": "در این بخش، کارشناس با اشاره به سخنان آقای اسماعیلی، بیان می‌کند که امروز دو واقعه بسیار بزرگ رخ داده است. به گفته وی، این رویدادها جرقه‌ و طلیعه‌ای برای پیروزی‌های بهتر و بیشتر به شمار می‌رود و ابراز امیدواری می‌کند که با توسل به حضرت زهرا (س) خبرهای بهتری شنیده شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "47529362400-15",
+      "sequence": 15,
+      "updated_at": "2026-12-05T14:36:24.700518+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 16,
     "segments_transcribed": 12,
     "editor_attempts": 12,
-    "editor_withheld": 9,
-    "topics_published": 3,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 10,
+    "topics_published": 4,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-12-05T14:36:11.637330+00:00"
   }
 }
