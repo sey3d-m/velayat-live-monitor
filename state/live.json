@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-05",
   "started_at": "2026-12-05T14:14:39.469217+00:00",
-  "updated_at": "2026-12-05T14:35:18.887046+00:00",
+  "updated_at": "2026-12-05T14:35:37.397599+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زنده زمزم احکام",
@@ -47,13 +47,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 13,
-    "segments_transcribed": 9,
-    "editor_attempts": 9,
+    "segments_captured": 14,
+    "segments_transcribed": 10,
+    "editor_attempts": 10,
     "editor_withheld": 7,
     "topics_published": 3,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-05T14:35:04.637744+00:00"
+    "last_audio_at": "2026-12-05T14:35:28.968713+00:00"
   }
 }
