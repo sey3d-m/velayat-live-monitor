@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:31:23.472064+00:00",
+  "updated_at": "2026-12-06T18:31:48.989437+00:00",
   "items": [
-    {
-      "title": "پرسش درباره اختلاف مفسران در معنای اولوالامر",
-      "summary": "در این بخش، کارشناس اشاره می‌کند که مفسران در تعیین مراد از «اولوالامر» دچار اختلاف شده‌اند؛ عنوانی که به گفته وی، اطاعت از آنان همانند اطاعت از خدا و رسول واجب دانسته شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "47677871802-127",
-      "sequence": 127,
-      "updated_at": "2026-12-06T18:21:00.808805+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره ارارجاعات تفسیری به قرطوبی و فخر رازی در برنامه",
       "summary": "در این بخش کارشناس اشاره کرد که روایات مربوط به یکی از صحابه صفه را ناقلان دیگری نیز نقل می‌کنند. وی افزود اگر هفته آینده توفیق حضور داشته باشد، بررسی خواهد کرد که تفاسیر قرطوبی و تفسیر کبیر فخر رازی چگونه با این موضوع برخورد کرده‌اند.",
@@ -67,16 +55,28 @@
       "sequence": 147,
       "updated_at": "2026-12-06T18:29:04.162850+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره آفرینش زمین و مدبر آن در گفتار کارشناس",
+      "summary": "در این بخش کارشناس درباره پیدایش زمین و موجودات بدون مدبر سخن می‌گوید و استدلال می‌کند که قرآن کریم با لحنی بیدارکننده می‌پرسد زمین و آنچه در آن است به چه کسی تعلق دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-154",
+      "sequence": 154,
+      "updated_at": "2026-12-06T18:31:48.989412+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 145,
-    "editor_attempts": 120,
-    "editor_withheld": 97,
-    "topics_published": 27,
+    "segments_captured": 155,
+    "segments_transcribed": 146,
+    "editor_attempts": 121,
+    "editor_withheld": 98,
+    "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:31:20.790458+00:00"
+    "last_audio_at": "2026-12-06T18:31:45.344155+00:00"
   }
 }
