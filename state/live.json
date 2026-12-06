@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:33:03.082864+00:00",
+  "updated_at": "2026-12-06T18:33:51.070543+00:00",
   "items": [
     {
       "title": "پرسش درباره ارارجاعات تفسیری به قرطوبی و فخر رازی در برنامه",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 149,
-    "editor_attempts": 124,
-    "editor_withheld": 100,
+    "segments_captured": 160,
+    "segments_transcribed": 151,
+    "editor_attempts": 126,
+    "editor_withheld": 102,
     "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:32:59.616369+00:00"
+    "last_audio_at": "2026-12-06T18:33:48.298847+00:00"
   }
 }
