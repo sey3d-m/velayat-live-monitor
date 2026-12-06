@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:07:25.136921+00:00",
+  "updated_at": "2026-12-06T18:08:14.503210+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال به آیه اطاعت برای اثبات ولایت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 94,
-    "segments_transcribed": 87,
-    "editor_attempts": 70,
-    "editor_withheld": 56,
+    "segments_captured": 96,
+    "segments_transcribed": 89,
+    "editor_attempts": 72,
+    "editor_withheld": 57,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:07:22.637716+00:00"
+    "last_audio_at": "2026-12-06T18:08:11.860141+00:00"
   }
 }
