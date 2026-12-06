@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T14:14:52.658748+00:00",
-  "updated_at": "2026-12-06T14:39:34.519939+00:00",
+  "updated_at": "2026-12-06T14:39:36.021017+00:00",
   "items": [
     {
       "title": "پرسش درباره تلاوت و تفسیر آیه نصرالله و فتح در برنامه امت اسلام",
@@ -32,6 +32,18 @@
       "sequence": 21,
       "updated_at": "2026-12-06T14:38:45.910831+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به وعده قرآنی حاکمیت مستضعفان در مقاومت",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که ایستادگی تا آخرین نفس بر پایه باوری است که به گفته وی، در قرآن وعده داده شده است؛ بر اساس این سخن، حکومت زمین به مستضعفان تعلق دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47659629156-23",
+      "sequence": 23,
+      "updated_at": "2026-12-06T14:39:36.020997+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 20,
     "editor_attempts": 19,
     "editor_withheld": 17,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-06T14:39:30.361192+00:00"
