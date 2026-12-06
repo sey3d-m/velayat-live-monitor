@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:27:25.162644+00:00",
+  "updated_at": "2026-12-06T18:27:50.176982+00:00",
   "items": [
-    {
-      "title": "پرسش درباره کیفیت اقامه نماز و نقش پیامبر در تبیین آن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که قرآن کریم به اقامه نماز فرمان داده، اما جزئیات رکعت‌های آن را بیان نکرده است؛ به گفته وی، تبیین و تفسیر کیفیت این احکام بر عهده پیامبر اسلام (ص) بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47677871802-110",
-      "sequence": 110,
-      "updated_at": "2026-12-06T18:14:17.164247+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استدلال آیه استطاعت بر وجوب حج",
       "summary": "در این بخش کارشناس با استناد به آیه شریفه «ولله علی الناس حج البیت من استطاع إلیه سبیلاً»، ادعا می‌کند که خداوند امر به حج فرموده و هرکس مستطیع شد باید برای قربت الی الله به این فریضه اقدام کند.",
@@ -68,16 +56,28 @@
       "sequence": 136,
       "updated_at": "2026-12-06T18:24:42.111138+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تدبیر خالق و نظم هستی در آیات قرآن",
+      "summary": "در این بخش، کارشناس درباره اینکه آیا نظم و وابستگی‌های آیات هستی حاصل تکامل و تصادفات کور است یا نشانه‌ای از تدبیر یک خالق بی‌همتا است، بحث می‌کند. به گفته کارشناس، قرآن کریم با صراحت درباره آسمان و زمین مطالبی را می‌فرماید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-144",
+      "sequence": 144,
+      "updated_at": "2026-12-06T18:27:50.176959+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 144,
-    "segments_transcribed": 135,
-    "editor_attempts": 110,
-    "editor_withheld": 90,
-    "topics_published": 24,
+    "segments_captured": 145,
+    "segments_transcribed": 136,
+    "editor_attempts": 111,
+    "editor_withheld": 91,
+    "topics_published": 25,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:27:22.084519+00:00"
+    "last_audio_at": "2026-12-06T18:27:46.501592+00:00"
   }
 }
