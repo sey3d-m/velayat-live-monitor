@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:09:05.144810+00:00",
+  "updated_at": "2026-12-06T18:09:46.762441+00:00",
   "items": [
     {
       "title": "بررسی ولایت امیرالمؤمنین در زمان حیات پیامبر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 98,
-    "segments_transcribed": 91,
-    "editor_attempts": 73,
-    "editor_withheld": 58,
+    "segments_captured": 100,
+    "segments_transcribed": 93,
+    "editor_attempts": 75,
+    "editor_withheld": 59,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:09:01.004594+00:00"
+    "last_audio_at": "2026-12-06T18:09:44.025839+00:00"
   }
 }
