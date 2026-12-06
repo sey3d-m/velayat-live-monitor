@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T17:03:00.486843+00:00",
+  "updated_at": "2026-12-06T17:03:26.153372+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47668727896-102",
-      "sequence": 102,
-      "updated_at": "2026-12-06T16:41:02.917184+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +56,28 @@
       "sequence": 150,
       "updated_at": "2026-12-06T17:00:15.931913+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد به آیه قل المخلفین از الأعراب",
+      "summary": "در این بخش کارشناس به طرح آیه شریفه «قل المخلفین من الأعراب ستدعون إلى قوم اولی بأس شدید» می‌پردازد و استدلال می‌کند که دعوت به پیکار با قومی دارای قدرت و شدت، موضوعی است که در این آیه مطرح شده و سرانجام آن اطاعت یا سرپیچی دانسته شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47668727896-158",
+      "sequence": 158,
+      "updated_at": "2026-12-06T17:03:26.153355+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 153,
-    "editor_attempts": 132,
+    "segments_captured": 159,
+    "segments_transcribed": 154,
+    "editor_attempts": 133,
     "editor_withheld": 127,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:02:57.510531+00:00"
+    "last_audio_at": "2026-12-06T17:03:21.998501+00:00"
   }
 }
