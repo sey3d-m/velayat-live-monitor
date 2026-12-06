@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:13:50.703102+00:00",
+  "updated_at": "2026-12-06T18:14:17.164272+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زمان واگذاری ولایت به امام علی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند متعال ولایت امر مسلمین را برخلاف رویداد سقیفه، در زمان حیات پیامبر اکرم به امام علی واگذار کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "47677871802-82",
-      "sequence": 82,
-      "updated_at": "2026-12-06T18:03:09.267256+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استدلال حدیث منزلت بر ولایت امیرالمؤمنین",
       "summary": "در این بخش کارشناس استدلال می‌کند که حدیث منزلت برای کسانی که درک می‌کنند، به تنهایی دلالت بر ولایت و جانشینی امیرالمؤمنین دارد و نصب ایشان را اثبات می‌کند.",
@@ -69,16 +57,28 @@
       "sequence": 102,
       "updated_at": "2026-12-06T18:11:00.776895+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره کیفیت اقامه نماز و نقش پیامبر در تبیین آن",
+      "summary": "در این بخش کارشناس استدلال می‌کند که قرآن کریم به اقامه نماز فرمان داده، اما جزئیات رکعت‌های آن را بیان نکرده است؛ به گفته وی، تبیین و تفسیر کیفیت این احکام بر عهده پیامبر اسلام (ص) بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-110",
+      "sequence": 110,
+      "updated_at": "2026-12-06T18:14:17.164247+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 103,
-    "editor_attempts": 84,
-    "editor_withheld": 68,
-    "topics_published": 19,
+    "segments_captured": 111,
+    "segments_transcribed": 104,
+    "editor_attempts": 85,
+    "editor_withheld": 69,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:13:47.813511+00:00"
+    "last_audio_at": "2026-12-06T18:14:12.144844+00:00"
   }
 }
