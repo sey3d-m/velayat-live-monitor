@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:47:58.997914+00:00",
+  "updated_at": "2026-12-06T17:48:21.649520+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال پیروی از سخن احسن در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 45,
-    "segments_transcribed": 41,
-    "editor_attempts": 37,
+    "segments_captured": 46,
+    "segments_transcribed": 42,
+    "editor_attempts": 38,
     "editor_withheld": 31,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:47:54.498301+00:00"
+    "last_audio_at": "2026-12-06T17:48:18.605538+00:00"
   }
 }
