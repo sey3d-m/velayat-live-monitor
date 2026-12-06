@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:41:07.316126+00:00",
+  "updated_at": "2026-12-06T17:41:08.993234+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
@@ -32,6 +32,18 @@
       "sequence": 19,
       "updated_at": "2026-12-06T17:37:52.930205+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استدلال پیروی از سخن احسن در گفتار کارشناس",
+      "summary": "در این بخش کارشناس درباره آیه «الذین یستمعون القول فیتبعون احسنه» استدلال می‌کند که این افراد سخنان مختلف را می‌شنوند، با دیگر سخنان مقایسه و بررسی می‌کنند تا سخن درست را تشخیص داده و از آن پیروی کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-27",
+      "sequence": 27,
+      "updated_at": "2026-12-06T17:41:08.993208+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 25,
     "editor_attempts": 21,
     "editor_withheld": 19,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-06T17:41:04.250142+00:00"
