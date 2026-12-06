@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:28:13.604801+00:00",
+  "updated_at": "2026-12-06T18:28:39.321978+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استدلال آیه استطاعت بر وجوب حج",
-      "summary": "در این بخش کارشناس با استناد به آیه شریفه «ولله علی الناس حج البیت من استطاع إلیه سبیلاً»، ادعا می‌کند که خداوند امر به حج فرموده و هرکس مستطیع شد باید برای قربت الی الله به این فریضه اقدام کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47677871802-111",
-      "sequence": 111,
-      "updated_at": "2026-12-06T18:14:41.713418+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 144,
       "updated_at": "2026-12-06T18:27:50.176959+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره هدف آفرینش و نقش کرم خاکی در طبیعت",
+      "summary": "در این بخش، کارشناس درباره هدف از آفرینش پیامبر سخن می‌گوید و استدلال می‌کند که حتی موجودی مانند کرم خاکی با وجود ظاهر بی‌ارزش از نظر انسان، با زیرورو کردن خاک و رساندن اکسیژن به ریشه گیاهان، نقشی در باروری خاک و تأمین غذای انسان دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-146",
+      "sequence": 146,
+      "updated_at": "2026-12-06T18:28:39.321954+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 146,
-    "segments_transcribed": 137,
-    "editor_attempts": 112,
-    "editor_withheld": 91,
-    "topics_published": 25,
+    "segments_captured": 147,
+    "segments_transcribed": 138,
+    "editor_attempts": 113,
+    "editor_withheld": 92,
+    "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:28:10.574609+00:00"
+    "last_audio_at": "2026-12-06T18:28:35.213339+00:00"
   }
 }
