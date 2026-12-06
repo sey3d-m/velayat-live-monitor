@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:48:21.649520+00:00",
+  "updated_at": "2026-12-06T17:48:41.855528+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استدلال پیروی از سخن احسن در گفتار کارشناس",
-      "summary": "در این بخش کارشناس درباره آیه «الذین یستمعون القول فیتبعون احسنه» استدلال می‌کند که این افراد سخنان مختلف را می‌شنوند، با دیگر سخنان مقایسه و بررسی می‌کنند تا سخن درست را تشخیص داده و از آن پیروی کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47677871802-27",
-      "sequence": 27,
-      "updated_at": "2026-12-06T17:41:08.993208+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی فضیلت شرکت در مجالس معارف و ولایت امیرالمؤمنین",
       "summary": "در این بخش کارشناس استدلال می‌کند که نشستن انسان در مجلسی که در آن از ولایت امیرالمؤمنین، تفسیر قرآن و معارف الهی سخن گفته شود، ارزشی بالاتر از عبادات دارد.",
@@ -67,16 +55,28 @@
       "sequence": 44,
       "updated_at": "2026-12-06T17:47:58.997890+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم اولوالامر و تطبیق آن بر پادشاهان",
+      "summary": "در این بخش درباره معنای اصطلاح اولوالامر گفتگو شد. به گفته کارشناس، برخی معتقدند این عنوان شامل هر حاکم، سلطان و پادشاهی می‌شود و بر اساس آن، اطاعت از چنین حکومتی لازم دانسته شده است؛ این استدلال با تأکید بر مفهوم صاحب حکومت مطرح شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-46",
+      "sequence": 46,
+      "updated_at": "2026-12-06T17:48:41.855504+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 42,
-    "editor_attempts": 38,
-    "editor_withheld": 31,
-    "topics_published": 7,
+    "segments_captured": 47,
+    "segments_transcribed": 43,
+    "editor_attempts": 39,
+    "editor_withheld": 32,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:48:18.605538+00:00"
+    "last_audio_at": "2026-12-06T17:48:36.946908+00:00"
   }
 }
