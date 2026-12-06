@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:49:03.355861+00:00",
+  "updated_at": "2026-12-06T17:49:30.938306+00:00",
   "items": [
-    {
-      "title": "بررسی فضیلت شرکت در مجالس معارف و ولایت امیرالمؤمنین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که نشستن انسان در مجلسی که در آن از ولایت امیرالمؤمنین، تفسیر قرآن و معارف الهی سخن گفته شود، ارزشی بالاتر از عبادات دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47677871802-29",
-      "sequence": 29,
-      "updated_at": "2026-12-06T17:41:57.066055+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نکات آیه اطاعت در سوره نساء",
       "summary": "در این بخش، کارشناس اشاره می‌کند که در دو برنامه گذشته به بررسی نکات مربوط به آیه پنجاه و نه سوره نساء، که به آیه اطاعت و آیه اولوالامر معروف است، پرداخته‌اند.",
@@ -67,16 +55,29 @@
       "sequence": 46,
       "updated_at": "2026-12-06T17:48:41.855504+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47677871802-48",
+      "sequence": 48,
+      "updated_at": "2026-12-06T17:49:30.938280+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 44,
-    "editor_attempts": 39,
-    "editor_withheld": 32,
-    "topics_published": 8,
+    "segments_captured": 49,
+    "segments_transcribed": 45,
+    "editor_attempts": 40,
+    "editor_withheld": 33,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:49:01.281811+00:00"
+    "last_audio_at": "2026-12-06T17:49:25.701030+00:00"
   }
 }
