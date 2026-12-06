@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:44:16.564777+00:00",
+  "updated_at": "2026-12-06T17:44:43.850908+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که ذکر خدا با اذن خدا، پیامبر و امیرالمؤمنین مایه روشنی جان و چشمه جوشان زندگی است. بر اساس این گفت‌وگو، با ذکر اوست که گیاه از خاکدان می‌روید و کائنات به سوی بارگاه او روانه می‌شوند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47677871802-4",
-      "sequence": 4,
-      "updated_at": "2026-12-06T17:31:58.149937+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 31,
       "updated_at": "2026-12-06T17:42:47.009842+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ولایت و حکومت پیامبر اسلام در دستورات دینی",
+      "summary": "در این بخش درباره دسته‌بندی احکام شریعت و دستورات ولایی و حکومتی پیامبر اسلام گفت‌وگو شد. کارشناس استدلال می‌کند که رسول خدا علاوه بر سنن و دستورات شریعت، دارای ولایت و حکومت بر امت اسلامی بوده و در این زمینه به مسئله اولویت پیامبر بر مؤمنان استناد می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-36",
+      "sequence": 36,
+      "updated_at": "2026-12-06T17:44:43.850884+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 32,
-    "editor_attempts": 28,
-    "editor_withheld": 23,
-    "topics_published": 5,
+    "segments_captured": 37,
+    "segments_transcribed": 33,
+    "editor_attempts": 29,
+    "editor_withheld": 24,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:44:14.186824+00:00"
+    "last_audio_at": "2026-12-06T17:44:39.037055+00:00"
   }
 }
