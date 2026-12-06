@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:54:40.019896+00:00",
+  "updated_at": "2026-12-06T17:55:28.864702+00:00",
   "items": [
     {
       "title": "بررسی ولایت و حکومت پیامبر اسلام در دستورات دینی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 62,
+    "segments_captured": 64,
     "segments_transcribed": 57,
     "editor_attempts": 47,
     "editor_withheld": 39,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:54:37.777817+00:00"
+    "last_audio_at": "2026-12-06T17:55:27.247250+00:00"
   }
 }
