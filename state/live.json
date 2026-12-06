@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:48:41.855528+00:00",
+  "updated_at": "2026-12-06T17:49:03.355861+00:00",
   "items": [
     {
       "title": "بررسی فضیلت شرکت در مجالس معارف و ولایت امیرالمؤمنین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 47,
-    "segments_transcribed": 43,
+    "segments_captured": 48,
+    "segments_transcribed": 44,
     "editor_attempts": 39,
     "editor_withheld": 32,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:48:36.946908+00:00"
+    "last_audio_at": "2026-12-06T17:49:01.281811+00:00"
   }
 }
