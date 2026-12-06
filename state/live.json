@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:58:47.558416+00:00",
+  "updated_at": "2026-12-06T17:59:28.553548+00:00",
   "items": [
     {
       "title": "پرسش درباره آیه عدم اتخاذ اولیاء و نکته کارشناس درباره ظالم",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 65,
-    "editor_attempts": 54,
-    "editor_withheld": 44,
+    "segments_captured": 74,
+    "segments_transcribed": 67,
+    "editor_attempts": 55,
+    "editor_withheld": 45,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:58:42.314345+00:00"
+    "last_audio_at": "2026-12-06T17:59:25.510510+00:00"
   }
 }
