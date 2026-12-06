@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:42:44.537472+00:00",
+  "updated_at": "2026-12-06T17:42:47.009865+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
@@ -56,6 +56,18 @@
       "sequence": 29,
       "updated_at": "2026-12-06T17:41:57.066055+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نکات آیه اطاعت در سوره نساء",
+      "summary": "در این بخش، کارشناس اشاره می‌کند که در دو برنامه گذشته به بررسی نکات مربوط به آیه پنجاه و نه سوره نساء، که به آیه اطاعت و آیه اولوالامر معروف است، پرداخته‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-31",
+      "sequence": 31,
+      "updated_at": "2026-12-06T17:42:47.009842+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -63,7 +75,7 @@
     "segments_transcribed": 28,
     "editor_attempts": 24,
     "editor_withheld": 20,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-06T17:42:42.038222+00:00"
