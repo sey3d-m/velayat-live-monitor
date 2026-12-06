@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T14:14:52.658748+00:00",
-  "updated_at": "2026-12-06T14:33:56.645700+00:00",
+  "updated_at": "2026-12-06T14:34:43.553704+00:00",
   "items": [
     {
       "title": "پرسش درباره تلاوت و تفسیر آیه نصرالله و فتح در برنامه امت اسلام",
@@ -23,13 +23,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 7,
-    "editor_attempts": 6,
+    "segments_captured": 12,
+    "segments_transcribed": 8,
+    "editor_attempts": 7,
     "editor_withheld": 6,
     "topics_published": 1,
     "audio_ai_calls": 2,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-06T14:33:54.823605+00:00"
+    "last_audio_at": "2026-12-06T14:34:38.289121+00:00"
   }
 }
