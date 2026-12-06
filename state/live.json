@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T16:36:37.987975+00:00",
+  "updated_at": "2026-12-06T16:37:21.886011+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سیر و سیاحت در نهج‌البلاغه و کاربرد آن در زندگی",
@@ -35,13 +35,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 89,
-    "editor_attempts": 82,
-    "editor_withheld": 80,
+    "segments_captured": 94,
+    "segments_transcribed": 91,
+    "editor_attempts": 83,
+    "editor_withheld": 81,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T16:36:34.008937+00:00"
+    "last_audio_at": "2026-12-06T16:37:17.550923+00:00"
   }
 }
