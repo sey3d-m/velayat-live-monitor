@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:24:14.652522+00:00",
+  "updated_at": "2026-12-06T18:24:42.111159+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47677871802-102",
-      "sequence": 102,
-      "updated_at": "2026-12-06T18:11:00.776895+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره کیفیت اقامه نماز و نقش پیامبر در تبیین آن",
       "summary": "در این بخش کارشناس استدلال می‌کند که قرآن کریم به اقامه نماز فرمان داده، اما جزئیات رکعت‌های آن را بیان نکرده است؛ به گفته وی، تبیین و تفسیر کیفیت این احکام بر عهده پیامبر اسلام (ص) بوده است.",
@@ -69,16 +56,28 @@
       "sequence": 127,
       "updated_at": "2026-12-06T18:21:00.808805+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ارارجاعات تفسیری به قرطوبی و فخر رازی در برنامه",
+      "summary": "در این بخش کارشناس اشاره کرد که روایات مربوط به یکی از صحابه صفه را ناقلان دیگری نیز نقل می‌کنند. وی افزود اگر هفته آینده توفیق حضور داشته باشد، بررسی خواهد کرد که تفاسیر قرطوبی و تفسیر کبیر فخر رازی چگونه با این موضوع برخورد کرده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-136",
+      "sequence": 136,
+      "updated_at": "2026-12-06T18:24:42.111138+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 129,
-    "editor_attempts": 104,
+    "segments_captured": 137,
+    "segments_transcribed": 130,
+    "editor_attempts": 105,
     "editor_withheld": 86,
-    "topics_published": 23,
+    "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:24:12.334737+00:00"
+    "last_audio_at": "2026-12-06T18:24:37.046080+00:00"
   }
 }
