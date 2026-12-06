@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:16:11.730218+00:00",
+  "updated_at": "2026-12-06T18:16:36.900289+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47677871802-89",
-      "sequence": 89,
-      "updated_at": "2026-12-06T18:05:48.496210+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره علت نبود نام صریح اهل‌بیت در قرآن",
       "summary": "در این بخش کارشناس به طرح پرسشی از ابو‌بصیر از امام باقر اشاره می‌کند مبنی بر اینکه چرا نام امام علی و اهل‌بیت علیهم‌السلام به صراحت در قرآن نیامده است، همانند آیه اطاعت که نامی از ایشان به میان نیامده است.",
@@ -69,16 +56,29 @@
       "sequence": 111,
       "updated_at": "2026-12-06T18:14:41.713418+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47677871802-116",
+      "sequence": 116,
+      "updated_at": "2026-12-06T18:16:36.900266+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 109,
-    "editor_attempts": 90,
-    "editor_withheld": 72,
-    "topics_published": 21,
+    "segments_captured": 117,
+    "segments_transcribed": 110,
+    "editor_attempts": 91,
+    "editor_withheld": 74,
+    "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:16:08.655733+00:00"
+    "last_audio_at": "2026-12-06T18:16:33.157904+00:00"
   }
 }
