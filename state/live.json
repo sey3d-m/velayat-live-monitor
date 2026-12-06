@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:29:51.612834+00:00",
+  "updated_at": "2026-12-06T18:30:42.138656+00:00",
   "items": [
     {
       "title": "پرسش درباره اختلاف مفسران در معنای اولوالامر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 141,
-    "editor_attempts": 116,
-    "editor_withheld": 93,
+    "segments_captured": 152,
+    "segments_transcribed": 143,
+    "editor_attempts": 118,
+    "editor_withheld": 95,
     "topics_published": 27,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:29:48.716625+00:00"
+    "last_audio_at": "2026-12-06T18:30:37.913994+00:00"
   }
 }
