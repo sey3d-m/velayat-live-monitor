@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:17:49.794498+00:00",
+  "updated_at": "2026-12-06T18:18:37.917695+00:00",
   "items": [
     {
       "title": "پرسش درباره علت نبود نام صریح اهل‌بیت در قرآن",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 113,
-    "editor_attempts": 93,
-    "editor_withheld": 75,
+    "segments_captured": 122,
+    "segments_transcribed": 115,
+    "editor_attempts": 94,
+    "editor_withheld": 77,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:17:46.797109+00:00"
+    "last_audio_at": "2026-12-06T18:18:35.778808+00:00"
   }
 }
