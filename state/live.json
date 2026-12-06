@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T16:40:37.899141+00:00",
+  "updated_at": "2026-12-06T16:41:02.917204+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سیر و سیاحت در نهج‌البلاغه و کاربرد آن در زندگی",
@@ -44,16 +44,29 @@
       "sequence": 99,
       "updated_at": "2026-12-06T16:39:50.429981+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47668727896-102",
+      "sequence": 102,
+      "updated_at": "2026-12-06T16:41:02.917184+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 98,
-    "editor_attempts": 88,
-    "editor_withheld": 85,
-    "topics_published": 3,
+    "segments_captured": 103,
+    "segments_transcribed": 99,
+    "editor_attempts": 89,
+    "editor_withheld": 87,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T16:40:32.633977+00:00"
+    "last_audio_at": "2026-12-06T16:40:57.289327+00:00"
   }
 }
