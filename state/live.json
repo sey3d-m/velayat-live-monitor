@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T17:06:11.468831+00:00",
+  "updated_at": "2026-12-06T17:06:38.545554+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47668727896-106",
-      "sequence": 106,
-      "updated_at": "2026-12-06T16:42:47.131411+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره اعضای بدن در سجده",
       "summary": "در این بخش کارشناس درباره نحوه قرارگیری اعضای بدن در سجده استدلال می‌کند و به گفته وی، پیشانی، کف دست‌ها، زانوها و نوک پنجه‌های پا در هنگام سجده بر زمین قرار می‌گیرند.",
@@ -68,16 +55,28 @@
       "sequence": 158,
       "updated_at": "2026-12-06T17:03:26.153355+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد کارشناس به آیه قرآنی درباره رخداد بطن مکه",
+      "summary": "در این بخش کارشناس درباره آیه قرآن استدلال می‌کند و به عباراتی درباره بازداشتن دست‌ها در بطن مکه اشاره می‌کند؛ وی همچنین به ذکر کفر و بازداشتن از مسجدالحرام در این سخنان می‌پردازد و نتیجه می‌گیرد این موارد نشان‌دهنده مفاهیم مطرح‌شده در آیه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47668727896-166",
+      "sequence": 166,
+      "updated_at": "2026-12-06T17:06:38.545535+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 166,
-    "segments_transcribed": 159,
-    "editor_attempts": 135,
+    "segments_captured": 167,
+    "segments_transcribed": 160,
+    "editor_attempts": 136,
     "editor_withheld": 129,
-    "topics_published": 9,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:06:08.148752+00:00"
+    "last_audio_at": "2026-12-06T17:06:32.921015+00:00"
   }
 }
