@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:04:17.497871+00:00",
+  "updated_at": "2026-12-06T18:05:04.667188+00:00",
   "items": [
     {
       "title": "بررسی شأن نزول آیه درباره امیرالمؤمنین و جانشینی در مدینه",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 79,
-    "editor_attempts": 64,
-    "editor_withheld": 50,
+    "segments_captured": 88,
+    "segments_transcribed": 81,
+    "editor_attempts": 66,
+    "editor_withheld": 51,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:04:13.191049+00:00"
+    "last_audio_at": "2026-12-06T18:05:01.800907+00:00"
   }
 }
