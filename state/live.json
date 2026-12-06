@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:03:09.267279+00:00",
+  "updated_at": "2026-12-06T18:03:38.586412+00:00",
   "items": [
     {
       "title": "بررسی استدلال مجاهد درباره آیه شریفه در تفاسیر اهل سنت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 83,
-    "segments_transcribed": 76,
-    "editor_attempts": 61,
+    "segments_captured": 84,
+    "segments_transcribed": 77,
+    "editor_attempts": 62,
     "editor_withheld": 48,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:03:05.421739+00:00"
+    "last_audio_at": "2026-12-06T18:03:30.549385+00:00"
   }
 }
