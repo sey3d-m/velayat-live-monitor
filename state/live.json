@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T16:39:48.938743+00:00",
+  "updated_at": "2026-12-06T16:39:50.429997+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سیر و سیاحت در نهج‌البلاغه و کاربرد آن در زندگی",
@@ -32,6 +32,18 @@
       "sequence": 29,
       "updated_at": "2026-12-06T16:11:57.252049+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی اوصاف متقین و تجارت پربار در خطبه همام",
+      "summary": "در این بخش کارشناس به بررسی اوصاف متقین در خطبه همام می‌پردازد و استدلال می‌کند که اهل تقوا روزهای کوتاه دنیا را به خوبی سپری کرده و به تجارت پربار و عاقبت راحت دست می‌یابند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47668727896-99",
+      "sequence": 99,
+      "updated_at": "2026-12-06T16:39:50.429981+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 96,
     "editor_attempts": 87,
     "editor_withheld": 85,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-06T16:39:43.862742+00:00"
