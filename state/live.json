@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:29:02.735718+00:00",
+  "updated_at": "2026-12-06T18:29:04.162874+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47677871802-116",
-      "sequence": 116,
-      "updated_at": "2026-12-06T18:16:36.900266+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره اختلاف مفسران در معنای اولوالامر",
       "summary": "در این بخش، کارشناس اشاره می‌کند که مفسران در تعیین مراد از «اولوالامر» دچار اختلاف شده‌اند؛ عنوانی که به گفته وی، اطاعت از آنان همانند اطاعت از خدا و رسول واجب دانسته شده است.",
@@ -68,6 +55,18 @@
       "sequence": 146,
       "updated_at": "2026-12-06T18:28:39.321954+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نقش حشرات کوچک در گرده‌افشانی و تکثیر گیاهان",
+      "summary": "در این بخش کارشناس درباره نقش حشرات کوچک مانند زنبور در گرده‌افشانی و تکثیر گیاهان و تولید غذا برای موجودات زمین سخن می‌گوید و این پرسش را مطرح می‌کند که این موجودات چگونه این وظایف را آموخته‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-147",
+      "sequence": 147,
+      "updated_at": "2026-12-06T18:29:04.162850+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -75,7 +74,7 @@
     "segments_transcribed": 139,
     "editor_attempts": 114,
     "editor_withheld": 92,
-    "topics_published": 26,
+    "topics_published": 27,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-06T18:28:59.740903+00:00"
