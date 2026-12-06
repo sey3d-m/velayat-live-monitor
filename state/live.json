@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:02:26.763793+00:00",
+  "updated_at": "2026-12-06T18:02:43.262286+00:00",
   "items": [
     {
       "title": "بررسی استناد به آیه اطاعت در موا مواجهه با اختلاف",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 81,
-    "segments_transcribed": 74,
+    "segments_captured": 82,
+    "segments_transcribed": 75,
     "editor_attempts": 60,
     "editor_withheld": 48,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:02:16.885949+00:00"
+    "last_audio_at": "2026-12-06T18:02:41.090170+00:00"
   }
 }
