@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T17:09:04.309951+00:00",
+  "updated_at": "2026-12-06T17:09:26.548601+00:00",
   "items": [
     {
       "title": "بررسی آیات مربوط به غضب الهی و رسالت پیامبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 173,
-    "segments_transcribed": 166,
+    "segments_captured": 174,
+    "segments_transcribed": 167,
     "editor_attempts": 139,
     "editor_withheld": 131,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:08:58.819361+00:00"
+    "last_audio_at": "2026-12-06T17:09:23.738378+00:00"
   }
 }
