@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:01:56.425357+00:00",
+  "updated_at": "2026-12-06T18:02:26.763793+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47677871802-48",
-      "sequence": 48,
-      "updated_at": "2026-12-06T17:49:30.938280+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد به آیه اطاعت در موا مواجهه با اختلاف",
       "summary": "در این بخش، کارشناس استدلال می‌کند که هنگام بروز اختلاف در مسائل فکری، اعتقادی و احکام دین، باید بر اساس آیه ذکرشده در سخن، به خدا، رسول و اولوالامر مراجعه کرد؛ وی به این نکته اشاره می‌کند که این حکم برای زمان اختلاف در امر دین نازل شده است.",
@@ -68,16 +55,28 @@
       "sequence": 78,
       "updated_at": "2026-12-06T18:01:32.345455+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ولایت امیرالمؤمنین در زمان حیات پیامبر",
+      "summary": "در این بخش، کارشناس درباره نکته‌ای ظریف استدلال می‌کند که به گفته او، اگر کسی خلیفه رسول خدا خوانده شود، امیرالمؤمنین علیه‌السلام حتی در زمان حیات رسول خدا نیز ولایت داشته است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-80",
+      "sequence": 80,
+      "updated_at": "2026-12-06T18:02:26.763770+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 80,
-    "segments_transcribed": 73,
-    "editor_attempts": 59,
-    "editor_withheld": 47,
-    "topics_published": 13,
+    "segments_captured": 81,
+    "segments_transcribed": 74,
+    "editor_attempts": 60,
+    "editor_withheld": 48,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:01:52.709652+00:00"
+    "last_audio_at": "2026-12-06T18:02:16.885949+00:00"
   }
 }
