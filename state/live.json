@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "47677871802",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:31:31.358592+00:00",
-  "items": [],
+  "updated_at": "2026-12-06T17:31:58.149960+00:00",
+  "items": [
+    {
+      "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که ذکر خدا با اذن خدا، پیامبر و امیرالمؤمنین مایه روشنی جان و چشمه جوشان زندگی است. بر اساس این گفت‌وگو، با ذکر اوست که گیاه از خاکدان می‌روید و کائنات به سوی بارگاه او روانه می‌شوند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-4",
+      "sequence": 4,
+      "updated_at": "2026-12-06T17:31:58.149937+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 4,
-    "segments_transcribed": 2,
-    "editor_attempts": 1,
+    "segments_captured": 5,
+    "segments_transcribed": 3,
+    "editor_attempts": 2,
     "editor_withheld": 1,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-06T17:31:28.969509+00:00"
+    "last_audio_at": "2026-12-06T17:31:53.806080+00:00"
   }
 }
