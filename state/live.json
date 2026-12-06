@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T14:14:52.658748+00:00",
-  "updated_at": "2026-12-06T14:58:42.232125+00:00",
+  "updated_at": "2026-12-06T14:58:43.521064+00:00",
   "items": [
     {
       "title": "پرسش درباره تلاوت و تفسیر آیه نصرالله و فتح در برنامه امت اسلام",
@@ -44,6 +44,18 @@
       "sequence": 23,
       "updated_at": "2026-12-06T14:39:36.020997+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی آگاهی مردم در مواجهه با دشمنان و ناامنی‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مردم در برخوردهای حضوری بسیار آگاه هستند، ماجرا و دشمن را به خوبی می‌شناسند و هرگز با دشمن آمریکایی یا عوامل مزدور آن در ایجاد ناامنی و اغتشاشات همراهی نکرده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47659629156-71",
+      "sequence": 71,
+      "updated_at": "2026-12-06T14:58:43.521045+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -51,7 +63,7 @@
     "segments_transcribed": 68,
     "editor_attempts": 67,
     "editor_withheld": 64,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-06T14:58:37.449407+00:00"
