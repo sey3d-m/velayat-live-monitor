@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T16:59:50.101333+00:00",
+  "updated_at": "2026-12-06T17:00:15.931932+00:00",
   "items": [
-    {
-      "title": "بررسی اوصاف متقین و تجارت پربار در خطبه همام",
-      "summary": "در این بخش کارشناس به بررسی اوصاف متقین در خطبه همام می‌پردازد و استدلال می‌کند که اهل تقوا روزهای کوتاه دنیا را به خوبی سپری کرده و به تجارت پربار و عاقبت راحت دست می‌یابند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47668727896-99",
-      "sequence": 99,
-      "updated_at": "2026-12-06T16:39:50.429981+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 148,
       "updated_at": "2026-12-06T16:59:28.067677+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی آیه بیعت و استناد کارشناس به مفاد آن",
+      "summary": "در این بخش، کارشناس به تلاوت و بررسی آیاتی پیرامون بیعت و عهد الهی می‌پردازد. به گفته وی، در این آیات اشاره شده است که کسانی که بیعت می‌کنند در حقیقت با خدا بیعت کرده‌اند و دست خدا بالای دست آن‌هاست و کسی که پیمان شکند، ضرر آن به خودش بازمی‌گردد و وفادار به عهد، پاداش بزرگی دریافت خواهد کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47668727896-150",
+      "sequence": 150,
+      "updated_at": "2026-12-06T17:00:15.931913+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 145,
-    "editor_attempts": 128,
+    "segments_captured": 151,
+    "segments_transcribed": 146,
+    "editor_attempts": 129,
     "editor_withheld": 124,
-    "topics_published": 7,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T16:59:46.598297+00:00"
+    "last_audio_at": "2026-12-06T17:00:10.644403+00:00"
   }
 }
