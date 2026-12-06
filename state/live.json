@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:13:01.560361+00:00",
+  "updated_at": "2026-12-06T18:13:50.703102+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زمان واگذاری ولایت به امام علی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 101,
-    "editor_attempts": 82,
-    "editor_withheld": 66,
+    "segments_captured": 110,
+    "segments_transcribed": 103,
+    "editor_attempts": 84,
+    "editor_withheld": 68,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:12:58.756727+00:00"
+    "last_audio_at": "2026-12-06T18:13:47.813511+00:00"
   }
 }
