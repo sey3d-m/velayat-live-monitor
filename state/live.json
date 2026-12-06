@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:37:51.497636+00:00",
+  "updated_at": "2026-12-06T17:37:52.930241+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
@@ -19,14 +19,27 @@
       "sequence": 4,
       "updated_at": "2026-12-06T17:31:58.149937+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47677871802-19",
+      "sequence": 19,
+      "updated_at": "2026-12-06T17:37:52.930205+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 20,
     "segments_transcribed": 17,
     "editor_attempts": 13,
-    "editor_withheld": 11,
-    "topics_published": 1,
+    "editor_withheld": 12,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-06T17:37:48.637524+00:00"
