@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "47677871802",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:39:28.119326+00:00",
+  "updated_at": "2026-12-06T18:40:07.666191+00:00",
   "items": [
     {
       "title": "پرسش درباره ارارجاعات تفسیری به قرطوبی و فخر رازی در برنامه",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 159,
-    "editor_attempts": 132,
-    "editor_withheld": 109,
+    "segments_captured": 175,
+    "segments_transcribed": 160,
+    "editor_attempts": 133,
+    "editor_withheld": 110,
     "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:39:26.000500+00:00"
+    "last_audio_at": "2026-12-06T18:39:50.396636+00:00"
   }
 }
