@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T14:14:52.658748+00:00",
-  "updated_at": "2026-12-06T15:29:56.058717+00:00",
+  "updated_at": "2026-12-06T15:30:37.120737+00:00",
   "items": [
     {
       "title": "بررسی ادعای اختلال در سیستم جنگنده و ساقط شدن آن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 141,
-    "editor_attempts": 136,
+    "segments_captured": 152,
+    "segments_transcribed": 143,
+    "editor_attempts": 137,
     "editor_withheld": 128,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-06T15:29:54.289529+00:00"
+    "last_audio_at": "2026-12-06T15:30:33.740037+00:00"
   }
 }
