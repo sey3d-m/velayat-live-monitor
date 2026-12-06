@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T16:49:25.798746+00:00",
+  "updated_at": "2026-12-06T16:50:14.698982+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ویژگی‌های خطبه متقین نهج‌البلاغه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 120,
-    "editor_attempts": 110,
-    "editor_withheld": 106,
+    "segments_captured": 126,
+    "segments_transcribed": 122,
+    "editor_attempts": 112,
+    "editor_withheld": 108,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T16:49:20.490785+00:00"
+    "last_audio_at": "2026-12-06T16:50:10.065554+00:00"
   }
 }
