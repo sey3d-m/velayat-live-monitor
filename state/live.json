@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:25:04.193772+00:00",
+  "updated_at": "2026-12-06T18:25:47.910308+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت اقامه نماز و نقش پیامبر در تبیین آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 131,
-    "editor_attempts": 106,
-    "editor_withheld": 86,
+    "segments_captured": 140,
+    "segments_transcribed": 133,
+    "editor_attempts": 108,
+    "editor_withheld": 88,
     "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:25:01.445217+00:00"
+    "last_audio_at": "2026-12-06T18:25:44.366622+00:00"
   }
 }
