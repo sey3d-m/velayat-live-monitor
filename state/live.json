@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T14:14:52.658748+00:00",
-  "updated_at": "2026-12-06T15:13:09.889856+00:00",
+  "updated_at": "2026-12-06T15:14:00.947987+00:00",
   "items": [
     {
       "title": "بررسی آگاهی مردم در مواجهه با دشمنان و ناامنی‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 102,
-    "editor_attempts": 99,
-    "editor_withheld": 91,
+    "segments_captured": 110,
+    "segments_transcribed": 104,
+    "editor_attempts": 101,
+    "editor_withheld": 93,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-06T15:13:05.102916+00:00"
+    "last_audio_at": "2026-12-06T15:13:56.328207+00:00"
   }
 }
