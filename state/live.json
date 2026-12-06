@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:41:55.755004+00:00",
+  "updated_at": "2026-12-06T17:41:57.066075+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
@@ -44,6 +44,18 @@
       "sequence": 27,
       "updated_at": "2026-12-06T17:41:08.993208+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی فضیلت شرکت در مجالس معارف و ولایت امیرالمؤمنین",
+      "summary": "در این بخش کارشناس استدلال می‌کند که نشستن انسان در مجلسی که در آن از ولایت امیرالمؤمنین، تفسیر قرآن و معارف الهی سخن گفته شود، ارزشی بالاتر از عبادات دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47677871802-29",
+      "sequence": 29,
+      "updated_at": "2026-12-06T17:41:57.066055+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -51,7 +63,7 @@
     "segments_transcribed": 27,
     "editor_attempts": 23,
     "editor_withheld": 20,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-06T17:41:53.242199+00:00"
