@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T17:39:29.118522+00:00",
+  "updated_at": "2026-12-06T17:40:17.976158+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نقش ذکر خدا در حیات کائنات و انسان",
@@ -35,13 +35,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 21,
-    "editor_attempts": 17,
-    "editor_withheld": 15,
+    "segments_captured": 26,
+    "segments_transcribed": 23,
+    "editor_attempts": 19,
+    "editor_withheld": 17,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:39:26.495091+00:00"
+    "last_audio_at": "2026-12-06T17:40:15.415396+00:00"
   }
 }
