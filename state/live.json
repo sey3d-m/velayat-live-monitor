@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T14:14:52.658748+00:00",
-  "updated_at": "2026-12-06T15:12:03.697357+00:00",
+  "updated_at": "2026-12-06T15:12:20.302341+00:00",
   "items": [
     {
       "title": "بررسی استناد به وعده قرآنی حاکمیت مستضعفان در مقاومت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 105,
-    "segments_transcribed": 99,
-    "editor_attempts": 96,
+    "segments_captured": 106,
+    "segments_transcribed": 100,
+    "editor_attempts": 97,
     "editor_withheld": 90,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-06T15:11:51.186655+00:00"
+    "last_audio_at": "2026-12-06T15:12:16.289272+00:00"
   }
 }
