@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "47668727896",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "47677871802",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
-  "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T17:10:05.555389+00:00",
-  "items": [
-    {
-      "title": "بررسی آیه بیعت و استناد کارشناس به مفاد آن",
-      "summary": "در این بخش، کارشناس به تلاوت و بررسی آیاتی پیرامون بیعت و عهد الهی می‌پردازد. به گفته وی، در این آیات اشاره شده است که کسانی که بیعت می‌کنند در حقیقت با خدا بیعت کرده‌اند و دست خدا بالای دست آن‌هاست و کسی که پیمان شکند، ضرر آن به خودش بازمی‌گردد و وفادار به عهد، پاداش بزرگی دریافت خواهد کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47668727896-150",
-      "sequence": 150,
-      "updated_at": "2026-12-06T17:00:15.931913+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره استناد به آیه قل المخلفین از الأعراب",
-      "summary": "در این بخش کارشناس به طرح آیه شریفه «قل المخلفین من الأعراب ستدعون إلى قوم اولی بأس شدید» می‌پردازد و استدلال می‌کند که دعوت به پیکار با قومی دارای قدرت و شدت، موضوعی است که در این آیه مطرح شده و سرانجام آن اطاعت یا سرپیچی دانسته شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47668727896-158",
-      "sequence": 158,
-      "updated_at": "2026-12-06T17:03:26.153355+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به آیه قرآنی درباره رخداد بطن مکه",
-      "summary": "در این بخش کارشناس درباره آیه قرآن استدلال می‌کند و به عباراتی درباره بازداشتن دست‌ها در بطن مکه اشاره می‌کند؛ وی همچنین به ذکر کفر و بازداشتن از مسجدالحرام در این سخنان می‌پردازد و نتیجه می‌گیرد این موارد نشان‌دهنده مفاهیم مطرح‌شده در آیه است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47668727896-166",
-      "sequence": 166,
-      "updated_at": "2026-12-06T17:06:38.545535+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی آیه شریفه و استدلال درباره تحقق وعده الهی",
-      "summary": "در این بخش، کارشناس درباره آیه «محلقین رؤوسکم و مقصرین» و عبارت «فعلم ما لم تعلمو فجعل من دون ذالک فتحن قلیبا» نکاتی را مطرح می‌کند و به استناد عبارت «هو الهذی ارسل رسوله» به ذکر شاهد می‌پردازد؛ همچنین به گفته کارشناس، در ادامه به عبارت «کفاب اللہ شهیده محمد رسول الله» استدلال می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47668727896-172",
-      "sequence": 172,
-      "updated_at": "2026-12-06T17:09:04.309937+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی آیه محمد رسول‌الله و توصیفات قرآنی همراهان",
-      "summary": "در این بخش کارشناس به تلاوت و بررسی آیه شریفه «محمد رسول الله والذین معه» می‌پردازد و ویژگی‌های یاران پیامبر (ص) از جمله شدت در برابر کفار، رحمت میان خود، سجده‌طلبی برای فضل و رضوان الهی و اثر سجود بر چهره‌هایشان را به عنوان مثلی در تورات مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47668727896-174",
-      "sequence": 174,
-      "updated_at": "2026-12-06T17:09:53.256891+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-06T17:14:42.193322+00:00",
+  "updated_at": "2026-12-06T17:30:00.000267+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 168,
-    "editor_attempts": 140,
-    "editor_withheld": 131,
-    "topics_published": 12,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T17:09:48.222827+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
