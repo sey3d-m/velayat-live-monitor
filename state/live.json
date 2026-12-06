@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T15:44:41.546375+00:00",
-  "updated_at": "2026-12-06T16:59:28.067699+00:00",
+  "updated_at": "2026-12-06T16:59:50.101333+00:00",
   "items": [
     {
       "title": "بررسی اوصاف متقین و تجارت پربار در خطبه همام",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 149,
-    "segments_transcribed": 144,
+    "segments_captured": 150,
+    "segments_transcribed": 145,
     "editor_attempts": 128,
     "editor_withheld": 124,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T16:59:22.477899+00:00"
+    "last_audio_at": "2026-12-06T16:59:46.598297+00:00"
   }
 }
