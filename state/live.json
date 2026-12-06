@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-06",
   "started_at": "2026-12-06T17:14:42.193322+00:00",
-  "updated_at": "2026-12-06T18:00:16.226211+00:00",
+  "updated_at": "2026-12-06T18:01:05.699168+00:00",
   "items": [
     {
       "title": "بررسی مفهوم اولوالامر و تطبیق آن بر پادشاهان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 69,
-    "editor_attempts": 56,
-    "editor_withheld": 46,
+    "segments_captured": 78,
+    "segments_transcribed": 71,
+    "editor_attempts": 57,
+    "editor_withheld": 47,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-06T18:00:14.037633+00:00"
+    "last_audio_at": "2026-12-06T18:01:03.526732+00:00"
   }
 }
