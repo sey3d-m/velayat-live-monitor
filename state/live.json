@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "47857713225",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "47876265667",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
-  "started_at": "2026-12-07T15:44:46.174475+00:00",
-  "updated_at": "2026-12-07T17:10:05.204390+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47857713225-75",
-      "sequence": 75,
-      "updated_at": "2026-12-07T16:30:17.980774+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره زنده بودن اصحاب کهف و شباهت با امام زمان",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اصحاب کهف مرده نبودند بلکه زنده بودند و مردم به اشتباه تصور می‌کردند که از دنیا رفته‌اند. او در این گفتگو این وضعیت را به زنده‌بودن امام زمان تشبیه می‌کند و بیان می‌کند که اگرچه دسترسی ظاهری به ایشان ممکن نیست، اما حضور دارند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47857713225-134",
-      "sequence": 134,
-      "updated_at": "2026-12-07T16:53:56.619191+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره توانایی خداوند بر معاد و زندگی پس از مرگ",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند قادر است انسان‌ها را پس از مرگ دوباره زنده کند و برای اعمالشان بازخواست نماید؛ موضوعی که به گفته وی نمونه‌ای از آن در داستان ذکرشده نیز مورد اشاره قرار گرفته است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47857713225-137",
-      "sequence": 137,
-      "updated_at": "2026-12-07T16:55:05.372848+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره چگونگی زنده‌شدن مردگان در گفتار کارشناس",
-      "summary": "در این بخش کارشناس درباره پرسش مطرح‌شده درباره چگونگی زنده شدن مردگان توسط خداوند استدلال می‌کند. بر اساس متن، گوینده به آیه «و اذ قال ابراهیم ربی» اشاره کرده و درخواست چگونگی زنده‌شدن مردگان را مطرح می‌کند و در ادامه به دستور ذبح و ریز کردن چهار پرنده برای اثبات این موضوع استدلال می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "47857713225-142",
-      "sequence": 142,
-      "updated_at": "2026-12-07T16:57:09.464880+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی فرازهایی از دعا در سخنان کارشناس",
-      "summary": "در این بخش کارشناس به خوانش عباراتی از یک دعا می‌پردازد و با استناد به تعابیر مطرح‌شده در متن، استجاب دعا و پیوستگی با اولیاء الهی را به حق پیامبر و امامان درخواست می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47857713225-167",
-      "sequence": 167,
-      "updated_at": "2026-12-07T17:07:04.137032+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-07T17:14:46.086406+00:00",
+  "updated_at": "2026-12-07T17:30:00.000309+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 153,
-    "editor_attempts": 136,
-    "editor_withheld": 130,
-    "topics_published": 11,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T17:09:47.404462+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
