@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T15:44:46.174475+00:00",
-  "updated_at": "2026-12-07T16:54:19.413358+00:00",
+  "updated_at": "2026-12-07T16:55:03.672101+00:00",
   "items": [
     {
       "title": "بررسی کتاب الارواح ابن قیم جوزیه به روایت کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 116,
-    "editor_attempts": 108,
-    "editor_withheld": 104,
+    "segments_captured": 138,
+    "segments_transcribed": 118,
+    "editor_attempts": 110,
+    "editor_withheld": 106,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T16:54:16.244446+00:00"
+    "last_audio_at": "2026-12-07T16:55:00.611400+00:00"
   }
 }
