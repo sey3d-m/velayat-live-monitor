@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T18:17:02.396092+00:00",
+  "updated_at": "2026-12-07T18:17:52.762943+00:00",
   "items": [
     {
       "title": "پرسش درباره نقل‌قول ابن رشد قرطبی پیرامون حکم دست‌بستن در نماز",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 112,
-    "editor_attempts": 104,
-    "editor_withheld": 98,
+    "segments_captured": 120,
+    "segments_transcribed": 114,
+    "editor_attempts": 106,
+    "editor_withheld": 100,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T18:16:59.509211+00:00"
+    "last_audio_at": "2026-12-07T18:17:49.500670+00:00"
   }
 }
