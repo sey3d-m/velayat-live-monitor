@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T17:53:05.058818+00:00",
+  "updated_at": "2026-12-07T17:53:37.546664+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -33,16 +33,29 @@
       "sequence": 51,
       "updated_at": "2026-12-07T17:50:52.396681+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47876265667-58",
+      "sequence": 58,
+      "updated_at": "2026-12-07T17:53:37.546639+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 56,
-    "editor_attempts": 53,
-    "editor_withheld": 52,
-    "topics_published": 2,
+    "segments_captured": 59,
+    "segments_transcribed": 57,
+    "editor_attempts": 54,
+    "editor_withheld": 54,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T17:53:01.396549+00:00"
+    "last_audio_at": "2026-12-07T17:53:25.985922+00:00"
   }
 }
