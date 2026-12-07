@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T14:14:45.398726+00:00",
-  "updated_at": "2026-12-07T15:09:48.876440+00:00",
+  "updated_at": "2026-12-07T15:10:43.543197+00:00",
   "items": [
     {
       "title": "بررسی واژه دقیق شب آرزوها و لیلة الرغائب در ماه رجب",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 100,
-    "segments_transcribed": 95,
-    "editor_attempts": 83,
-    "editor_withheld": 79,
+    "segments_captured": 102,
+    "segments_transcribed": 97,
+    "editor_attempts": 85,
+    "editor_withheld": 81,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-07T15:09:43.068497+00:00"
+    "last_audio_at": "2026-12-07T15:10:32.359862+00:00"
   }
 }
