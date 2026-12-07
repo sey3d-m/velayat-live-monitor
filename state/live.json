@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T18:01:51.677485+00:00",
+  "updated_at": "2026-12-07T18:01:55.181694+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47876265667-12",
-      "sequence": 12,
-      "updated_at": "2026-12-07T17:35:40.912452+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,6 +57,18 @@
       "sequence": 67,
       "updated_at": "2026-12-07T17:57:08.855476+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نزول باران رحمت و رفع شر مستکبران از مظلومان",
+      "summary": "در این بخش کارشناس با تمسک به درگاه الهی و ذکر صلوات، دعای نزول باران رحمت بر سر مسلمین جهان و دفع شر مستکبرین از مردم مظلوم را مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47876265667-79",
+      "sequence": 79,
+      "updated_at": "2026-12-07T18:01:55.181668+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -77,7 +76,7 @@
     "segments_transcribed": 74,
     "editor_attempts": 69,
     "editor_withheld": 66,
-    "topics_published": 5,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-07T18:01:48.658357+00:00"
