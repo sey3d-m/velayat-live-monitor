@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T17:57:06.861837+00:00",
+  "updated_at": "2026-12-07T17:57:08.855495+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -58,6 +58,18 @@
       "sequence": 60,
       "updated_at": "2026-12-07T17:54:20.316989+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره وجود سند برای نماز با دست باز",
+      "summary": "در این بخش کارشناس به این پرسش پاسخ می‌دهد که آیا درباره نماز خواندن پیامبر خدا با دست باز، حدیث صحیح و معتبری وجود دارد یا خیر و استدلال‌های مربوط به این موضوع مطرح می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47876265667-67",
+      "sequence": 67,
+      "updated_at": "2026-12-07T17:57:08.855476+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -65,7 +77,7 @@
     "segments_transcribed": 66,
     "editor_attempts": 63,
     "editor_withheld": 61,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-07T17:57:03.209287+00:00"
