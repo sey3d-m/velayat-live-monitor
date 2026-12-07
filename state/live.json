@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T14:14:45.398726+00:00",
-  "updated_at": "2026-12-07T15:08:59.639943+00:00",
+  "updated_at": "2026-12-07T15:09:26.572631+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47839448877-39",
-      "sequence": 39,
-      "updated_at": "2026-12-07T14:45:56.096868+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی واژه دقیق شب آرزوها و لیلة الرغائب در ماه رجب",
       "summary": "در این بخش کارشناس درباره نام‌گذاری لیلة الرغائب در ماه رجب بحث می‌کند. به گفته وی، واژه «آرزو» واژه دقیقی نیست و واژه عربی خودش یعنی «لیلة الرغائب» دقیق‌تر است. همچنین اشاره می‌شود که برای بسیاری این پرسش مطرح شده است که آیا این شب، همان شب جمعه است.",
@@ -70,16 +57,28 @@
       "sequence": 78,
       "updated_at": "2026-12-07T15:01:28.048518+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکم ادامه تقلید از مراجع درگذشته با اذن مرجع زنده",
+      "summary": "در این بخش درباره تکلیف تقلید پس از فوت مرجع تقلید گفتگو شد. کارشناس استدلال می‌کند که برای ادامه تقلید از مرجع درگذشته، حتماً باید به مرجع زنده مراجعه کرد و ادامه تقلید منوط به اذن اوست. همچنین اشاره شد که نظر مراجع در این زمینه متفاوت است و برخی آن را جایز می‌دانند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47839448877-98",
+      "sequence": 98,
+      "updated_at": "2026-12-07T15:09:26.572611+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 98,
-    "segments_transcribed": 93,
-    "editor_attempts": 81,
-    "editor_withheld": 78,
-    "topics_published": 7,
+    "segments_captured": 99,
+    "segments_transcribed": 94,
+    "editor_attempts": 82,
+    "editor_withheld": 79,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-07T15:08:53.684463+00:00"
+    "last_audio_at": "2026-12-07T15:09:18.493400+00:00"
   }
 }
