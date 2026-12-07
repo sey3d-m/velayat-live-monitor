@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T18:32:12.177018+00:00",
+  "updated_at": "2026-12-07T18:33:06.138605+00:00",
   "items": [
     {
       "title": "پرسش درباره نزول باران رحمت و رفع شر مستکبران از مظلومان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 156,
-    "segments_transcribed": 144,
-    "editor_attempts": 133,
+    "segments_captured": 158,
+    "segments_transcribed": 145,
+    "editor_attempts": 134,
     "editor_withheld": 126,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T18:32:12.120531+00:00"
+    "last_audio_at": "2026-12-07T18:33:02.388817+00:00"
   }
 }
