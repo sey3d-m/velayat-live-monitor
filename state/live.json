@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T15:44:46.174475+00:00",
-  "updated_at": "2026-12-07T16:57:31.316054+00:00",
+  "updated_at": "2026-12-07T16:58:18.698736+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نماز جماعت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 144,
-    "segments_transcribed": 124,
-    "editor_attempts": 116,
-    "editor_withheld": 110,
+    "segments_captured": 146,
+    "segments_transcribed": 126,
+    "editor_attempts": 118,
+    "editor_withheld": 112,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T16:57:28.422520+00:00"
+    "last_audio_at": "2026-12-07T16:58:12.298604+00:00"
   }
 }
