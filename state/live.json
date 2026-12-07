@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T15:44:46.174475+00:00",
-  "updated_at": "2026-12-07T16:53:30.618432+00:00",
+  "updated_at": "2026-12-07T16:53:56.619217+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47857713225-43",
-      "sequence": 43,
-      "updated_at": "2026-12-07T16:17:32.430240+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی کتاب الارواح ابن قیم جوزیه به روایت کارشناس",
       "summary": "در این بخش کارشناس درباره کتاب «الارواح» اثر ابن قیم جوزیه، شاگرد ابن تیمیه، سخن می‌گوید و مطالعه این کتاب را به ویژه به مخاطبان اهل سنت توصیه می‌کند؛ به گفته وی این اثر کتابی بسیار معروف است.",
@@ -70,16 +57,28 @@
       "sequence": 75,
       "updated_at": "2026-12-07T16:30:17.980774+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره زنده بودن اصحاب کهف و شباهت با امام زمان",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اصحاب کهف مرده نبودند بلکه زنده بودند و مردم به اشتباه تصور می‌کردند که از دنیا رفته‌اند. او در این گفتگو این وضعیت را به زنده‌بودن امام زمان تشبیه می‌کند و بیان می‌کند که اگرچه دسترسی ظاهری به ایشان ممکن نیست، اما حضور دارند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47857713225-134",
+      "sequence": 134,
+      "updated_at": "2026-12-07T16:53:56.619191+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 114,
-    "editor_attempts": 106,
-    "editor_withheld": 103,
-    "topics_published": 7,
+    "segments_captured": 135,
+    "segments_transcribed": 115,
+    "editor_attempts": 107,
+    "editor_withheld": 104,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T16:53:27.369146+00:00"
+    "last_audio_at": "2026-12-07T16:53:51.630726+00:00"
   }
 }
