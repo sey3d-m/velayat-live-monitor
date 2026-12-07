@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T14:14:45.398726+00:00",
-  "updated_at": "2026-12-07T14:56:16.451724+00:00",
+  "updated_at": "2026-12-07T14:56:21.143508+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "47839448877-16",
-      "sequence": 16,
-      "updated_at": "2026-12-07T14:36:40.189276+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,14 +58,27 @@
       "sequence": 51,
       "updated_at": "2026-12-07T14:50:45.866107+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "47839448877-65",
+      "sequence": 65,
+      "updated_at": "2026-12-07T14:56:21.143485+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 66,
     "segments_transcribed": 61,
     "editor_attempts": 53,
-    "editor_withheld": 51,
-    "topics_published": 5,
+    "editor_withheld": 52,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-07T14:56:11.218866+00:00"
