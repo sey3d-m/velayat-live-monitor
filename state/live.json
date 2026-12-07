@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T14:14:45.398726+00:00",
-  "updated_at": "2026-12-07T15:35:42.405052+00:00",
+  "updated_at": "2026-12-07T15:36:08.787601+00:00",
   "items": [
     {
       "title": "بررسی حکم ادامه تقلید از مراجع درگذشته با اذن مرجع زنده",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 164,
+    "segments_captured": 166,
     "segments_transcribed": 149,
     "editor_attempts": 128,
     "editor_withheld": 121,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-07T15:35:22.772897+00:00"
+    "last_audio_at": "2026-12-07T15:36:06.287869+00:00"
   }
 }
