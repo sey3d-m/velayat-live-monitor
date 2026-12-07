@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T15:44:46.174475+00:00",
-  "updated_at": "2026-12-07T16:26:15.250710+00:00",
+  "updated_at": "2026-12-07T16:26:49.208380+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
@@ -46,16 +46,28 @@
       "sequence": 43,
       "updated_at": "2026-12-07T16:17:32.430240+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی کتاب الارواح ابن قیم جوزیه به روایت کارشناس",
+      "summary": "در این بخش کارشناس درباره کتاب «الارواح» اثر ابن قیم جوزیه، شاگرد ابن تیمیه، سخن می‌گوید و مطالعه این کتاب را به ویژه به مخاطبان اهل سنت توصیه می‌کند؛ به گفته وی این اثر کتابی بسیار معروف است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47857713225-66",
+      "sequence": 66,
+      "updated_at": "2026-12-07T16:26:49.208353+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 62,
-    "editor_attempts": 58,
-    "editor_withheld": 57,
-    "topics_published": 3,
+    "segments_captured": 67,
+    "segments_transcribed": 63,
+    "editor_attempts": 59,
+    "editor_withheld": 58,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T16:26:12.311686+00:00"
+    "last_audio_at": "2026-12-07T16:26:37.177906+00:00"
   }
 }
