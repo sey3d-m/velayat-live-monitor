@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T18:25:24.510066+00:00",
+  "updated_at": "2026-12-07T18:25:56.898826+00:00",
   "items": [
     {
       "title": "پرسش درباره وجود سند برای نماز با دست باز",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 139,
-    "segments_transcribed": 133,
-    "editor_attempts": 123,
+    "segments_captured": 140,
+    "segments_transcribed": 134,
+    "editor_attempts": 124,
     "editor_withheld": 117,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T18:25:21.955176+00:00"
+    "last_audio_at": "2026-12-07T18:25:47.302798+00:00"
   }
 }
