@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T14:14:45.398726+00:00",
-  "updated_at": "2026-12-07T14:49:52.276303+00:00",
+  "updated_at": "2026-12-07T14:49:54.601514+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -46,6 +46,18 @@
       "sequence": 39,
       "updated_at": "2026-12-07T14:45:56.096868+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی واژه دقیق شب آرزوها و لیلة الرغائب در ماه رجب",
+      "summary": "در این بخش کارشناس درباره نام‌گذاری لیلة الرغائب در ماه رجب بحث می‌کند. به گفته وی، واژه «آرزو» واژه دقیقی نیست و واژه عربی خودش یعنی «لیلة الرغائب» دقیق‌تر است. همچنین اشاره می‌شود که برای بسیاری این پرسش مطرح شده است که آیا این شب، همان شب جمعه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47839448877-49",
+      "sequence": 49,
+      "updated_at": "2026-12-07T14:49:54.601492+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -53,7 +65,7 @@
     "segments_transcribed": 45,
     "editor_attempts": 39,
     "editor_withheld": 38,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-07T14:49:43.846071+00:00"
