@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-07",
   "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T17:53:57.451812+00:00",
+  "updated_at": "2026-12-07T17:54:20.317060+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -46,16 +46,28 @@
       "sequence": 58,
       "updated_at": "2026-12-07T17:53:37.546639+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نقل‌قول ابن رشد قرطبی پیرامون حکم دست‌بستن در نماز",
+      "summary": "در این بخش، کارشناس به طرح موضوعی درباره کتاب بدایت المجتهد اثر ابن رشد قرطبی اندلسی می‌پردازد. به گفته کارشناس، وی در این کتاب مسئله دست‌بستن در نماز را نقل کرده و استدلال می‌کند که بر اساس نظر امام مالک، خواندن نماز با دست باز ترجیح دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "47876265667-60",
+      "sequence": 60,
+      "updated_at": "2026-12-07T17:54:20.316989+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 58,
-    "editor_attempts": 55,
-    "editor_withheld": 54,
-    "topics_published": 3,
+    "segments_captured": 61,
+    "segments_transcribed": 59,
+    "editor_attempts": 56,
+    "editor_withheld": 55,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T17:53:50.890875+00:00"
+    "last_audio_at": "2026-12-07T17:54:10.043169+00:00"
   }
 }
