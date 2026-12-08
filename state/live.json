@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T17:51:08.792724+00:00",
+  "updated_at": "2026-12-08T17:51:21.218378+00:00",
   "items": [
     {
       "title": "بررسی تقابل قالب‌های شکلی با وحی و تحلیل آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 51,
-    "editor_attempts": 46,
+    "segments_captured": 54,
+    "segments_transcribed": 52,
+    "editor_attempts": 47,
     "editor_withheld": 42,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T17:50:53.323966+00:00"
+    "last_audio_at": "2026-12-08T17:51:18.525069+00:00"
   }
 }
