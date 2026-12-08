@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:11:00.782844+00:00",
+  "updated_at": "2026-12-08T18:11:20.856880+00:00",
   "items": [
     {
       "title": "بررسی استدلال درباره آیه تقلیل دو سپاه در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 103,
-    "segments_transcribed": 92,
-    "editor_attempts": 82,
+    "segments_captured": 104,
+    "segments_transcribed": 93,
+    "editor_attempts": 83,
     "editor_withheld": 69,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:10:53.887013+00:00"
+    "last_audio_at": "2026-12-08T18:11:18.287062+00:00"
   }
 }
