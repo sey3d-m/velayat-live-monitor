@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:04:57.374194+00:00",
+  "updated_at": "2026-12-08T18:05:51.277199+00:00",
   "items": [
     {
       "title": "پرسش درباره تعیین هدف علم تجربی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 77,
-    "editor_attempts": 69,
-    "editor_withheld": 61,
+    "segments_captured": 90,
+    "segments_transcribed": 79,
+    "editor_attempts": 71,
+    "editor_withheld": 63,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:04:54.410487+00:00"
+    "last_audio_at": "2026-12-08T18:05:44.001267+00:00"
   }
 }
