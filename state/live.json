@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:03:24.967410+00:00",
+  "updated_at": "2026-12-08T18:04:13.730500+00:00",
   "items": [
     {
       "title": "پرسش درباره پذیرش یا عدم پذیرش محصول مدرنیت در نگاه کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 84,
-    "segments_transcribed": 73,
-    "editor_attempts": 65,
-    "editor_withheld": 58,
+    "segments_captured": 86,
+    "segments_transcribed": 75,
+    "editor_attempts": 67,
+    "editor_withheld": 60,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:03:22.215019+00:00"
+    "last_audio_at": "2026-12-08T18:04:05.328740+00:00"
   }
 }
