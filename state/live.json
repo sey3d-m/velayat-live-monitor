@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:06:26.352687+00:00",
+  "updated_at": "2026-12-08T18:06:46.641630+00:00",
   "items": [
     {
       "title": "پرسش درباره ارزش جو و تشویق و نتیجه حاکمیت کلمه الله",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 91,
-    "segments_transcribed": 80,
-    "editor_attempts": 72,
+    "segments_captured": 92,
+    "segments_transcribed": 81,
+    "editor_attempts": 73,
     "editor_withheld": 64,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:06:08.840224+00:00"
+    "last_audio_at": "2026-12-08T18:06:33.907884+00:00"
   }
 }
