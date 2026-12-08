@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:25:25.394989+00:00",
+  "updated_at": "2026-12-08T16:25:51.177188+00:00",
   "items": [
-    {
-      "title": "بررسی فلسفه و محدوده ولیمه در اسلام",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که ولیمه در اسلام سفارش شده اما به معنای یک اطعام ساده و در حد مقدور است و نباید سخت گرفته شود؛ وی در این زمینه به روایتی از مرحوم برقی در کتاب محاسن استناد می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48097201026-29",
-      "sequence": 29,
-      "updated_at": "2026-12-08T16:12:02.069178+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی اصول همسرداری و تعامل در سیره علوی و فاطمی",
       "summary": "در این بخش کارشناس استدلال می‌کند که در تعامل میان حضرت زهرا (س) و امیرالمؤمنین (ع)، موضوعاتی همچون ابراز محبت و علاقه و نیز قائل شدن شخصیت برای یکدیگر از اصول حاکم بر همسرداری بوده است؛ به گفته وی این موارد پیش‌تر نیز مورد بحث و بررسی قرار گرفته بود.",
@@ -67,16 +55,29 @@
       "sequence": 56,
       "updated_at": "2026-12-08T16:22:41.428156+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48097201026-64",
+      "sequence": 64,
+      "updated_at": "2026-12-08T16:25:51.177160+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 64,
-    "segments_transcribed": 60,
-    "editor_attempts": 58,
-    "editor_withheld": 51,
-    "topics_published": 9,
+    "segments_captured": 65,
+    "segments_transcribed": 61,
+    "editor_attempts": 59,
+    "editor_withheld": 53,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:25:22.138223+00:00"
+    "last_audio_at": "2026-12-08T16:25:47.142904+00:00"
   }
 }
