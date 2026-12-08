@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:17:29.128415+00:00",
+  "updated_at": "2026-12-08T16:17:49.129286+00:00",
   "items": [
-    {
-      "title": "پرسش درباره مرور مباحث گذشته سیره خانوادگی حضرت زهرا",
-      "summary": "در این بخش کارشناس پیشنهاد می‌کند برای بینندگان تازه‌وارد، مروری بر مباحث گذشته برنامه داشته باشند و اشاره می‌کند که این جلسه، پنجمین نشست درباره سیره خانوادگی حضرت زهرا سلام‌الله‌علیها است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48097201026-8",
-      "sequence": 8,
-      "updated_at": "2026-12-08T16:03:44.068105+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 29,
       "updated_at": "2026-12-08T16:12:02.069178+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی اصول همسرداری و تعامل در سیره علوی و فاطمی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که در تعامل میان حضرت زهرا (س) و امیرالمؤمنین (ع)، موضوعاتی همچون ابراز محبت و علاقه و نیز قائل شدن شخصیت برای یکدیگر از اصول حاکم بر همسرداری بوده است؛ به گفته وی این موارد پیش‌تر نیز مورد بحث و بررسی قرار گرفته بود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48097201026-44",
+      "sequence": 44,
+      "updated_at": "2026-12-08T16:17:49.129225+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 40,
-    "editor_attempts": 40,
-    "editor_withheld": 37,
-    "topics_published": 5,
+    "segments_captured": 45,
+    "segments_transcribed": 41,
+    "editor_attempts": 41,
+    "editor_withheld": 38,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:17:25.986227+00:00"
+    "last_audio_at": "2026-12-08T16:17:43.960532+00:00"
   }
 }
