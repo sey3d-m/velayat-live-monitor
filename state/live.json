@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:07:49.172246+00:00",
+  "updated_at": "2026-12-08T18:08:08.181507+00:00",
   "items": [
     {
       "title": "بررسی تفاوت امت‌های پیشین و تعداد اصحاب یمین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 95,
-    "segments_transcribed": 84,
-    "editor_attempts": 75,
+    "segments_captured": 96,
+    "segments_transcribed": 85,
+    "editor_attempts": 76,
     "editor_withheld": 65,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:07:41.509291+00:00"
+    "last_audio_at": "2026-12-08T18:08:06.075216+00:00"
   }
 }
