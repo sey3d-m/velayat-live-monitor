@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:08:45.535641+00:00",
+  "updated_at": "2026-12-08T16:09:11.342456+00:00",
   "items": [
     {
       "title": "پرسش درباره مرور مباحث گذشته سیره خانوادگی حضرت زهرا",
@@ -46,16 +46,28 @@
       "sequence": 21,
       "updated_at": "2026-12-08T16:08:45.535616+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مهریه حضرت زهرا و مقایسه با جهیزیه‌های سنگین",
+      "summary": "در این بخش کارشناس درباره تفاوت مهریه حضرت زهرا با جهیزیه‌های سنگین دختران در میان بزرگان عرب گفتگو می‌کند. به گفته کارشناس، مهریه حضرت زهرا بر اساس فروش زره امیرالمؤمنین یا پشم و پوست تعیین شد، برخلاف رسم جهیزیه‌های سنگین و افتخارآفرین آن زمان.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48097201026-22",
+      "sequence": 22,
+      "updated_at": "2026-12-08T16:09:11.342430+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 18,
-    "editor_attempts": 18,
+    "segments_captured": 23,
+    "segments_transcribed": 19,
+    "editor_attempts": 19,
     "editor_withheld": 18,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:08:40.346212+00:00"
+    "last_audio_at": "2026-12-08T16:09:05.160139+00:00"
   }
 }
