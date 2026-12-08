@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T17:47:19.299326+00:00",
+  "updated_at": "2026-12-08T17:47:45.660745+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -58,16 +58,28 @@
       "sequence": 36,
       "updated_at": "2026-12-08T17:44:38.356657+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره پذیرش یا عدم پذیرش محصول مدرنیت در نگاه کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که استفاده از علم برای ستم بر مظلومان به دلیل کنار گذاشتن وحی و عقل رخ می‌دهد. به گفته کارشناس، اگر محصول مدرنیت به این معنا باشد، اسلام آن را نمی‌پذیرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48115794962-44",
+      "sequence": 44,
+      "updated_at": "2026-12-08T17:47:45.660727+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 42,
-    "editor_attempts": 37,
-    "editor_withheld": 35,
-    "topics_published": 4,
+    "segments_captured": 45,
+    "segments_transcribed": 43,
+    "editor_attempts": 38,
+    "editor_withheld": 36,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T17:47:16.924064+00:00"
+    "last_audio_at": "2026-12-08T17:47:42.081624+00:00"
   }
 }
