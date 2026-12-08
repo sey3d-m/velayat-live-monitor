@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T17:44:16.298530+00:00",
+  "updated_at": "2026-12-08T17:44:38.356685+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -46,16 +46,28 @@
       "sequence": 14,
       "updated_at": "2026-12-08T17:36:06.159813+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نسبت میان مدرنیته و علم تجربی با استدلال کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که میان عقل و دین تقابلی وجود ندارد، اما با معنای تجربی مدرنیته اختلاف وجود دارد. وی در این راستا پرسش می‌کند که آیا رفتارهای مستکبران در جهان با تکیه بر قدرت علم تجربی شکل گرفته است یا خیر.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48115794962-36",
+      "sequence": 36,
+      "updated_at": "2026-12-08T17:44:38.356657+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 34,
-    "editor_attempts": 29,
-    "editor_withheld": 28,
-    "topics_published": 3,
+    "segments_captured": 37,
+    "segments_transcribed": 35,
+    "editor_attempts": 30,
+    "editor_withheld": 29,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T17:44:13.324828+00:00"
+    "last_audio_at": "2026-12-08T17:44:31.977889+00:00"
   }
 }
