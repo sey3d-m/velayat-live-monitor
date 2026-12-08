@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:00:56.635196+00:00",
+  "updated_at": "2026-12-08T18:01:31.950425+00:00",
   "items": [
-    {
-      "title": "بررسی تقابل قالب‌های شکلی با وحی و تحلیل آن",
-      "summary": "در این بخش کارشناس به نقد قرار دادن قالب‌های شکلی در مقابل وحی از منظر ریشه‌ای می‌پردازد و اعلام می‌کند که این موضوع از نظر ریشه‌ای مشکل دارد. سپس از استاد برنامه خواسته می‌شود تا ابعاد مختلف این مسئله را تحلیل کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48115794962-14",
-      "sequence": 14,
-      "updated_at": "2026-12-08T17:36:06.159813+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نسبت میان مدرنیته و علم تجربی با استدلال کارشناس",
       "summary": "در این بخش، کارشناس استدلال می‌کند که میان عقل و دین تقابلی وجود ندارد، اما با معنای تجربی مدرنیته اختلاف وجود دارد. وی در این راستا پرسش می‌کند که آیا رفتارهای مستکبران در جهان با تکیه بر قدرت علم تجربی شکل گرفته است یا خیر.",
@@ -68,16 +55,28 @@
       "sequence": 52,
       "updated_at": "2026-12-08T17:51:08.792700+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی جایگاه سابقون و مقربون در بهشت بر اساس گفتار کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که گروه سابقون در روز قیامت از جایگاه ویژه‌ای برخوردار بوده و به مقام قرب الهی رسیده‌اند. به گفته وی، این افراد در بهشت‌های نعیم وجود دارند و در ادامه به توصیف این مقام پرداخته می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48115794962-78",
+      "sequence": 78,
+      "updated_at": "2026-12-08T18:01:31.950400+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 67,
-    "editor_attempts": 59,
-    "editor_withheld": 54,
-    "topics_published": 7,
+    "segments_captured": 79,
+    "segments_transcribed": 68,
+    "editor_attempts": 60,
+    "editor_withheld": 55,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:00:54.048240+00:00"
+    "last_audio_at": "2026-12-08T18:01:18.469272+00:00"
   }
 }
