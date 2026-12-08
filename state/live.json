@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:20:49.757195+00:00",
+  "updated_at": "2026-12-08T16:21:32.266032+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره حضرت عباس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 48,
-    "editor_attempts": 47,
-    "editor_withheld": 43,
+    "segments_captured": 54,
+    "segments_transcribed": 50,
+    "editor_attempts": 49,
+    "editor_withheld": 44,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:20:37.330165+00:00"
+    "last_audio_at": "2026-12-08T16:21:20.977798+00:00"
   }
 }
