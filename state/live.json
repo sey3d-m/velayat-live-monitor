@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:01:31.950425+00:00",
+  "updated_at": "2026-12-08T18:01:51.527928+00:00",
   "items": [
     {
       "title": "بررسی نسبت میان مدرنیته و علم تجربی با استدلال کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 79,
-    "segments_transcribed": 68,
-    "editor_attempts": 60,
+    "segments_captured": 80,
+    "segments_transcribed": 69,
+    "editor_attempts": 61,
     "editor_withheld": 55,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:01:18.469272+00:00"
+    "last_audio_at": "2026-12-08T18:01:42.673665+00:00"
   }
 }
