@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:27:53.472691+00:00",
+  "updated_at": "2026-12-08T16:28:36.865672+00:00",
   "items": [
     {
       "title": "بررسی اصول همسرداری و تعامل در سیره علوی و فاطمی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 66,
-    "editor_attempts": 62,
-    "editor_withheld": 55,
+    "segments_captured": 72,
+    "segments_transcribed": 68,
+    "editor_attempts": 63,
+    "editor_withheld": 56,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:27:50.732569+00:00"
+    "last_audio_at": "2026-12-08T16:28:34.015003+00:00"
   }
 }
