@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:13:00.001712+00:00",
+  "updated_at": "2026-12-08T18:13:26.273575+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال درباره آیه تقلیل دو سپاه در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس درباره آیه مربوط به مواجهه دو سپاه و تقلیل دیدگاه‌ها استدلال می‌کند. به گفته کارشناس، عبارت مورد نظر به زمانی اشاره دارد که دو لشکر در مقابل یکدیگر صف‌آرایی کرده و یکدیگر را ملاقات کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48115794962-92",
-      "sequence": 92,
-      "updated_at": "2026-12-08T18:07:03.199738+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد کارشناس به آیه کم‌شمار دیدن دشمن در جنگ",
       "summary": "در این بخش کارشناس درباره نحوه بازتاب تعداد دشمنان در دید مسلمانان استدلال می‌کند و به گفته او خداوند آنان را در چشم مسلمانان کم‌شمار نشان داد. این ادعا در قالب بررسی نکات مطرح‌شده در گفتار گزارش می‌شود.",
@@ -67,16 +55,29 @@
       "sequence": 102,
       "updated_at": "2026-12-08T18:11:00.782818+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48115794962-108",
+      "sequence": 108,
+      "updated_at": "2026-12-08T18:13:26.273558+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 97,
-    "editor_attempts": 87,
-    "editor_withheld": 73,
-    "topics_published": 16,
+    "segments_captured": 109,
+    "segments_transcribed": 98,
+    "editor_attempts": 88,
+    "editor_withheld": 75,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:12:57.268689+00:00"
+    "last_audio_at": "2026-12-08T18:13:21.831716+00:00"
   }
 }
