@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T14:14:40.055419+00:00",
-  "updated_at": "2026-12-08T14:57:00.343804+00:00",
+  "updated_at": "2026-12-08T14:57:27.589810+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -33,16 +33,28 @@
       "sequence": 66,
       "updated_at": "2026-12-08T14:56:45.813765+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی وجود اختلاف در خانواده و آرامش خانه",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که هیچ خانواده‌ای بدون اختلاف وجود ندارد و بروز اختلاف طبیعی است. به گفته وی، حتی اگر در خانه آرامش برقرار باشد، ممکن است آرامش فرد به دلیل مسائل بیرون از خانه به هم بخورد و این امر پیش می‌آید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48079011327-68",
+      "sequence": 68,
+      "updated_at": "2026-12-08T14:57:27.589782+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 65,
-    "editor_attempts": 59,
-    "editor_withheld": 58,
-    "topics_published": 2,
+    "segments_captured": 69,
+    "segments_transcribed": 66,
+    "editor_attempts": 60,
+    "editor_withheld": 59,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-08T14:56:56.695691+00:00"
+    "last_audio_at": "2026-12-08T14:57:22.125040+00:00"
   }
 }
