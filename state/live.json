@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:08:43.568315+00:00",
+  "updated_at": "2026-12-08T16:08:45.535641+00:00",
   "items": [
     {
       "title": "پرسش درباره مرور مباحث گذشته سیره خانوادگی حضرت زهرا",
@@ -33,14 +33,27 @@
       "sequence": 10,
       "updated_at": "2026-12-08T16:04:20.178048+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حضرت عباس",
+      "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48097201026-21",
+      "sequence": 21,
+      "updated_at": "2026-12-08T16:08:45.535616+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 22,
     "segments_transcribed": 18,
     "editor_attempts": 18,
-    "editor_withheld": 17,
-    "topics_published": 2,
+    "editor_withheld": 18,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-08T16:08:40.346212+00:00"
