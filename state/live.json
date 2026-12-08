@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "47876265667",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-07",
-  "started_at": "2026-12-07T17:14:46.086406+00:00",
-  "updated_at": "2026-12-07T18:40:07.305291+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره نزول باران رحمت و رفع شر مستکبران از مظلومان",
-      "summary": "در این بخش کارشناس با تمسک به درگاه الهی و ذکر صلوات، دعای نزول باران رحمت بر سر مسلمین جهان و دفع شر مستکبرین از مردم مظلوم را مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47876265667-79",
-      "sequence": 79,
-      "updated_at": "2026-12-07T18:01:55.181668+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نوع رفتار و دعا درباره دوستان و دشمنان علی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس روایات، باید با دوستان امام علی رفتاری دوستانه و با دشمنان ایشان رفتاری دشمنانه داشت؛ همچنین به گفته کارشناس، در برخی روایات درخواست نفرین و برخورد قهرآمیز خداوند با دشمنان نیز مطرح شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47876265667-89",
-      "sequence": 89,
-      "updated_at": "2026-12-07T18:06:00.860206+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی پیشنهاد مباهله در مواجهه با عدم پذیرش استدلال",
-      "summary": "در این بخش کارشناس استدلال می‌کند که پس از ارائه علم و استدلال و عدم پذیرش آن از سوی منتقدان درباره حضرت عیسی (ع)، پیشنهاد مباهله مطرح می‌شود؛ موضوعی که بر اساس آیه قرآن مبنی بر احتجاج و مباهله بررسی شده و بیان می‌شود که اگر پس از آمدن علم، باز هم استدلال پذیرفته نشود، گام بعدی پیشنهاد مباهله خواهد بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47876265667-110",
-      "sequence": 110,
-      "updated_at": "2026-12-07T18:14:21.389281+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به منابع اهل‌سنت در تقریر حدیث",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که حدیث مورد بحث در منابع اهل‌سنت نیز نقل شده است. وی برای اثبات این مدعا، به کتاب مسند منتسب به احمد بن حنبل و همچنین کتاب سنن بیهقی چاپ هاشمی اشاره می‌کند و نتیجه می‌گیرد این مطلب در منابع معتبر آنان نیز وجود دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "47876265667-137",
-      "sequence": 137,
-      "updated_at": "2026-12-07T18:25:24.510044+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره حرمت متعه و حج تمتع به نقل از کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که دو موضوع متعه و حج تمتع در زمان رسول خدا وجود داشته که درباره آنها تحریم و ممنوعیت اعلام شده است. بر اساس این سخن، ادعا می‌شود که دستور به حرمت این موارد صادر شده است؛ اما جزئیات تاریخی و صحت این نسبت‌دادن‌ها به عنوان حقیقت قطعی تأیید نمی‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "47876265667-139",
-      "sequence": 139,
-      "updated_at": "2026-12-07T18:26:04.660238+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "48079011327",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-08",
+  "started_at": "2026-12-08T14:14:40.055419+00:00",
+  "updated_at": "2026-12-08T14:30:00.000289+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 162,
-    "editor_attempts": 147,
-    "editor_withheld": 139,
-    "topics_published": 10,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-07T18:39:52.029618+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
