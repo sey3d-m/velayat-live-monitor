@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "48097201026",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "48115794962",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
-  "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T17:10:04.631563+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره لزوم مراقبت از سلامت مواد غذایی کودکان در فضای مجازی",
-      "summary": "در این بخش کارشناس پرسش می‌کند که همان‌طور که خانواده‌ها نگران سلامت جسمی و تغذیه کودکان از مغازه‌ها هستند، آیا به خطرات خوراک‌های مسموم فرهنگی و کانال‌های مجازی برای بچه‌ها نیز فکر کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48097201026-110",
-      "sequence": 110,
-      "updated_at": "2026-12-08T16:44:27.294683+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی رابطه میان برآوردن خواسته‌های فرزند و تربیت صحیح",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که فراهم کردن تمام خواسته‌های فرزندان به معنای محبت واقعی نیست و گاهی برخی امور با مصالح آن‌ها سازگار نیست؛ بنابراین، پدر و مادر برای سنگ تمام گذاشتن باید تربیت صحیح را به فرزندان بیاموزند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48097201026-126",
-      "sequence": 126,
-      "updated_at": "2026-12-08T16:51:06.338423+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48097201026-128",
-      "sequence": 128,
-      "updated_at": "2026-12-08T16:51:40.193746+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره ماجرای حمایت ابوطالب از پیامبر در برابر قریش",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که ابوطالب پس از دیدن آزارهای وارده به پیامبر اسلام توسط گردن‌کلفطان قریش، به دفاع از ایشان پرداخته و تهدید کرده است که اگر چنین آزاری تکرار شود، مسجد را از خون آنان سیراب خواهد کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48097201026-132",
-      "sequence": 132,
-      "updated_at": "2026-12-08T16:53:15.538851+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تعداد فرزندان و سندیت تاریخی سقوط محسن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که ادعای ولادت یا اسقاط محسن در کتب تاریخی ثبت نشده و حقیقت ندارد. به گفته وی، در این زمینه تنها نام حسن، حسین و ام‌کلثوم ثبت شده است و در ادامه درباره تعداد دختران پرسش و ملاحظه‌ای مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48097201026-173",
-      "sequence": 173,
-      "updated_at": "2026-12-08T17:09:51.648929+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-08T17:14:41.361186+00:00",
+  "updated_at": "2026-12-08T17:30:00.000248+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 153,
-    "editor_attempts": 138,
-    "editor_withheld": 126,
-    "topics_published": 18,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T17:09:46.859331+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
