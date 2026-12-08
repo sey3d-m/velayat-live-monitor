@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:16:17.854699+00:00",
+  "updated_at": "2026-12-08T18:16:24.653828+00:00",
   "items": [
-    {
-      "title": "بررسی آیات مرتبط با جنگ بدر در سوره آل‌عمران و انفال",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس آیاتی از سوره‌های انفال و آل‌عمران، در جریان جنگ بدر خداوند دو سپاه اسلام و کفر را در چشم یکدیگر کمتر از میزان واقعی نشان داده است؛ آیه سیزدهم سوره آل‌عمران نیز به همین موضوع اشاره دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48115794962-95",
-      "sequence": 95,
-      "updated_at": "2026-12-08T18:08:18.969350+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای قرآنی درباره تدبیر الهی در کم‌شمار نشان دادن دو گروه در آستانه جنگ",
       "summary": "در این بخش کارشناس استدلال می‌کند که به گفته قرآن، خداوند در لحظه دیدار دو گروه پیش از آغاز جنگ، آن‌ها را در چشم یکدیگر کم‌شمار نشان می‌داده است و به تدبیر الهی در این زمینه اشاره می‌کند.",
@@ -68,14 +56,27 @@
       "sequence": 110,
       "updated_at": "2026-12-08T18:14:16.548084+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48115794962-115",
+      "sequence": 115,
+      "updated_at": "2026-12-08T18:16:24.653808+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 116,
     "segments_transcribed": 105,
     "editor_attempts": 95,
-    "editor_withheld": 80,
-    "topics_published": 18,
+    "editor_withheld": 81,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-08T18:16:07.672558+00:00"
