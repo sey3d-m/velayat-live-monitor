@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:03:53.767284+00:00",
+  "updated_at": "2026-12-08T16:04:20.178074+00:00",
   "items": [
     {
       "title": "پرسش درباره مرور مباحث گذشته سیره خانوادگی حضرت زهرا",
@@ -20,16 +20,29 @@
       "sequence": 8,
       "updated_at": "2026-12-08T16:03:44.068105+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48097201026-10",
+      "sequence": 10,
+      "updated_at": "2026-12-08T16:04:20.178048+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 6,
-    "editor_attempts": 6,
-    "editor_withheld": 5,
-    "topics_published": 1,
+    "segments_captured": 11,
+    "segments_transcribed": 7,
+    "editor_attempts": 7,
+    "editor_withheld": 7,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:03:50.718969+00:00"
+    "last_audio_at": "2026-12-08T16:04:15.618829+00:00"
   }
 }
