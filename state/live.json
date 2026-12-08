@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:20:40.830968+00:00",
+  "updated_at": "2026-12-08T16:20:49.757195+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48097201026-10",
-      "sequence": 10,
-      "updated_at": "2026-12-08T16:04:20.178048+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حضرت عباس",
       "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,6 +56,18 @@
       "sequence": 44,
       "updated_at": "2026-12-08T16:17:49.129225+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد کارشناس به آیه آرامش همسران",
+      "summary": "در این بخش کارشناس استدلال می‌کند که آرامش و تسکین متقابل میان همسران از اصول اساسی است و برای اثبات این مدعا، به آیه شریفه «و من آیاته أن خلق لکم من أنفسکم أزواجا لتسکنوا إالیها» استناد می‌کند و نتیجه می‌گیرد همسران باید مایه آرامش یکدیگر باشند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48097201026-50",
+      "sequence": 50,
+      "updated_at": "2026-12-08T16:20:49.757174+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 48,
     "editor_attempts": 47,
     "editor_withheld": 43,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-08T16:20:37.330165+00:00"
