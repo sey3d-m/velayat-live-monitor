@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:15:21.892564+00:00",
+  "updated_at": "2026-12-08T18:16:17.854699+00:00",
   "items": [
     {
       "title": "بررسی آیات مرتبط با جنگ بدر در سوره آل‌عمران و انفال",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 103,
-    "editor_attempts": 93,
-    "editor_withheld": 78,
+    "segments_captured": 116,
+    "segments_transcribed": 105,
+    "editor_attempts": 95,
+    "editor_withheld": 80,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:15:18.634006+00:00"
+    "last_audio_at": "2026-12-08T18:16:07.672558+00:00"
   }
 }
