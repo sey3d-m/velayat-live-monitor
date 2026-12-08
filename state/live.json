@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T18:08:18.969379+00:00",
+  "updated_at": "2026-12-08T18:09:02.532824+00:00",
   "items": [
     {
       "title": "بررسی تعداد سابقون از امت اسلام بر اساس سخن کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 85,
-    "editor_attempts": 76,
-    "editor_withheld": 65,
+    "segments_captured": 98,
+    "segments_transcribed": 87,
+    "editor_attempts": 78,
+    "editor_withheld": 66,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-08T18:08:06.075216+00:00"
+    "last_audio_at": "2026-12-08T18:08:55.798019+00:00"
   }
 }
