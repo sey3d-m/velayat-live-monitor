@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "48097201026",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:03:05.748510+00:00",
-  "items": [],
+  "updated_at": "2026-12-08T16:03:44.068125+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره مرور مباحث گذشته سیره خانوادگی حضرت زهرا",
+      "summary": "در این بخش کارشناس پیشنهاد می‌کند برای بینندگان تازه‌وارد، مروری بر مباحث گذشته برنامه داشته باشند و اشاره می‌کند که این جلسه، پنجمین نشست درباره سیره خانوادگی حضرت زهرا سلام‌الله‌علیها است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48097201026-8",
+      "sequence": 8,
+      "updated_at": "2026-12-08T16:03:44.068105+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 8,
-    "segments_transcribed": 4,
-    "editor_attempts": 4,
-    "editor_withheld": 3,
-    "topics_published": 0,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-08T16:03:02.615471+00:00"
+    "segments_captured": 9,
+    "segments_transcribed": 5,
+    "editor_attempts": 5,
+    "editor_withheld": 5,
+    "topics_published": 1,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-08T16:03:26.504203+00:00"
   }
 }
