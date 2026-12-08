@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T15:44:41.680430+00:00",
-  "updated_at": "2026-12-08T16:07:53.711707+00:00",
+  "updated_at": "2026-12-08T16:08:43.568315+00:00",
   "items": [
     {
       "title": "پرسش درباره مرور مباحث گذشته سیره خانوادگی حضرت زهرا",
@@ -36,13 +36,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 20,
-    "segments_transcribed": 16,
-    "editor_attempts": 16,
-    "editor_withheld": 15,
+    "segments_captured": 22,
+    "segments_transcribed": 18,
+    "editor_attempts": 18,
+    "editor_withheld": 17,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-08T16:07:50.701732+00:00"
+    "last_audio_at": "2026-12-08T16:08:40.346212+00:00"
   }
 }
