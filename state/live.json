@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-08",
   "started_at": "2026-12-08T17:14:41.361186+00:00",
-  "updated_at": "2026-12-08T17:35:25.416165+00:00",
+  "updated_at": "2026-12-08T17:36:06.159841+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -33,16 +33,29 @@
       "sequence": 9,
       "updated_at": "2026-12-08T17:34:09.766747+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تقابل قالب‌های شکلی با وحی و تحلیل آن",
+      "summary": "در این بخش کارشناس به نقد قرار دادن قالب‌های شکلی در مقابل وحی از منظر ریشه‌ای می‌پردازد و اعلام می‌کند که این موضوع از نظر ریشه‌ای مشکل دارد. سپس از استاد برنامه خواسته می‌شود تا ابعاد مختلف این مسئله را تحلیل کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48115794962-14",
+      "sequence": 14,
+      "updated_at": "2026-12-08T17:36:06.159813+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 12,
-    "editor_attempts": 9,
-    "editor_withheld": 9,
-    "topics_published": 2,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-08T17:35:23.286730+00:00"
+    "segments_captured": 15,
+    "segments_transcribed": 13,
+    "editor_attempts": 10,
+    "editor_withheld": 10,
+    "topics_published": 3,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-08T17:35:47.136105+00:00"
   }
 }
