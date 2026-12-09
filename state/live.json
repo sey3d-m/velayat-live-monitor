@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T16:43:07.451189+00:00",
+  "updated_at": "2026-12-09T16:43:39.598117+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48340074365-52",
-      "sequence": 52,
-      "updated_at": "2026-12-09T16:21:13.819315+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نقش خودپنداری و اعتمادبه‌نفس در سلامت جامعه",
       "summary": "در این بخش کارشناس استدلال می‌کند که ایجاد خودپنداری ذلیلانه اعتمادبه‌نفس را در ملت‌ها ضعیف کرده است؛ از این رو، جامعه سالم جامعه‌ای است که اعتمادبه‌نفس و خودشناسی داشته باشد و خودپندار آن قوی باشد.",
@@ -68,16 +55,29 @@
       "sequence": 101,
       "updated_at": "2026-12-09T16:40:52.940672+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48340074365-108",
+      "sequence": 108,
+      "updated_at": "2026-12-09T16:43:39.598098+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 99,
-    "editor_attempts": 87,
-    "editor_withheld": 79,
-    "topics_published": 8,
+    "segments_captured": 109,
+    "segments_transcribed": 100,
+    "editor_attempts": 88,
+    "editor_withheld": 81,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T16:43:03.868985+00:00"
+    "last_audio_at": "2026-12-09T16:43:27.930417+00:00"
   }
 }
