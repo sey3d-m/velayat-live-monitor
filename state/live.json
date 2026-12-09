@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T16:47:07.288165+00:00",
+  "updated_at": "2026-12-09T16:47:57.287476+00:00",
   "items": [
     {
       "title": "بررسی نقش خودپنداری و اعتمادبه‌نفس در سلامت جامعه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 109,
-    "editor_attempts": 97,
-    "editor_withheld": 89,
+    "segments_captured": 120,
+    "segments_transcribed": 111,
+    "editor_attempts": 98,
+    "editor_withheld": 90,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T16:47:04.109358+00:00"
+    "last_audio_at": "2026-12-09T16:47:54.116789+00:00"
   }
 }
