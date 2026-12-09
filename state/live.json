@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:54:46.625066+00:00",
+  "updated_at": "2026-12-09T14:55:27.255598+00:00",
   "items": [
     {
       "title": "پرسش درباره فضیلت ماه رجب و دعا برای دفع خطرات در رونوشت برنامه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 62,
-    "segments_transcribed": 58,
-    "editor_attempts": 54,
-    "editor_withheld": 49,
+    "segments_captured": 64,
+    "segments_transcribed": 60,
+    "editor_attempts": 56,
+    "editor_withheld": 51,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T14:54:30.933932+00:00"
+    "last_audio_at": "2026-12-09T14:55:19.517260+00:00"
   }
 }
