@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:56:17.394124+00:00",
+  "updated_at": "2026-12-09T14:56:40.959352+00:00",
   "items": [
-    {
-      "title": "پرسش درباره مبدأ مسافت شرعی و آغاز هشت فرسخ",
-      "summary": "در این بخش، درباره مبدأ مسافت شرعی و اینکه آغاز هشت فرسخ برای محاسبه آن از کجا باید شروع شود، پرسشی مطرح شد؛ همچنین به پرسش دومی اشاره شد که به دلیل نقص صوت و خطای رونوشت نامفهوم ماند و بی‌پاسخ ماند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48321388674-16",
-      "sequence": 16,
-      "updated_at": "2026-12-09T14:36:37.268719+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 65,
       "updated_at": "2026-12-09T14:56:17.394108+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تعلق خمس به ماترک میت بدهکار",
+      "summary": "در این بخش، پرسشی درباره تعلق خمس به ماترک فردی مطرح شد که یقین داریم مالی از او به ارث رسیده که پیش‌تر خمس به آن تعلق گرفته بوده اما پرداخت نشده بود، در حالی که خود آن فرد اهل پرداخت خمس بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48321388674-66",
+      "sequence": 66,
+      "updated_at": "2026-12-09T14:56:40.959333+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 62,
-    "editor_attempts": 58,
+    "segments_captured": 67,
+    "segments_transcribed": 63,
+    "editor_attempts": 59,
     "editor_withheld": 54,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T14:56:09.715241+00:00"
+    "last_audio_at": "2026-12-09T14:56:34.014447+00:00"
   }
 }
