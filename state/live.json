@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:56:15.825285+00:00",
+  "updated_at": "2026-12-09T14:56:17.394124+00:00",
   "items": [
-    {
-      "title": "پرسش درباره فضیلت ماه رجب و دعا برای دفع خطرات در رونوشت برنامه",
-      "summary": "در این بخش، کارشناس به برکت و فضیلت روزها و شب‌های ماه رجب اشاره می‌کند و مناسبت‌های آن از جمله شب ولادت امام باقر (ع) را برمی‌شمارد. همچنین در ادامه، گوینده به حق این امام عزیز، برای دفع خطرات جانیان، جنایتکاران، صهیونیست‌ها و آمریکایی‌ها دعا می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48321388674-14",
-      "sequence": 14,
-      "updated_at": "2026-12-09T14:35:51.158510+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره مبدأ مسافت شرعی و آغاز هشت فرسخ",
       "summary": "در این بخش، درباره مبدأ مسافت شرعی و اینکه آغاز هشت فرسخ برای محاسبه آن از کجا باید شروع شود، پرسشی مطرح شد؛ همچنین به پرسش دومی اشاره شد که به دلیل نقص صوت و خطای رونوشت نامفهوم ماند و بی‌پاسخ ماند.",
@@ -68,14 +56,27 @@
       "sequence": 60,
       "updated_at": "2026-12-09T14:54:29.209402+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48321388674-65",
+      "sequence": 65,
+      "updated_at": "2026-12-09T14:56:17.394108+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 66,
     "segments_transcribed": 62,
     "editor_attempts": 58,
-    "editor_withheld": 53,
-    "topics_published": 7,
+    "editor_withheld": 54,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-09T14:56:09.715241+00:00"
