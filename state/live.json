@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T16:19:10.617145+00:00",
+  "updated_at": "2026-12-09T16:19:17.570553+00:00",
   "items": [
     {
       "title": "بررسی مسئولیت متقابل انسان‌ها و استناد به روایت نبوی",
@@ -31,6 +31,18 @@
       "sequence": 18,
       "updated_at": "2026-12-09T16:07:29.547771+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره رویکرد شاگردی در اندیشه امام خمینی",
+      "summary": "در این بخش کارشناس با استناد به سخنان امام خمینی بیان می‌کند که به گفته وی، شاگردی کردن و بهره‌گیری از دانش دیگران حتی بیگانگان پذیرفته است، اما نباید همواره در جایگاه شاگرد باقی ماند و استقلال علمی و فکری نادیده گرفته شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48340074365-47",
+      "sequence": 47,
+      "updated_at": "2026-12-09T16:19:17.570531+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -38,7 +50,7 @@
     "segments_transcribed": 46,
     "editor_attempts": 41,
     "editor_withheld": 38,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-09T16:19:06.827045+00:00"
