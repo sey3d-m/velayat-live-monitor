@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T17:01:33.532053+00:00",
+  "updated_at": "2026-12-09T17:02:22.059830+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره دلتنگی زیارت حرم حضرت امیرالمؤمنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 141,
-    "editor_attempts": 127,
-    "editor_withheld": 118,
+    "segments_captured": 156,
+    "segments_transcribed": 143,
+    "editor_attempts": 128,
+    "editor_withheld": 120,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T17:01:29.751621+00:00"
+    "last_audio_at": "2026-12-09T17:02:19.152926+00:00"
   }
 }
