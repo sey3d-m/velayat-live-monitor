@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:48:13.912384+00:00",
+  "updated_at": "2026-12-09T14:49:24.861036+00:00",
   "items": [
     {
       "title": "پرسش درباره نحوه دسترسی به صفحات شبکه در اینستاگرام و ایتا",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 42,
-    "editor_attempts": 39,
-    "editor_withheld": 35,
+    "segments_captured": 48,
+    "segments_transcribed": 44,
+    "editor_attempts": 41,
+    "editor_withheld": 37,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T14:48:07.523004+00:00"
+    "last_audio_at": "2026-12-09T14:48:57.207743+00:00"
   }
 }
