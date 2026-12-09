@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:36:13.122596+00:00",
+  "updated_at": "2026-12-09T14:36:37.268744+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -45,16 +45,28 @@
       "sequence": 14,
       "updated_at": "2026-12-09T14:35:51.158510+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مبدأ مسافت شرعی و آغاز هشت فرسخ",
+      "summary": "در این بخش، درباره مبدأ مسافت شرعی و اینکه آغاز هشت فرسخ برای محاسبه آن از کجا باید شروع شود، پرسشی مطرح شد؛ همچنین به پرسش دومی اشاره شد که به دلیل نقص صوت و خطای رونوشت نامفهوم ماند و بی‌پاسخ ماند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48321388674-16",
+      "sequence": 16,
+      "updated_at": "2026-12-09T14:36:37.268719+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 13,
-    "editor_attempts": 12,
-    "editor_withheld": 10,
-    "topics_published": 3,
+    "segments_captured": 17,
+    "segments_transcribed": 14,
+    "editor_attempts": 13,
+    "editor_withheld": 11,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T14:36:06.648054+00:00"
+    "last_audio_at": "2026-12-09T14:36:31.715172+00:00"
   }
 }
