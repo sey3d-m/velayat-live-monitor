@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T17:14:44.697852+00:00",
-  "updated_at": "2026-12-09T17:45:18.380416+00:00",
+  "updated_at": "2026-12-09T17:45:57.626051+00:00",
   "items": [
     {
       "title": "بررسی دو گام تزکیه و تحلیه در ماه شعبان",
@@ -48,13 +48,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 38,
-    "segments_transcribed": 35,
-    "editor_attempts": 29,
-    "editor_withheld": 28,
+    "segments_captured": 40,
+    "segments_transcribed": 37,
+    "editor_attempts": 31,
+    "editor_withheld": 29,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T17:45:05.207018+00:00"
+    "last_audio_at": "2026-12-09T17:45:54.406517+00:00"
   }
 }
