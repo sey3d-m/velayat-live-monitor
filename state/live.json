@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:35:22.522924+00:00",
+  "updated_at": "2026-12-09T14:35:51.158532+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -33,16 +33,28 @@
       "sequence": 11,
       "updated_at": "2026-12-09T14:34:48.184891+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره فضیلت ماه رجب و دعا برای دفع خطرات در رونوشت برنامه",
+      "summary": "در این بخش، کارشناس به برکت و فضیلت روزها و شب‌های ماه رجب اشاره می‌کند و مناسبت‌های آن از جمله شب ولادت امام باقر (ع) را برمی‌شمارد. همچنین در ادامه، گوینده به حق این امام عزیز، برای دفع خطرات جانیان، جنایتکاران، صهیونیست‌ها و آمریکایی‌ها دعا می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48321388674-14",
+      "sequence": 14,
+      "updated_at": "2026-12-09T14:35:51.158510+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 11,
-    "editor_attempts": 10,
-    "editor_withheld": 9,
-    "topics_published": 2,
+    "segments_captured": 15,
+    "segments_transcribed": 12,
+    "editor_attempts": 11,
+    "editor_withheld": 10,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T14:35:16.759205+00:00"
+    "last_audio_at": "2026-12-09T14:35:41.947437+00:00"
   }
 }
