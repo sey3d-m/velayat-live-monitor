@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T17:14:44.697852+00:00",
-  "updated_at": "2026-12-09T17:58:07.244724+00:00",
+  "updated_at": "2026-12-09T17:58:12.109645+00:00",
   "items": [
     {
       "title": "بررسی دو گام تزکیه و تحلیه در ماه شعبان",
@@ -45,14 +45,27 @@
       "sequence": 37,
       "updated_at": "2026-12-09T17:45:18.380399+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48359103767-69",
+      "sequence": 69,
+      "updated_at": "2026-12-09T17:58:12.109618+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 70,
     "segments_transcribed": 67,
     "editor_attempts": 59,
-    "editor_withheld": 57,
-    "topics_published": 3,
+    "editor_withheld": 58,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-09T17:57:51.444504+00:00"
