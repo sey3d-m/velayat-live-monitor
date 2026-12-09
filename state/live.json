@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T14:46:43.726647+00:00",
+  "updated_at": "2026-12-09T14:47:03.215152+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48321388674-8",
-      "sequence": 8,
-      "updated_at": "2026-12-09T14:33:38.325906+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره نحوه دسترسی به صفحات شبکه در اینستاگرام و ایتا",
       "summary": "در این بخش، کارشناس درباره استفاده از صفحات مجازی نکاتی را مطرح کرده و بیان می‌کند که اگر فعالیت‌ها بدون فساد و گناه باشد، استفاده از آن مفید است. همچنین درباره نحوه دسترسی به صفحه اینستاگرام شبکه با ذکر عبارت مشخص و داشتن کانال در پیام‌رسان ایتا توضیحاتی ارائه شد و از مخاطبان برای پیگیری و حمایت دعوت به عمل آمد.",
@@ -70,16 +57,28 @@
       "sequence": 40,
       "updated_at": "2026-12-09T14:46:22.726175+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره استحباب عقیقه برای نوزاد و عدم لزوم تاخیر تا چهل روز",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برخلاف آنچه میان مردم مرسوم است، دلیلی برای تاخیر انداختن عقیقه تا چهل روز وجود ندارد. به گفته کارشناس، خود نوزاد قصد عقیقه نمی‌کند و انجام این عمل جزو مستحبات است که پس از تولد فرزند انجام می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48321388674-42",
+      "sequence": 42,
+      "updated_at": "2026-12-09T14:47:03.215132+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 38,
-    "editor_attempts": 35,
-    "editor_withheld": 32,
-    "topics_published": 5,
+    "segments_captured": 43,
+    "segments_transcribed": 39,
+    "editor_attempts": 36,
+    "editor_withheld": 33,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T14:46:34.277188+00:00"
+    "last_audio_at": "2026-12-09T14:46:53.279455+00:00"
   }
 }
