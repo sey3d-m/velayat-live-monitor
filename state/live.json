@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T16:18:21.470572+00:00",
+  "updated_at": "2026-12-09T16:19:10.617145+00:00",
   "items": [
     {
       "title": "بررسی مسئولیت متقابل انسان‌ها و استناد به روایت نبوی",
@@ -34,13 +34,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 44,
-    "editor_attempts": 39,
-    "editor_withheld": 36,
+    "segments_captured": 48,
+    "segments_transcribed": 46,
+    "editor_attempts": 41,
+    "editor_withheld": 38,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T16:18:17.439337+00:00"
+    "last_audio_at": "2026-12-09T16:19:06.827045+00:00"
   }
 }
