@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T17:03:55.540698+00:00",
+  "updated_at": "2026-12-09T17:04:22.942528+00:00",
   "items": [
-    {
-      "title": "پرسش درباره سیر تاریخی تحول جوامع از کمون اولیه تا فئودالیته",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تاریخ دارای سیری مشخص است؛ به گفته وی، جامعه از کمون اولیه به بردداری تحول می‌یابد و سپس بردداری به مرحله فئودالیته تبدیل می‌شود که در آن کشاورزی و زمینداری وجود دارد و این روند به‌تدریج دگرگون می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48340074365-101",
-      "sequence": 101,
-      "updated_at": "2026-12-09T16:40:52.940672+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 158,
       "updated_at": "2026-12-09T17:03:41.107991+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی سن ازدواج ام‌کلثوم در منابع تاریخی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که به نوشته کتاب الطبقات الکبیر اثر محمد بن سعد، ام‌کلثوم هنگام خواستگاری فردی نابالغ و خردسال بوده است. در این گفت‌وگو به جلد دهم این کتاب برای اثبات این ادعا استناد شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48340074365-160",
+      "sequence": 160,
+      "updated_at": "2026-12-09T17:04:22.942503+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 147,
-    "editor_attempts": 132,
-    "editor_withheld": 121,
-    "topics_published": 12,
+    "segments_captured": 161,
+    "segments_transcribed": 148,
+    "editor_attempts": 133,
+    "editor_withheld": 122,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T17:03:51.436058+00:00"
+    "last_audio_at": "2026-12-09T17:04:15.796937+00:00"
   }
 }
