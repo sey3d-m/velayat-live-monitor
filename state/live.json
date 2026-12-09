@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T16:35:58.428992+00:00",
+  "updated_at": "2026-12-09T16:36:39.380467+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره احساس مسئولیت اجتماعی و خیرخواهی برای دیگران",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 90,
-    "segments_transcribed": 81,
-    "editor_attempts": 72,
-    "editor_withheld": 66,
+    "segments_captured": 92,
+    "segments_transcribed": 83,
+    "editor_attempts": 74,
+    "editor_withheld": 68,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T16:35:51.714111+00:00"
+    "last_audio_at": "2026-12-09T16:36:34.855230+00:00"
   }
 }
