@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T15:14:46.516678+00:00",
+  "updated_at": "2026-12-09T15:15:25.692987+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره خمس و زکات",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 112,
-    "segments_transcribed": 107,
-    "editor_attempts": 101,
-    "editor_withheld": 94,
+    "segments_captured": 114,
+    "segments_transcribed": 109,
+    "editor_attempts": 103,
+    "editor_withheld": 96,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T15:14:30.901152+00:00"
+    "last_audio_at": "2026-12-09T15:15:19.217383+00:00"
   }
 }
