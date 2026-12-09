@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "48340074365",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "48359103767",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-09",
-  "started_at": "2026-12-09T15:44:45.399709+00:00",
-  "updated_at": "2026-12-09T17:10:10.646167+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48340074365-108",
-      "sequence": 108,
-      "updated_at": "2026-12-09T16:43:39.598098+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره استناد مدعیان ازدواج خلیفه دوم با ام‌کلثوم",
-      "summary": "در این بخش، کارشناس شبکه درباره اسناد ارائه شده صحبت کرد و از مخاطبان خواست برای دیدن بخش مربوطه به سایت شبکه مراجعه کنند. وی این پرسش را مطرح کرد که آیا کسانی که مدعی ازدواج خلیفه دوم با ام‌کلثوم سلام‌الله‌علیها هستند، اطلاعات درستی به مخاطبان خود ارائه می‌دهند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48340074365-151",
-      "sequence": 151,
-      "updated_at": "2026-12-09T17:00:48.280919+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سال ازدواج عمر با ام‌کلثوم در منابع تاریخی",
-      "summary": "در این بخش، کارشناس درباره سال ازدواج عمر با ام‌کلثوم سخن می‌گوید و به اختلاف منابع تاریخی در این زمینه اشاره می‌کند؛ به گفته وی، برخی منابع سال هفدهم هجری را ذکر کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48340074365-157",
-      "sequence": 157,
-      "updated_at": "2026-12-09T17:03:20.126256+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سن حضرت ام‌کلثوم هنگام رحلت خلیفه دوم",
-      "summary": "در این بخش کارشناس استدلال می‌کند که به نقل از علامه زرگانی از عالمان اهل سنت، حضرت ام‌کلثوم هنگام رحلت خلیفه دوم به سن بلوغ نرسیده و دختری نه‌ساله تمام نبوده است؛ به گفته گوینده، با این فرض سن او هنگام درگذشت خلیفه دوم کمتر از نه‌سال محاسبه می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48340074365-158",
-      "sequence": 158,
-      "updated_at": "2026-12-09T17:03:41.107991+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سن ازدواج ام‌کلثوم در منابع تاریخی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که به نوشته کتاب الطبقات الکبیر اثر محمد بن سعد، ام‌کلثوم هنگام خواستگاری فردی نابالغ و خردسال بوده است. در این گفت‌وگو به جلد دهم این کتاب برای اثبات این ادعا استناد شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48340074365-160",
-      "sequence": 160,
-      "updated_at": "2026-12-09T17:04:22.942503+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-09T17:14:44.697852+00:00",
+  "updated_at": "2026-12-09T17:30:00.000257+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 162,
-    "editor_attempts": 147,
-    "editor_withheld": 135,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-09T17:09:56.515705+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
