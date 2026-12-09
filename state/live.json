@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T14:14:49.897303+00:00",
-  "updated_at": "2026-12-09T15:21:17.029977+00:00",
+  "updated_at": "2026-12-09T15:21:18.633073+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خمس و زکات",
-      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48321388674-65",
-      "sequence": 65,
-      "updated_at": "2026-12-09T14:56:17.394108+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره تعلق خمس به ماترک میت بدهکار",
       "summary": "در این بخش، پرسشی درباره تعلق خمس به ماترک فردی مطرح شد که یقین داریم مالی از او به ارث رسیده که پیش‌تر خمس به آن تعلق گرفته بوده اما پرداخت نشده بود، در حالی که خود آن فرد اهل پرداخت خمس بوده است.",
@@ -70,14 +57,27 @@
       "sequence": 85,
       "updated_at": "2026-12-09T15:04:17.525888+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48321388674-127",
+      "sequence": 127,
+      "updated_at": "2026-12-09T15:21:18.633058+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 128,
     "segments_transcribed": 122,
     "editor_attempts": 115,
-    "editor_withheld": 108,
-    "topics_published": 12,
+    "editor_withheld": 109,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-09T15:20:58.137528+00:00"
