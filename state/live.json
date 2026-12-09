@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-09",
   "started_at": "2026-12-09T17:14:44.697852+00:00",
-  "updated_at": "2026-12-09T17:58:12.109645+00:00",
+  "updated_at": "2026-12-09T17:58:20.801475+00:00",
   "items": [
     {
       "title": "بررسی دو گام تزکیه و تحلیه در ماه شعبان",
@@ -58,16 +58,28 @@
       "sequence": 69,
       "updated_at": "2026-12-09T17:58:12.109618+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره امکان بازگشت مومنان در رجعت",
+      "summary": "در این بخش درباره بازگشت مومنان در زمان رجعت گفت‌وگو شد. کارشناس استدلال می‌کند هر مؤمنی که با مرگ طبیعی از دنیا رفته باشد، امکان برگشتنش در رجعت وجود دارد و به گفته وی، مؤمن را در این زمینه مخیر می‌کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48359103767-70",
+      "sequence": 70,
+      "updated_at": "2026-12-09T17:58:20.801458+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 67,
-    "editor_attempts": 59,
+    "segments_captured": 71,
+    "segments_transcribed": 68,
+    "editor_attempts": 60,
     "editor_withheld": 58,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-09T17:57:51.444504+00:00"
+    "last_audio_at": "2026-12-09T17:58:16.017614+00:00"
   }
 }
