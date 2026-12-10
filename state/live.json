@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:39:53.261282+00:00",
+  "updated_at": "2026-12-10T16:40:21.146259+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48584061540-50",
-      "sequence": 50,
-      "updated_at": "2026-12-10T16:20:41.591126+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اتصال قرآن و امام عصر در حدیثی از امام باقر",
       "summary": "در این بخش کارشناس به طرح موضوع ارتباط قرآن و امام عصر (عج) در حدیثی منقول از امام باقر علیه‌السلام می‌پردازد. به گفته کارشناس، این حدیث شریف را مرحوم کلینی و مرحوم شیخ صدوق در کتاب کمال‌الدین نقل کرده‌اند و بر اساس آن، روایاتی درباره آیات مرتبط با امام باقر مطرح می‌شود.",
@@ -68,16 +55,29 @@
       "sequence": 94,
       "updated_at": "2026-12-10T16:37:53.152110+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48584061540-100",
+      "sequence": 100,
+      "updated_at": "2026-12-10T16:40:21.146237+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 100,
-    "segments_transcribed": 91,
-    "editor_attempts": 73,
-    "editor_withheld": 62,
-    "topics_published": 13,
+    "segments_captured": 101,
+    "segments_transcribed": 92,
+    "editor_attempts": 74,
+    "editor_withheld": 64,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:39:48.488263+00:00"
+    "last_audio_at": "2026-12-10T16:40:13.765014+00:00"
   }
 }
