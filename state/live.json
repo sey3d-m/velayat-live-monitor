@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:26:19.203908+00:00",
+  "updated_at": "2026-12-10T16:27:01.003441+00:00",
   "items": [
     {
       "title": "بررسی معنای لقب باقرالعلوم و سنت علم‌جویی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 64,
-    "editor_attempts": 50,
-    "editor_withheld": 42,
+    "segments_captured": 68,
+    "segments_transcribed": 66,
+    "editor_attempts": 52,
+    "editor_withheld": 44,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:26:12.798571+00:00"
+    "last_audio_at": "2026-12-10T16:26:55.503189+00:00"
   }
 }
