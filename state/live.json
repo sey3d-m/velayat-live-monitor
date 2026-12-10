@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T14:41:48.277026+00:00",
+  "updated_at": "2026-12-10T14:42:37.703517+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک اعماه ماه شعبان و درک رمضان",
@@ -75,13 +75,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 30,
-    "segments_transcribed": 27,
-    "editor_attempts": 24,
-    "editor_withheld": 23,
+    "segments_captured": 32,
+    "segments_transcribed": 29,
+    "editor_attempts": 26,
+    "editor_withheld": 25,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T14:41:45.126147+00:00"
+    "last_audio_at": "2026-12-10T14:42:34.458724+00:00"
   }
 }
