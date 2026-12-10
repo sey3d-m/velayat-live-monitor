@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:39:26.361607+00:00",
+  "updated_at": "2026-12-10T17:39:36.123613+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک میلاد امام محمد باقر و آغاز ماه رجب",
@@ -58,6 +58,18 @@
       "sequence": 16,
       "updated_at": "2026-12-10T17:36:47.793272+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی روش تربیتی ا معصومان در پاسخ به پرسش‌ها",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که روش تربیتی ائمه معصوم در مواجهه با پرسش‌ها این بوده که بلافاصله پاسخ ندهند تا مخاطب به فکر فرو رود و تشنه یادگیری شود؛ به گفته وی، این تأخیر در پاسخ‌گویی به ماندگاری مطلب در ذهن کمک می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "48601612188-23",
+      "sequence": 23,
+      "updated_at": "2026-12-10T17:39:36.123586+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -65,7 +77,7 @@
     "segments_transcribed": 22,
     "editor_attempts": 18,
     "editor_withheld": 16,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-10T17:39:22.874910+00:00"
