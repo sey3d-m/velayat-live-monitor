@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:40:21.146259+00:00",
+  "updated_at": "2026-12-10T16:40:36.506596+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره اتصال قرآن و امام عصر در حدیثی از امام باقر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 101,
-    "segments_transcribed": 92,
-    "editor_attempts": 74,
+    "segments_captured": 102,
+    "segments_transcribed": 93,
+    "editor_attempts": 75,
     "editor_withheld": 64,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:40:13.765014+00:00"
+    "last_audio_at": "2026-12-10T16:40:31.463983+00:00"
   }
 }
