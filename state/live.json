@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T18:21:49.738495+00:00",
+  "updated_at": "2026-12-10T18:22:16.824338+00:00",
   "items": [
-    {
-      "title": "پرسش درباره ناشناخته‌بودن انسان از دیدگاه دانشمندان",
-      "summary": "در این بخش کارشناس استدلال می‌کند که انسان موجودی ناشناخته است و به گفته وی، دانشمندان و عالمان نیز بر ناشناخته‌بودن ماهیت انسان تأکید دارند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48601612188-52",
-      "sequence": 52,
-      "updated_at": "2026-12-10T17:51:08.429281+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره ویژگی مؤمنان در برابر کفار و جهاد در راه خدا",
       "summary": "در این بخش کارشناس استدلال می‌کند که مؤمنان در برابر یکدیگر فروتن و در برابر یهود، نصارا و کفار سرسخت و نفوذناپذیرند و دست دوستی نمی‌دهند. همچنین بر اساس گفتار مطرح‌شده، آنان به جهاد در راه خدا می‌پردازند.",
@@ -69,16 +57,29 @@
       "sequence": 117,
       "updated_at": "2026-12-10T18:17:04.111308+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48601612188-130",
+      "sequence": 130,
+      "updated_at": "2026-12-10T18:22:16.824311+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 121,
-    "editor_attempts": 114,
-    "editor_withheld": 108,
-    "topics_published": 11,
+    "segments_captured": 131,
+    "segments_transcribed": 122,
+    "editor_attempts": 115,
+    "editor_withheld": 110,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T18:21:46.975595+00:00"
+    "last_audio_at": "2026-12-10T18:22:11.796703+00:00"
   }
 }
