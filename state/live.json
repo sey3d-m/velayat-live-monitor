@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:31:46.894314+00:00",
+  "updated_at": "2026-12-10T16:32:37.333720+00:00",
   "items": [
     {
       "title": "پرسش درباره آگاهی امام از ضمایر در روایت محمد بن مسلم",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 80,
-    "segments_transcribed": 77,
-    "editor_attempts": 62,
+    "segments_captured": 82,
+    "segments_transcribed": 78,
+    "editor_attempts": 63,
     "editor_withheld": 53,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:31:44.461733+00:00"
+    "last_audio_at": "2026-12-10T16:32:33.680571+00:00"
   }
 }
