@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:06:16.003534+00:00",
+  "updated_at": "2026-12-10T16:06:17.459991+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -56,6 +56,18 @@
       "sequence": 14,
       "updated_at": "2026-12-10T16:05:53.193351+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی میزان احادیث منقول از امام باقر و امام صادق علیهماالسلام",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که بیشترین میزان احادیث و سخنان منقول در میان معصومان، متعلق به امام باقر و امام صادق علیهماالسلام است و مجموعه‌ای از کلمات و احادیث از این دو امام بزرگوار روایت شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48584061540-15",
+      "sequence": 15,
+      "updated_at": "2026-12-10T16:06:17.459972+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -63,7 +75,7 @@
     "segments_transcribed": 14,
     "editor_attempts": 9,
     "editor_withheld": 5,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-10T16:06:11.521609+00:00"
