@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:59:54.696060+00:00",
+  "updated_at": "2026-12-10T17:00:44.942195+00:00",
   "items": [
     {
       "title": "پرسش درباره پذیرش قرآن در گفتار کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 139,
-    "editor_attempts": 119,
-    "editor_withheld": 107,
+    "segments_captured": 152,
+    "segments_transcribed": 141,
+    "editor_attempts": 121,
+    "editor_withheld": 109,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:59:48.949758+00:00"
+    "last_audio_at": "2026-12-10T17:00:38.751086+00:00"
   }
 }
