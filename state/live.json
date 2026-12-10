@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T14:40:09.528642+00:00",
+  "updated_at": "2026-12-10T14:40:36.226720+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک اعماه ماه شعبان و درک رمضان",
@@ -59,16 +59,29 @@
       "sequence": 19,
       "updated_at": "2026-12-10T14:37:48.579523+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48565350273-26",
+      "sequence": 26,
+      "updated_at": "2026-12-10T14:40:36.226697+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 23,
-    "editor_attempts": 20,
-    "editor_withheld": 19,
-    "topics_published": 4,
+    "segments_captured": 27,
+    "segments_transcribed": 24,
+    "editor_attempts": 21,
+    "editor_withheld": 21,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T14:40:06.173768+00:00"
+    "last_audio_at": "2026-12-10T14:40:30.981258+00:00"
   }
 }
