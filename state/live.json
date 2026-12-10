@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T18:07:23.125785+00:00",
+  "updated_at": "2026-12-10T18:07:53.262026+00:00",
   "items": [
-    {
-      "title": "بررسی روش تربیتی ا معصومان در پاسخ به پرسش‌ها",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که روش تربیتی ائمه معصوم در مواجهه با پرسش‌ها این بوده که بلافاصله پاسخ ندهند تا مخاطب به فکر فرو رود و تشنه یادگیری شود؛ به گفته وی، این تأخیر در پاسخ‌گویی به ماندگاری مطلب در ذهن کمک می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "48601612188-23",
-      "sequence": 23,
-      "updated_at": "2026-12-10T17:39:36.123586+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,29 @@
       "sequence": 75,
       "updated_at": "2026-12-10T18:00:21.078198+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48601612188-94",
+      "sequence": 94,
+      "updated_at": "2026-12-10T18:07:53.261996+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 94,
-    "segments_transcribed": 92,
-    "editor_attempts": 86,
-    "editor_withheld": 80,
-    "topics_published": 9,
+    "segments_captured": 95,
+    "segments_transcribed": 93,
+    "editor_attempts": 87,
+    "editor_withheld": 82,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T18:07:20.247147+00:00"
+    "last_audio_at": "2026-12-10T18:07:44.898876+00:00"
   }
 }
