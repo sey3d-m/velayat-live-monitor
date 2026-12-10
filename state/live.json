@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "48584061540",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "48601612188",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
-  "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T17:10:09.131327+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48584061540-100",
-      "sequence": 100,
-      "updated_at": "2026-12-10T16:40:21.146237+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی اشتغال به کشاورزی در سیره ائمه معصومین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که داشتن شغل منافاتی با جایگاه دینی ندارد؛ به گفته وی، امیرالمؤمنین، امام باقر و امام صادق علیهم‌السلام شخصاً کشاورزی می‌کردند و در سختی کار می‌کردند، به طوری که امیرالمؤمنین هزاران نخل در مدینه داشت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.92,
-      "id": "48584061540-106",
-      "sequence": 106,
-      "updated_at": "2026-12-10T16:42:42.115487+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48584061540-151",
-      "sequence": 151,
-      "updated_at": "2026-12-10T17:00:48.425653+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ادعای نسبت خویشاوندی و خواستگاری خلیفه دوم",
-      "summary": "در این بخش درباره درستی ادعای ارتباط خویشاوندی با خاندان پیامبر (ص) پرسش شد. کارشناس استدلال می‌کند که شخصی به نام احمد زیائی، از استادان وهابی معاصر، ادعا کرده است خلیفه دوم از دختری در سنین پایین خواستگاری کرده و پاسخ دریافت کرده است؛ این ادعا در این برنامه مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48584061540-153",
-      "sequence": 153,
-      "updated_at": "2026-12-10T17:01:36.656061+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به انقطاع اسباب در قیامت به جز نسبت نبوی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس گفتار نقل‌شده از پیامبر اسلام، تمام اسباب، نسب‌ها و صهرها در روز قیامت منقطع می‌گردند مگر نسب، سبب و صهر خود ایشان. بر اساس این سخن، تعجب حاضران رفع شد و کارشناس توضیح داد که دلیل این امر ازدواج با ام‌کلثوم دختر امیرالمؤمنین علی بن ابی‌طالب است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48584061540-166",
-      "sequence": 166,
-      "updated_at": "2026-12-10T17:07:47.441651+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-10T17:14:43.570259+00:00",
+  "updated_at": "2026-12-10T17:30:00.000303+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 173,
-    "segments_transcribed": 161,
-    "editor_attempts": 136,
-    "editor_withheld": 123,
-    "topics_published": 18,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T17:10:00.801587+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
