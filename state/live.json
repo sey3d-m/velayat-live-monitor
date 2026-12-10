@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T18:25:00.884439+00:00",
+  "updated_at": "2026-12-10T18:25:48.123164+00:00",
   "items": [
     {
       "title": "پرسش درباره ویژگی مؤمنان در برابر کفار و جهاد در راه خدا",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 138,
+    "segments_captured": 140,
     "segments_transcribed": 129,
     "editor_attempts": 122,
-    "editor_withheld": 116,
+    "editor_withheld": 117,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T18:24:57.519573+00:00"
+    "last_audio_at": "2026-12-10T18:25:46.749384+00:00"
   }
 }
