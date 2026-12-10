@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T17:02:17.737552+00:00",
+  "updated_at": "2026-12-10T17:03:04.525873+00:00",
   "items": [
     {
       "title": "پرسش درباره اتهامات و استناد به آیات قرآن در سخنان کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 156,
-    "segments_transcribed": 144,
-    "editor_attempts": 124,
-    "editor_withheld": 111,
+    "segments_captured": 158,
+    "segments_transcribed": 146,
+    "editor_attempts": 125,
+    "editor_withheld": 112,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T17:02:11.932971+00:00"
+    "last_audio_at": "2026-12-10T17:03:00.393565+00:00"
   }
 }
