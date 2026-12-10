@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T14:34:34.485575+00:00",
+  "updated_at": "2026-12-10T14:34:44.962916+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک اعماه ماه شعبان و درک رمضان",
@@ -20,16 +20,29 @@
       "sequence": 6,
       "updated_at": "2026-12-10T14:32:44.751931+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره لزوم کسب رضایت امام عصر در آغاز روز",
+      "summary": "در این بخش کارشناس تأکید می‌کند که در آغاز روز باید مراقب باشیم تا کارهایی از ما سر نزند که موجب رنجش امام عصر (عج) شود و روزمان با رضایتخت آن حضرت سپری گردد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48565350273-11",
+      "sequence": 11,
+      "updated_at": "2026-12-10T14:34:44.962890+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 12,
     "segments_transcribed": 9,
     "editor_attempts": 7,
-    "editor_withheld": 6,
-    "topics_published": 1,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
+    "editor_withheld": 7,
+    "topics_published": 2,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
     "last_audio_at": "2026-12-10T14:34:31.031614+00:00"
   }
 }
