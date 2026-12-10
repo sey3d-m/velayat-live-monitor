@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:15:52.512600+00:00",
+  "updated_at": "2026-12-10T16:16:40.631819+00:00",
   "items": [
     {
       "title": "بررسی تحول علمی زمان امام سجاد علیه‌السلام",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 38,
-    "editor_attempts": 25,
-    "editor_withheld": 18,
+    "segments_captured": 42,
+    "segments_transcribed": 40,
+    "editor_attempts": 27,
+    "editor_withheld": 20,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:15:47.448121+00:00"
+    "last_audio_at": "2026-12-10T16:16:36.219025+00:00"
   }
 }
