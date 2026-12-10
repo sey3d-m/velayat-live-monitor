@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T18:18:39.423643+00:00",
+  "updated_at": "2026-12-10T18:19:22.116964+00:00",
   "items": [
     {
       "title": "پرسش درباره ناشناخته‌بودن انسان از دیدگاه دانشمندان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 113,
-    "editor_attempts": 106,
-    "editor_withheld": 100,
+    "segments_captured": 124,
+    "segments_transcribed": 115,
+    "editor_attempts": 108,
+    "editor_withheld": 102,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T18:18:36.146549+00:00"
+    "last_audio_at": "2026-12-10T18:19:19.353548+00:00"
   }
 }
