@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "48565350273",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T14:32:12.703893+00:00",
-  "items": [],
+  "updated_at": "2026-12-10T14:32:44.751954+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تبریک اعماه ماه شعبان و درک رمضان",
+      "summary": "در این بخش، کارشناس به مناسبت ماه‌های میلاد امام حسین و حضرت مهدی (عج) و در آستانه ماه مبارک رمضان، ابراز امیدواری می‌کند که خداوند توفیق درک لحظه‌به‌لحظه این ایام را بدهد و ذکر استغفار را سفارش می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48565350273-6",
+      "sequence": 6,
+      "updated_at": "2026-12-10T14:32:44.751931+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 3,
-    "editor_attempts": 2,
-    "editor_withheld": 1,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-10T14:32:08.949792+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 4,
+    "editor_attempts": 3,
+    "editor_withheld": 3,
+    "topics_published": 1,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-10T14:32:33.255311+00:00"
   }
 }
