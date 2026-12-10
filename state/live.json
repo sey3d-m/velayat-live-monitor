@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:33:49.561895+00:00",
+  "updated_at": "2026-12-10T17:34:36.037979+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک میلاد امام محمد باقر و آغاز ماه رجب",
@@ -35,13 +35,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 8,
-    "editor_attempts": 5,
-    "editor_withheld": 4,
+    "segments_captured": 12,
+    "segments_transcribed": 10,
+    "editor_attempts": 7,
+    "editor_withheld": 5,
     "topics_published": 2,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-10T17:33:44.618116+00:00"
+    "last_audio_at": "2026-12-10T17:34:33.621483+00:00"
   }
 }
