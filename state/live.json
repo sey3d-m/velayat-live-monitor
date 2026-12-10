@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:36:14.143589+00:00",
+  "updated_at": "2026-12-10T17:36:47.793300+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک میلاد امام محمد باقر و آغاز ماه رجب",
@@ -45,16 +45,29 @@
       "sequence": 12,
       "updated_at": "2026-12-10T17:35:08.801795+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد به آیه خلقت انسان و علم اسماء",
+      "summary": "در این بخش، کارشناس به پرسش فرشتگان درباره خلقت انسان و خونریزی اشاره می‌کند و استدلال می‌کند که خداوند با عبارت انی اعلم ما لا تعلمون و آموزش اسماء به آدم، پاسخ ملائکه را داد؛ هرچند جزئیات این استدلال در رونوشت ناقص است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48601612188-16",
+      "sequence": 16,
+      "updated_at": "2026-12-10T17:36:47.793272+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 14,
-    "editor_attempts": 10,
-    "editor_withheld": 8,
-    "topics_published": 3,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-10T17:36:11.620075+00:00"
+    "segments_captured": 17,
+    "segments_transcribed": 15,
+    "editor_attempts": 11,
+    "editor_withheld": 10,
+    "topics_published": 4,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-10T17:36:36.863393+00:00"
   }
 }
