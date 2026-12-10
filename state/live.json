@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:50:34.982194+00:00",
+  "updated_at": "2026-12-10T17:51:08.429299+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48601612188-9",
-      "sequence": 9,
-      "updated_at": "2026-12-10T17:33:49.561873+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره هدیه معارفی در شب میلاد امام باقر علیه‌السلام",
       "summary": "در این بخش، مجری درباره فرا رسیدن شب میلاد امام باقر علیه‌السلام پرسش می‌کند و از کارشناس برنامه می‌خواهد هدیه یا نکته‌ای معارفی برای بینندگان بیان کند تا بحث آغاز شود.",
@@ -71,16 +58,28 @@
       "sequence": 36,
       "updated_at": "2026-12-10T17:44:45.315326+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ناشناخته‌بودن انسان از دیدگاه دانشمندان",
+      "summary": "در این بخش کارشناس استدلال می‌کند که انسان موجودی ناشناخته است و به گفته وی، دانشمندان و عالمان نیز بر ناشناخته‌بودن ماهیت انسان تأکید دارند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48601612188-52",
+      "sequence": 52,
+      "updated_at": "2026-12-10T17:51:08.429281+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 50,
-    "editor_attempts": 44,
-    "editor_withheld": 41,
-    "topics_published": 6,
+    "segments_captured": 53,
+    "segments_transcribed": 51,
+    "editor_attempts": 45,
+    "editor_withheld": 42,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T17:50:32.074775+00:00"
+    "last_audio_at": "2026-12-10T17:50:56.885647+00:00"
   }
 }
