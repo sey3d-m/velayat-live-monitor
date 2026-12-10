@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:05:25.404378+00:00",
+  "updated_at": "2026-12-10T16:05:53.193371+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -44,16 +44,28 @@
       "sequence": 12,
       "updated_at": "2026-12-10T16:05:12.900673+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تحول علمی زمان امام سجاد علیه‌السلام",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که با توجه به شرایط سیاسی و اجتماعی دوران امام سجاد علیه‌السلام و تلاش امویان، فرصتی پدیدار شد که تحولی در توسعه دانش و علوم مختلف مرتبط با اهل‌بیت شکل بگیرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48584061540-14",
+      "sequence": 14,
+      "updated_at": "2026-12-10T16:05:53.193351+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 12,
-    "editor_attempts": 7,
+    "segments_captured": 15,
+    "segments_transcribed": 13,
+    "editor_attempts": 8,
     "editor_withheld": 5,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-10T16:05:21.952926+00:00"
+    "last_audio_at": "2026-12-10T16:05:46.718086+00:00"
   }
 }
