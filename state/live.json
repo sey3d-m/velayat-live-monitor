@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:20:39.747350+00:00",
+  "updated_at": "2026-12-10T16:20:41.591146+00:00",
   "items": [
-    {
-      "title": "بررسی تحول علمی زمان امام سجاد علیه‌السلام",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که با توجه به شرایط سیاسی و اجتماعی دوران امام سجاد علیه‌السلام و تلاش امویان، فرصتی پدیدار شد که تحولی در توسعه دانش و علوم مختلف مرتبط با اهل‌بیت شکل بگیرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48584061540-14",
-      "sequence": 14,
-      "updated_at": "2026-12-10T16:05:53.193351+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی میزان احادیث منقول از امام باقر و امام صادق علیهماالسلام",
       "summary": "در این بخش، کارشناس استدلال می‌کند که بیشترین میزان احادیث و سخنان منقول در میان معصومان، متعلق به امام باقر و امام صادق علیهماالسلام است و مجموعه‌ای از کلمات و احادیث از این دو امام بزرگوار روایت شده است.",
@@ -68,14 +56,27 @@
       "sequence": 26,
       "updated_at": "2026-12-10T16:10:41.254361+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48584061540-50",
+      "sequence": 50,
+      "updated_at": "2026-12-10T16:20:41.591126+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 52,
     "segments_transcribed": 50,
     "editor_attempts": 36,
-    "editor_withheld": 29,
-    "topics_published": 8,
+    "editor_withheld": 30,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-10T16:20:35.465839+00:00"
