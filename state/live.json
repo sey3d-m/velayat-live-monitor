@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T14:56:13.092051+00:00",
+  "updated_at": "2026-12-10T14:56:38.902969+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تبریک اعماه ماه شعبان و درک رمضان",
-      "summary": "در این بخش، کارشناس به مناسبت ماه‌های میلاد امام حسین و حضرت مهدی (عج) و در آستانه ماه مبارک رمضان، ابراز امیدواری می‌کند که خداوند توفیق درک لحظه‌به‌لحظه این ایام را بدهد و ذکر استغفار را سفارش می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48565350273-6",
-      "sequence": 6,
-      "updated_at": "2026-12-10T14:32:44.751931+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره لزوم کسب رضایت امام عصر در آغاز روز",
       "summary": "در این بخش کارشناس تأکید می‌کند که در آغاز روز باید مراقب باشیم تا کارهایی از ما سر نزند که موجب رنجش امام عصر (عج) شود و روزمان با رضایتخت آن حضرت سپری گردد.",
@@ -72,16 +59,29 @@
       "sequence": 26,
       "updated_at": "2026-12-10T14:40:36.226697+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48565350273-66",
+      "sequence": 66,
+      "updated_at": "2026-12-10T14:56:38.902944+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 63,
-    "editor_attempts": 59,
-    "editor_withheld": 58,
-    "topics_published": 5,
+    "segments_captured": 67,
+    "segments_transcribed": 64,
+    "editor_attempts": 60,
+    "editor_withheld": 60,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T14:56:09.212889+00:00"
+    "last_audio_at": "2026-12-10T14:56:34.509341+00:00"
   }
 }
