@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "48565350273",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T15:39:19.692164+00:00",
+  "updated_at": "2026-12-10T15:40:06.701690+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -75,13 +75,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 159,
+    "segments_captured": 175,
+    "segments_transcribed": 160,
     "editor_attempts": 140,
     "editor_withheld": 140,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T15:39:17.874160+00:00"
+    "last_audio_at": "2026-12-10T15:39:42.842678+00:00"
   }
 }
