@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:27:49.906251+00:00",
+  "updated_at": "2026-12-10T16:28:16.298396+00:00",
   "items": [
-    {
-      "title": "بررسی معنای لقب باقرالعلوم و سنت علم‌جویی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که توجه به لقب حضرت باقرالعلوم، یعنی شکافنده دانش، بیان‌گر ارزش، سیره و سنت علم‌جویی و علم‌گستر است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48584061540-22",
-      "sequence": 22,
-      "updated_at": "2026-12-10T16:09:27.690884+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی سند حدیث شیخ صدوق در کمال‌الدین از امام باقر",
       "summary": "در این بخش، کارشناس درباره استفاده از حدیثی منروشت از شیخ صدوق در کتاب کمال‌الدین از امام باقر علیه‌السلام سخن می‌گوید. او استدلال می‌کند که این روایت دارای سند بسیار معتبری است و راوی آن، محمد بن مسلم ثقفی، شخصیتی جلیل‌القدر است که به محضر امام باقر علیه‌السلام شرفیاب شده است.",
@@ -69,16 +56,28 @@
       "sequence": 52,
       "updated_at": "2026-12-10T16:21:06.475477+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره پذیرش قرآن در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس با اشاره به صبر نداشتن فردی به نام موسی و دیده شدن عجایب، درباره پذیرش یا عدم پذیرش قرآن توسط مخاطبان استدلال می‌کند و از منتقدان می‌خواهد اگر قرآن را قبول ندارند، صراحتاً اعلام کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48584061540-70",
+      "sequence": 70,
+      "updated_at": "2026-12-10T16:28:16.298374+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 68,
-    "editor_attempts": 54,
-    "editor_withheld": 46,
-    "topics_published": 10,
+    "segments_captured": 71,
+    "segments_transcribed": 69,
+    "editor_attempts": 55,
+    "editor_withheld": 47,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:27:44.942877+00:00"
+    "last_audio_at": "2026-12-10T16:28:09.437483+00:00"
   }
 }
