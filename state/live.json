@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:44:14.724186+00:00",
+  "updated_at": "2026-12-10T17:44:45.315353+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تبریک میلاد امام محمد باقر و آغاز ماه رجب",
-      "summary": "در این بخش کارشناس شبکه ولایت میلاد امام محمد باقر و فرا رسیدن ماه رجب را به مخاطبان تبریک می‌گوید و در ادامه برنامه هیئت قرآنی آغاز می‌گردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "48601612188-8",
-      "sequence": 8,
-      "updated_at": "2026-12-10T17:33:31.781174+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,29 @@
       "sequence": 23,
       "updated_at": "2026-12-10T17:39:36.123586+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48601612188-36",
+      "sequence": 36,
+      "updated_at": "2026-12-10T17:44:45.315326+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 34,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
-    "topics_published": 5,
+    "segments_captured": 37,
+    "segments_transcribed": 35,
+    "editor_attempts": 30,
+    "editor_withheld": 28,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T17:44:11.726916+00:00"
+    "last_audio_at": "2026-12-10T17:44:36.489055+00:00"
   }
 }
