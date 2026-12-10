@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "48601612188",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:32:58.934077+00:00",
-  "items": [],
+  "updated_at": "2026-12-10T17:33:31.781196+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تبریک میلاد امام محمد باقر و آغاز ماه رجب",
+      "summary": "در این بخش کارشناس شبکه ولایت میلاد امام محمد باقر و فرا رسیدن ماه رجب را به مخاطبان تبریک می‌گوید و در ادامه برنامه هیئت قرآنی آغاز می‌گردد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "48601612188-8",
+      "sequence": 8,
+      "updated_at": "2026-12-10T17:33:31.781174+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 8,
-    "segments_transcribed": 6,
-    "editor_attempts": 3,
-    "editor_withheld": 2,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-10T17:32:56.118557+00:00"
+    "segments_captured": 9,
+    "segments_transcribed": 7,
+    "editor_attempts": 4,
+    "editor_withheld": 3,
+    "topics_published": 1,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-10T17:33:20.095612+00:00"
   }
 }
