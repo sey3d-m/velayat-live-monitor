@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T18:05:50.961414+00:00",
+  "updated_at": "2026-12-10T18:06:34.939691+00:00",
   "items": [
     {
       "title": "بررسی روش تربیتی ا معصومان در پاسخ به پرسش‌ها",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 90,
-    "segments_transcribed": 88,
-    "editor_attempts": 82,
-    "editor_withheld": 76,
+    "segments_captured": 92,
+    "segments_transcribed": 90,
+    "editor_attempts": 84,
+    "editor_withheld": 78,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T18:05:47.977168+00:00"
+    "last_audio_at": "2026-12-10T18:06:31.706099+00:00"
   }
 }
