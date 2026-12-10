@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:28:16.298396+00:00",
+  "updated_at": "2026-12-10T16:28:38.666088+00:00",
   "items": [
     {
       "title": "بررسی سند حدیث شیخ صدوق در کمال‌الدین از امام باقر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 71,
-    "segments_transcribed": 69,
-    "editor_attempts": 55,
+    "segments_captured": 72,
+    "segments_transcribed": 70,
+    "editor_attempts": 56,
     "editor_withheld": 47,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:28:09.437483+00:00"
+    "last_audio_at": "2026-12-10T16:28:33.628013+00:00"
   }
 }
