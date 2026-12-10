@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:03:55.033908+00:00",
+  "updated_at": "2026-12-10T16:03:56.673896+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -20,6 +20,18 @@
       "sequence": 3,
       "updated_at": "2026-12-10T16:01:41.457750+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره اهمیت و اعمال شب اول ماه رجب",
+      "summary": "در این بخش کارشناس درباره عظمت ماه رجب و اعمال شب اول آن سخن می‌گوید. به گفته وی، شب اول ماه رجب از جمله شب‌هایی است که احیا، بیداری و عبادت شامل دعا، نماز و تلاوت قرآن در آن مورد تأکید قرار گرفته است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48584061540-9",
+      "sequence": 9,
+      "updated_at": "2026-12-10T16:03:56.673873+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -27,7 +39,7 @@
     "segments_transcribed": 8,
     "editor_attempts": 5,
     "editor_withheld": 4,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-10T16:03:50.846356+00:00"
