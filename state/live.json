@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:04:43.171034+00:00",
+  "updated_at": "2026-12-10T16:05:12.900695+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -32,16 +32,28 @@
       "sequence": 9,
       "updated_at": "2026-12-10T16:03:56.673873+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی دلیل لقب امام باقر (ع) بر اساس حدیث جابر",
+      "summary": "در این بخش کارشناس استدلال می‌کند که لقب امام باقر (علیه‌السلام) به دلیل توسع در علم و شکافتن علوم اهل‌بیت (ع) است؛ و در ادامه به حدیث نقل‌شده از پیامبر اکرم (ص) از طریق جابر در این زمینه استناد می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48584061540-12",
+      "sequence": 12,
+      "updated_at": "2026-12-10T16:05:12.900673+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 12,
-    "segments_transcribed": 10,
-    "editor_attempts": 6,
+    "segments_captured": 13,
+    "segments_transcribed": 11,
+    "editor_attempts": 7,
     "editor_withheld": 5,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-10T16:04:39.504176+00:00"
+    "last_audio_at": "2026-12-10T16:04:57.568085+00:00"
   }
 }
