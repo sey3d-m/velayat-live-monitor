@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:51:08.429299+00:00",
+  "updated_at": "2026-12-10T17:51:26.264882+00:00",
   "items": [
     {
       "title": "پرسش درباره هدیه معارفی در شب میلاد امام باقر علیه‌السلام",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 51,
-    "editor_attempts": 45,
+    "segments_captured": 54,
+    "segments_transcribed": 52,
+    "editor_attempts": 46,
     "editor_withheld": 42,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T17:50:56.885647+00:00"
+    "last_audio_at": "2026-12-10T17:51:21.311612+00:00"
   }
 }
