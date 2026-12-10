@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T17:00:44.942195+00:00",
+  "updated_at": "2026-12-10T17:00:48.425676+00:00",
   "items": [
-    {
-      "title": "پرسش درباره پذیرش قرآن در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس با اشاره به صبر نداشتن فردی به نام موسی و دیده شدن عجایب، درباره پذیرش یا عدم پذیرش قرآن توسط مخاطبان استدلال می‌کند و از منتقدان می‌خواهد اگر قرآن را قبول ندارند، صراحتاً اعلام کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48584061540-70",
-      "sequence": 70,
-      "updated_at": "2026-12-10T16:28:16.298374+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ضرورت حضور معصوم در آیات سوره بقره و نحل",
       "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس آیات سوره بقره و نحل، حجت خدا بدون حضور شاهد معصوم تمام نمی‌شود. به گفته وی، بدون وجود شاهد معصوم، حجت الهی کامل نخواهد بود.",
@@ -68,14 +56,27 @@
       "sequence": 106,
       "updated_at": "2026-12-10T16:42:42.115487+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48584061540-151",
+      "sequence": 151,
+      "updated_at": "2026-12-10T17:00:48.425653+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 152,
     "segments_transcribed": 141,
     "editor_attempts": 121,
-    "editor_withheld": 109,
-    "topics_published": 15,
+    "editor_withheld": 110,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-10T17:00:38.751086+00:00"
