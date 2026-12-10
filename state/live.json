@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T15:44:46.933939+00:00",
-  "updated_at": "2026-12-10T16:09:52.909020+00:00",
+  "updated_at": "2026-12-10T16:10:14.765990+00:00",
   "items": [
     {
       "title": "بررسی دلیل لقب امام باقر (ع) بر اساس حدیث جابر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 25,
-    "segments_transcribed": 23,
+    "segments_captured": 26,
+    "segments_transcribed": 24,
     "editor_attempts": 14,
     "editor_withheld": 9,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T16:09:45.307582+00:00"
+    "last_audio_at": "2026-12-10T16:10:10.503182+00:00"
   }
 }
