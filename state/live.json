@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T17:14:43.570259+00:00",
-  "updated_at": "2026-12-10T17:57:50.733941+00:00",
+  "updated_at": "2026-12-10T17:58:23.404882+00:00",
   "items": [
-    {
-      "title": "پرسش درباره هدیه معارفی در شب میلاد امام باقر علیه‌السلام",
-      "summary": "در این بخش، مجری درباره فرا رسیدن شب میلاد امام باقر علیه‌السلام پرسش می‌کند و از کارشناس برنامه می‌خواهد هدیه یا نکته‌ای معارفی برای بینندگان بیان کند تا بحث آغاز شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48601612188-12",
-      "sequence": 12,
-      "updated_at": "2026-12-10T17:35:08.801795+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد به آیه خلقت انسان و علم اسماء",
       "summary": "در این بخش، کارشناس به پرسش فرشتگان درباره خلقت انسان و خونریزی اشاره می‌کند و استدلال می‌کند که خداوند با عبارت انی اعلم ما لا تعلمون و آموزش اسماء به آدم، پاسخ ملائکه را داد؛ هرچند جزئیات این استدلال در رونوشت ناقص است.",
@@ -70,16 +57,28 @@
       "sequence": 52,
       "updated_at": "2026-12-10T17:51:08.429281+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ویژگی مؤمنان در برابر کفار و جهاد در راه خدا",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مؤمنان در برابر یکدیگر فروتن و در برابر یهود، نصارا و کفار سرسخت و نفوذناپذیرند و دست دوستی نمی‌دهند. همچنین بر اساس گفتار مطرح‌شده، آنان به جهاد در راه خدا می‌پردازند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48601612188-70",
+      "sequence": 70,
+      "updated_at": "2026-12-10T17:58:23.404856+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 68,
-    "editor_attempts": 62,
-    "editor_withheld": 58,
-    "topics_published": 7,
+    "segments_captured": 71,
+    "segments_transcribed": 69,
+    "editor_attempts": 63,
+    "editor_withheld": 59,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-10T17:57:47.818926+00:00"
+    "last_audio_at": "2026-12-10T17:58:12.560724+00:00"
   }
 }
