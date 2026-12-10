@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-10",
   "started_at": "2026-12-10T14:14:56.578990+00:00",
-  "updated_at": "2026-12-10T15:01:48.263446+00:00",
+  "updated_at": "2026-12-10T15:01:51.003794+00:00",
   "items": [
-    {
-      "title": "پرسش درباره لزوم کسب رضایت امام عصر در آغاز روز",
-      "summary": "در این بخش کارشناس تأکید می‌کند که در آغاز روز باید مراقب باشیم تا کارهایی از ما سر نزند که موجب رنجش امام عصر (عج) شود و روزمان با رضایتخت آن حضرت سپری گردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48565350273-11",
-      "sequence": 11,
-      "updated_at": "2026-12-10T14:34:44.962890+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره تربیت و اخلاق",
       "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -72,14 +59,27 @@
       "sequence": 66,
       "updated_at": "2026-12-10T14:56:38.902944+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48565350273-79",
+      "sequence": 79,
+      "updated_at": "2026-12-10T15:01:51.003768+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 80,
     "segments_transcribed": 77,
     "editor_attempts": 73,
-    "editor_withheld": 72,
-    "topics_published": 6,
+    "editor_withheld": 73,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-10T15:01:44.202885+00:00"
