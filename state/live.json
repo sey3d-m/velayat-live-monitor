@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:45:03.140746+00:00",
+  "updated_at": "2026-12-12T17:45:30.242137+00:00",
   "items": [
-    {
-      "title": "پرسش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره در برنامه پرسش و پاسخ",
-      "summary": "در این بخش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره و استواری بر صراط مستقیم به برکت صلوات بر پیامبر و خاندانش گفتگو شد. همچنین آغاز برنامه پرسش و پاسخ اعتقادی و حضور کارشناس برنامه برای پاسخگویی به تماس‌های زندگان اعلام شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49002455063-9",
-      "sequence": 9,
-      "updated_at": "2026-12-12T17:33:54.429016+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ویژگی‌های زیارت جامعه کبیر در امام‌شناسی",
       "summary": "در این بخش کارشناس استدلال می‌کند که دوره غیبت امام برای آمادگی شیعیان آغاز شد و آثار فراوانی از امام هادی (ع) برجای ماند. به گفته کارشناس، در زمینه امام‌شناسی هیچ متنی بهتر و بی‌نظیرتر از زیارت جامعه کبیر یافت نخواهد شد.",
@@ -69,16 +57,29 @@
       "sequence": 34,
       "updated_at": "2026-12-12T17:43:52.371435+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49002455063-38",
+      "sequence": 38,
+      "updated_at": "2026-12-12T17:45:30.242110+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 38,
-    "segments_transcribed": 33,
-    "editor_attempts": 26,
-    "editor_withheld": 23,
-    "topics_published": 5,
+    "segments_captured": 39,
+    "segments_transcribed": 34,
+    "editor_attempts": 27,
+    "editor_withheld": 24,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:45:01.318354+00:00"
+    "last_audio_at": "2026-12-12T17:45:25.521409+00:00"
   }
 }
