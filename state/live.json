@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:12:39.955082+00:00",
+  "updated_at": "2026-12-12T16:13:05.821396+00:00",
   "items": [
-    {
-      "title": "پرسش درباره شیوه استدلال خاخام یهودی بر برگزیدگی بنی‌اسرائیل",
-      "summary": "در این بخش کارشناس پیشنهاد می‌کند برای بررسی شیوه استدلال یک خاخام یهودی درباره برگزیدگی خاص و ویژه بنی‌اسرائیل، کلیپی از او پخش شود تا مورد گفتگو و بررسی قرار گیرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48993209463-21",
-      "sequence": 21,
-      "updated_at": "2026-12-12T16:08:43.596405+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای مخالفت با قوم اسرائیل به عنوان مخالفت با انتخاب خدا",
       "summary": "در این بخش کارشناس استدلال می‌کند که هرگونه مخالفت با قوم اسرائیل به معنای دشمنی با انتخاب خداوند است؛ زیرا به گفته وی، خداوند این قوم را برگزیده است و مخالفت با آنان در واقع مخالفت با خود پروردگار محسوب می‌شود.",
@@ -69,16 +56,28 @@
       "sequence": 30,
       "updated_at": "2026-12-12T16:12:16.932583+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره معنای اصطلاح پسر خدا در نسبت با بنی‌اسرائیل",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که تعبیر پسر خدا درباره بنی‌اسرائیل به معنای فرزند حقیقی نیست، بلکه به این دلیل است که خداوند پدر، مالک و آفریدگار آنان بوده و ایشان مخلوق ویژه‌اش محسوب می‌شوند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-32",
+      "sequence": 32,
+      "updated_at": "2026-12-12T16:13:05.821374+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 30,
-    "editor_attempts": 28,
-    "editor_withheld": 17,
-    "topics_published": 14,
+    "segments_captured": 33,
+    "segments_transcribed": 31,
+    "editor_attempts": 29,
+    "editor_withheld": 18,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:12:36.393322+00:00"
+    "last_audio_at": "2026-12-12T16:13:01.539983+00:00"
   }
 }
