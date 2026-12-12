@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:27:33.537320+00:00",
+  "updated_at": "2026-12-12T15:27:34.976862+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48984203820-103",
-      "sequence": 103,
-      "updated_at": "2026-12-12T15:11:29.998792+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز جماعت",
       "summary": "در این بخش از برنامه، موضوع «نماز جماعت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,6 +58,18 @@
       "sequence": 129,
       "updated_at": "2026-12-12T15:21:58.352197+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تکلیف فرد ناتوان از پرداخت کفاره روزه",
+      "summary": "در این بخش کارشناس به پرسش درباره تکلیف فردی پرداخته که توان مالی برای پرداخت کفاره روزه ندارد و کسی هم نیست که به او کمک کند. به گفته کارشناس، در چنین شرایطی تکلیف از شخص ساقط می‌شود و تنها باید توبه و استغفار کند تا پرونده آن بسته شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48984203820-143",
+      "sequence": 143,
+      "updated_at": "2026-12-12T15:27:34.976844+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -78,7 +77,7 @@
     "segments_transcribed": 129,
     "editor_attempts": 120,
     "editor_withheld": 108,
-    "topics_published": 20,
+    "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-12T15:27:26.703374+00:00"
