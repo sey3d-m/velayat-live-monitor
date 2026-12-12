@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:36:16.120482+00:00",
+  "updated_at": "2026-12-12T14:36:17.797720+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زمزمه و احکام شبکه ولایت",
@@ -20,6 +20,18 @@
       "sequence": 13,
       "updated_at": "2026-12-12T14:36:10.097809+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی زیارت جامعه کبیره و غدیریه به عنوان یادگار امام هادی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که امام هادی علیه‌السلام با به یادگار گذاشتن زیارت جامعه کبیره، زمینه امام‌شناسی کامل را فراهم کرده است. همچنین اشاره شد که زیارت غدیریه نیز از یادگارهای این امام معصوم است که در روز عید غدیر خوانده می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48984203820-15",
+      "sequence": 15,
+      "updated_at": "2026-12-12T14:36:17.797697+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -27,7 +39,7 @@
     "segments_transcribed": 7,
     "editor_attempts": 5,
     "editor_withheld": 4,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-12T14:36:11.999633+00:00"
