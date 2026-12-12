@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:03:10.341352+00:00",
+  "updated_at": "2026-12-12T16:03:32.692153+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز شهادت امام هادی علیه‌السلام",
@@ -31,16 +31,28 @@
       "sequence": 6,
       "updated_at": "2026-12-12T16:02:43.912660+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تسلیت شهادت امام هادی علیه‌السلام",
+      "summary": "در این بخش، کارشناس در ابتدای برنامه شهادت امام هادی علیه‌السلام را به محضر امام زمان عجل‌الله تعالی فرجه الشریف و تمامی شیعیان و محبان اهل‌بیت تسلیت عرض نمود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-8",
+      "sequence": 8,
+      "updated_at": "2026-12-12T16:03:32.692133+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 8,
-    "segments_transcribed": 6,
-    "editor_attempts": 5,
-    "editor_withheld": 2,
-    "topics_published": 2,
+    "segments_captured": 9,
+    "segments_transcribed": 7,
+    "editor_attempts": 6,
+    "editor_withheld": 3,
+    "topics_published": 3,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-12T16:03:03.531169+00:00"
+    "last_audio_at": "2026-12-12T16:03:28.116332+00:00"
   }
 }
