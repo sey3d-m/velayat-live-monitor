@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:40:15.738739+00:00",
+  "updated_at": "2026-12-12T14:40:40.810363+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زمزمه و احکام شبکه ولایت",
@@ -58,16 +58,29 @@
       "sequence": 19,
       "updated_at": "2026-12-12T14:38:59.930772+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48984203820-26",
+      "sequence": 26,
+      "updated_at": "2026-12-12T14:40:40.810339+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 17,
-    "editor_attempts": 13,
-    "editor_withheld": 11,
-    "topics_published": 4,
+    "segments_captured": 27,
+    "segments_transcribed": 18,
+    "editor_attempts": 14,
+    "editor_withheld": 13,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T14:40:11.054032+00:00"
+    "last_audio_at": "2026-12-12T14:40:35.080688+00:00"
   }
 }
