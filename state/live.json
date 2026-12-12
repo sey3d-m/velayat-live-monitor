@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:57:05.773954+00:00",
+  "updated_at": "2026-12-12T14:58:02.472433+00:00",
   "items": [
     {
       "title": "بررسی احکام مستحبات و کیفیت خواندن نماز شب",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 57,
-    "editor_attempts": 51,
-    "editor_withheld": 44,
+    "segments_captured": 70,
+    "segments_transcribed": 59,
+    "editor_attempts": 53,
+    "editor_withheld": 46,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T14:57:01.670069+00:00"
+    "last_audio_at": "2026-12-12T14:57:49.759419+00:00"
   }
 }
