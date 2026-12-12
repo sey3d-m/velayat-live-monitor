@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:58:13.430426+00:00",
+  "updated_at": "2026-12-12T16:59:03.539817+00:00",
   "items": [
     {
       "title": "بررسی آیه هجده سوره مائده درباره ادعای یهود و نصارا",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 146,
-    "segments_transcribed": 140,
-    "editor_attempts": 132,
-    "editor_withheld": 88,
+    "segments_captured": 148,
+    "segments_transcribed": 142,
+    "editor_attempts": 134,
+    "editor_withheld": 90,
     "topics_published": 48,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:58:11.144856+00:00"
+    "last_audio_at": "2026-12-12T16:59:00.123424+00:00"
   }
 }
