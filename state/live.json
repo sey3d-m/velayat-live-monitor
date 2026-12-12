@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:49:29.927080+00:00",
+  "updated_at": "2026-12-12T16:50:16.908618+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره استناد به عمل پدران و تفاوت عمل کارشناس با آن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 122,
-    "editor_attempts": 119,
-    "editor_withheld": 80,
+    "segments_captured": 126,
+    "segments_transcribed": 123,
+    "editor_attempts": 120,
+    "editor_withheld": 82,
     "topics_published": 43,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:49:25.629830+00:00"
+    "last_audio_at": "2026-12-12T16:50:15.230554+00:00"
   }
 }
