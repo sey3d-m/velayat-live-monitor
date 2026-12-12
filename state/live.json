@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:06:43.270544+00:00",
+  "updated_at": "2026-12-12T16:07:07.354050+00:00",
   "items": [
     {
       "title": "بررسی تسلیت شهادت امام هادی علیه‌السلام",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 17,
-    "segments_transcribed": 15,
-    "editor_attempts": 14,
+    "segments_captured": 18,
+    "segments_transcribed": 16,
+    "editor_attempts": 15,
     "editor_withheld": 9,
     "topics_published": 7,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-12T16:06:38.905082+00:00"
+    "last_audio_at": "2026-12-12T16:07:03.753084+00:00"
   }
 }
