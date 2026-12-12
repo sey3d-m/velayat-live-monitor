@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:36:17.797720+00:00",
+  "updated_at": "2026-12-12T14:36:41.456529+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زمزمه و احکام شبکه ولایت",
@@ -32,16 +32,29 @@
       "sequence": 15,
       "updated_at": "2026-12-12T14:36:17.797697+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48984203820-16",
+      "sequence": 16,
+      "updated_at": "2026-12-12T14:36:41.456502+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 7,
-    "editor_attempts": 5,
-    "editor_withheld": 4,
-    "topics_published": 2,
+    "segments_captured": 17,
+    "segments_transcribed": 8,
+    "editor_attempts": 6,
+    "editor_withheld": 5,
+    "topics_published": 3,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-12T14:36:11.999633+00:00"
+    "last_audio_at": "2026-12-12T14:36:36.245265+00:00"
   }
 }
