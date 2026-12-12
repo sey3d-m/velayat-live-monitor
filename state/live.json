@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:03:50.678249+00:00",
+  "updated_at": "2026-12-12T16:04:16.363278+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز شهادت امام هادی علیه‌السلام",
@@ -43,16 +43,29 @@
       "sequence": 8,
       "updated_at": "2026-12-12T16:03:32.692133+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48993209463-10",
+      "sequence": 10,
+      "updated_at": "2026-12-12T16:04:16.363259+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 8,
-    "editor_attempts": 7,
-    "editor_withheld": 3,
-    "topics_published": 3,
+    "segments_captured": 11,
+    "segments_transcribed": 9,
+    "editor_attempts": 8,
+    "editor_withheld": 5,
+    "topics_published": 4,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-12T16:03:46.307984+00:00"
+    "last_audio_at": "2026-12-12T16:04:11.282208+00:00"
   }
 }
