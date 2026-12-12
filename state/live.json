@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:45:46.238283+00:00",
+  "updated_at": "2026-12-12T16:46:18.698507+00:00",
   "items": [
     {
       "title": "بررسی استدلال کارشناس درباره توصیف اعمال خداوند و نسبت بنی‌اسرائیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 112,
-    "editor_attempts": 109,
-    "editor_withheld": 75,
+    "segments_captured": 116,
+    "segments_transcribed": 114,
+    "editor_attempts": 111,
+    "editor_withheld": 76,
     "topics_published": 39,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:45:25.319620+00:00"
+    "last_audio_at": "2026-12-12T16:46:14.970726+00:00"
   }
 }
