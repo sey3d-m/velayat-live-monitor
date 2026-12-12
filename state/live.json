@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:17:56.886255+00:00",
+  "updated_at": "2026-12-12T16:18:14.690277+00:00",
   "items": [
     {
       "title": "بررسی ادعای کتاب مقدس درباره فرزندان خدا",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 45,
-    "segments_transcribed": 43,
-    "editor_attempts": 41,
+    "segments_captured": 46,
+    "segments_transcribed": 44,
+    "editor_attempts": 42,
     "editor_withheld": 24,
     "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:17:51.200960+00:00"
+    "last_audio_at": "2026-12-12T16:18:11.486689+00:00"
   }
 }
