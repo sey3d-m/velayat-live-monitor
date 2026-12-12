@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:31:56.227683+00:00",
+  "updated_at": "2026-12-12T16:32:38.533797+00:00",
   "items": [
     {
       "title": "پرسش درباره شمول هدایت و فرزندان خداوندی به گفته کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 80,
-    "segments_transcribed": 78,
-    "editor_attempts": 76,
-    "editor_withheld": 50,
+    "segments_captured": 82,
+    "segments_transcribed": 80,
+    "editor_attempts": 78,
+    "editor_withheld": 51,
     "topics_published": 31,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:31:50.828960+00:00"
+    "last_audio_at": "2026-12-12T16:32:34.745721+00:00"
   }
 }
