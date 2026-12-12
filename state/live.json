@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:07:09.090332+00:00",
+  "updated_at": "2026-12-12T16:07:27.960299+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48993209463-10",
-      "sequence": 10,
-      "updated_at": "2026-12-12T16:04:16.363259+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استدلال سوم نگاه قداست‌گرایانه به نژاد بنی‌اسرائیل",
       "summary": "در این بخش، کارشناس درباره مبانی فکری مخالفان سخن می‌گوید و استدلال سوم آن‌ها را بر اساس کتاب مقدس درباره قداست نژاد و خون بنی‌اسرائیل مطرح می‌کند؛ بدون اینکه این ادعا به عنوان حقیقت تأیید شود.",
@@ -69,16 +56,28 @@
       "sequence": 17,
       "updated_at": "2026-12-12T16:07:09.090314+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم کنایی و نمادین فرزند خدا بودن در گفتار کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تعبیر فرزند خدا بودن، مفهومی نمادین و کنایی است و به این ادعا اشاره دارد که برخی قوم‌ها خود را جداشده از دیگر اقوام بشر و فرزندان آدم می‌دانند تا مورد هم‌أیید خاص خداوند قرار گیرند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-18",
+      "sequence": 18,
+      "updated_at": "2026-12-12T16:07:27.960280+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 18,
-    "segments_transcribed": 16,
-    "editor_attempts": 15,
+    "segments_captured": 19,
+    "segments_transcribed": 17,
+    "editor_attempts": 16,
     "editor_withheld": 9,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-12T16:07:03.753084+00:00"
+    "last_audio_at": "2026-12-12T16:07:22.748249+00:00"
   }
 }
