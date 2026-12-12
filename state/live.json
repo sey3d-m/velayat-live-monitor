@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:56:16.402627+00:00",
+  "updated_at": "2026-12-12T14:56:17.712358+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48984203820-26",
-      "sequence": 26,
-      "updated_at": "2026-12-12T14:40:40.810339+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم و کیفیت خواندن نماز شب",
       "summary": "در این بخش کارشناس استدلال می‌کند که هرچه نماز به اذان نزدیک‌تر باشد ثواب آن بیشتر است. به گفته کارشناس، نماز شب بر شخص پیغمبر واجب و بر دیگران مستحب بوده و سیره ایشان خواندن دو رکعت به صورت فرادا بوده است.",
@@ -68,14 +55,27 @@
       "sequence": 61,
       "updated_at": "2026-12-12T14:54:40.247721+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48984203820-65",
+      "sequence": 65,
+      "updated_at": "2026-12-12T14:56:17.712340+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 66,
     "segments_transcribed": 55,
     "editor_attempts": 49,
-    "editor_withheld": 43,
-    "topics_published": 9,
+    "editor_withheld": 44,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-12T14:56:12.515637+00:00"
