@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:41:04.240245+00:00",
+  "updated_at": "2026-12-12T14:41:29.811338+00:00",
   "items": [
-    {
-      "title": "پرسش درباره احکام شرعی در برنامه زمزمه و احکام شبکه ولایت",
-      "summary": "در این بخش از برنامه، کارشناس با اشاره به اینکه امشب شب سوم ماه رجب‌المراجع و شب شهادت است، اعلام می‌کند که برنامه زنده زمزمه و احکام آماده پاسخ‌گویی به سؤالات شرعی و احکام بینندگان است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48984203820-13",
-      "sequence": 13,
-      "updated_at": "2026-12-12T14:36:10.097809+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی زیارت جامعه کبیره و غدیریه به عنوان یادگار امام هادی",
       "summary": "در این بخش کارشناس استدلال می‌کند که امام هادی علیه‌السلام با به یادگار گذاشتن زیارت جامعه کبیره، زمینه امام‌شناسی کامل را فراهم کرده است. همچنین اشاره شد که زیارت غدیریه نیز از یادگارهای این امام معصوم است که در روز عید غدیر خوانده می‌شود.",
@@ -71,16 +58,28 @@
       "sequence": 26,
       "updated_at": "2026-12-12T14:40:40.810339+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم و کیفیت خواندن نماز شب",
+      "summary": "در این بخش کارشناس استدلال می‌کند که هرچه نماز به اذان نزدیک‌تر باشد ثواب آن بیشتر است. به گفته کارشناس، نماز شب بر شخص پیغمبر واجب و بر دیگران مستحب بوده و سیره ایشان خواندن دو رکعت به صورت فرادا بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48984203820-28",
+      "sequence": 28,
+      "updated_at": "2026-12-12T14:41:29.811316+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 19,
-    "editor_attempts": 15,
-    "editor_withheld": 13,
-    "topics_published": 5,
+    "segments_captured": 29,
+    "segments_transcribed": 20,
+    "editor_attempts": 16,
+    "editor_withheld": 14,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T14:41:00.201374+00:00"
+    "last_audio_at": "2026-12-12T14:41:23.801743+00:00"
   }
 }
