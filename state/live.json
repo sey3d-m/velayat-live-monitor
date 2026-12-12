@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:10:38.278921+00:00",
+  "updated_at": "2026-12-12T15:11:28.682748+00:00",
   "items": [
     {
       "title": "پرسش درباره حکم روزه مستحب و آب کشیدن دهان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 89,
-    "editor_attempts": 82,
-    "editor_withheld": 71,
+    "segments_captured": 104,
+    "segments_transcribed": 90,
+    "editor_attempts": 83,
+    "editor_withheld": 72,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:10:36.002560+00:00"
+    "last_audio_at": "2026-12-12T15:11:24.618497+00:00"
   }
 }
