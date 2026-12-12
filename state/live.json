@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:19:03.749727+00:00",
+  "updated_at": "2026-12-12T15:19:27.196963+00:00",
   "items": [
     {
       "title": "پرسش درباره حکم نمازهای خوانده‌شده با ذکر اشتباه در رکوع",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 123,
-    "segments_transcribed": 108,
-    "editor_attempts": 101,
+    "segments_captured": 124,
+    "segments_transcribed": 109,
+    "editor_attempts": 102,
     "editor_withheld": 91,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:18:58.376363+00:00"
+    "last_audio_at": "2026-12-12T15:19:22.756324+00:00"
   }
 }
