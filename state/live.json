@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:05:28.158681+00:00",
+  "updated_at": "2026-12-12T16:05:31.754936+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز شهادت امام هادی علیه‌السلام",
@@ -56,16 +56,29 @@
       "sequence": 10,
       "updated_at": "2026-12-12T16:04:16.363259+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال سوم نگاه قداست‌گرایانه به نژاد بنی‌اسرائیل",
+      "summary": "در این بخش، کارشناس درباره مبانی فکری مخالفان سخن می‌گوید و استدلال سوم آن‌ها را بر اساس کتاب مقدس درباره قداست نژاد و خون بنی‌اسرائیل مطرح می‌کند؛ بدون اینکه این ادعا به عنوان حقیقت تأیید شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48993209463-13",
+      "sequence": 13,
+      "updated_at": "2026-12-12T16:05:31.754914+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 14,
     "segments_transcribed": 12,
     "editor_attempts": 11,
-    "editor_withheld": 7,
-    "topics_published": 4,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
+    "editor_withheld": 8,
+    "topics_published": 5,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
     "last_audio_at": "2026-12-12T16:05:25.009303+00:00"
   }
 }
