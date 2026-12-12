@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:52:42.787975+00:00",
+  "updated_at": "2026-12-12T16:53:07.147398+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال درباره محبت به اهل‌بیت و ابراز دشمنی با آنان",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که محبت به اهل‌بیت به عنوان حجت پاکیزه خدا بر روی زمین، به معنای محبت به خداست و دشمنی با آنان نیز دشمنی با خدا محسوب می‌شود. همچنین بیان شد که ما معتقدیم این عبارت مورد تأیید حضرت عیسی (ع) نیز قرار دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-117",
-      "sequence": 117,
-      "updated_at": "2026-12-12T16:47:04.716887+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای کارشناس درباره دشمنی با خدا و پیروی از ابلیس",
       "summary": "در این بخش کارشناس استدلال می‌کند که برخی افراد فرزندان ابلیس هستند و کارهای شیطان مانند قتل، خونریزی، ظلم، غصب و فساد را در سرزمین مقصد انجام می‌دهند؛ این ادعا به عنوان دیدگاه مطرح‌شده در برنامه بازگو می‌شود.",
@@ -67,16 +55,28 @@
       "sequence": 131,
       "updated_at": "2026-12-12T16:52:42.787956+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مبنای عذاب و مغفرت الهی بر اساس عدالت",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مغفرت و عذاب الهی بر اساس عدالت است و نه نژادپرستی، چرا که پادشاهی آسمان‌ها و زمین از آن خداست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-132",
+      "sequence": 132,
+      "updated_at": "2026-12-12T16:53:07.147366+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 132,
-    "segments_transcribed": 129,
-    "editor_attempts": 125,
+    "segments_captured": 133,
+    "segments_transcribed": 130,
+    "editor_attempts": 126,
     "editor_withheld": 84,
-    "topics_published": 46,
+    "topics_published": 47,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:52:37.554191+00:00"
+    "last_audio_at": "2026-12-12T16:53:02.408120+00:00"
   }
 }
