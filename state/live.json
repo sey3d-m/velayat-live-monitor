@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:19:05.241885+00:00",
+  "updated_at": "2026-12-12T16:19:30.857748+00:00",
   "items": [
-    {
-      "title": "بررسی اعتقاد مسیحیان درباره عهد جدید و فرزند خدا بودن",
-      "summary": "در این بخش کارشناس اشاره می‌کند که عهد جدید فقط مورد قبول مسیحیت است و یهودیان آن را قبول ندارند؛ و استدلال می‌کند که هدف اثبات این نکته است که فرزند خدا بودن به قوم بنی‌اسرائیل اختصاص ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-37",
-      "sequence": 37,
-      "updated_at": "2026-12-12T16:15:04.342525+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد کارشناس به کتاب پیدایش",
       "summary": "در این بخش کارشناس برای پاسخ به شبهات مسیحیت، به کتاب تکوین یا پیدایش از عهد عتیق استناد می‌کند و با ذکر باب و بند، به طرح بحث می‌پردازد.",
@@ -67,16 +55,28 @@
       "sequence": 47,
       "updated_at": "2026-12-12T16:19:05.241866+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال توجیهی درباره تقدس اجداد بنی‌اسرائیل",
+      "summary": "در این بخش، کارشناس به توجیه احتمالی درباره تقدس اجداد بنی‌اسرائیل به واسطه پدرانشان می‌پردازد و در پاسخ استدلال می‌کند که همه انسان‌ها سالح هستند و در آن زمان پدران بنی‌اسرائیل چنین ادعایی نکردند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-48",
+      "sequence": 48,
+      "updated_at": "2026-12-12T16:19:30.857728+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 46,
-    "editor_attempts": 44,
+    "segments_captured": 49,
+    "segments_transcribed": 47,
+    "editor_attempts": 45,
     "editor_withheld": 26,
-    "topics_published": 22,
+    "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:18:59.836790+00:00"
+    "last_audio_at": "2026-12-12T16:19:24.892799+00:00"
   }
 }
