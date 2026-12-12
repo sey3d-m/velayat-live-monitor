@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:58:44.967122+00:00",
+  "updated_at": "2026-12-12T14:59:33.684588+00:00",
   "items": [
     {
       "title": "پرسش درباره حکم کفاره روزه برای فرد ناتوان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 61,
-    "editor_attempts": 55,
-    "editor_withheld": 48,
+    "segments_captured": 74,
+    "segments_transcribed": 63,
+    "editor_attempts": 57,
+    "editor_withheld": 49,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T14:58:39.163778+00:00"
+    "last_audio_at": "2026-12-12T14:59:22.508460+00:00"
   }
 }
