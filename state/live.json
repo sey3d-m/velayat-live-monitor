@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:38:09.446385+00:00",
+  "updated_at": "2026-12-12T17:38:26.862133+00:00",
   "items": [
     {
       "title": "پرسش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره در برنامه پرسش و پاسخ",
@@ -32,16 +32,28 @@
       "sequence": 15,
       "updated_at": "2026-12-12T17:37:05.332591+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی کرامت ذاتی انسان از دیدگاه کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند همه بنی‌آدم را بزرگوار آفریده و کرامت ذاتی به همه انسان‌ها بخشیده است؛ به گفته وی، خداوند کرامت را به عنوان یک ویژگی همگانی به افراد عطا کرده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49002455063-20",
+      "sequence": 20,
+      "updated_at": "2026-12-12T17:38:26.862106+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 20,
-    "segments_transcribed": 15,
-    "editor_attempts": 10,
-    "editor_withheld": 8,
-    "topics_published": 2,
+    "segments_captured": 21,
+    "segments_transcribed": 16,
+    "editor_attempts": 11,
+    "editor_withheld": 9,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:37:49.813570+00:00"
+    "last_audio_at": "2026-12-12T17:38:14.695560+00:00"
   }
 }
