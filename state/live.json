@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:51:30.228817+00:00",
+  "updated_at": "2026-12-12T17:51:52.829437+00:00",
   "items": [
-    {
-      "title": "بررسی ویژگی‌های زیارت جامعه کبیر در امام‌شناسی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که دوره غیبت امام برای آمادگی شیعیان آغاز شد و آثار فراوانی از امام هادی (ع) برجای ماند. به گفته کارشناس، در زمینه امام‌شناسی هیچ متنی بهتر و بی‌نظیرتر از زیارت جامعه کبیر یافت نخواهد شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "49002455063-15",
-      "sequence": 15,
-      "updated_at": "2026-12-12T17:37:05.332591+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی کرامت ذاتی انسان از دیدگاه کارشناس",
       "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند همه بنی‌آدم را بزرگوار آفریده و کرامت ذاتی به همه انسان‌ها بخشیده است؛ به گفته وی، خداوند کرامت را به عنوان یک ویژگی همگانی به افراد عطا کرده است.",
@@ -70,16 +57,28 @@
       "sequence": 38,
       "updated_at": "2026-12-12T17:45:30.242110+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره انگیزه مطالبه فدک و مسئله بخشش آن",
+      "summary": "در این بخش کارشناس پرسش می‌کند که آیا مسئله گذشتن یا نگذشتن از فدک تأثیری در جریان‌های تاریخی داشته است یا خیر. وی این ادعا را مطرح می‌کند که برخی معتقدند فدک برای بخشش خواسته شده بود و سپس این پرسش جزئی را مطرح می‌کند که حضرت زهرا (س) فدک را برای چه منظوری مطالبه می‌کرده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49002455063-54",
+      "sequence": 54,
+      "updated_at": "2026-12-12T17:51:52.829409+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 49,
-    "editor_attempts": 42,
-    "editor_withheld": 38,
-    "topics_published": 6,
+    "segments_captured": 55,
+    "segments_transcribed": 50,
+    "editor_attempts": 43,
+    "editor_withheld": 39,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:51:23.146547+00:00"
+    "last_audio_at": "2026-12-12T17:51:47.496302+00:00"
   }
 }
