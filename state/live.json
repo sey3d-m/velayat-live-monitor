@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "49002455063",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T18:39:27.694834+00:00",
+  "updated_at": "2026-12-12T18:40:07.782643+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 152,
-    "editor_attempts": 134,
-    "editor_withheld": 126,
+    "segments_captured": 175,
+    "segments_transcribed": 153,
+    "editor_attempts": 135,
+    "editor_withheld": 128,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T18:39:25.204331+00:00"
+    "last_audio_at": "2026-12-12T18:39:49.942753+00:00"
   }
 }
