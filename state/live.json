@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T18:36:16.921790+00:00",
+  "updated_at": "2026-12-12T18:36:18.233620+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49002455063-38",
-      "sequence": 38,
-      "updated_at": "2026-12-12T17:45:30.242110+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره انگیزه مطالبه فدک و مسئله بخشش آن",
       "summary": "در این بخش کارشناس پرسش می‌کند که آیا مسئله گذشتن یا نگذشتن از فدک تأثیری در جریان‌های تاریخی داشته است یا خیر. وی این ادعا را مطرح می‌کند که برخی معتقدند فدک برای بخشش خواسته شده بود و سپس این پرسش جزئی را مطرح می‌کند که حضرت زهرا (س) فدک را برای چه منظوری مطالبه می‌کرده است.",
@@ -69,14 +56,27 @@
       "sequence": 161,
       "updated_at": "2026-12-12T18:34:40.797467+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حضرت عباس",
+      "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49002455063-165",
+      "sequence": 165,
+      "updated_at": "2026-12-12T18:36:18.233595+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 166,
     "segments_transcribed": 145,
     "editor_attempts": 129,
-    "editor_withheld": 122,
-    "topics_published": 10,
+    "editor_withheld": 123,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-12T18:36:13.909688+00:00"
