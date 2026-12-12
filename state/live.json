@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:17:06.401656+00:00",
+  "updated_at": "2026-12-12T16:17:29.922429+00:00",
   "items": [
     {
       "title": "پرسش درباره معنای اصطلاح پسر خدا در نسبت با بنی‌اسرائیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 43,
-    "segments_transcribed": 41,
-    "editor_attempts": 39,
+    "segments_captured": 44,
+    "segments_transcribed": 42,
+    "editor_attempts": 40,
     "editor_withheld": 24,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:17:02.038928+00:00"
+    "last_audio_at": "2026-12-12T16:17:26.932781+00:00"
   }
 }
