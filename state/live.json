@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:51:52.829437+00:00",
+  "updated_at": "2026-12-12T17:52:15.290814+00:00",
   "items": [
     {
       "title": "بررسی کرامت ذاتی انسان از دیدگاه کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 55,
-    "segments_transcribed": 50,
-    "editor_attempts": 43,
+    "segments_captured": 56,
+    "segments_transcribed": 51,
+    "editor_attempts": 44,
     "editor_withheld": 39,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:51:47.496302+00:00"
+    "last_audio_at": "2026-12-12T17:52:12.119806+00:00"
   }
 }
