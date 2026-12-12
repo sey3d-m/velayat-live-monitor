@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:06:19.353337+00:00",
+  "updated_at": "2026-12-12T16:06:43.270544+00:00",
   "items": [
-    {
-      "title": "بررسی مبانی مسیحیت صهیونیستی در برنامه آفتاب و سایه",
-      "summary": "در این بخش اعلام شد که در این فصل از برنامه آفتاب و سایه، به گفته کارشناس، به مبانی مسیحیت صهیونیستی پرداخته می‌شود و تلاش می‌گردد ضمن آشنایی با آن، نقد منصفانه و عالمانه نیز از زبان مهمان مطرح شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-6",
-      "sequence": 6,
-      "updated_at": "2026-12-12T16:02:43.912660+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی تسلیت شهادت امام هادی علیه‌السلام",
       "summary": "در این بخش، کارشناس در ابتدای برنامه شهادت امام هادی علیه‌السلام را به محضر امام زمان عجل‌الله تعالی فرجه الشریف و تمامی شیعیان و محبان اهل‌بیت تسلیت عرض نمود.",
@@ -69,16 +57,28 @@
       "sequence": 15,
       "updated_at": "2026-12-12T16:06:19.353317+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم فرزند خدا بودن در استدلال کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اهل‌بیت محور مخلوقات و مورد حمایت ویژه خداوند هستند، مشابه حمایتی که پدر از فرزند خود می‌کند؛ او این رابطه را به عنوان مفهوم فرزند خدا بودن مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-16",
+      "sequence": 16,
+      "updated_at": "2026-12-12T16:06:43.270525+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 14,
-    "editor_attempts": 13,
+    "segments_captured": 17,
+    "segments_transcribed": 15,
+    "editor_attempts": 14,
     "editor_withheld": 9,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-12T16:06:14.131216+00:00"
+    "last_audio_at": "2026-12-12T16:06:38.905082+00:00"
   }
 }
