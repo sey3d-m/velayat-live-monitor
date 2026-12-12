@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:18:38.139354+00:00",
+  "updated_at": "2026-12-12T15:19:03.749727+00:00",
   "items": [
-    {
-      "title": "بررسی راهکار تمرکز در نماز برای افراد دچار فراموشی رکعت",
-      "summary": "در این بخش کارشناس پیشنهاد می‌کند افرادی که در تعداد رکعت یا سجده دچار تردید و فراموشی می‌شوند، از وسایل کمکی مانند شمارشگر رکعت و سجده استفاده کنند تا پس از گذشت زمان، این مشکل برطرف شود و نمازگزار به حالت عادی بازگردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48984203820-71",
-      "sequence": 71,
-      "updated_at": "2026-12-12T14:58:44.967107+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم نمازهای خوانده‌شده با ذکر اشتباه در رکوع",
       "summary": "در این بخش درباره شخصی پرسش شد که از روی ناآگاهی، ذکر رکوع و قیام پس از آن را جابه‌جا یا اشتباه می‌گوند و این کار را در نمازهای گذشته تکرار کرده‌اند. کارشناس استدلال می‌کند که آیا این نمازها نیازمند قضای مجدد است یا حکم دیگری دارد و این مسئله به عنوان پرسشی درباره صحت اعمال گذشته مطرح شد.",
@@ -68,16 +56,29 @@
       "sequence": 103,
       "updated_at": "2026-12-12T15:11:29.998792+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز جماعت",
+      "summary": "در این بخش از برنامه، موضوع «نماز جماعت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "48984203820-122",
+      "sequence": 122,
+      "updated_at": "2026-12-12T15:19:03.749700+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 107,
-    "editor_attempts": 100,
-    "editor_withheld": 89,
-    "topics_published": 16,
+    "segments_captured": 123,
+    "segments_transcribed": 108,
+    "editor_attempts": 101,
+    "editor_withheld": 91,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:18:33.475576+00:00"
+    "last_audio_at": "2026-12-12T15:18:58.376363+00:00"
   }
 }
