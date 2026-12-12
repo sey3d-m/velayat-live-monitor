@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:40:15.863591+00:00",
+  "updated_at": "2026-12-12T17:40:40.686858+00:00",
   "items": [
     {
       "title": "پرسش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره در برنامه پرسش و پاسخ",
@@ -44,16 +44,28 @@
       "sequence": 20,
       "updated_at": "2026-12-12T17:38:26.862106+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نظریه داروین و تکامل انواع",
+      "summary": "در این بخش کارشناس درباره نظریه تکامل و دیدگاه داروین سخن می‌گوید و استدلال می‌کند که دیدگاه مطرح‌شده درباره تکامل انسان به شکل مستقل نیست، بلکه به گفته وی، آنچه داروین مطرح کرده تبدیل انواع است نه تکامل نو.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49002455063-26",
+      "sequence": 26,
+      "updated_at": "2026-12-12T17:40:40.686824+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 21,
-    "editor_attempts": 15,
-    "editor_withheld": 12,
-    "topics_published": 3,
+    "segments_captured": 27,
+    "segments_transcribed": 22,
+    "editor_attempts": 16,
+    "editor_withheld": 13,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:40:12.576559+00:00"
+    "last_audio_at": "2026-12-12T17:40:37.186897+00:00"
   }
 }
