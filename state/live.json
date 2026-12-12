@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:21:07.978872+00:00",
+  "updated_at": "2026-12-12T16:21:26.780554+00:00",
   "items": [
     {
       "title": "پرسش درباره روایت ازدواج فرزندان آدم و دختران در زمین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 51,
-    "editor_attempts": 49,
+    "segments_captured": 54,
+    "segments_transcribed": 52,
+    "editor_attempts": 50,
     "editor_withheld": 28,
     "topics_published": 25,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:21:03.464241+00:00"
+    "last_audio_at": "2026-12-12T16:21:22.485316+00:00"
   }
 }
