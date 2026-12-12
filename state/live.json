@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:12:16.932603+00:00",
+  "updated_at": "2026-12-12T16:12:39.955082+00:00",
   "items": [
     {
       "title": "پرسش درباره شیوه استدلال خاخام یهودی بر برگزیدگی بنی‌اسرائیل",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 31,
-    "segments_transcribed": 29,
-    "editor_attempts": 27,
+    "segments_captured": 32,
+    "segments_transcribed": 30,
+    "editor_attempts": 28,
     "editor_withheld": 17,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:12:12.010290+00:00"
+    "last_audio_at": "2026-12-12T16:12:36.393322+00:00"
   }
 }
