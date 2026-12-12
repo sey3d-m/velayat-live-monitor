@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T18:00:15.225675+00:00",
+  "updated_at": "2026-12-12T18:00:16.586411+00:00",
   "items": [
-    {
-      "title": "بررسی کرامت ذاتی انسان از دیدگاه کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند همه بنی‌آدم را بزرگوار آفریده و کرامت ذاتی به همه انسان‌ها بخشیده است؛ به گفته وی، خداوند کرامت را به عنوان یک ویژگی همگانی به افراد عطا کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49002455063-20",
-      "sequence": 20,
-      "updated_at": "2026-12-12T17:38:26.862106+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره نظریه داروین و تکامل انواع",
       "summary": "در این بخش کارشناس درباره نظریه تکامل و دیدگاه داروین سخن می‌گوید و استدلال می‌کند که دیدگاه مطرح‌شده درباره تکامل انسان به شکل مستقل نیست، بلکه به گفته وی، آنچه داروین مطرح کرده تبدیل انواع است نه تکامل نو.",
@@ -69,14 +57,27 @@
       "sequence": 54,
       "updated_at": "2026-12-12T17:51:52.829409+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49002455063-75",
+      "sequence": 75,
+      "updated_at": "2026-12-12T18:00:16.586387+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 76,
     "segments_transcribed": 71,
     "editor_attempts": 63,
-    "editor_withheld": 58,
-    "topics_published": 7,
+    "editor_withheld": 59,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-12T18:00:11.644041+00:00"
