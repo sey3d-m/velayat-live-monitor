@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:19:53.017779+00:00",
+  "updated_at": "2026-12-12T16:20:17.770392+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استناد کارشناس به کتاب پیدایش",
-      "summary": "در این بخش کارشناس برای پاسخ به شبهات مسیحیت، به کتاب تکوین یا پیدایش از عهد عتیق استناد می‌کند و با ذکر باب و بند، به طرح بحث می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-42",
-      "sequence": 42,
-      "updated_at": "2026-12-12T16:17:06.401636+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد کارشناس به کتاب پیدایش درباره حضرت نوح",
       "summary": "در این بخش کارشناس استدلال می‌کند که کتاب پیدایش و باب ششم آن درباره حضرت نوح و مردمان پیش از او سخن می‌گوید. او برای توضیح این مطلب به بند اول از این بخش از کتاب اشاره می‌کند.",
@@ -67,16 +55,28 @@
       "sequence": 48,
       "updated_at": "2026-12-12T16:19:30.857728+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره معنای اصطلاح پسر خدا بودن",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که منظور از عبارت پسر خدا بودن، داشتن مقام مخلوق محبوب و مورد حمایت ویژه خداوند است و این عنوان به معنای قرار گرفتن در سلسله نسل و آب و اجداد بنی‌اسرائیل نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-50",
+      "sequence": 50,
+      "updated_at": "2026-12-12T16:20:17.770372+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 48,
-    "editor_attempts": 46,
-    "editor_withheld": 26,
-    "topics_published": 23,
+    "segments_captured": 51,
+    "segments_transcribed": 49,
+    "editor_attempts": 47,
+    "editor_withheld": 27,
+    "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:19:49.523022+00:00"
+    "last_audio_at": "2026-12-12T16:20:13.583804+00:00"
   }
 }
