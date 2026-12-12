@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:08:40.046970+00:00",
+  "updated_at": "2026-12-12T16:08:43.596426+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال سوم نگاه قداست‌گرایانه به نژاد بنی‌اسرائیل",
-      "summary": "در این بخش، کارشناس درباره مبانی فکری مخالفان سخن می‌گوید و استدلال سوم آن‌ها را بر اساس کتاب مقدس درباره قداست نژاد و خون بنی‌اسرائیل مطرح می‌کند؛ بدون اینکه این ادعا به عنوان حقیقت تأیید شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "48993209463-13",
-      "sequence": 13,
-      "updated_at": "2026-12-12T16:05:31.754914+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مفهوم فرزند خدا بودن بنی‌اسرائیل در گفتار کارشناس",
       "summary": "در این بخش کارشناس درباره معنای این ادعا که بنی‌اسرائیل فرزندان خدا خوانده شده‌اند، استدلال می‌کند که مقصود، مخلوق نبودن نیست؛ بلکه منظور مخلوق خاص و محبوب و ویژه خداست همانند حمایتی که پدر از فرزندش می‌کند.",
@@ -68,16 +55,29 @@
       "sequence": 18,
       "updated_at": "2026-12-12T16:07:27.960280+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره شیوه استدلال خاخام یهودی بر برگزیدگی بنی‌اسرائیل",
+      "summary": "در این بخش کارشناس پیشنهاد می‌کند برای بررسی شیوه استدلال یک خاخام یهودی درباره برگزیدگی خاص و ویژه بنی‌اسرائیل، کلیپی از او پخش شود تا مورد گفتگو و بررسی قرار گیرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48993209463-21",
+      "sequence": 21,
+      "updated_at": "2026-12-12T16:08:43.596405+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 22,
     "segments_transcribed": 20,
     "editor_attempts": 19,
-    "editor_withheld": 11,
-    "topics_published": 9,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 12,
+    "topics_published": 10,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-12-12T16:08:35.835647+00:00"
   }
 }
