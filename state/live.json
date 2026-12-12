@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "48984203820",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "48993209463",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
-  "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:40:06.180317+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48984203820-123",
-      "sequence": 123,
-      "updated_at": "2026-12-12T15:19:28.504680+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره معیار و سند اثبات احکام و عبادات در دین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برای انجام عبادات مانند نماز، نباید به برداشت‌های شخصی بدون سند اتکا کرد؛ بلکه در این زمینه باید به روایات و آیات نورانی قرآن استناد نمود و برای هر امر دلیل و مدرک ارائه کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48984203820-125",
-      "sequence": 125,
-      "updated_at": "2026-12-12T15:20:17.947498+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48984203820-129",
-      "sequence": 129,
-      "updated_at": "2026-12-12T15:21:58.352197+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تکلیف فرد ناتوان از پرداخت کفاره روزه",
-      "summary": "در این بخش کارشناس به پرسش درباره تکلیف فردی پرداخته که توان مالی برای پرداخت کفاره روزه ندارد و کسی هم نیست که به او کمک کند. به گفته کارشناس، در چنین شرایطی تکلیف از شخص ساقط می‌شود و تنها باید توبه و استغفار کند تا پرونده آن بسته شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48984203820-143",
-      "sequence": 143,
-      "updated_at": "2026-12-12T15:27:34.976844+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره شباهت فضای سامرا به کربلا در موکب‌ها",
-      "summary": "در این بخش کارشناس به بیان خاطرات و حال و هوای سامرا می‌پردازد و استدلال می‌کند که با توجه به وضعیت موکب‌ها، فضای سامرا یادآور کربلا شده است؛ این موضوع به عنوان ادعایی درباره فضای زیارتی مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "48984203820-155",
-      "sequence": 155,
-      "updated_at": "2026-12-12T15:32:18.728490+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-12T15:44:41.514883+00:00",
+  "updated_at": "2026-12-12T16:00:00.000265+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 152,
-    "editor_attempts": 132,
-    "editor_withheld": 119,
-    "topics_published": 22,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:39:48.632737+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
