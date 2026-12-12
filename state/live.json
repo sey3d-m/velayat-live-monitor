@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:43:08.990227+00:00",
+  "updated_at": "2026-12-12T16:43:50.500319+00:00",
   "items": [
     {
       "title": "پرسش درباره تفاوت ایمان و کفر و نسبت آن با شرافت و مسئولیت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 106,
-    "editor_attempts": 104,
-    "editor_withheld": 73,
+    "segments_captured": 110,
+    "segments_transcribed": 108,
+    "editor_attempts": 106,
+    "editor_withheld": 74,
     "topics_published": 36,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:43:03.732837+00:00"
+    "last_audio_at": "2026-12-12T16:43:46.882212+00:00"
   }
 }
