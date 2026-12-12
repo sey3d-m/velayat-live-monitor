@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:02:17.960152+00:00",
+  "updated_at": "2026-12-12T16:02:43.912682+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز شهادت امام هادی علیه‌السلام",
@@ -19,16 +19,28 @@
       "sequence": 4,
       "updated_at": "2026-12-12T16:01:53.945445+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مبانی مسیحیت صهیونیستی در برنامه آفتاب و سایه",
+      "summary": "در این بخش اعلام شد که در این فصل از برنامه آفتاب و سایه، به گفته کارشناس، به مبانی مسیحیت صهیونیستی پرداخته می‌شود و تلاش می‌گردد ضمن آشنایی با آن، نقد منصفانه و عالمانه نیز از زبان مهمان مطرح شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-6",
+      "sequence": 6,
+      "updated_at": "2026-12-12T16:02:43.912660+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 4,
-    "editor_attempts": 3,
-    "editor_withheld": 1,
-    "topics_published": 1,
+    "segments_captured": 7,
+    "segments_transcribed": 5,
+    "editor_attempts": 4,
+    "editor_withheld": 2,
+    "topics_published": 2,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-12T16:02:13.453138+00:00"
+    "last_audio_at": "2026-12-12T16:02:38.558072+00:00"
   }
 }
