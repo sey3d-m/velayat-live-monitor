@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:28:45.442680+00:00",
+  "updated_at": "2026-12-12T16:29:26.891041+00:00",
   "items": [
     {
       "title": "پرسش درباره معنای اصطلاح پسر خدا بودن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 70,
-    "editor_attempts": 68,
-    "editor_withheld": 45,
+    "segments_captured": 74,
+    "segments_transcribed": 72,
+    "editor_attempts": 70,
+    "editor_withheld": 46,
     "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:28:40.327647+00:00"
+    "last_audio_at": "2026-12-12T16:29:22.867518+00:00"
   }
 }
