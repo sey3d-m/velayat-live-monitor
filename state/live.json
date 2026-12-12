@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:34:42.341931+00:00",
+  "updated_at": "2026-12-12T17:35:24.598705+00:00",
   "items": [
     {
       "title": "پرسش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره در برنامه پرسش و پاسخ",
@@ -22,13 +22,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 12,
-    "segments_transcribed": 7,
-    "editor_attempts": 6,
-    "editor_withheld": 4,
+    "segments_captured": 14,
+    "segments_transcribed": 9,
+    "editor_attempts": 7,
+    "editor_withheld": 5,
     "topics_published": 1,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-12T17:34:39.245508+00:00"
+    "last_audio_at": "2026-12-12T17:35:22.493291+00:00"
   }
 }
