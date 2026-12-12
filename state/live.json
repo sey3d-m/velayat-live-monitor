@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T18:34:39.319287+00:00",
+  "updated_at": "2026-12-12T18:34:40.797490+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49002455063-34",
-      "sequence": 34,
-      "updated_at": "2026-12-12T17:43:52.371435+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,6 +57,18 @@
       "sequence": 111,
       "updated_at": "2026-12-12T18:14:38.624641+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی انتقال خلافت و روی کار آمدن امویان",
+      "summary": "در این بخش کارشناس استدلال می‌کند که دوران امام علی (ع) با هدف بازگرداندن اصل امامت و ولایت و احیای سنت نبوی شکل گرفت، اما پس از آن، امویان عهده‌دار خلافت اسلامی شدند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49002455063-161",
+      "sequence": 161,
+      "updated_at": "2026-12-12T18:34:40.797467+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -77,7 +76,7 @@
     "segments_transcribed": 141,
     "editor_attempts": 125,
     "editor_withheld": 119,
-    "topics_published": 9,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-12T18:34:36.701561+00:00"
