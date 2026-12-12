@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:15:04.342544+00:00",
+  "updated_at": "2026-12-12T16:15:53.379589+00:00",
   "items": [
     {
       "title": "پرسش درباره مفهوم کتاب مقدس و ارجاع کارشناس به کتاب تسنی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 38,
-    "segments_transcribed": 36,
-    "editor_attempts": 34,
-    "editor_withheld": 20,
+    "segments_captured": 40,
+    "segments_transcribed": 38,
+    "editor_attempts": 36,
+    "editor_withheld": 21,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:14:59.248173+00:00"
+    "last_audio_at": "2026-12-12T16:15:47.892765+00:00"
   }
 }
