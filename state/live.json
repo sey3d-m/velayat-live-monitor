@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:01:53.945466+00:00",
+  "updated_at": "2026-12-12T16:02:17.960152+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز شهادت امام هادی علیه‌السلام",
@@ -22,13 +22,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 5,
-    "segments_transcribed": 3,
-    "editor_attempts": 2,
+    "segments_captured": 6,
+    "segments_transcribed": 4,
+    "editor_attempts": 3,
     "editor_withheld": 1,
     "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-12T16:01:48.691162+00:00"
+    "last_audio_at": "2026-12-12T16:02:13.453138+00:00"
   }
 }
