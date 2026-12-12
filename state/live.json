@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:08:22.246789+00:00",
+  "updated_at": "2026-12-12T15:09:01.334936+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 85,
-    "editor_attempts": 79,
-    "editor_withheld": 69,
+    "segments_captured": 98,
+    "segments_transcribed": 87,
+    "editor_attempts": 81,
+    "editor_withheld": 71,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:08:15.379919+00:00"
+    "last_audio_at": "2026-12-12T15:08:58.215429+00:00"
   }
 }
