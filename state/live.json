@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:13:05.821396+00:00",
+  "updated_at": "2026-12-12T16:13:30.721216+00:00",
   "items": [
     {
       "title": "بررسی ادعای مخالفت با قوم اسرائیل به عنوان مخالفت با انتخاب خدا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 33,
-    "segments_transcribed": 31,
-    "editor_attempts": 29,
+    "segments_captured": 34,
+    "segments_transcribed": 32,
+    "editor_attempts": 30,
     "editor_withheld": 18,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:13:01.539983+00:00"
+    "last_audio_at": "2026-12-12T16:13:26.501032+00:00"
   }
 }
