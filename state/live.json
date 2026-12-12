@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:54:13.294869+00:00",
+  "updated_at": "2026-12-12T16:55:02.264687+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره دشمنی با خدا و پیروی از ابلیس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 133,
-    "editor_attempts": 128,
-    "editor_withheld": 85,
+    "segments_captured": 138,
+    "segments_transcribed": 135,
+    "editor_attempts": 129,
+    "editor_withheld": 87,
     "topics_published": 47,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:54:10.446209+00:00"
+    "last_audio_at": "2026-12-12T16:54:59.313536+00:00"
   }
 }
