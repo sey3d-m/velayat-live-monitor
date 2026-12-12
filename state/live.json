@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:59:54.945805+00:00",
+  "updated_at": "2026-12-12T17:00:43.035122+00:00",
   "items": [
     {
       "title": "پرسش درباره ادعای نسبت فرزندخدا بودن در نقل کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 144,
-    "editor_attempts": 135,
-    "editor_withheld": 91,
+    "segments_captured": 152,
+    "segments_transcribed": 146,
+    "editor_attempts": 137,
+    "editor_withheld": 92,
     "topics_published": 49,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:59:49.940687+00:00"
+    "last_audio_at": "2026-12-12T17:00:40.035763+00:00"
   }
 }
