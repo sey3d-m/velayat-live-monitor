@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:11:54.484512+00:00",
+  "updated_at": "2026-12-12T16:12:16.932603+00:00",
   "items": [
-    {
-      "title": "بررسی مفهوم کنایی و نمادین فرزند خدا بودن در گفتار کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تعبیر فرزند خدا بودن، مفهومی نمادین و کنایی است و به این ادعا اشاره دارد که برخی قوم‌ها خود را جداشده از دیگر اقوام بشر و فرزندان آدم می‌دانند تا مورد هم‌أیید خاص خداوند قرار گیرند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-18",
-      "sequence": 18,
-      "updated_at": "2026-12-12T16:07:27.960280+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره شیوه استدلال خاخام یهودی بر برگزیدگی بنی‌اسرائیل",
       "summary": "در این بخش کارشناس پیشنهاد می‌کند برای بررسی شیوه استدلال یک خاخام یهودی درباره برگزیدگی خاص و ویژه بنی‌اسرائیل، کلیپی از او پخش شود تا مورد گفتگو و بررسی قرار گیرد.",
@@ -69,16 +57,28 @@
       "sequence": 29,
       "updated_at": "2026-12-12T16:11:54.484491+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مفهوم کتاب مقدس و ارجاع کارشناس به کتاب تسنی",
+      "summary": "در این بخش کارشناس درباره مفهوم کتاب مقدس پرسش مطرح می‌کند و برای بررسی بیشتر، به بندی از کتاب تسنی باب سی و دو استناد می‌کند و عبارتی را درباره مجازات قوم احمق بیان می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-30",
+      "sequence": 30,
+      "updated_at": "2026-12-12T16:12:16.932583+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 30,
-    "segments_transcribed": 28,
-    "editor_attempts": 26,
+    "segments_captured": 31,
+    "segments_transcribed": 29,
+    "editor_attempts": 27,
     "editor_withheld": 17,
-    "topics_published": 13,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:11:47.393579+00:00"
+    "last_audio_at": "2026-12-12T16:12:12.010290+00:00"
   }
 }
