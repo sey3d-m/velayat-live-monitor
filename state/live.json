@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:09:01.334936+00:00",
+  "updated_at": "2026-12-12T15:09:02.726530+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "48984203820-65",
-      "sequence": 65,
-      "updated_at": "2026-12-12T14:56:17.712340+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم روزه مستحب و آب کشیدن دهان",
       "summary": "در این بخش، کارشناس درباره شرایط روزه مستحب و ضرر داشتن آن توضیحاتی مطرح می‌کند. به گفته وی، اگر روزه مستحب ضرر داشته باشد، صحیح نیست، اما آب کشیدن دهان منافاتی با روزه ندارد و آن را باطل نمی‌کند، مگر اینکه آب از حلق پایین برود.",
@@ -68,6 +55,18 @@
       "sequence": 88,
       "updated_at": "2026-12-12T15:05:30.326116+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره عرض تسلیت و تعزیت به امام زمان",
+      "summary": "در این بخش، کارشناس در آغاز سخن به پیشگاه امام زمان علیه‌السلام عرض تسلیت و تعزیت دارد و ابراز امیدواری می‌کند که زیارت سامرا به زودی قسمت و روزی مؤمنان شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48984203820-97",
+      "sequence": 97,
+      "updated_at": "2026-12-12T15:09:02.726510+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -75,7 +74,7 @@
     "segments_transcribed": 87,
     "editor_attempts": 81,
     "editor_withheld": 71,
-    "topics_published": 14,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-12T15:08:58.215429+00:00"
