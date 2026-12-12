@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:13:50.506497+00:00",
+  "updated_at": "2026-12-12T15:14:38.751253+00:00",
   "items": [
     {
       "title": "بررسی راهکار تمرکز در نماز برای افراد دچار فراموشی رکعت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 96,
-    "editor_attempts": 89,
-    "editor_withheld": 78,
+    "segments_captured": 112,
+    "segments_transcribed": 97,
+    "editor_attempts": 90,
+    "editor_withheld": 79,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:13:45.783079+00:00"
+    "last_audio_at": "2026-12-12T15:14:34.874463+00:00"
   }
 }
