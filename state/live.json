@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "48984203820",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T14:35:26.804284+00:00",
-  "items": [],
+  "updated_at": "2026-12-12T14:36:10.097845+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره احکام شرعی در برنامه زمزمه و احکام شبکه ولایت",
+      "summary": "در این بخش از برنامه، کارشناس با اشاره به اینکه امشب شب سوم ماه رجب‌المراجع و شب شهادت است، اعلام می‌کند که برنامه زنده زمزمه و احکام آماده پاسخ‌گویی به سؤالات شرعی و احکام بینندگان است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "48984203820-13",
+      "sequence": 13,
+      "updated_at": "2026-12-12T14:36:10.097809+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 5,
+    "segments_captured": 15,
+    "segments_transcribed": 6,
     "editor_attempts": 4,
-    "editor_withheld": 3,
-    "topics_published": 0,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-12T14:35:22.290843+00:00"
+    "editor_withheld": 4,
+    "topics_published": 1,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-12T14:35:46.175091+00:00"
   }
 }
