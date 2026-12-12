@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:46:44.455345+00:00",
+  "updated_at": "2026-12-12T16:47:03.034463+00:00",
   "items": [
     {
       "title": "پرسش درباره استناد به انجیل یوحنا درباره اولاد ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 117,
-    "segments_transcribed": 115,
-    "editor_attempts": 112,
+    "segments_captured": 118,
+    "segments_transcribed": 116,
+    "editor_attempts": 113,
     "editor_withheld": 76,
     "topics_published": 41,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:46:39.621831+00:00"
+    "last_audio_at": "2026-12-12T16:46:59.080770+00:00"
   }
 }
