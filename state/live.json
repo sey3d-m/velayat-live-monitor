@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T18:01:04.960448+00:00",
+  "updated_at": "2026-12-12T18:01:53.432878+00:00",
   "items": [
     {
       "title": "پرسش درباره نظریه داروین و تکامل انواع",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 73,
-    "editor_attempts": 65,
-    "editor_withheld": 60,
+    "segments_captured": 80,
+    "segments_transcribed": 75,
+    "editor_attempts": 67,
+    "editor_withheld": 62,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T18:01:01.581570+00:00"
+    "last_audio_at": "2026-12-12T18:01:50.546687+00:00"
   }
 }
