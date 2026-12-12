@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T14:14:49.018186+00:00",
-  "updated_at": "2026-12-12T15:19:28.504698+00:00",
+  "updated_at": "2026-12-12T15:20:16.716086+00:00",
   "items": [
     {
       "title": "پرسش درباره تفاوت فتوای مراجع در وجوب احتیاطی خمس",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 109,
-    "editor_attempts": 102,
-    "editor_withheld": 92,
+    "segments_captured": 126,
+    "segments_transcribed": 111,
+    "editor_attempts": 104,
+    "editor_withheld": 93,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T15:19:22.756324+00:00"
+    "last_audio_at": "2026-12-12T15:20:11.798033+00:00"
   }
 }
