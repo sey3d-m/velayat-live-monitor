@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:30:15.968525+00:00",
+  "updated_at": "2026-12-12T16:30:42.516897+00:00",
   "items": [
-    {
-      "title": "بررسی ممنوعیت واژه پسری و فرزندی برای خدا در فرهنگ اسلامی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در فرهنگ اسلامی استفاده از واژه‌های پسری و فرزندی برای خدا مجاز نیست؛ زیرا به گفته او این نوع استعمال نمادین در اقوام گذشته به انحراف کشیده شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-52",
-      "sequence": 52,
-      "updated_at": "2026-12-12T16:21:07.978852+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 74,
       "updated_at": "2026-12-12T16:29:52.084751+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نخستین فرزند حضرت ابراهیم و انتقال قداست",
+      "summary": "در این بخش کارشناس پرسش می‌کند که نخستین فرزند داده‌شده به حضرت ابراهیم چه کسی بوده است؛ آیا حضرت اسحاق بوده یا حضرت اسماعیل. او استدلال می‌کند که این جایگاه و قداست به اسماعیل و نسل او منتقل شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-76",
+      "sequence": 76,
+      "updated_at": "2026-12-12T16:30:42.516877+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 74,
-    "editor_attempts": 72,
-    "editor_withheld": 47,
-    "topics_published": 29,
+    "segments_captured": 77,
+    "segments_transcribed": 75,
+    "editor_attempts": 73,
+    "editor_withheld": 48,
+    "topics_published": 30,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:30:12.620062+00:00"
+    "last_audio_at": "2026-12-12T16:30:37.486621+00:00"
   }
 }
