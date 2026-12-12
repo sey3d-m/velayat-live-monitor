@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:16:41.426448+00:00",
+  "updated_at": "2026-12-12T16:17:06.401656+00:00",
   "items": [
-    {
-      "title": "پرسش درباره مفهوم کتاب مقدس و ارجاع کارشناس به کتاب تسنی",
-      "summary": "در این بخش کارشناس درباره مفهوم کتاب مقدس پرسش مطرح می‌کند و برای بررسی بیشتر، به بندی از کتاب تسنی باب سی و دو استناد می‌کند و عبارتی را درباره مجازات قوم احمق بیان می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-30",
-      "sequence": 30,
-      "updated_at": "2026-12-12T16:12:16.932583+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره معنای اصطلاح پسر خدا در نسبت با بنی‌اسرائیل",
       "summary": "در این بخش، کارشناس استدلال می‌کند که تعبیر پسر خدا درباره بنی‌اسرائیل به معنای فرزند حقیقی نیست، بلکه به این دلیل است که خداوند پدر، مالک و آفریدگار آنان بوده و ایشان مخلوق ویژه‌اش محسوب می‌شوند.",
@@ -67,16 +55,28 @@
       "sequence": 37,
       "updated_at": "2026-12-12T16:15:04.342525+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد کارشناس به کتاب پیدایش",
+      "summary": "در این بخش کارشناس برای پاسخ به شبهات مسیحیت، به کتاب تکوین یا پیدایش از عهد عتیق استناد می‌کند و با ذکر باب و بند، به طرح بحث می‌پردازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "48993209463-42",
+      "sequence": 42,
+      "updated_at": "2026-12-12T16:17:06.401636+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 40,
-    "editor_attempts": 38,
-    "editor_withheld": 23,
-    "topics_published": 18,
+    "segments_captured": 43,
+    "segments_transcribed": 41,
+    "editor_attempts": 39,
+    "editor_withheld": 24,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:16:37.524449+00:00"
+    "last_audio_at": "2026-12-12T16:17:02.038928+00:00"
   }
 }
