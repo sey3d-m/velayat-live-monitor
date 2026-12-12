@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "48993209463",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "49002455063",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
-  "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T17:10:06.557113+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره ادعای نسبت فرزندخدا بودن در نقل کارشناس",
-      "summary": "در این بخش، کارشناس ادعا می‌کند تفکر انحصاری فرزند خدا بودن به برخی گروه‌ها سرایت کرده و به آیه «وقالت الیهود و نصاری نحنو ابناء الله» استناد می‌کند تا نشان دهد یهود و نصاری چنین ادعایی را مطرح کرده‌اند؛ به گفته وی، این گروه ها خود را پسران و حبیبان خدا می‌دانستند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-130",
-      "sequence": 130,
-      "updated_at": "2026-12-12T16:52:17.899721+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به آیه درباره عذاب الهی و بشر بودن انسان‌ها",
-      "summary": "در این بخش کارشناس با استناد به آیه‌ای مطرح می‌کند که اگر افراد حبیب و فرزندان خدا هستند، چرا خداوند آن‌ها را به خاطر گناهانشان عذاب می‌کند، و در ادامه استدلال می‌کند که آن‌ها نیز بشر و از مخلوقات آفریده‌شده الهی هستند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-131",
-      "sequence": 131,
-      "updated_at": "2026-12-12T16:52:42.787956+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی مبنای عذاب و مغفرت الهی بر اساس عدالت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که مغفرت و عذاب الهی بر اساس عدالت است و نه نژادپرستی، چرا که پادشاهی آسمان‌ها و زمین از آن خداست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-132",
-      "sequence": 132,
-      "updated_at": "2026-12-12T16:53:07.147366+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی فرازهای دعای منسوب به اهل‌بیت و درخواست خیر و دفع شر",
-      "summary": "در این بخش، کارشناس به ذکر فرازهایی از یک دعا می‌پردازد و بر اساس متن خوانده‌شده، درخواست جمع خیر دنیا و آخرت و دفع شوری دنیا و افزونی فضل الهی را به عنوان خواسته‌های مطرح‌شده در این ادعیه نقل می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-143",
-      "sequence": 143,
-      "updated_at": "2026-12-12T16:57:40.414041+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی لزوم شناخت کامل راه و مقصد در دین بر اساس آیه قرآن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که دین اسلام برای حرکت در مسیر، نیازمند شناخت کامل راه، مقصد و تمام مراحل است. وی با استناد به آیه «قل هذه سبیلی»، بیان می‌کند که پیامبر (ص) و پیروانش با بصیرت کامل دعوت می‌کنند و همراهی کورکورانه و بدون شناخت کافی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "48993209463-149",
-      "sequence": 149,
-      "updated_at": "2026-12-12T16:59:54.945787+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-12T17:14:39.552512+00:00",
+  "updated_at": "2026-12-12T17:30:00.000303+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 169,
-    "editor_attempts": 159,
-    "editor_withheld": 115,
-    "topics_published": 49,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:09:48.292223+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
