@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:36:38.596332+00:00",
+  "updated_at": "2026-12-12T16:37:28.566193+00:00",
   "items": [
     {
       "title": "بررسی مفهوم فرزند خدا بودن در رساله اول یوهنان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 90,
-    "editor_attempts": 88,
-    "editor_withheld": 60,
+    "segments_captured": 94,
+    "segments_transcribed": 92,
+    "editor_attempts": 90,
+    "editor_withheld": 62,
     "topics_published": 32,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:36:34.662376+00:00"
+    "last_audio_at": "2026-12-12T16:37:24.559975+00:00"
   }
 }
