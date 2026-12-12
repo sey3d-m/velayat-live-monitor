@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T15:44:41.514883+00:00",
-  "updated_at": "2026-12-12T16:21:28.451115+00:00",
+  "updated_at": "2026-12-12T16:22:15.195955+00:00",
   "items": [
     {
       "title": "بررسی ادعای نسبت‌دادن پیامبران به یهود در استدلال کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 52,
-    "editor_attempts": 50,
-    "editor_withheld": 29,
+    "segments_captured": 56,
+    "segments_transcribed": 54,
+    "editor_attempts": 52,
+    "editor_withheld": 30,
     "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T16:21:22.485316+00:00"
+    "last_audio_at": "2026-12-12T16:22:11.035305+00:00"
   }
 }
