@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:45:30.242137+00:00",
+  "updated_at": "2026-12-12T17:45:58.509182+00:00",
   "items": [
     {
       "title": "بررسی ویژگی‌های زیارت جامعه کبیر در امام‌شناسی",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 39,
-    "segments_transcribed": 34,
-    "editor_attempts": 27,
+    "segments_captured": 40,
+    "segments_transcribed": 35,
+    "editor_attempts": 28,
     "editor_withheld": 24,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-12T17:45:25.521409+00:00"
+    "last_audio_at": "2026-12-12T17:45:50.596672+00:00"
   }
 }
