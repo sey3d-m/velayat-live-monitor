@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "49002455063",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-12",
   "started_at": "2026-12-12T17:14:39.552512+00:00",
-  "updated_at": "2026-12-12T17:33:53.114013+00:00",
-  "items": [],
+  "updated_at": "2026-12-12T17:33:54.429033+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره در برنامه پرسش و پاسخ",
+      "summary": "در این بخش درباره بهره‌گیری از رهنمودهای زیارت جامعه کبیره و استواری بر صراط مستقیم به برکت صلوات بر پیامبر و خاندانش گفتگو شد. همچنین آغاز برنامه پرسش و پاسخ اعتقادی و حضور کارشناس برنامه برای پاسخگویی به تماس‌های زندگان اعلام شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49002455063-9",
+      "sequence": 9,
+      "updated_at": "2026-12-12T17:33:54.429016+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 10,
     "segments_transcribed": 5,
     "editor_attempts": 4,
     "editor_withheld": 3,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-12T17:33:50.175184+00:00"
