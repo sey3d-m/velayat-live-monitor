@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:20:42.085420+00:00",
+  "updated_at": "2026-12-13T18:21:06.430841+00:00",
   "items": [
     {
       "title": "پرسش درباره استناد قرآنی تعداد طواف کعبه و نام امام علی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 127,
-    "segments_transcribed": 120,
-    "editor_attempts": 97,
+    "segments_captured": 128,
+    "segments_transcribed": 121,
+    "editor_attempts": 98,
     "editor_withheld": 80,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:20:38.577295+00:00"
+    "last_audio_at": "2026-12-13T18:21:03.557272+00:00"
   }
 }
