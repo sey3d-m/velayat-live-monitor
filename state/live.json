@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:19:30.269560+00:00",
+  "updated_at": "2026-12-13T15:20:19.783801+00:00",
   "items": [
     {
       "title": "پرسش درباره دعا در مواجهه با لشکر دشمن و جالوت زمان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 115,
-    "editor_attempts": 112,
-    "editor_withheld": 105,
+    "segments_captured": 126,
+    "segments_transcribed": 117,
+    "editor_attempts": 114,
+    "editor_withheld": 107,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:19:27.220889+00:00"
+    "last_audio_at": "2026-12-13T15:20:16.825456+00:00"
   }
 }
