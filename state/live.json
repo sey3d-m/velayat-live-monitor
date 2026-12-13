@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:05:08.636103+00:00",
+  "updated_at": "2026-12-13T17:05:31.468866+00:00",
   "items": [
     {
       "title": "بررسی معنای قیام و نماز در دعا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 163,
-    "segments_transcribed": 149,
-    "editor_attempts": 139,
+    "segments_captured": 164,
+    "segments_transcribed": 150,
+    "editor_attempts": 140,
     "editor_withheld": 130,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:05:02.803731+00:00"
+    "last_audio_at": "2026-12-13T17:05:26.996078+00:00"
   }
 }
