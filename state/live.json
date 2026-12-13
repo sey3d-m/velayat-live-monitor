@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T14:38:46.765655+00:00",
+  "updated_at": "2026-12-13T14:39:28.685819+00:00",
   "items": [
     {
       "title": "پرسش درباره گستره مفهوم امت اسلام و تحولات منطقه",
@@ -48,13 +48,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 18,
-    "editor_attempts": 17,
-    "editor_withheld": 15,
+    "segments_captured": 24,
+    "segments_transcribed": 20,
+    "editor_attempts": 19,
+    "editor_withheld": 17,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T14:38:41.242163+00:00"
+    "last_audio_at": "2026-12-13T14:39:23.817828+00:00"
   }
 }
