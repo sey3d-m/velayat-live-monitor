@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:38:18.785377+00:00",
+  "updated_at": "2026-12-13T18:38:42.467148+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 171,
-    "segments_transcribed": 163,
-    "editor_attempts": 132,
+    "segments_captured": 172,
+    "segments_transcribed": 164,
+    "editor_attempts": 133,
     "editor_withheld": 111,
     "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:38:14.944095+00:00"
+    "last_audio_at": "2026-12-13T18:38:39.285561+00:00"
   }
 }
