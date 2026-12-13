@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:04:44.604305+00:00",
+  "updated_at": "2026-12-13T17:05:08.636103+00:00",
   "items": [
-    {
-      "title": "پرسش درباره دعای ماه رجب و شعبان در شبکه ولایت",
-      "summary": "در این بخش کارشناس به ذکر دعای مبارک برای توفیق در ماه‌های رجب و شعبان و آمادگی برای ورود به ماه مبارک رمضان پرداخت و بر لزوم بهره‌مندی از این ایام تأکید کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "49129542651-152",
-      "sequence": 152,
-      "updated_at": "2026-12-13T17:01:07.048756+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی معنای قیام و نماز در دعا",
       "summary": "در این بخش کارشناس استدلال می‌کند که منظور از واژه قیام در زبان قرآن، دعاها و احادیث، نماز است؛ به‌ویژه که قرینه همراهی آن با صیام در عبارت‌های دینی، معنای نماز را قطعی می‌کند.",
@@ -68,16 +56,28 @@
       "sequence": 161,
       "updated_at": "2026-12-13T17:04:44.604286+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استدلال کارشناس درباره آیه روزه و تقوا",
+      "summary": "در این بخش، کارشناس برای تبیین موضوع به آیه‌ای از قرآن استناد می‌کند و با اشاره به عبارت «کتب علیکم الصیام» و ذکر عبارت «لعلکم تتقون» در پایان آیه، استدلال می‌کند که غایت روزه‌داری رسیدن به مرتبه تقوا است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49129542651-162",
+      "sequence": 162,
+      "updated_at": "2026-12-13T17:05:08.636084+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 162,
-    "segments_transcribed": 148,
-    "editor_attempts": 138,
+    "segments_captured": 163,
+    "segments_transcribed": 149,
+    "editor_attempts": 139,
     "editor_withheld": 130,
-    "topics_published": 11,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:04:38.244238+00:00"
+    "last_audio_at": "2026-12-13T17:05:02.803731+00:00"
   }
 }
