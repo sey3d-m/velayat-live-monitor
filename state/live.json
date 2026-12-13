@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "49129542651",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T16:03:13.424856+00:00",
-  "items": [],
+  "updated_at": "2026-12-13T16:03:14.902627+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره عبارت فمن یموته یرنی و شروع مطالعه نهج‌البلاغه",
+      "summary": "در این بخش، کارشناس با اشاره به عبارت «فمن یموته یرنی» و درود بر پیامبر و اهل‌بیت (ع)، اعلام می‌کند که برنامه به بررسی و مطالعه نهج‌البلاغه امیرالمؤمنین (ع) اختصاص دارد و مطالبی از گلبرگ‌های آن استخراج خواهد شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49129542651-7",
+      "sequence": 7,
+      "updated_at": "2026-12-13T16:03:14.902607+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 8,
     "segments_transcribed": 5,
     "editor_attempts": 3,
     "editor_withheld": 2,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
     "last_audio_at": "2026-12-13T16:03:03.272808+00:00"
