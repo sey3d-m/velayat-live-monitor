@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:12:19.031010+00:00",
+  "updated_at": "2026-12-13T15:13:08.550761+00:00",
   "items": [
     {
       "title": "بررسی نقش حضور مردم در حفظ سنگر و مقابله با دشمنان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 97,
-    "editor_attempts": 95,
-    "editor_withheld": 89,
+    "segments_captured": 108,
+    "segments_transcribed": 99,
+    "editor_attempts": 97,
+    "editor_withheld": 91,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:12:15.771873+00:00"
+    "last_audio_at": "2026-12-13T15:13:05.101645+00:00"
   }
 }
