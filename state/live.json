@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49129542651",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "49139101674",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
-  "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:10:03.482994+00:00",
-  "items": [
-    {
-      "title": "بررسی جایگاه روزه در ماه‌های رجب و شعبان به عنوان مقدمه قیام",
-      "summary": "در این بخش کارشناس استدلال می‌کند که روزه در ماه‌های رجب و شعبان مقدم بر قیام و یکی از ستون‌ها و اصول اسلام است. وی در این زمینه به نام کتابی به عنوان وسائل اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49129542651-159",
-      "sequence": 159,
-      "updated_at": "2026-12-13T17:03:54.056058+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49129542651-161",
-      "sequence": 161,
-      "updated_at": "2026-12-13T17:04:44.604286+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره استدلال کارشناس درباره آیه روزه و تقوا",
-      "summary": "در این بخش، کارشناس برای تبیین موضوع به آیه‌ای از قرآن استناد می‌کند و با اشاره به عبارت «کتب علیکم الصیام» و ذکر عبارت «لعلکم تتقون» در پایان آیه، استدلال می‌کند که غایت روزه‌داری رسیدن به مرتبه تقوا است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49129542651-162",
-      "sequence": 162,
-      "updated_at": "2026-12-13T17:05:08.636084+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نقش خودداری در تقویت قدرت بازدارندگی انسان",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خودداری از خوردن، آشامیدن و سایر مواردی که باعث باطل شدن روزه می‌شود، نقش بسیار مؤثری در تقویت کف نفس، خودنگهداری و قدرت بازدارندگی در انسان دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49129542651-163",
-      "sequence": 163,
-      "updated_at": "2026-12-13T17:05:32.828425+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره آمادگی برای بهره‌مندی از رحمت ماه رجب",
-      "summary": "در این بخش کارشناس درباره بارش بی‌امان رحمت الهی در ماه رجب سخن می‌گوید و استدلال می‌کند که برای بهره‌مندی از این رحمت، انسان باید ظرف‌های وجودی خود را آماده و کامل کند. این دیدگاه به عنوان نکته‌ای درباره فضیلت این ماه مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49129542651-170",
-      "sequence": 170,
-      "updated_at": "2026-12-13T17:08:18.857961+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-13T17:14:46.731400+00:00",
+  "updated_at": "2026-12-13T17:30:00.000280+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 150,
-    "editor_withheld": 139,
-    "topics_published": 14,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:09:51.418127+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
