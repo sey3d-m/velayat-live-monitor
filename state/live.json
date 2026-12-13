@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:03:29.273357+00:00",
+  "updated_at": "2026-12-13T17:03:52.736147+00:00",
   "items": [
     {
       "title": "بررسی وجود بیتی درباره نور بینایی در نهج‌البلاغه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 159,
-    "segments_transcribed": 145,
-    "editor_attempts": 135,
+    "segments_captured": 160,
+    "segments_transcribed": 146,
+    "editor_attempts": 136,
     "editor_withheld": 128,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:03:23.762080+00:00"
+    "last_audio_at": "2026-12-13T17:03:48.666281+00:00"
   }
 }
