@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T14:33:54.840494+00:00",
+  "updated_at": "2026-12-13T14:33:58.280543+00:00",
   "items": [
     {
       "title": "پرسش درباره گستره مفهوم امت اسلام و تحولات منطقه",
@@ -20,16 +20,29 @@
       "sequence": 6,
       "updated_at": "2026-12-13T14:32:43.517601+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تبعیت از ولایت و امت واحد در جهان اسلام",
+      "summary": "در این بخش مجری به طرح موضوع تبعیت از ولایت و امت واحد برای رقم زدن سرنوشتی خوب در جهان اسلام می‌پردازد. به گفته کارشناс، در این زمینه فرمایشات رهبری مرور می‌شود و از سخنان حجت‌الاسلام والمسلمین دکتر مؤمنی استفاده خواهد شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "49120117278-9",
+      "sequence": 9,
+      "updated_at": "2026-12-13T14:33:58.280515+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 10,
     "segments_transcribed": 7,
     "editor_attempts": 6,
-    "editor_withheld": 5,
-    "topics_published": 1,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 6,
+    "topics_published": 2,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-12-13T14:33:51.324189+00:00"
   }
 }
