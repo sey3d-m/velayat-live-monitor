@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:07:54.109378+00:00",
+  "updated_at": "2026-12-13T17:08:18.857983+00:00",
   "items": [
-    {
-      "title": "پرسش درباره کمک به انجام اعمال مستحبی در روایات",
-      "summary": "در این بخش کارشناس به طرح نکته‌ای درباره درخواست توفیق الهی برای روزه و نماز در دو ماه پرداخته و استدلال می‌کند که این موضوع در روایات تصریح شده است؛ با این حال، جزئیات بیشتری در این زمینه بیان نمی‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49129542651-158",
-      "sequence": 158,
-      "updated_at": "2026-12-13T17:03:29.273338+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی جایگاه روزه در ماه‌های رجب و شعبان به عنوان مقدمه قیام",
       "summary": "در این بخش کارشناس استدلال می‌کند که روزه در ماه‌های رجب و شعبان مقدم بر قیام و یکی از ستون‌ها و اصول اسلام است. وی در این زمینه به نام کتابی به عنوان وسائل اشاره می‌کند.",
@@ -68,16 +56,28 @@
       "sequence": 163,
       "updated_at": "2026-12-13T17:05:32.828425+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره آمادگی برای بهره‌مندی از رحمت ماه رجب",
+      "summary": "در این بخش کارشناس درباره بارش بی‌امان رحمت الهی در ماه رجب سخن می‌گوید و استدلال می‌کند که برای بهره‌مندی از این رحمت، انسان باید ظرف‌های وجودی خود را آماده و کامل کند. این دیدگاه به عنوان نکته‌ای درباره فضیلت این ماه مطرح شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49129542651-170",
+      "sequence": 170,
+      "updated_at": "2026-12-13T17:08:18.857961+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 170,
-    "segments_transcribed": 156,
-    "editor_attempts": 146,
-    "editor_withheld": 135,
-    "topics_published": 13,
+    "segments_captured": 171,
+    "segments_transcribed": 157,
+    "editor_attempts": 147,
+    "editor_withheld": 136,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:07:49.215410+00:00"
+    "last_audio_at": "2026-12-13T17:08:13.588274+00:00"
   }
 }
