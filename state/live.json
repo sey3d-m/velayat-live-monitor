@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T16:45:30.767253+00:00",
+  "updated_at": "2026-12-13T16:46:19.202490+00:00",
   "items": [
     {
       "title": "بررسی استمرار بهره‌مندی از نهج‌البلاغه با حضور کارشناسان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 103,
-    "editor_attempts": 97,
-    "editor_withheld": 92,
+    "segments_captured": 116,
+    "segments_transcribed": 105,
+    "editor_attempts": 99,
+    "editor_withheld": 94,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T16:45:25.141245+00:00"
+    "last_audio_at": "2026-12-13T16:46:13.891461+00:00"
   }
 }
