@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:04:17.829206+00:00",
+  "updated_at": "2026-12-13T15:05:05.903051+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبعیت از ولایت و امت واحد در جهان اسلام",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 78,
-    "editor_attempts": 76,
-    "editor_withheld": 71,
+    "segments_captured": 88,
+    "segments_transcribed": 79,
+    "editor_attempts": 77,
+    "editor_withheld": 73,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:04:14.587719+00:00"
+    "last_audio_at": "2026-12-13T15:05:04.658998+00:00"
   }
 }
