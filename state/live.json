@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:24:20.749828+00:00",
+  "updated_at": "2026-12-13T15:25:02.714778+00:00",
   "items": [
     {
       "title": "پرسش درباره مجاهدان اهل‌سنت غزه و شهدای مقاومت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 127,
-    "editor_attempts": 123,
-    "editor_withheld": 113,
+    "segments_captured": 138,
+    "segments_transcribed": 128,
+    "editor_attempts": 124,
+    "editor_withheld": 115,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:24:17.718985+00:00"
+    "last_audio_at": "2026-12-13T15:25:00.687473+00:00"
   }
 }
