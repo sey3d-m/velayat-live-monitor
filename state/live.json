@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:03:09.977056+00:00",
+  "updated_at": "2026-12-13T17:03:11.325938+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روخوانی و آشنایی با فضای خطبه همام",
-      "summary": "در این بخش کارشناس توضیح می‌دهد که هدف از روخوانی کلمات، گرفتن نور از آن‌ها و آشنایی مختصر با فضای خطبه است تا پس از آن وارد شرح و تفسیر شوند؛ وی همچنین به خطبه همام یا خطبه متقین اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "49129542651-11",
-      "sequence": 11,
-      "updated_at": "2026-12-13T16:04:45.110781+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی حواشی و علت ایراد خطبه همام",
       "summary": "در این بخش درباره حواشی خطبه همام و امیرالمؤمنین (ع)، افراد حاضر، محل ایراد خطبه و علت آن گفتگو شد. کارشناس به بررسی چگونگی رسیدن همام به حضور امام و ماجرای رخ‌داده برای او پس از شنیدن خطبه پرداخت.",
@@ -69,6 +56,18 @@
       "sequence": 152,
       "updated_at": "2026-12-13T17:01:07.048756+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی معنای قیام و نماز در دعا",
+      "summary": "در این بخش کارشناس استدلال می‌کند که منظور از واژه قیام در زبان قرآن، دعاها و احادیث، نماز است؛ به‌ویژه که قرینه همراهی آن با صیام در عبارت‌های دینی، معنای نماز را قطعی می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49129542651-157",
+      "sequence": 157,
+      "updated_at": "2026-12-13T17:03:11.325920+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 144,
     "editor_attempts": 134,
     "editor_withheld": 128,
-    "topics_published": 7,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-13T17:03:05.931804+00:00"
