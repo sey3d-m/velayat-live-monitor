@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:11:30.474805+00:00",
+  "updated_at": "2026-12-13T18:12:18.233515+00:00",
   "items": [
     {
       "title": "بررسی استدلال به حدیث منزلت در مدینه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 97,
-    "editor_attempts": 78,
-    "editor_withheld": 65,
+    "segments_captured": 106,
+    "segments_transcribed": 99,
+    "editor_attempts": 80,
+    "editor_withheld": 66,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:11:26.600128+00:00"
+    "last_audio_at": "2026-12-13T18:12:15.106418+00:00"
   }
 }
