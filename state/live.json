@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T17:58:42.849228+00:00",
+  "updated_at": "2026-12-13T17:59:31.852218+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ارزش و جایگاه نشستن در مجالس ولایت و قرآن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 65,
-    "editor_attempts": 56,
-    "editor_withheld": 49,
+    "segments_captured": 74,
+    "segments_transcribed": 67,
+    "editor_attempts": 57,
+    "editor_withheld": 50,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T17:58:39.456804+00:00"
+    "last_audio_at": "2026-12-13T17:59:29.294068+00:00"
   }
 }
