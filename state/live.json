@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T17:51:26.896770+00:00",
+  "updated_at": "2026-12-13T17:52:15.823952+00:00",
   "items": [
     {
       "title": "بررسی استناد کارشناس به آیه فبشر عباد درپذیرش سخن نیک",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 49,
-    "editor_attempts": 44,
-    "editor_withheld": 38,
+    "segments_captured": 56,
+    "segments_transcribed": 51,
+    "editor_attempts": 45,
+    "editor_withheld": 40,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T17:51:24.683002+00:00"
+    "last_audio_at": "2026-12-13T17:52:13.788150+00:00"
   }
 }
