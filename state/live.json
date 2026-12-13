@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T17:48:16.986667+00:00",
+  "updated_at": "2026-12-13T17:48:44.129546+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره راه افزایش محبت و معرفت نسبت به ولایت",
@@ -55,16 +55,28 @@
       "sequence": 39,
       "updated_at": "2026-12-13T17:45:51.622507+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکم اعتماد به ظالم بر اساس آیه قرآن",
+      "summary": "در این بخش درباره حکم تکیه بر ظالم بر اساس آیه قرآن گفتگو شد. کارشناس استدلال می‌کند که بر اساس آیه قرآن، اعتماد و تواضع در برابر ظالم جایز نیست و آن را حرام می‌داند. شاهد این استدلال آیه ذکرشده در متن است و نتیجه گرفته شد که این عمل موجب رسیدن آتش جهنم به انسان می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49139101674-46",
+      "sequence": 46,
+      "updated_at": "2026-12-13T17:48:44.129520+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 41,
-    "editor_attempts": 36,
+    "segments_captured": 47,
+    "segments_transcribed": 42,
+    "editor_attempts": 37,
     "editor_withheld": 32,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T17:48:14.897474+00:00"
+    "last_audio_at": "2026-12-13T17:48:39.408853+00:00"
   }
 }
