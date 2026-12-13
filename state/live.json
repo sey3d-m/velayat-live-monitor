@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:03:30.989734+00:00",
+  "updated_at": "2026-12-13T18:04:19.871501+00:00",
   "items": [
     {
       "title": "پرسش درباره معنای شراکت در امر رسالت و ولایت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 84,
-    "segments_transcribed": 77,
-    "editor_attempts": 63,
-    "editor_withheld": 52,
+    "segments_captured": 86,
+    "segments_transcribed": 79,
+    "editor_attempts": 64,
+    "editor_withheld": 53,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:03:28.663942+00:00"
+    "last_audio_at": "2026-12-13T18:04:17.587653+00:00"
   }
 }
