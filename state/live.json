@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "49129542651",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:09:31.882088+00:00",
+  "updated_at": "2026-12-13T17:10:03.482994+00:00",
   "items": [
     {
       "title": "بررسی جایگاه روزه در ماه‌های رجب و شعبان به عنوان مقدمه قیام",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 160,
-    "editor_attempts": 149,
-    "editor_withheld": 137,
+    "segments_captured": 175,
+    "segments_transcribed": 161,
+    "editor_attempts": 150,
+    "editor_withheld": 139,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:09:27.500620+00:00"
+    "last_audio_at": "2026-12-13T17:09:51.418127+00:00"
   }
 }
