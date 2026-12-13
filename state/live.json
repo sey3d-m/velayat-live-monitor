@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:15:30.428337+00:00",
+  "updated_at": "2026-12-13T15:16:19.947531+00:00",
   "items": [
     {
       "title": "پرسش درباره خروج قوم بنی‌اسرائیل از مصر به سوی سرزمین موعود",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 105,
-    "editor_attempts": 103,
-    "editor_withheld": 96,
+    "segments_captured": 116,
+    "segments_transcribed": 107,
+    "editor_attempts": 105,
+    "editor_withheld": 98,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:15:27.364445+00:00"
+    "last_audio_at": "2026-12-13T15:16:16.628460+00:00"
   }
 }
