@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:01:07.048778+00:00",
+  "updated_at": "2026-12-13T17:01:29.691570+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روخوانی و آشنایی با فضای خطبه همام",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 153,
-    "segments_transcribed": 139,
+    "segments_captured": 154,
+    "segments_transcribed": 140,
     "editor_attempts": 131,
     "editor_withheld": 126,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:01:01.919162+00:00"
+    "last_audio_at": "2026-12-13T17:01:26.552811+00:00"
   }
 }
