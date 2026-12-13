@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:17:52.185167+00:00",
+  "updated_at": "2026-12-13T15:17:53.665787+00:00",
   "items": [
-    {
-      "title": "پرسش درباره خروج قوم بنی‌اسرائیل از مصر به سوی سرزمین موعود",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که خروج قوم بنی‌اسرائیل از مصر و حرکت به سمت سرزمین کنعان و فلسطین امروزی، با این هدف صورت گرفت که این سرزمینِ توحیدی که در دست دشمنان و طاغوت بود، به واسطه قوم بنی‌اسرائیل و از چنگال کفار نجات پیدا کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49120117278-25",
-      "sequence": 25,
-      "updated_at": "2026-12-13T14:40:18.035163+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره دعا در مواجهه با لشکر دشمن و جالوت زمان",
       "summary": "در این بخش کارشناس درباره نحوه مواجهه و دعا در رویارویی دو لشکر گفت‌وگو می‌کند و اشاره می‌کند که به گفته وی، عبارت رب‌نا افرغ علینا صبرا و ثبت اقدامنا در معابر و خیابان‌ها بر زبان مردم جاری است تا در مقابل جالوت زمان یاری شوند.",
@@ -67,14 +55,27 @@
       "sequence": 111,
       "updated_at": "2026-12-13T15:14:42.831272+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49120117278-119",
+      "sequence": 119,
+      "updated_at": "2026-12-13T15:17:53.665766+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 120,
     "segments_transcribed": 111,
     "editor_attempts": 108,
-    "editor_withheld": 101,
-    "topics_published": 8,
+    "editor_withheld": 102,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-13T15:17:48.668779+00:00"
