@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49120117278",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "49129542651",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
-  "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:40:07.363436+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49120117278-119",
-      "sequence": 119,
-      "updated_at": "2026-12-13T15:17:53.665766+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی کنترل خیابان‌های لبنان و جلوگیری از تنش",
-      "summary": "در این بخش کارشناس استدلال می‌کند که کنترل خیابان‌های لبنان و جلوگیری از حضور مردم برای پیشگیری از تنش، اقدامی بسیار مهم و دقیق بوده است. او در این زمینه به لزوم هشدار به دولت آمریکا و افراد خودفروخته در لبنان اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49120117278-128",
-      "sequence": 128,
-      "updated_at": "2026-12-13T15:21:30.158592+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره مقاومت مردم یمن در برابر ائتلاف سعودی",
-      "summary": "در این بخش، کارشناس ادعا می‌کند که با وجود جنایات ائتلاف سعودی در هفته گذشته، مردم یمن نشان داده‌اند که مرد میدان هستند و بر مواضع خود ایستادگی می‌کنند. این گزارش به نقل از سخنان مطرح‌شده در برنامه بیان شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49120117278-132",
-      "sequence": 132,
-      "updated_at": "2026-12-13T15:23:08.673835+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ضرورت هوشیاری امت اسلامی در برابر فتنه پیش‌رو",
-      "summary": "در این بخش کارشناس استدلال می‌کند که با توجه به روزهای حساس پیش‌رو، امت اسلامی باید با بصیرت، هوشیاری و اتحاد در مقابله با فتنه آمریکایی و صهیونیستی ایستادگی کند و نقشه دشمنان را خنثی سازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49120117278-134",
-      "sequence": 134,
-      "updated_at": "2026-12-13T15:23:57.199764+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49120117278-163",
-      "sequence": 163,
-      "updated_at": "2026-12-13T15:35:22.676296+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-13T15:44:45.492738+00:00",
+  "updated_at": "2026-12-13T16:00:00.000316+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 155,
-    "editor_attempts": 138,
-    "editor_withheld": 129,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:39:43.827440+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
