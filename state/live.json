@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:00:40.832927+00:00",
+  "updated_at": "2026-12-13T18:01:03.090684+00:00",
   "items": [
     {
       "title": "بررسی حکم اعتماد به ظالم بر اساس آیه قرآن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 77,
-    "segments_transcribed": 70,
-    "editor_attempts": 59,
+    "segments_captured": 78,
+    "segments_transcribed": 71,
+    "editor_attempts": 60,
     "editor_withheld": 51,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:00:36.498603+00:00"
+    "last_audio_at": "2026-12-13T18:01:00.560356+00:00"
   }
 }
