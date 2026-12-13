@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:30:55.697541+00:00",
+  "updated_at": "2026-12-13T18:31:27.665849+00:00",
   "items": [
     {
       "title": "پرسش درباره تفسیر حدیث ثقلین و استناد به کتاب خدا و اهل‌بیت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 144,
-    "editor_attempts": 113,
-    "editor_withheld": 93,
+    "segments_captured": 154,
+    "segments_transcribed": 146,
+    "editor_attempts": 115,
+    "editor_withheld": 95,
     "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:30:40.725267+00:00"
+    "last_audio_at": "2026-12-13T18:31:24.511976+00:00"
   }
 }
