@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T16:03:14.902627+00:00",
+  "updated_at": "2026-12-13T16:03:34.622710+00:00",
   "items": [
     {
       "title": "پرسش درباره عبارت فمن یموته یرنی و شروع مطالعه نهج‌البلاغه",
@@ -19,16 +19,28 @@
       "sequence": 7,
       "updated_at": "2026-12-13T16:03:14.902607+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استمرار بهره‌مندی از نهج‌البلاغه با حضور کارشناسان",
+      "summary": "در این بخش کارشناس برنامه درباره لزوم استمرار بهره‌مندی معنوی از آموزه‌های نهج‌البلاغه در طول هفته و آمادگی برای جلسه آینده نکاتی را مطرح کرد. در این گفتگو، حضور حجت‌الاسلام والمسلمین استاد اشهاری و منفرد در این مسیر روشن اعلام شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49129542651-8",
+      "sequence": 8,
+      "updated_at": "2026-12-13T16:03:34.622687+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 8,
-    "segments_transcribed": 5,
-    "editor_attempts": 3,
+    "segments_captured": 9,
+    "segments_transcribed": 6,
+    "editor_attempts": 4,
     "editor_withheld": 2,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-13T16:03:03.272808+00:00"
+    "last_audio_at": "2026-12-13T16:03:27.391228+00:00"
   }
 }
