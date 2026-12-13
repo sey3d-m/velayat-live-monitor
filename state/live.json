@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:37:54.274650+00:00",
+  "updated_at": "2026-12-13T18:38:18.785377+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49139101674-124",
-      "sequence": 124,
-      "updated_at": "2026-12-13T18:19:53.267145+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +56,28 @@
       "sequence": 169,
       "updated_at": "2026-12-13T18:37:54.274632+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ویژگی‌های خادم اهل‌بیت",
+      "summary": "در این بخش کارشناس درباره ویژگی‌های خادمی که لباس‌ها را می‌شست صحبت می‌کند و استدلال می‌کند که او فردی آرام، ساکت، نظرکرده مولا و دل‌داده امام بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "49139101674-170",
+      "sequence": 170,
+      "updated_at": "2026-12-13T18:38:18.785352+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 170,
-    "segments_transcribed": 162,
-    "editor_attempts": 131,
+    "segments_captured": 171,
+    "segments_transcribed": 163,
+    "editor_attempts": 132,
     "editor_withheld": 111,
-    "topics_published": 25,
+    "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:37:49.696309+00:00"
+    "last_audio_at": "2026-12-13T18:38:14.944095+00:00"
   }
 }
