@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:13:55.934532+00:00",
+  "updated_at": "2026-12-13T18:14:39.806758+00:00",
   "items": [
     {
       "title": "پرسش درباره شأن نزول آیه اطاعت درباره امیرالمؤمنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 103,
-    "editor_attempts": 84,
-    "editor_withheld": 69,
+    "segments_captured": 112,
+    "segments_transcribed": 105,
+    "editor_attempts": 86,
+    "editor_withheld": 71,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:13:53.489553+00:00"
+    "last_audio_at": "2026-12-13T18:14:36.905160+00:00"
   }
 }
