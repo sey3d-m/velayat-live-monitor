@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T16:07:14.899629+00:00",
+  "updated_at": "2026-12-13T16:07:57.493599+00:00",
   "items": [
     {
       "title": "پرسش درباره عبارت فمن یموته یرنی و شروع مطالعه نهج‌البلاغه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 18,
-    "segments_transcribed": 15,
-    "editor_attempts": 13,
-    "editor_withheld": 9,
+    "segments_captured": 20,
+    "segments_transcribed": 17,
+    "editor_attempts": 15,
+    "editor_withheld": 11,
     "topics_published": 5,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T16:07:02.987533+00:00"
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-13T16:07:51.281920+00:00"
   }
 }
