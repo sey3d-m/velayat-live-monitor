@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T17:42:40.301753+00:00",
+  "updated_at": "2026-12-13T17:43:06.084813+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره راه افزایش محبت و معرفت نسبت به ولایت",
@@ -31,16 +31,28 @@
       "sequence": 28,
       "updated_at": "2026-12-13T17:41:28.715706+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ارزش و جایگاه نشستن در مجالس ولایت و قرآن",
+      "summary": "در این بخش کارشناس استدلال می‌کند که نشستن انسان در مجلسی که در آن از ولایت امیرالمؤمنین و تفسیر قرآن سخن به میان می‌آید، از خود عبادت ارزشمندتر است. به گفته کارشناس، باب ذکر و دعا نوعی عبادت محسوب می‌شود، اما حضور و همنشینی در چنین محافلی جایگاه بالاتری دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49139101674-32",
+      "sequence": 32,
+      "updated_at": "2026-12-13T17:43:06.084790+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 27,
-    "editor_attempts": 24,
-    "editor_withheld": 21,
-    "topics_published": 2,
+    "segments_captured": 33,
+    "segments_transcribed": 28,
+    "editor_attempts": 25,
+    "editor_withheld": 22,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T17:42:37.806722+00:00"
+    "last_audio_at": "2026-12-13T17:43:02.683761+00:00"
   }
 }
