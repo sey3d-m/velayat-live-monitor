@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:22:44.416840+00:00",
+  "updated_at": "2026-12-13T18:23:09.368052+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استناد قرآنی تعداد طواف کعبه و نام امام علی",
-      "summary": "در این بخش، کارشناس این پرسش را مطرح می‌کند که تعداد هفت دور طواف کعبه و عدم ذکر نام امیرالمؤمنین و علی در قرآن بر چه مبناست و کجای قرآن به این موضوعات اشاره شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49139101674-116",
-      "sequence": 116,
-      "updated_at": "2026-12-13T18:16:44.045836+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ضرورت تبیین آیات قرآن توسط پیامبر",
       "summary": "در این بخش کارشناس استدلال می‌کند که برخی احکام و مفاهیم در قرآن نیاز به تبیین و تفسیر توسط پیامبر دارند و به عنوان نمونه به موضوع حج و طواف اشاره کرده و در ادامه به آیه‌ای درباره اطاعت از خدا، رسول و اولوالامر استناد می‌کند.",
@@ -69,16 +57,28 @@
       "sequence": 126,
       "updated_at": "2026-12-13T18:20:42.085389+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مصداق اولوالامر در تفاسیر اهل سنت",
+      "summary": "در این بخش کارشناس درباره نحوه معناکردن و تعیین مصداق برای عنوان «اولوالامر» در تفاسیر و دیدگاه‌های برخی مفسران اهل سنت پرسشی را مطرح می‌کند و استدلال می‌کند که نظرات متفاوتی در این زمینه از سوی مفسران عامه بیان شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49139101674-132",
+      "sequence": 132,
+      "updated_at": "2026-12-13T18:23:09.368026+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 132,
-    "segments_transcribed": 125,
-    "editor_attempts": 100,
+    "segments_captured": 133,
+    "segments_transcribed": 126,
+    "editor_attempts": 101,
     "editor_withheld": 83,
-    "topics_published": 22,
+    "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:22:41.113163+00:00"
+    "last_audio_at": "2026-12-13T18:23:06.040397+00:00"
   }
 }
