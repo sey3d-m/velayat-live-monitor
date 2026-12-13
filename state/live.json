@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:04:19.871501+00:00",
+  "updated_at": "2026-12-13T18:04:21.994605+00:00",
   "items": [
-    {
-      "title": "پرسش درباره معنای شراکت در امر رسالت و ولایت",
-      "summary": "در این بخش درباره معنای عبارت شراکت در امر رسالت و ولایت پرسش مطرح شد. کارشناس استدلال می‌کند که این پرسش برای آگاهی پرسش‌کننده و حاضران مطرح شده تا پاسخ آن از پیامبر خدا شنیده شود و امیرالمؤمنین نیز جایگاه آن را می‌داند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49139101674-60",
-      "sequence": 60,
-      "updated_at": "2026-12-13T17:54:20.475130+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی تفسیر مجاهد درباره آیه ایمان و توحید",
       "summary": "در این بخش کارشناس به نقل از مجاهد، از بزرگان تفسیر اهل سنت، استدلال می‌کند که منظور از خطاب «یا ایها الذین آمنو» در قرآن کریم، کسانی هستند که توحید و اسلام را پذیرفته‌اند و کتاب‌های تفسیری اهل سنت پر از این‌گونه مطالب تفسیری است.",
@@ -67,14 +55,27 @@
       "sequence": 79,
       "updated_at": "2026-12-13T18:01:53.837545+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49139101674-85",
+      "sequence": 85,
+      "updated_at": "2026-12-13T18:04:21.994583+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 86,
     "segments_transcribed": 79,
     "editor_attempts": 64,
-    "editor_withheld": 53,
-    "topics_published": 11,
+    "editor_withheld": 54,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-13T18:04:17.587653+00:00"
