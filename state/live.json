@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:19:53.267171+00:00",
+  "updated_at": "2026-12-13T18:20:17.182674+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت اقامه نماز و استناد به اطاعت از رسول",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 125,
-    "segments_transcribed": 118,
+    "segments_captured": 126,
+    "segments_transcribed": 119,
     "editor_attempts": 96,
     "editor_withheld": 79,
     "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:19:49.264650+00:00"
+    "last_audio_at": "2026-12-13T18:20:13.749726+00:00"
   }
 }
