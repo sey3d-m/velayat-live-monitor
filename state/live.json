@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:23:08.673862+00:00",
+  "updated_at": "2026-12-13T15:23:31.244984+00:00",
   "items": [
     {
       "title": "پرسش درباره پذیرش آرمان اهل‌بیت و عدالت‌خواهی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 133,
-    "segments_transcribed": 124,
-    "editor_attempts": 120,
+    "segments_captured": 134,
+    "segments_transcribed": 125,
+    "editor_attempts": 121,
     "editor_withheld": 112,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:23:03.223838+00:00"
+    "last_audio_at": "2026-12-13T15:23:28.044697+00:00"
   }
 }
