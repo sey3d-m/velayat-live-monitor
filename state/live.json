@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T17:50:40.623252+00:00",
+  "updated_at": "2026-12-13T17:50:42.209420+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره راه افزایش محبت و معرفت نسبت به ولایت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برای افزایش محبت و رفاقت نسبت به اهل‌بیت (ع)، باید معرفت، اعتقاد و ایمان انسان نسبت به ولایت و امامت آن حضرت بیشتر شود؛ به طوری که با بالاتر رفتن میزان معرفت، محبت نیز افزایش می‌یابد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49139101674-22",
-      "sequence": 22,
-      "updated_at": "2026-12-13T17:39:07.029527+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد کارشناس به آیه فبشر عباد درپذیرش سخن نیک",
       "summary": "در این بخش کارشناس درباره آیه «فبشر عباد» استدلال می‌کند که خداوند بندگانی را بشارت می‌دهد که سخنان مختلف را می‌شنوند، با معرفت خود قضاوت می‌کنند و بهترین آن‌ها را می‌پذیرند. به گفته کارشناس، این آیه معیار سنجش و پذیرش حرف درست را بیان می‌کند.",
@@ -67,14 +55,27 @@
       "sequence": 46,
       "updated_at": "2026-12-13T17:48:44.129520+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49139101674-51",
+      "sequence": 51,
+      "updated_at": "2026-12-13T17:50:42.209399+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 52,
     "segments_transcribed": 47,
     "editor_attempts": 42,
-    "editor_withheld": 36,
-    "topics_published": 5,
+    "editor_withheld": 37,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-13T17:50:36.290603+00:00"
