@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:12:18.233515+00:00",
+  "updated_at": "2026-12-13T18:12:19.775126+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال به حدیث منزلت در مدینه",
-      "summary": "در این بخش، کارشناس درباره جانشینی در مدینه استدلال می‌کند و به گفته وی، پیامبر (ص) خطاب به امیرالمؤمنین (ع) فرمودند آیا راضی نیستی که جایگاه تو نسبت به من مانند جایگاه هارون نسبت به موسی باشد، و در ادامه به رفتن موسی به مدت چهل روز اشاره می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49139101674-79",
-      "sequence": 79,
-      "updated_at": "2026-12-13T18:01:53.837545+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,14 +56,27 @@
       "sequence": 103,
       "updated_at": "2026-12-13T18:11:30.474786+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49139101674-105",
+      "sequence": 105,
+      "updated_at": "2026-12-13T18:12:19.775107+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 106,
     "segments_transcribed": 99,
     "editor_attempts": 80,
-    "editor_withheld": 66,
-    "topics_published": 15,
+    "editor_withheld": 67,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-13T18:12:15.106418+00:00"
