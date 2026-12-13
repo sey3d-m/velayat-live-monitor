@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:16:16.825574+00:00",
+  "updated_at": "2026-12-13T18:16:44.045859+00:00",
   "items": [
-    {
-      "title": "پرسش درباره شأن نزول آیه اطاعت درباره امیرالمؤمنین",
-      "summary": "در این بخش درباره شأن نزول آیه اطاعت پرسش مطرح شد. به گفته کارشناس، عبارت «أطیعوا الله وأطیعوا الرسول وأولی الأمر منکم» در ارتباط با امیرالمؤمنین علی بن ابی‌طالب (ع) نازل شده است و این بخش از آیه شأن نزول مشخصی در این زمینه دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49139101674-98",
-      "sequence": 98,
-      "updated_at": "2026-12-13T18:09:27.607562+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره چرایی عدم ذکر نام امام در قرآن و پاسخ امام باقر",
       "summary": "در این بخش پرسشی درباره چرایی عدم ذکر نام مشخص در قرآن مطرح شد. کارشناس استدلال می‌کند که این اشکال در زمان گذشته نیز مطرح می‌شده و در پاسخ به این پرسش، به نقل از امام باقر نکاتی بیان شد.",
@@ -68,16 +56,28 @@
       "sequence": 106,
       "updated_at": "2026-12-13T18:12:43.862204+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد قرآنی تعداد طواف کعبه و نام امام علی",
+      "summary": "در این بخش، کارشناس این پرسش را مطرح می‌کند که تعداد هفت دور طواف کعبه و عدم ذکر نام امیرالمؤمنین و علی در قرآن بر چه مبناست و کجای قرآن به این موضوعات اشاره شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49139101674-116",
+      "sequence": 116,
+      "updated_at": "2026-12-13T18:16:44.045836+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 109,
-    "editor_attempts": 89,
+    "segments_captured": 117,
+    "segments_transcribed": 110,
+    "editor_attempts": 90,
     "editor_withheld": 75,
-    "topics_published": 17,
+    "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:16:14.571441+00:00"
+    "last_audio_at": "2026-12-13T18:16:39.107185+00:00"
   }
 }
