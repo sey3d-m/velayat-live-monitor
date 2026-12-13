@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T17:03:54.056079+00:00",
+  "updated_at": "2026-12-13T17:04:43.117429+00:00",
   "items": [
     {
       "title": "پرسش درباره معنای واژه و عبارت در دعای حرز",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 146,
-    "editor_attempts": 136,
-    "editor_withheld": 128,
+    "segments_captured": 162,
+    "segments_transcribed": 148,
+    "editor_attempts": 138,
+    "editor_withheld": 129,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T17:03:48.666281+00:00"
+    "last_audio_at": "2026-12-13T17:04:38.244238+00:00"
   }
 }
