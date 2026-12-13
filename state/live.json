@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T15:44:45.492738+00:00",
-  "updated_at": "2026-12-13T16:04:45.110804+00:00",
+  "updated_at": "2026-12-13T16:05:07.732041+00:00",
   "items": [
     {
       "title": "پرسش درباره عبارت فمن یموته یرنی و شروع مطالعه نهج‌البلاغه",
@@ -44,16 +44,28 @@
       "sequence": 11,
       "updated_at": "2026-12-13T16:04:45.110781+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حواشی و علت ایراد خطبه همام",
+      "summary": "در این بخش درباره حواشی خطبه همام و امیرالمؤمنین (ع)، افراد حاضر، محل ایراد خطبه و علت آن گفتگو شد. کارشناس به بررسی چگونگی رسیدن همام به حضور امام و ماجرای رخ‌داده برای او پس از شنیدن خطبه پرداخت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49129542651-12",
+      "sequence": 12,
+      "updated_at": "2026-12-13T16:05:07.732018+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 12,
-    "segments_transcribed": 9,
-    "editor_attempts": 7,
+    "segments_captured": 13,
+    "segments_transcribed": 10,
+    "editor_attempts": 8,
     "editor_withheld": 5,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-13T16:04:36.564661+00:00"
+    "last_audio_at": "2026-12-13T16:05:00.559735+00:00"
   }
 }
