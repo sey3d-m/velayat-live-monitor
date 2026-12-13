@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T14:14:36.024303+00:00",
-  "updated_at": "2026-12-13T15:21:30.158610+00:00",
+  "updated_at": "2026-12-13T15:21:51.911552+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره بصیرت و پیگیری اخبار توسط مردم ایران",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 129,
-    "segments_transcribed": 120,
-    "editor_attempts": 117,
+    "segments_captured": 130,
+    "segments_transcribed": 121,
+    "editor_attempts": 118,
     "editor_withheld": 110,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-13T15:21:24.450850+00:00"
+    "last_audio_at": "2026-12-13T15:21:48.540904+00:00"
   }
 }
