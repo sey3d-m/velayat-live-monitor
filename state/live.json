@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T17:43:06.084813+00:00",
+  "updated_at": "2026-12-13T17:43:30.432978+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره راه افزایش محبت و معرفت نسبت به ولایت",
@@ -46,13 +46,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 33,
-    "segments_transcribed": 28,
-    "editor_attempts": 25,
+    "segments_captured": 34,
+    "segments_transcribed": 29,
+    "editor_attempts": 26,
     "editor_withheld": 22,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T17:43:02.683761+00:00"
+    "last_audio_at": "2026-12-13T17:43:27.573922+00:00"
   }
 }
