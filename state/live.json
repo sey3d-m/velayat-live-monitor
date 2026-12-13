@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:09:27.607590+00:00",
+  "updated_at": "2026-12-13T18:09:50.115658+00:00",
   "items": [
     {
       "title": "بررسی استدلال درباره شان نزول آیه اولی‌الامر درباره امیرالمؤمنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 99,
-    "segments_transcribed": 92,
+    "segments_captured": 100,
+    "segments_transcribed": 93,
     "editor_attempts": 74,
     "editor_withheld": 63,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:09:24.352392+00:00"
+    "last_audio_at": "2026-12-13T18:09:48.062520+00:00"
   }
 }
