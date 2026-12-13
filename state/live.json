@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:05:06.555016+00:00",
+  "updated_at": "2026-12-13T18:05:51.271219+00:00",
   "items": [
     {
       "title": "بررسی تفسیر مجاهد درباره آیه ایمان و توحید",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 81,
-    "editor_attempts": 66,
-    "editor_withheld": 55,
+    "segments_captured": 90,
+    "segments_transcribed": 83,
+    "editor_attempts": 67,
+    "editor_withheld": 56,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:05:00.978585+00:00"
+    "last_audio_at": "2026-12-13T18:05:49.134284+00:00"
   }
 }
