@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:17:08.670078+00:00",
+  "updated_at": "2026-12-13T18:17:55.828388+00:00",
   "items": [
     {
       "title": "پرسش درباره نحوه استناد به قرآن برای اثبات رکعت‌های نماز",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 111,
-    "editor_attempts": 91,
-    "editor_withheld": 75,
+    "segments_captured": 120,
+    "segments_transcribed": 113,
+    "editor_attempts": 93,
+    "editor_withheld": 76,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:17:04.463056+00:00"
+    "last_audio_at": "2026-12-13T18:17:53.320659+00:00"
   }
 }
