@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-13",
   "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:20:17.182674+00:00",
+  "updated_at": "2026-12-13T18:20:42.085420+00:00",
   "items": [
-    {
-      "title": "پرسش درباره کیفیت اقامه نماز و استناد به اطاعت از رسول",
-      "summary": "در این بخش، کارشناس درباره کیفیت اقامه نماز نکاتی را مطرح می‌کند و با استناد به آیه اطاعت از رسول، بیان می‌کند که نحوه نمازخواندن باید از پیامبر آموخته شود و در کنار اطاعت از خدا، اطاعت از رسول نیز قرار دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49139101674-106",
-      "sequence": 106,
-      "updated_at": "2026-12-13T18:12:43.862204+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد قرآنی تعداد طواف کعبه و نام امام علی",
       "summary": "در این بخش، کارشناس این پرسش را مطرح می‌کند که تعداد هفت دور طواف کعبه و عدم ذکر نام امیرالمؤمنین و علی در قرآن بر چه مبناست و کجای قرآن به این موضوعات اشاره شده است.",
@@ -68,16 +56,29 @@
       "sequence": 124,
       "updated_at": "2026-12-13T18:19:53.267145+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49139101674-126",
+      "sequence": 126,
+      "updated_at": "2026-12-13T18:20:42.085389+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 119,
-    "editor_attempts": 96,
-    "editor_withheld": 79,
-    "topics_published": 21,
+    "segments_captured": 127,
+    "segments_transcribed": 120,
+    "editor_attempts": 97,
+    "editor_withheld": 80,
+    "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:20:13.749726+00:00"
+    "last_audio_at": "2026-12-13T18:20:38.577295+00:00"
   }
 }
