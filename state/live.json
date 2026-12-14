@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:51:17.775198+00:00",
+  "updated_at": "2026-12-14T17:51:29.438855+00:00",
   "items": [
     {
       "title": "پرسش درباره چگونگی همراهی با قرآن و وقوع خطای عملی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 50,
-    "editor_attempts": 48,
+    "segments_captured": 54,
+    "segments_transcribed": 51,
+    "editor_attempts": 49,
     "editor_withheld": 40,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:51:02.482989+00:00"
+    "last_audio_at": "2026-12-14T17:51:27.157001+00:00"
   }
 }
