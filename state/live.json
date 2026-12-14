@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T15:03:27.584522+00:00",
+  "updated_at": "2026-12-14T15:03:54.586746+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49306304484-22",
-      "sequence": 22,
-      "updated_at": "2026-12-14T14:39:20.397246+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم فقهی مدت زمان شیردهی مادر به فرزند",
       "summary": "در این بخش کارشناس به طرح پرسشی درباره دیدگاه مراجع و آیات درباره الزام مادر به شیردهی فرزند تا پایان دو سالگی می‌پردازد؛ موضوعی که به گفته گوینده میان زوجین بر سر زمان از شیر گرفتن کودک اختلاف ایجاد کرده است.",
@@ -71,16 +58,28 @@
       "sequence": 49,
       "updated_at": "2026-12-14T14:50:19.059610+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی میزان و حد پوشش متعارف برای آقایان",
+      "summary": "در این بخش درباره حدود پوشش و لباس پوشیدن آقایان مطرح شد که لباس باید به مقدار لازم و متعارف باشد و نباید به گونه‌ای باشد که فرد را انگشت‌نما کند. کارشناس استدلال می‌کند که کیفیت لباس نیز در کنار پوشیدن آن اهمیت دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49306304484-84",
+      "sequence": 84,
+      "updated_at": "2026-12-14T15:03:54.586723+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 84,
-    "segments_transcribed": 79,
-    "editor_attempts": 76,
-    "editor_withheld": 73,
-    "topics_published": 8,
+    "segments_captured": 85,
+    "segments_transcribed": 80,
+    "editor_attempts": 77,
+    "editor_withheld": 74,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T15:03:20.917220+00:00"
+    "last_audio_at": "2026-12-14T15:03:46.175875+00:00"
   }
 }
