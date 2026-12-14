@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T15:07:28.665093+00:00",
+  "updated_at": "2026-12-14T15:07:30.164273+00:00",
   "items": [
-    {
-      "title": "پرسش درباره حکم فقهی مدت زمان شیردهی مادر به فرزند",
-      "summary": "در این بخش کارشناس به طرح پرسشی درباره دیدگاه مراجع و آیات درباره الزام مادر به شیردهی فرزند تا پایان دو سالگی می‌پردازد؛ موضوعی که به گفته گوینده میان زوجین بر سر زمان از شیر گرفتن کودک اختلاف ایجاد کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49306304484-28",
-      "sequence": 28,
-      "updated_at": "2026-12-14T14:41:34.014054+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,14 +58,27 @@
       "sequence": 84,
       "updated_at": "2026-12-14T15:03:54.586723+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز جماعت",
+      "summary": "در این بخش از برنامه، موضوع «نماز جماعت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49306304484-93",
+      "sequence": 93,
+      "updated_at": "2026-12-14T15:07:30.164254+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 94,
     "segments_transcribed": 89,
     "editor_attempts": 85,
-    "editor_withheld": 81,
-    "topics_published": 9,
+    "editor_withheld": 82,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-14T15:07:24.105765+00:00"
