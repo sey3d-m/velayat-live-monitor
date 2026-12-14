@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:35:30.581432+00:00",
+  "updated_at": "2026-12-14T17:35:58.267869+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -32,16 +32,28 @@
       "sequence": 10,
       "updated_at": "2026-12-14T17:34:37.365689+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ادعای عدم ایمان واقعی منافقان و تلاش برای فریب",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برخی افراد با وجود ادعای ایمان به خدا و روز قیامت، مؤمن واقعی نیستند. به گفته کارشناس، این گروه در صدد فریب دادن خداوند و مؤمنان هستند، در حالی که چنین امری امکان‌پذیر نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "49345068982-14",
+      "sequence": 14,
+      "updated_at": "2026-12-14T17:35:58.267850+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 12,
-    "editor_attempts": 12,
-    "editor_withheld": 10,
-    "topics_published": 2,
+    "segments_captured": 15,
+    "segments_transcribed": 13,
+    "editor_attempts": 13,
+    "editor_withheld": 11,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:35:28.587824+00:00"
+    "last_audio_at": "2026-12-14T17:35:54.035136+00:00"
   }
 }
