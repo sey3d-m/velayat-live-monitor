@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:21:53.933434+00:00",
+  "updated_at": "2026-12-14T18:22:43.607166+00:00",
   "items": [
     {
       "title": "پرسش درباره نحوه رسیدن فدک به حضرت زهرا (س)",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 126,
-    "editor_attempts": 121,
-    "editor_withheld": 99,
+    "segments_captured": 132,
+    "segments_transcribed": 128,
+    "editor_attempts": 123,
+    "editor_withheld": 101,
     "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:21:51.777789+00:00"
+    "last_audio_at": "2026-12-14T18:22:41.490743+00:00"
   }
 }
