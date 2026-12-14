@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:12:19.677093+00:00",
+  "updated_at": "2026-12-14T18:12:52.520541+00:00",
   "items": [
-    {
-      "title": "بررسی رابطه میان آگاهی از غیب و مباحث توحیدی",
-      "summary": "در این بخش، کارشناس درباره ارتباط علم غیب معصومان با مباحث توحیدی سخن می‌گوید و استدلال می‌کند که طرح موضوع آگاهی از اخبار غیبی پیامبر و اهل‌بیت (ع)، ارتباطی با اصل بحث توحید ندارد و این دو مقوله از یکدیگر جدا هستند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-63",
-      "sequence": 63,
-      "updated_at": "2026-12-14T17:55:39.703690+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 94,
       "updated_at": "2026-12-14T18:07:55.200513+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره شیوه بیدار کردن جوانان برای نماز صبح",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بیدار کردن زودهنگام جوانان برای نماز صبح ممکن است از نظر تربیتی درست نباشد و به سلامت یا امنیت آن‌ها آسیب برساند و بهانه به دست سکولارها بدهد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49345068982-106",
+      "sequence": 106,
+      "updated_at": "2026-12-14T18:12:52.520523+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 102,
-    "editor_attempts": 97,
-    "editor_withheld": 81,
-    "topics_published": 19,
+    "segments_captured": 107,
+    "segments_transcribed": 103,
+    "editor_attempts": 98,
+    "editor_withheld": 82,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:12:17.587319+00:00"
+    "last_audio_at": "2026-12-14T18:12:42.077901+00:00"
   }
 }
