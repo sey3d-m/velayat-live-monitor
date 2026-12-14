@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:54:20.155216+00:00",
+  "updated_at": "2026-12-14T17:54:44.011941+00:00",
   "items": [
     {
       "title": "بررسی استناد کارشناس به آیه قرآن درباره جنگ با امام علی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 61,
-    "segments_transcribed": 58,
-    "editor_attempts": 56,
+    "segments_captured": 62,
+    "segments_transcribed": 59,
+    "editor_attempts": 57,
     "editor_withheld": 45,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:54:14.757856+00:00"
+    "last_audio_at": "2026-12-14T17:54:38.688871+00:00"
   }
 }
