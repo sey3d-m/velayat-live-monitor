@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T15:11:29.130862+00:00",
+  "updated_at": "2026-12-14T15:12:13.127520+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نماز",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 99,
-    "editor_attempts": 94,
-    "editor_withheld": 89,
+    "segments_captured": 106,
+    "segments_transcribed": 101,
+    "editor_attempts": 96,
+    "editor_withheld": 91,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T15:11:25.747469+00:00"
+    "last_audio_at": "2026-12-14T15:12:08.624173+00:00"
   }
 }
