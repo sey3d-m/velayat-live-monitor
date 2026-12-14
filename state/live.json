@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:06:41.009803+00:00",
+  "updated_at": "2026-12-14T18:07:30.261839+00:00",
   "items": [
     {
       "title": "بررسی نقل داستان‌های انبیای الهی در قرآن کریم",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 88,
-    "editor_attempts": 83,
-    "editor_withheld": 68,
+    "segments_captured": 94,
+    "segments_transcribed": 90,
+    "editor_attempts": 85,
+    "editor_withheld": 70,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:06:38.680350+00:00"
+    "last_audio_at": "2026-12-14T18:07:27.844461+00:00"
   }
 }
