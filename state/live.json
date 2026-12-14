@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:36:47.309031+00:00",
+  "updated_at": "2026-12-14T16:37:19.515785+00:00",
   "items": [
-    {
-      "title": "بررسی استناد به نقل احمد بن حنبل در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس درباره استناد به دیدگاه احمد بن حنبل، یکی از پیشوایان چهارگانه اهل سنت، مطالبی را مطرح می‌کند و به نقل روایتی منتسب به عبدالله فرزند احمد بن حنبل اشاره می‌نماید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49325538579-48",
-      "sequence": 48,
-      "updated_at": "2026-12-14T16:19:35.899428+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی سند فضائل صحابه و امام علی",
       "summary": "در این بخش، کارشناس به نقل از فردی به نام عبدالبسر احمد نیگویت و به واسطه پدرش، ادعا می‌کند که فضائل سنددار صحیحی که برای علی (رضی الله عنه) نقل شده، برای هیچ‌یک از دیگر صحابه وجود ندارد. گزارش این ادعا صرفاً بر اساس گفته مطرح‌شده در برنامه است.",
@@ -69,16 +57,29 @@
       "sequence": 76,
       "updated_at": "2026-12-14T16:30:51.035847+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49325538579-92",
+      "sequence": 92,
+      "updated_at": "2026-12-14T16:37:19.515762+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 90,
-    "editor_attempts": 83,
-    "editor_withheld": 78,
-    "topics_published": 8,
+    "segments_captured": 93,
+    "segments_transcribed": 91,
+    "editor_attempts": 84,
+    "editor_withheld": 80,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T16:36:41.053334+00:00"
+    "last_audio_at": "2026-12-14T16:37:05.885372+00:00"
   }
 }
