@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T17:00:47.892661+00:00",
+  "updated_at": "2026-12-14T17:01:12.826495+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49325538579-74",
-      "sequence": 74,
-      "updated_at": "2026-12-14T16:30:07.398230+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 132,
       "updated_at": "2026-12-14T16:53:12.190277+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره درخواست حفظ زبان و غزل در ماه رجب",
+      "summary": "در این بخش، کارشناس به طرح دو نکته سفارشی از سوی رسول خدا می‌پردازد و استدلال می‌کند که درخواست حفظ زبان و غزل از خدا باید مد نظر قرار گیرد؛ با این حال، جزئیات کامل و نتیجه نهایی این بحث در متن به‌درستی مشخص نشده و مطرح می‌ماند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "49325538579-152",
+      "sequence": 152,
+      "updated_at": "2026-12-14T17:01:12.826476+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 145,
-    "editor_attempts": 133,
-    "editor_withheld": 126,
-    "topics_published": 11,
+    "segments_captured": 153,
+    "segments_transcribed": 146,
+    "editor_attempts": 134,
+    "editor_withheld": 127,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T17:00:43.582185+00:00"
+    "last_audio_at": "2026-12-14T17:01:02.321450+00:00"
   }
 }
