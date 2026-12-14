@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T15:08:17.184613+00:00",
+  "updated_at": "2026-12-14T15:08:40.610828+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49306304484-31",
-      "sequence": 31,
-      "updated_at": "2026-12-14T14:42:47.547958+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,28 @@
       "sequence": 93,
       "updated_at": "2026-12-14T15:07:30.164254+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره محاسبه قضای روزه و اختلاف در تعداد سال‌ها",
+      "summary": "در این بخش کارشناس به طرح پرسشی پیرامون محاسبه قضای روزه و اختلاف‌نظر درباره مدت زمان آن می‌پردازد. به گفته کارشناس، در پاسخ به پرسش از میزان سال‌های قضا، اعداد متفاوتی مانند ده تا دوازده سال یا بیست و پنج تا بیست و شش سال ذکر شده است و فرد پاسخ می‌دهد که دقیقاً به یاد ندارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49306304484-96",
+      "sequence": 96,
+      "updated_at": "2026-12-14T15:08:40.610806+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 91,
-    "editor_attempts": 87,
-    "editor_withheld": 83,
-    "topics_published": 10,
+    "segments_captured": 97,
+    "segments_transcribed": 92,
+    "editor_attempts": 88,
+    "editor_withheld": 84,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T15:08:13.514902+00:00"
+    "last_audio_at": "2026-12-14T15:08:32.737431+00:00"
   }
 }
