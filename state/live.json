@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:33:58.140044+00:00",
+  "updated_at": "2026-12-14T18:34:44.937157+00:00",
   "items": [
     {
       "title": "پرسش درباره استفاده از قدرت استثنایی و معجزه در جنگ‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 155,
-    "editor_attempts": 149,
-    "editor_withheld": 123,
+    "segments_captured": 162,
+    "segments_transcribed": 157,
+    "editor_attempts": 151,
+    "editor_withheld": 124,
     "topics_published": 31,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:33:53.437755+00:00"
+    "last_audio_at": "2026-12-14T18:34:42.930354+00:00"
   }
 }
