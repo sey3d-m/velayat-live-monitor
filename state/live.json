@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:19:10.520947+00:00",
+  "updated_at": "2026-12-14T16:19:35.899448+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
@@ -45,16 +45,28 @@
       "sequence": 37,
       "updated_at": "2026-12-14T16:15:16.944708+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به نقل احمد بن حنبل در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس درباره استناد به دیدگاه احمد بن حنبل، یکی از پیشوایان چهارگانه اهل سنت، مطالبی را مطرح می‌کند و به نقل روایتی منتسب به عبدالله فرزند احمد بن حنبل اشاره می‌نماید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "49325538579-48",
+      "sequence": 48,
+      "updated_at": "2026-12-14T16:19:35.899428+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 48,
-    "editor_attempts": 44,
-    "editor_withheld": 42,
-    "topics_published": 3,
+    "segments_captured": 49,
+    "segments_transcribed": 49,
+    "editor_attempts": 45,
+    "editor_withheld": 43,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T16:19:05.140432+00:00"
+    "last_audio_at": "2026-12-14T16:19:29.293387+00:00"
   }
 }
