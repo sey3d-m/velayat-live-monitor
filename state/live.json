@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49325538579",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "49345068982",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
-  "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T17:10:03.308577+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره استقامت خانواده عمار و یاسر در برابر شکنجه‌ها",
-      "summary": "در این بخش، کارشناس به چگونگی مواجهه مسلمانان پیرامون پیامبر (ص) و اطرافیانشان مانند پدر عمار و یاسر و سمیه اشاره می‌کند و استدلال می‌کند که پیامبر اسلام (ص) در برابر شکنجه‌های آنان، تنها به سفارش به صبر و استقامت اکتفا می‌کردند و وظیفه دیگری در آن شرایط نداشتند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49325538579-132",
-      "sequence": 132,
-      "updated_at": "2026-12-14T16:53:12.190277+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره درخواست حفظ زبان و غزل در ماه رجب",
-      "summary": "در این بخش، کارشناس به طرح دو نکته سفارشی از سوی رسول خدا می‌پردازد و استدلال می‌کند که درخواست حفظ زبان و غزل از خدا باید مد نظر قرار گیرد؛ با این حال، جزئیات کامل و نتیجه نهایی این بحث در متن به‌درستی مشخص نشده و مطرح می‌ماند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49325538579-152",
-      "sequence": 152,
-      "updated_at": "2026-12-14T17:01:12.826476+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سخن کارشناس درباره عذاب دوزخ و گواهی زبان",
-      "summary": "در این بخش کارشناس استدلال می‌کند که شخص در دوزخ می‌سوزد و اعضا و جوارح در عذاب هستند؛ به گفته وی در قرآن آمده است که حتی پوست می‌سوزد و دوباره پوست تازه می‌روید. وی در ادامه بیان می‌کند که در میان تمام اعضا و جوارح، زبان بیش از همه بسته است و گواهی می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49325538579-155",
-      "sequence": 155,
-      "updated_at": "2026-12-14T17:02:22.232670+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ایمنی چشم در برابر گناه و مراقبت از حواس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که با وجود مراقبت انسان از زبان، گوش و تغذیه در برابر گناه و حرامی، به گفته وی چشم به این زودی ایمن نمی‌شود و نیاز به مراقبت بیشتری دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49325538579-169",
-      "sequence": 169,
-      "updated_at": "2026-12-14T17:08:05.912323+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ریشه منکرات و فحشا از منظر کلام امیرالمؤمنین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که گناهان و منکرات شنیعه ریشه‌دار هستند و در این زمینه به راهکاری از امیرالمؤمنین اشاره کرده و می‌گوید آن حضرت عبارت نعم صارف و شهف را فرمودند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49325538579-171",
-      "sequence": 171,
-      "updated_at": "2026-12-14T17:08:49.696908+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-14T17:14:56.634884+00:00",
+  "updated_at": "2026-12-14T17:30:00.000233+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 168,
-    "editor_attempts": 154,
-    "editor_withheld": 144,
-    "topics_published": 15,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T17:09:51.961638+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
