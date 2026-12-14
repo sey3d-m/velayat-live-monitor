@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T14:47:27.944075+00:00",
+  "updated_at": "2026-12-14T14:48:20.275030+00:00",
   "items": [
     {
       "title": "پرسش درباره راه‌های ارتباطی و پاسخ به سؤالات فقهی در شبکه",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 39,
-    "editor_attempts": 38,
-    "editor_withheld": 36,
+    "segments_captured": 46,
+    "segments_transcribed": 41,
+    "editor_attempts": 40,
+    "editor_withheld": 37,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T14:47:25.959366+00:00"
+    "last_audio_at": "2026-12-14T14:48:15.701790+00:00"
   }
 }
