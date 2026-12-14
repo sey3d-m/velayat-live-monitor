@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:30:07.398253+00:00",
+  "updated_at": "2026-12-14T16:30:42.367714+00:00",
   "items": [
     {
       "title": "بررسی استناد به روایتی درباره مناقب امیرالمؤمنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 75,
+    "segments_captured": 76,
     "segments_transcribed": 74,
     "editor_attempts": 68,
     "editor_withheld": 64,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T16:29:53.444298+00:00"
+    "last_audio_at": "2026-12-14T16:30:17.995333+00:00"
   }
 }
