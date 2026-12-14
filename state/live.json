@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T14:50:04.507462+00:00",
+  "updated_at": "2026-12-14T14:50:19.059628+00:00",
   "items": [
-    {
-      "title": "پرسش درباره راه‌های ارتباطی و پاسخ به سؤالات فقهی در شبکه",
-      "summary": "در این بخش کارشناس اشاره می‌کند که پرسش‌های مخاطبان در زمینه‌های گوناگون از جمله احکام مانند خمس و زکات در دایرکت پاسخ داده می‌شود و راهنمایی‌های لازم صورت می‌گیرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.95,
-      "editor_mode": "audio_grounded_topic",
-      "id": "49306304484-12",
-      "sequence": 12,
-      "updated_at": "2026-12-14T14:35:16.157134+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,29 @@
       "sequence": 35,
       "updated_at": "2026-12-14T14:44:21.133458+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49306304484-49",
+      "sequence": 49,
+      "updated_at": "2026-12-14T14:50:19.059610+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 45,
+    "segments_captured": 51,
+    "segments_transcribed": 46,
     "editor_attempts": 44,
-    "editor_withheld": 41,
-    "topics_published": 7,
+    "editor_withheld": 42,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T14:49:54.732929+00:00"
+    "last_audio_at": "2026-12-14T14:50:14.165654+00:00"
   }
 }
