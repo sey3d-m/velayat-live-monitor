@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:46:41.043005+00:00",
+  "updated_at": "2026-12-14T17:47:29.647552+00:00",
   "items": [
     {
       "title": "پرسش درباره نزول نصرت الهی بر مدافعان اسلام",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 39,
-    "editor_attempts": 38,
-    "editor_withheld": 31,
+    "segments_captured": 44,
+    "segments_transcribed": 41,
+    "editor_attempts": 40,
+    "editor_withheld": 33,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:46:38.655449+00:00"
+    "last_audio_at": "2026-12-14T17:47:27.410644+00:00"
   }
 }
