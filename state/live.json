@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:32:01.330730+00:00",
+  "updated_at": "2026-12-14T18:32:17.023998+00:00",
   "items": [
     {
       "title": "بررسی واگذاری زمین‌ها و اختیار مالکیت آن در سیره پیامبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 155,
+    "segments_captured": 156,
     "segments_transcribed": 151,
     "editor_attempts": 145,
     "editor_withheld": 122,
     "topics_published": 28,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:31:51.196910+00:00"
+    "last_audio_at": "2026-12-14T18:32:15.775230+00:00"
   }
 }
