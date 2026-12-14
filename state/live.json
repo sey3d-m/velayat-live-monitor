@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49139101674",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-13",
-  "started_at": "2026-12-13T17:14:46.731400+00:00",
-  "updated_at": "2026-12-13T18:40:05.861130+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره مصداق اولوالامر در تفاسیر اهل سنت",
-      "summary": "در این بخش کارشناس درباره نحوه معناکردن و تعیین مصداق برای عنوان «اولوالامر» در تفاسیر و دیدگاه‌های برخی مفسران اهل سنت پرسشی را مطرح می‌کند و استدلال می‌کند که نظرات متفاوتی در این زمینه از سوی مفسران عامه بیان شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49139101674-132",
-      "sequence": 132,
-      "updated_at": "2026-12-13T18:23:09.368026+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استدلال فخر رازی درباره آیه اولوالامر",
-      "summary": "در این بخش کارشناس درباره تفسیر فخر رازی از آیه اولوالامر سخن می‌گوید و ادعا می‌کند که این تفسیر منجر به انحراف در امت اسلامی شده و مصداق اولوالامر را به افراد غیرمعصوم تعمیم می‌دهد؛ امری که به گفته گوینده، با ساحت خداوند سازگار نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49139101674-141",
-      "sequence": 141,
-      "updated_at": "2026-12-13T18:26:49.003692+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره لحظات سخت و سخنان یکی از یاران امام زمان",
-      "summary": "در این بخش کارشناس به بیان لحظات سخت یکی از یاران نزدیک امام زمان می‌پردازد که در حال رفتن است و پرسشی درباره جایگزین او مطرح می‌کند. همچنین به سخنان آن فرد اشاره می‌شود که از میان مردم می‌رود و حلالیت می‌طلبد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49139101674-169",
-      "sequence": 169,
-      "updated_at": "2026-12-13T18:37:54.274632+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ویژگی‌های خادم اهل‌بیت",
-      "summary": "در این بخش کارشناس درباره ویژگی‌های خادمی که لباس‌ها را می‌شست صحبت می‌کند و استدلال می‌کند که او فردی آرام، ساکت، نظرکرده مولا و دل‌داده امام بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49139101674-170",
-      "sequence": 170,
-      "updated_at": "2026-12-13T18:38:18.785352+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام زمان",
-      "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49139101674-172",
-      "sequence": 172,
-      "updated_at": "2026-12-13T18:39:07.704844+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "49306304484",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-14",
+  "started_at": "2026-12-14T14:14:45.598838+00:00",
+  "updated_at": "2026-12-14T14:30:00.000276+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 165,
-    "editor_attempts": 134,
-    "editor_withheld": 113,
-    "topics_published": 27,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-13T18:39:53.795506+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
