@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:26:28.877295+00:00",
+  "updated_at": "2026-12-14T18:26:47.761545+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تقاضای صلح یهودیان پس از جنگ خیبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 141,
-    "segments_transcribed": 137,
-    "editor_attempts": 131,
+    "segments_captured": 142,
+    "segments_transcribed": 138,
+    "editor_attempts": 132,
     "editor_withheld": 109,
     "topics_published": 27,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:26:17.612034+00:00"
+    "last_audio_at": "2026-12-14T18:26:42.502535+00:00"
   }
 }
