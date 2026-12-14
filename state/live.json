@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:07:55.200531+00:00",
+  "updated_at": "2026-12-14T18:08:21.968739+00:00",
   "items": [
     {
       "title": "بررسی رابطه میان آگاهی از غیب و مباحث توحیدی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 95,
-    "segments_transcribed": 91,
-    "editor_attempts": 86,
+    "segments_captured": 96,
+    "segments_transcribed": 92,
+    "editor_attempts": 87,
     "editor_withheld": 71,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:07:51.963378+00:00"
+    "last_audio_at": "2026-12-14T18:08:16.772816+00:00"
   }
 }
