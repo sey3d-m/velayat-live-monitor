@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:01:11.299447+00:00",
+  "updated_at": "2026-12-14T18:01:56.358397+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال قرآنیِ آیه بغی در جنگ‌ها",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 74,
-    "editor_attempts": 69,
-    "editor_withheld": 57,
+    "segments_captured": 80,
+    "segments_transcribed": 76,
+    "editor_attempts": 71,
+    "editor_withheld": 58,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:01:05.893651+00:00"
+    "last_audio_at": "2026-12-14T18:01:54.154922+00:00"
   }
 }
