@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:53:59.120803+00:00",
+  "updated_at": "2026-12-14T17:54:20.155216+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49345068982-43",
-      "sequence": 43,
-      "updated_at": "2026-12-14T17:47:33.126629+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد کارشناس به آیه قرآن درباره جنگ با امام علی",
       "summary": "در این بخش، کارشناس استدلال می‌کند که پیامبر اسلام کسانی را که با حضرت علی می‌جنگیدند نفرین کرده بود. وی برای تقویت این ادعا، به آیه‌ای از قرآن کریم اشاره می‌کند که بر اساس آن، در صورت جنگ میان دو گروه از مؤمنان، ابتدا باید بین آن‌ها صلح و اصلاح برقرار کرد.",
@@ -68,16 +55,28 @@
       "sequence": 59,
       "updated_at": "2026-12-14T17:53:59.120782+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقل داستان‌های انبیای الهی در قرآن کریم",
+      "summary": "در این بخش کارشناس استدلال می‌کند که سوره مبارکه آل‌عمران پس از نقل ماجرای حضرت مریم، ایسا و زکریا، بیان می‌کند که این‌ها اخبار غیبی است که به پیامبر وحی شده است؛ همچنین اشاره می‌شود که خداوند داستان حضرت یوسف را در سوره دوازدهم قرآن به‌تفصیل نقل فرموده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49345068982-60",
+      "sequence": 60,
+      "updated_at": "2026-12-14T17:54:20.155199+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 57,
-    "editor_attempts": 55,
+    "segments_captured": 61,
+    "segments_transcribed": 58,
+    "editor_attempts": 56,
     "editor_withheld": 45,
-    "topics_published": 13,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:53:54.986663+00:00"
+    "last_audio_at": "2026-12-14T17:54:14.757856+00:00"
   }
 }
