@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:30:42.367714+00:00",
+  "updated_at": "2026-12-14T16:30:51.035870+00:00",
   "items": [
-    {
-      "title": "بررسی استناد به روایتی درباره مناقب امیرالمؤمنین",
-      "summary": "در این بخش کارشناس درباره روایتی از یکی از اصحاب پیامبر سخن می‌گوید. به گفته وی، روایتی در بیان مناقب امام علی علیه‌السلام نقل شده و به تعابیر به‌کاررفته در آن استناد می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49325538579-37",
-      "sequence": 37,
-      "updated_at": "2026-12-14T16:15:16.944708+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد به نقل احمد بن حنبل در گفتار کارشناس",
       "summary": "در این بخش، کارشناس درباره استناد به دیدگاه احمد بن حنبل، یکی از پیشوایان چهارگانه اهل سنت، مطالبی را مطرح می‌کند و به نقل روایتی منتسب به عبدالله فرزند احمد بن حنبل اشاره می‌نماید.",
@@ -68,16 +56,29 @@
       "sequence": 74,
       "updated_at": "2026-12-14T16:30:07.398230+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49325538579-76",
+      "sequence": 76,
+      "updated_at": "2026-12-14T16:30:51.035847+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 76,
-    "segments_transcribed": 74,
-    "editor_attempts": 68,
-    "editor_withheld": 64,
-    "topics_published": 7,
+    "segments_captured": 77,
+    "segments_transcribed": 75,
+    "editor_attempts": 69,
+    "editor_withheld": 65,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T16:30:17.995333+00:00"
+    "last_audio_at": "2026-12-14T16:30:43.858663+00:00"
   }
 }
