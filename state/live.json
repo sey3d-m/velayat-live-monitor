@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:17:11.239555+00:00",
+  "updated_at": "2026-12-14T18:17:54.416258+00:00",
   "items": [
     {
       "title": "پرسش درباره شیوه بیدار کردن جوانان برای نماز صبح",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 114,
-    "editor_attempts": 109,
-    "editor_withheld": 89,
+    "segments_captured": 120,
+    "segments_transcribed": 116,
+    "editor_attempts": 111,
+    "editor_withheld": 91,
     "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:17:08.170697+00:00"
+    "last_audio_at": "2026-12-14T18:17:51.074309+00:00"
   }
 }
