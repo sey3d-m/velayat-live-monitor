@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:15:09.329853+00:00",
+  "updated_at": "2026-12-14T16:15:16.944755+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
@@ -33,6 +33,18 @@
       "sequence": 28,
       "updated_at": "2026-12-14T16:11:37.889797+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به روایتی درباره مناقب امیرالمؤمنین",
+      "summary": "در این بخش کارشناس درباره روایتی از یکی از اصحاب پیامبر سخن می‌گوید. به گفته وی، روایتی در بیان مناقب امام علی علیه‌السلام نقل شده و به تعابیر به‌کاررفته در آن استناد می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49325538579-37",
+      "sequence": 37,
+      "updated_at": "2026-12-14T16:15:16.944708+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -40,7 +52,7 @@
     "segments_transcribed": 38,
     "editor_attempts": 34,
     "editor_withheld": 33,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-14T16:15:04.261887+00:00"
