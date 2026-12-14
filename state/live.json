@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:13:51.507897+00:00",
+  "updated_at": "2026-12-14T18:13:53.592593+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49345068982-77",
-      "sequence": 77,
-      "updated_at": "2026-12-14T18:01:11.299427+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استدلال درباره قدمت لفظ شیعه از دوران پیامبر",
       "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس حدیث تمسک به قرآن و اهل‌بیت، و اینکه شیعه غیر از این را نمی‌پذیرد، باید گفت واژه و لفظ شیعه از زمان خود پیامبر اکرم وجود داشته و باید به دنبال قرآن و اهل‌بیت بود.",
@@ -68,14 +55,27 @@
       "sequence": 106,
       "updated_at": "2026-12-14T18:12:52.520523+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49345068982-109",
+      "sequence": 109,
+      "updated_at": "2026-12-14T18:13:53.592577+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 110,
     "segments_transcribed": 106,
     "editor_attempts": 101,
-    "editor_withheld": 84,
-    "topics_published": 20,
+    "editor_withheld": 85,
+    "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-14T18:13:49.510367+00:00"
