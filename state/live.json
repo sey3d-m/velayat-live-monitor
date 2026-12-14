@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T14:41:08.279865+00:00",
+  "updated_at": "2026-12-14T14:41:34.014076+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -58,16 +58,28 @@
       "sequence": 22,
       "updated_at": "2026-12-14T14:39:20.397246+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم فقهی مدت زمان شیردهی مادر به فرزند",
+      "summary": "در این بخش کارشناس به طرح پرسشی درباره دیدگاه مراجع و آیات درباره الزام مادر به شیردهی فرزند تا پایان دو سالگی می‌پردازد؛ موضوعی که به گفته گوینده میان زوجین بر سر زمان از شیر گرفتن کودک اختلاف ایجاد کرده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49306304484-28",
+      "sequence": 28,
+      "updated_at": "2026-12-14T14:41:34.014054+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 24,
-    "editor_attempts": 23,
-    "editor_withheld": 21,
-    "topics_published": 4,
+    "segments_captured": 29,
+    "segments_transcribed": 25,
+    "editor_attempts": 24,
+    "editor_withheld": 22,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T14:41:01.521251+00:00"
+    "last_audio_at": "2026-12-14T14:41:27.098400+00:00"
   }
 }
