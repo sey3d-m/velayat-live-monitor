@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T17:07:58.529943+00:00",
+  "updated_at": "2026-12-14T17:08:05.912345+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49325538579-92",
-      "sequence": 92,
-      "updated_at": "2026-12-14T16:37:19.515762+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی تطبیق آیات ولایت و اولوالامر بر امیرالمؤمنین",
       "summary": "در این بخش کارشناس استدلال می‌کند که آیات مربوط به ولایت و اولوالامر در قرآن کریم، برای تبیین و تفسیر نیازمند انطباق بر امیرالمؤمنین علیه‌السلام هستند و از این نظر جای بحثی باقی نمی‌گذارند.",
@@ -68,6 +55,18 @@
       "sequence": 155,
       "updated_at": "2026-12-14T17:02:22.232670+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ایمنی چشم در برابر گناه و مراقبت از حواس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که با وجود مراقبت انسان از زبان، گوش و تغذیه در برابر گناه و حرامی، به گفته وی چشم به این زودی ایمن نمی‌شود و نیاز به مراقبت بیشتری دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49325538579-169",
+      "sequence": 169,
+      "updated_at": "2026-12-14T17:08:05.912323+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -75,7 +74,7 @@
     "segments_transcribed": 163,
     "editor_attempts": 149,
     "editor_withheld": 140,
-    "topics_published": 13,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-14T17:07:54.020619+00:00"
