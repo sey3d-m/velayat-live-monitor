@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:19:32.438893+00:00",
+  "updated_at": "2026-12-14T18:20:01.069140+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49345068982-109",
-      "sequence": 109,
-      "updated_at": "2026-12-14T18:13:53.592577+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره نحوه رسیدن فدک به حضرت زهرا (س)",
       "summary": "در این بخش، کارشناس به پرسش یکی از بینندگان درباره چگونگی رسیدن فدک به حضرت زهرا (س) اشاره می‌کند. گوینده در ادامه تلاش می‌کند به این پرسش پاسخ دهد، اما متن رونوشت در همین نقطه متوقف می‌شود و جزئیات بیشتری درباره استدلال یا نتیجه نهایی ارائه نمی‌دهد.",
@@ -68,16 +55,28 @@
       "sequence": 119,
       "updated_at": "2026-12-14T18:18:02.073695+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تفاوت تقیه و نفاق و استناد به آیات قرآن",
+      "summary": "در این بخش درباره تفاوت میان تقیه و نفاق پرسش شد. کارشناس استدلال می‌کند که منافق کسی است که به گفته قرآن کریم، در ظاهر ایمان اظهار می‌کند اما کافر است و به روز آخر ایمان ندارد، و در این زمینه به آیات مختلفی از قرآن استناد می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49345068982-124",
+      "sequence": 124,
+      "updated_at": "2026-12-14T18:20:01.069118+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 120,
-    "editor_attempts": 115,
-    "editor_withheld": 94,
-    "topics_published": 25,
+    "segments_captured": 125,
+    "segments_transcribed": 121,
+    "editor_attempts": 116,
+    "editor_withheld": 95,
+    "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:19:30.112652+00:00"
+    "last_audio_at": "2026-12-14T18:19:54.897194+00:00"
   }
 }
