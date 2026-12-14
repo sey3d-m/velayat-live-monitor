@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:52:00.780409+00:00",
+  "updated_at": "2026-12-14T16:52:43.776055+00:00",
   "items": [
     {
       "title": "پرسش درباره اعلام ولایت امام علی (ع) در واقعه غدیر",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 127,
-    "editor_attempts": 117,
-    "editor_withheld": 111,
+    "segments_captured": 132,
+    "segments_transcribed": 129,
+    "editor_attempts": 119,
+    "editor_withheld": 113,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T16:51:55.628612+00:00"
+    "last_audio_at": "2026-12-14T16:52:38.385875+00:00"
   }
 }
