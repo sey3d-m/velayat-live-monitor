@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "49325538579",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T17:09:31.552753+00:00",
+  "updated_at": "2026-12-14T17:10:03.308577+00:00",
   "items": [
     {
       "title": "پرسش درباره استقامت خانواده عمار و یاسر در برابر شکنجه‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 167,
-    "editor_attempts": 153,
-    "editor_withheld": 142,
+    "segments_captured": 175,
+    "segments_transcribed": 168,
+    "editor_attempts": 154,
+    "editor_withheld": 144,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T17:09:26.955840+00:00"
+    "last_audio_at": "2026-12-14T17:09:51.961638+00:00"
   }
 }
