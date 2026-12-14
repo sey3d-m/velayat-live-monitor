@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T15:44:45.170605+00:00",
-  "updated_at": "2026-12-14T16:38:19.482827+00:00",
+  "updated_at": "2026-12-14T16:39:41.862504+00:00",
   "items": [
     {
       "title": "بررسی سند فضائل صحابه و امام علی",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 94,
-    "editor_attempts": 86,
-    "editor_withheld": 81,
+    "segments_captured": 98,
+    "segments_transcribed": 96,
+    "editor_attempts": 88,
+    "editor_withheld": 83,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-14T16:38:13.405165+00:00"
+    "last_audio_at": "2026-12-14T16:39:02.982079+00:00"
   }
 }
