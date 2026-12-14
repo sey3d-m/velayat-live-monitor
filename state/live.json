@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:32:52.706458+00:00",
+  "updated_at": "2026-12-14T18:33:07.247661+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال خلیفه درباره ارث پیامبر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 157,
-    "segments_transcribed": 152,
-    "editor_attempts": 146,
+    "segments_captured": 158,
+    "segments_transcribed": 153,
+    "editor_attempts": 147,
     "editor_withheld": 122,
     "topics_published": 29,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:32:40.524345+00:00"
+    "last_audio_at": "2026-12-14T18:33:05.186798+00:00"
   }
 }
