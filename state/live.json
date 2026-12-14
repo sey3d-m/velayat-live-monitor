@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:01:08.646209+00:00",
+  "updated_at": "2026-12-14T18:01:11.299447+00:00",
   "items": [
-    {
-      "title": "بررسی استناد کارشناس به آیه نهم سوره حجرات درباره اصلاح بین مؤمنان",
-      "summary": "در این بخش، کارشناس درباره آیه سوره حجرات استدلال می‌کند که هنگام جنگ میان مؤمنان باید بین آن‌ها اصلاح و صلح برقرار کرد؛ اما اگر یکی از گروه‌ها سرپیچی کند، دستور دیگری مطرح می‌شود که در این قطعه ناقص مانده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-52",
-      "sequence": 52,
-      "updated_at": "2026-12-14T17:51:17.775180+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استدلال قرآنیِ آیه بغی در جنگ‌ها",
       "summary": "در این بخش، کارشناس درباره استدلال به آیه شریفه در خصوص مقابله با گروه ستمگر یا باغی نکاتی را مطرح می‌کند. او استدلال می‌کند که مبارزه با فرد یا گروهی که زور می‌گوید و بغی می‌کند، باید تا رسیدن به حد تعیین‌شده و بازگشت به امر خدا ادامه یابد.",
@@ -67,14 +55,27 @@
       "sequence": 63,
       "updated_at": "2026-12-14T17:55:39.703690+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49345068982-77",
+      "sequence": 77,
+      "updated_at": "2026-12-14T18:01:11.299427+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 78,
     "segments_transcribed": 74,
     "editor_attempts": 69,
-    "editor_withheld": 56,
-    "topics_published": 15,
+    "editor_withheld": 57,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-14T18:01:05.893651+00:00"
