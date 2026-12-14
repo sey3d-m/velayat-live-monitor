@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:33:07.247661+00:00",
+  "updated_at": "2026-12-14T18:33:32.735579+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استدلال خلیفه درباره ارث پیامبر",
-      "summary": "در این بخش، کارشناس به ادعای منتسب به خلیفه اشاره می‌کند که بر اساس آن، پیامبران ارثی به جای نمی‌گذارند؛ و در این زمینه به پرسشی پیرامون وضعیت اموال و ارث فاطمه می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49345068982-119",
-      "sequence": 119,
-      "updated_at": "2026-12-14T18:18:02.073695+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره تفاوت تقیه و نفاق و استناد به آیات قرآن",
       "summary": "در این بخش درباره تفاوت میان تقیه و نفاق پرسش شد. کارشناس استدلال می‌کند که منافق کسی است که به گفته قرآن کریم، در ظاهر ایمان اظهار می‌کند اما کافر است و به روز آخر ایمان ندارد، و در این زمینه به آیات مختلفی از قرآن استناد می‌کند.",
@@ -67,16 +55,28 @@
       "sequence": 156,
       "updated_at": "2026-12-14T18:32:52.706434+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره خواص انجیر و ویژگی گل آن",
+      "summary": "در این بخش کارشناس استدلال می‌کند که انجیر با داشتن بیشترین میزان فیبر و کلسیم، شبیه‌ترین میوه به نیازهای اسکلتی و گوارشی انسان است. همچنین به گفته کارشناس، انجیر تنها میوه‌ای است که گل‌های آن در درون خود میوه قرار دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49345068982-158",
+      "sequence": 158,
+      "updated_at": "2026-12-14T18:33:32.735560+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 153,
-    "editor_attempts": 147,
-    "editor_withheld": 122,
-    "topics_published": 29,
+    "segments_captured": 159,
+    "segments_transcribed": 154,
+    "editor_attempts": 148,
+    "editor_withheld": 123,
+    "topics_published": 30,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:33:05.186798+00:00"
+    "last_audio_at": "2026-12-14T18:33:29.611033+00:00"
   }
 }
