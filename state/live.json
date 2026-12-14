@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "49306304484",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T15:39:26.008621+00:00",
+  "updated_at": "2026-12-14T15:40:05.275358+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زیارت",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
+    "segments_captured": 175,
     "segments_transcribed": 158,
     "editor_attempts": 141,
     "editor_withheld": 137,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T15:39:22.927263+00:00"
+    "last_audio_at": "2026-12-14T15:39:48.038203+00:00"
   }
 }
