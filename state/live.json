@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:47:29.647552+00:00",
+  "updated_at": "2026-12-14T17:47:33.126647+00:00",
   "items": [
-    {
-      "title": "پرسش درباره نزول نصرت الهی بر مدافعان اسلام",
-      "summary": "در این بخش، کارشناس دعا می‌کند که خداوند همان‌گونه که در صدر اسلام یاری خود را بر پیامبر و مسلمانان نازل فرمود، امروز نیز همان نصرت را بر مدافعان اسلام و مظلومین جهان نازل بفرماید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-15",
-      "sequence": 15,
-      "updated_at": "2026-12-14T17:36:26.310728+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,14 +56,27 @@
       "sequence": 39,
       "updated_at": "2026-12-14T17:45:55.529468+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49345068982-43",
+      "sequence": 43,
+      "updated_at": "2026-12-14T17:47:33.126629+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 44,
     "segments_transcribed": 41,
     "editor_attempts": 40,
-    "editor_withheld": 33,
-    "topics_published": 8,
+    "editor_withheld": 34,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-14T17:47:27.410644+00:00"
