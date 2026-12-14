@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:50:02.927064+00:00",
+  "updated_at": "2026-12-14T17:50:39.935619+00:00",
   "items": [
     {
       "title": "پرسش درباره تفاوت تعداد احادیث نقل‌شده از ابوهریره و حضرت علی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 47,
-    "editor_attempts": 45,
-    "editor_withheld": 38,
+    "segments_captured": 52,
+    "segments_transcribed": 49,
+    "editor_attempts": 47,
+    "editor_withheld": 39,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:49:55.147841+00:00"
+    "last_audio_at": "2026-12-14T17:50:37.554697+00:00"
   }
 }
