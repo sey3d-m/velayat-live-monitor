@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T14:34:42.457746+00:00",
+  "updated_at": "2026-12-14T14:35:16.157160+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -32,16 +32,29 @@
       "sequence": 9,
       "updated_at": "2026-12-14T14:34:03.196901+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره راه‌های ارتباطی و پاسخ به سؤالات فقهی در شبکه",
+      "summary": "در این بخش کارشناس اشاره می‌کند که پرسش‌های مخاطبان در زمینه‌های گوناگون از جمله احکام مانند خمس و زکات در دایرکت پاسخ داده می‌شود و راهنمایی‌های لازم صورت می‌گیرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.95,
+      "editor_mode": "audio_grounded_topic",
+      "id": "49306304484-12",
+      "sequence": 12,
+      "updated_at": "2026-12-14T14:35:16.157134+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 12,
-    "segments_transcribed": 8,
-    "editor_attempts": 7,
-    "editor_withheld": 5,
-    "topics_published": 2,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-14T14:34:37.940392+00:00"
+    "segments_captured": 13,
+    "segments_transcribed": 9,
+    "editor_attempts": 8,
+    "editor_withheld": 7,
+    "topics_published": 3,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-14T14:35:03.016487+00:00"
   }
 }
