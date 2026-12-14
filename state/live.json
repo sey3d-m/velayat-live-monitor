@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T14:14:45.598838+00:00",
-  "updated_at": "2026-12-14T14:44:19.660215+00:00",
+  "updated_at": "2026-12-14T14:44:21.133476+00:00",
   "items": [
-    {
-      "title": "بررسی نحوه پاسخگویی به سوالات شرعی در ماه رجب",
-      "summary": "در این بخش از برنامه، کارشناس به آغاز ماه رجب و لزوم برنامه‌ریزی برای بهره‌مندی از آن اشاره می‌کند. همچنین یادآور می‌شود که برنامه به پاسخگویی به مسائل شرعی و احکام مخاطبان داخل و خارج از کشور اختصاص دارد و راه‌های ارتباطی برای تماس تلفنی اعلام می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49306304484-9",
-      "sequence": 9,
-      "updated_at": "2026-12-14T14:34:03.196901+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره راه‌های ارتباطی و پاسخ به سؤالات فقهی در شبکه",
       "summary": "در این بخش کارشناس اشاره می‌کند که پرسش‌های مخاطبان در زمینه‌های گوناگون از جمله احکام مانند خمس و زکات در دایرکت پاسخ داده می‌شود و راهنمایی‌های لازم صورت می‌گیرد.",
@@ -70,14 +58,27 @@
       "sequence": 31,
       "updated_at": "2026-12-14T14:42:47.547958+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49306304484-35",
+      "sequence": 35,
+      "updated_at": "2026-12-14T14:44:21.133458+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 36,
     "segments_transcribed": 32,
     "editor_attempts": 31,
-    "editor_withheld": 28,
-    "topics_published": 6,
+    "editor_withheld": 29,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-14T14:44:14.901772+00:00"
