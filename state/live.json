@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:51:31.029840+00:00",
+  "updated_at": "2026-12-14T17:52:18.478996+00:00",
   "items": [
     {
       "title": "بررسی رابطه تمسک به قرآن و اهل‌بیت در گفتار کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 51,
-    "editor_attempts": 49,
-    "editor_withheld": 40,
+    "segments_captured": 56,
+    "segments_transcribed": 53,
+    "editor_attempts": 51,
+    "editor_withheld": 41,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:51:27.157001+00:00"
+    "last_audio_at": "2026-12-14T17:52:16.061646+00:00"
   }
 }
