@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-14",
   "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T17:43:58.563795+00:00",
+  "updated_at": "2026-12-14T17:44:20.125467+00:00",
   "items": [
     {
       "title": "بررسی ایستادگی جمهوری اسلامی در برابر استکبار",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 35,
-    "segments_transcribed": 33,
-    "editor_attempts": 32,
+    "segments_captured": 36,
+    "segments_transcribed": 34,
+    "editor_attempts": 33,
     "editor_withheld": 28,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T17:43:53.361046+00:00"
+    "last_audio_at": "2026-12-14T17:44:17.646108+00:00"
   }
 }
