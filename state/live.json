@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T17:43:38.444336+00:00",
+  "updated_at": "2026-12-15T17:43:56.767529+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49599696449-13",
-      "sequence": 13,
-      "updated_at": "2026-12-15T17:35:37.924151+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی معنای خبائث و حکم تحریم آن از منظر کارشناس",
       "summary": "در این بخش کارشناس درباره معنای واژه خبائث در آیات سخن می‌گوید و استدلال می‌کند که منظور از خبائث، اموری است که ذاتاً خبیث هستند و در نگاه دین، خمر به عنوان مصداقی از خبائث معرفی و حرام شده است.",
@@ -69,16 +56,29 @@
       "sequence": 33,
       "updated_at": "2026-12-15T17:43:38.444316+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49599696449-34",
+      "sequence": 34,
+      "updated_at": "2026-12-15T17:43:56.767509+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 31,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
-    "topics_published": 7,
+    "segments_captured": 35,
+    "segments_transcribed": 32,
+    "editor_attempts": 30,
+    "editor_withheld": 27,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T17:43:32.774439+00:00"
+    "last_audio_at": "2026-12-15T17:43:52.698448+00:00"
   }
 }
