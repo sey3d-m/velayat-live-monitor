@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T14:12:13.251208+00:00",
-  "updated_at": "2026-12-15T14:56:20.399062+00:00",
+  "updated_at": "2026-12-15T14:57:09.615482+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره آمادگی برای ماه‌های رجب و شعبان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 64,
-    "editor_attempts": 61,
-    "editor_withheld": 57,
+    "segments_captured": 68,
+    "segments_transcribed": 66,
+    "editor_attempts": 63,
+    "editor_withheld": 59,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-15T14:56:17.405535+00:00"
+    "last_audio_at": "2026-12-15T14:57:06.934850+00:00"
   }
 }
