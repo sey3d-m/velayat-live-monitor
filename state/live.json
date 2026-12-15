@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T14:12:13.251208+00:00",
-  "updated_at": "2026-12-15T14:36:18.646418+00:00",
+  "updated_at": "2026-12-15T14:37:19.116057+00:00",
   "items": [
     {
       "title": "پرسش درباره منادی روز قیامت و بهره‌مندی از ماه رجب",
@@ -48,13 +48,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 16,
-    "segments_transcribed": 14,
-    "editor_attempts": 13,
-    "editor_withheld": 11,
+    "segments_captured": 18,
+    "segments_transcribed": 16,
+    "editor_attempts": 14,
+    "editor_withheld": 12,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-15T14:36:15.870034+00:00"
+    "last_audio_at": "2026-12-15T14:37:05.094673+00:00"
   }
 }
