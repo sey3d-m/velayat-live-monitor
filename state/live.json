@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:55:30.067799+00:00",
+  "updated_at": "2026-12-15T16:55:52.783204+00:00",
   "items": [
     {
       "title": "پرسش درباره روایت آزار فاطمه (س) و نسبت آن با آزار پیامبر (ص)",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 139,
-    "segments_transcribed": 128,
-    "editor_attempts": 122,
+    "segments_captured": 140,
+    "segments_transcribed": 129,
+    "editor_attempts": 123,
     "editor_withheld": 114,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:55:26.134279+00:00"
+    "last_audio_at": "2026-12-15T16:55:50.488381+00:00"
   }
 }
