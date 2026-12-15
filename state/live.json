@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T17:43:36.107593+00:00",
+  "updated_at": "2026-12-15T17:43:38.444336+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره تربیت و اخلاق",
-      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49599696449-9",
-      "sequence": 9,
-      "updated_at": "2026-12-15T17:34:07.966848+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,6 +57,18 @@
       "sequence": 24,
       "updated_at": "2026-12-15T17:40:02.872499+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تقییدهای آیه مربوط به حقوق زنان در زناشویی",
+      "summary": "در این بخش درباره ادعای مجوز کتک‌زدن زنان در قرآن پرسش شد. کارشناس استدلال می‌کند که این آیه دارای تقییدهایی است و نخستین مورد آن به مسئله زنان ناشزه در امور زناشویی مربوط می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49599696449-33",
+      "sequence": 33,
+      "updated_at": "2026-12-15T17:43:38.444316+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -77,7 +76,7 @@
     "segments_transcribed": 31,
     "editor_attempts": 29,
     "editor_withheld": 26,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-15T17:43:32.774439+00:00"
