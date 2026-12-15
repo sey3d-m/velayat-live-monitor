@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T17:44:19.417294+00:00",
+  "updated_at": "2026-12-15T17:44:48.493173+00:00",
   "items": [
-    {
-      "title": "بررسی معنای خبائث و حکم تحریم آن از منظر کارشناس",
-      "summary": "در این بخش کارشناس درباره معنای واژه خبائث در آیات سخن می‌گوید و استدلال می‌کند که منظور از خبائث، اموری است که ذاتاً خبیث هستند و در نگاه دین، خمر به عنوان مصداقی از خبائث معرفی و حرام شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-15",
-      "sequence": 15,
-      "updated_at": "2026-12-15T17:36:33.668713+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره آگاهی پیامبر از زمان تغییر قبله در قرآن",
       "summary": "در این بخش، کارشناس درباره آگاهی پیشین پیامبر از تغییر قبله سخن می‌گوید و استدلال می‌کند که بر اساس آیه قرآن، پیامبر از اصل تغییر قبله خبر داشت اما زمان دقیق آن را نمی‌دانست و این تغییر برای مصالحی انجام گرفت تا مسلمانان به سمت کعبه بازگردند.",
@@ -69,16 +57,28 @@
       "sequence": 34,
       "updated_at": "2026-12-15T17:43:56.767509+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره معنای واژه ناشزه و تفاوت اقسام آن",
+      "summary": "در این بخش کارشناس درباره معنای واژه ناشزه استدلال می‌کند و توضیح می‌دهد که ناشزه گاهی حافظه است و از مردان بیگانه حفاظت می‌کند، و گاهی غیرحافظه است که به شوهر خود تمکین نمی‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49599696449-36",
+      "sequence": 36,
+      "updated_at": "2026-12-15T17:44:48.493152+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 33,
-    "editor_attempts": 31,
-    "editor_withheld": 27,
-    "topics_published": 8,
+    "segments_captured": 37,
+    "segments_transcribed": 34,
+    "editor_attempts": 32,
+    "editor_withheld": 28,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T17:44:15.776455+00:00"
+    "last_audio_at": "2026-12-15T17:44:40.951328+00:00"
   }
 }
