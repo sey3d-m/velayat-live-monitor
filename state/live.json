@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T14:12:13.251208+00:00",
-  "updated_at": "2026-12-15T14:40:20.530395+00:00",
+  "updated_at": "2026-12-15T14:40:52.012595+00:00",
   "items": [
     {
       "title": "پرسش درباره منادی روز قیامت و بهره‌مندی از ماه رجب",
@@ -45,16 +45,29 @@
       "sequence": 14,
       "updated_at": "2026-12-15T14:36:06.475328+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49559629579-26",
+      "sequence": 26,
+      "updated_at": "2026-12-15T14:40:52.012569+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 24,
-    "editor_attempts": 22,
-    "editor_withheld": 20,
-    "topics_published": 3,
+    "segments_captured": 27,
+    "segments_transcribed": 25,
+    "editor_attempts": 23,
+    "editor_withheld": 22,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-15T14:40:17.886609+00:00"
+    "last_audio_at": "2026-12-15T14:40:43.109787+00:00"
   }
 }
