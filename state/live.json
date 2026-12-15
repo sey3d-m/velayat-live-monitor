@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T17:43:56.767529+00:00",
+  "updated_at": "2026-12-15T17:44:19.417294+00:00",
   "items": [
     {
       "title": "بررسی معنای خبائث و حکم تحریم آن از منظر کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 35,
-    "segments_transcribed": 32,
-    "editor_attempts": 30,
+    "segments_captured": 36,
+    "segments_transcribed": 33,
+    "editor_attempts": 31,
     "editor_withheld": 27,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T17:43:52.698448+00:00"
+    "last_audio_at": "2026-12-15T17:44:15.776455+00:00"
   }
 }
