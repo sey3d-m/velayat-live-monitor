@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T18:08:28.414604+00:00",
+  "updated_at": "2026-12-15T18:08:48.167509+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استناد حکم حقوق خانواده به قرآن",
-      "summary": "در این بخش، کارشناس به موضوع حقوق خانواده و ادعای مطرح‌شده درباره اختیارات مرد در قبال همسر می‌پردازد و استدلال می‌کند که چنین حکمی را باید از قرآن ثابت کرد و می‌پرسد کجای قرآن چنین مطلبی فرموده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-39",
-      "sequence": 39,
-      "updated_at": "2026-12-15T17:46:02.603845+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,29 @@
       "sequence": 95,
       "updated_at": "2026-12-15T18:08:28.414583+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49599696449-96",
+      "sequence": 96,
+      "updated_at": "2026-12-15T18:08:48.167488+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 90,
-    "editor_attempts": 83,
-    "editor_withheld": 75,
-    "topics_published": 14,
+    "segments_captured": 97,
+    "segments_transcribed": 91,
+    "editor_attempts": 84,
+    "editor_withheld": 76,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T18:08:19.795951+00:00"
+    "last_audio_at": "2026-12-15T18:08:43.705078+00:00"
   }
 }
