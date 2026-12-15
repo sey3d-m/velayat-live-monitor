@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "49579826249",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:19:04.748791+00:00",
-  "items": [],
+  "updated_at": "2026-12-15T16:19:46.785122+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره کیفیت رویداد خانه امیرالمؤمنین و غیرت عرب",
+      "summary": "در این بخش، کارشناس درباره نحوه ورود به خانه امیرالمؤمنین پرسش مطرح می‌کند و ادعا می‌کند رسم عرب این نبوده که هنگام حضور مرد در خانه، زن در را باز کند، به‌ویژه در مورد شخصیتی با غیرتِ امیرالمؤمنین.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "49579826249-48",
+      "sequence": 48,
+      "updated_at": "2026-12-15T16:19:46.785098+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 46,
-    "editor_attempts": 46,
-    "editor_withheld": 45,
-    "topics_published": 0,
+    "segments_captured": 49,
+    "segments_transcribed": 47,
+    "editor_attempts": 47,
+    "editor_withheld": 46,
+    "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:19:01.430676+00:00"
+    "last_audio_at": "2026-12-15T16:19:26.097690+00:00"
   }
 }
