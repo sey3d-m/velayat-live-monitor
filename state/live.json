@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:23:10.436021+00:00",
+  "updated_at": "2026-12-15T16:23:43.297624+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت رویداد خانه امیرالمؤمنین و غیرت عرب",
@@ -44,16 +44,28 @@
       "sequence": 57,
       "updated_at": "2026-12-15T16:23:10.435995+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال درباره جایگاه اجتماعی خانه فاطمه در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس درباره تهدید به آتش زدن خانه فاطمه استدلال می‌کند که مهاجم با تأکید بر اینکه حتی اگر فاطمه نیز در خانه باشد آن را آتش می‌زند، به نوعی به معمولی بودن این خانه اشاره کرده است. به گفته وی، این بیان در گفتگوها نشان‌دهنده جایگاه اجتماعی خاص فاطمه از منظر این روایات است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49579826249-58",
+      "sequence": 58,
+      "updated_at": "2026-12-15T16:23:43.297597+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 56,
-    "editor_attempts": 54,
+    "segments_captured": 59,
+    "segments_transcribed": 57,
+    "editor_attempts": 55,
     "editor_withheld": 52,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:23:00.150974+00:00"
+    "last_audio_at": "2026-12-15T16:23:24.812038+00:00"
   }
 }
