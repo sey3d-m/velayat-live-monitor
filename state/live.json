@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:50:17.957608+00:00",
+  "updated_at": "2026-12-15T16:50:59.953646+00:00",
   "items": [
     {
       "title": "بررسی استدلال درباره جایگاه اجتماعی خانه فاطمه در گفتار کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 115,
-    "editor_attempts": 110,
-    "editor_withheld": 104,
+    "segments_captured": 128,
+    "segments_transcribed": 117,
+    "editor_attempts": 111,
+    "editor_withheld": 105,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:50:14.754998+00:00"
+    "last_audio_at": "2026-12-15T16:50:57.192280+00:00"
   }
 }
