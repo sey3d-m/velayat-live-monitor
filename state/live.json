@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49579826249",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "49599696449",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
-  "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T17:10:02.046132+00:00",
-  "items": [
-    {
-      "title": "بررسی قدمت کتاب فارسی عبدالجلیل قزوینی و ادعای مطرح‌شده در آن",
-      "summary": "در این بخش درباره قدمت کتابی منتسب به عبدالجلیل قزوینی گفتگو شد. کارشناس استدلال می‌کند که این کتاب فارسی تا سال پانصد و شصت زند بوده و به قرن ششم تعلق دارد. همچنین در ادامه با استناد به این اثر، مطلبی درباره رویدادهای تاریخی صدر اسلام مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49579826249-131",
-      "sequence": 131,
-      "updated_at": "2026-12-15T16:52:45.967759+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سند نقل مرحوم مجلسی درباره یک حدیث",
-      "summary": "در این بخش کارشناس درباره نقل مشهوری از مرحوم مجلسی صحبت می‌کند که به گفته او سند درستی برای آن پیدا نشده است. اما کارشناس استدلال می‌کند که دوست آن‌ها توانسته است مدرک این حدیث را در منابع قرن ششم تا دهم پیدا کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49579826249-134",
-      "sequence": 134,
-      "updated_at": "2026-12-15T16:53:53.036818+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49579826249-136",
-      "sequence": 136,
-      "updated_at": "2026-12-15T16:54:47.092967+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی گزارش سفرنامه درباره قبرستان بقیع",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس سفرنامه مربوط به سده ششم و هفتم هجری، نویسنده آن هنگام گزارش وضعیت قبرستان بقیع و مقبره‌های آن به وجود بقعه و بارگاه در آنجا اشاره کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49579826249-138",
-      "sequence": 138,
-      "updated_at": "2026-12-15T16:55:30.067774+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی حرمت استهزا و احترام ماه رجب",
-      "summary": "در این بخش کارشناس استدلال می‌کند که استهزا و حقیر شمردن ماه رجب به عنوان یکی از ماه‌های حرام خداوند دارای حرمت است و حرمت و احترام این ماه در پیشگاه خداوند افزایش می‌یابد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49579826249-166",
-      "sequence": 166,
-      "updated_at": "2026-12-15T17:06:40.952857+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-15T17:14:53.727144+00:00",
+  "updated_at": "2026-12-15T17:30:00.000256+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 151,
-    "editor_withheld": 142,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T17:09:49.986123+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
