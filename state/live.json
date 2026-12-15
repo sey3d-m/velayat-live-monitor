@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:21:05.821738+00:00",
+  "updated_at": "2026-12-15T16:21:25.140838+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت رویداد خانه امیرالمؤمنین و غیرت عرب",
@@ -35,13 +35,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 51,
-    "editor_attempts": 50,
+    "segments_captured": 54,
+    "segments_transcribed": 52,
+    "editor_attempts": 51,
     "editor_withheld": 49,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:20:58.299246+00:00"
+    "last_audio_at": "2026-12-15T16:21:22.150706+00:00"
   }
 }
