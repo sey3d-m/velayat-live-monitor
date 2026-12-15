@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:36:43.594262+00:00",
+  "updated_at": "2026-12-15T16:37:25.805874+00:00",
   "items": [
     {
       "title": "پرسش درباره جایگاه اجتماعی مدافعان اهل‌بیت و دفاع از خانه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 81,
-    "editor_attempts": 77,
-    "editor_withheld": 72,
+    "segments_captured": 94,
+    "segments_transcribed": 83,
+    "editor_attempts": 79,
+    "editor_withheld": 74,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:36:34.379418+00:00"
+    "last_audio_at": "2026-12-15T16:37:23.276352+00:00"
   }
 }
