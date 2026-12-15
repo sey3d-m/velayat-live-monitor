@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "49579826249",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T17:09:27.728661+00:00",
+  "updated_at": "2026-12-15T17:10:02.046132+00:00",
   "items": [
     {
       "title": "بررسی قدمت کتاب فارسی عبدالجلیل قزوینی و ادعای مطرح‌شده در آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 160,
-    "editor_attempts": 150,
-    "editor_withheld": 140,
+    "segments_captured": 175,
+    "segments_transcribed": 161,
+    "editor_attempts": 151,
+    "editor_withheld": 142,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T17:09:25.273366+00:00"
+    "last_audio_at": "2026-12-15T17:09:49.986123+00:00"
   }
 }
