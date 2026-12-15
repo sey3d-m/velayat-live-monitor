@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T14:12:13.251208+00:00",
-  "updated_at": "2026-12-15T14:50:44.899972+00:00",
+  "updated_at": "2026-12-15T14:50:55.421941+00:00",
   "items": [
     {
       "title": "پرسش درباره منادی روز قیامت و بهره‌مندی از ماه رجب",
@@ -58,6 +58,18 @@
       "sequence": 26,
       "updated_at": "2026-12-15T14:40:52.012569+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ازدواج و تعهدات آن در نگاه کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که ازدواج نوعی عقد سه‌گانه با خدا، همسر و خود شخص است که پذیرش مسئولیتی سنگین در محضر خداوند را به همراه دارد و انسان باید روز قیامت پاسخگوی آن باشد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49559629579-50",
+      "sequence": 50,
+      "updated_at": "2026-12-15T14:50:55.421920+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -65,7 +77,7 @@
     "segments_transcribed": 50,
     "editor_attempts": 47,
     "editor_withheld": 45,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-15T14:50:42.404591+00:00"
