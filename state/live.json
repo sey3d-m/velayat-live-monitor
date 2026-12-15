@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:30:17.721959+00:00",
+  "updated_at": "2026-12-15T16:30:24.160939+00:00",
   "items": [
-    {
-      "title": "پرسش درباره کیفیت رویداد خانه امیرالمؤمنین و غیرت عرب",
-      "summary": "در این بخش، کارشناس درباره نحوه ورود به خانه امیرالمؤمنین پرسش مطرح می‌کند و ادعا می‌کند رسم عرب این نبوده که هنگام حضور مرد در خانه، زن در را باز کند، به‌ویژه در مورد شخصیتی با غیرتِ امیرالمؤمنین.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "49579826249-48",
-      "sequence": 48,
-      "updated_at": "2026-12-15T16:19:46.785098+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,14 +57,27 @@
       "sequence": 60,
       "updated_at": "2026-12-15T16:24:17.885953+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49579826249-75",
+      "sequence": 75,
+      "updated_at": "2026-12-15T16:30:24.160912+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 76,
     "segments_transcribed": 74,
     "editor_attempts": 71,
-    "editor_withheld": 67,
-    "topics_published": 5,
+    "editor_withheld": 68,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-15T16:30:14.599680+00:00"
