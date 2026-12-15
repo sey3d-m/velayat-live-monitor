@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T18:35:34.329687+00:00",
+  "updated_at": "2026-12-15T18:36:04.590169+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49599696449-96",
-      "sequence": 96,
-      "updated_at": "2026-12-15T18:08:48.167488+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره معنای نسیان در آیه هفتاد سوره مریم",
       "summary": "در این بخش کارشناس درباره معنای نسیان در ذات خداوند بحث می‌کند و استدلال می‌کند که نسیان در خداوند راه ندارد و معنای آن در انسان، به فراموشی وادار کردن بشر است. برای روشن شدن موضوع، به آیه هفتاد سوره مریم استناد شده و از حاضران خواسته می‌شود آن را بیاورند.",
@@ -68,16 +55,29 @@
       "sequence": 130,
       "updated_at": "2026-12-15T18:22:23.742638+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49599696449-164",
+      "sequence": 164,
+      "updated_at": "2026-12-15T18:36:04.590147+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 164,
-    "segments_transcribed": 158,
-    "editor_attempts": 150,
-    "editor_withheld": 137,
-    "topics_published": 19,
+    "segments_captured": 165,
+    "segments_transcribed": 159,
+    "editor_attempts": 151,
+    "editor_withheld": 139,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T18:35:29.969800+00:00"
+    "last_audio_at": "2026-12-15T18:35:54.748066+00:00"
   }
 }
