@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:54:47.092995+00:00",
+  "updated_at": "2026-12-15T16:55:12.713670+00:00",
   "items": [
     {
       "title": "پرسش درباره تعداد لنگه‌های درب خانه عایشه و جنس آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 137,
-    "segments_transcribed": 126,
-    "editor_attempts": 120,
+    "segments_captured": 138,
+    "segments_transcribed": 127,
+    "editor_attempts": 121,
     "editor_withheld": 113,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:54:37.649351+00:00"
+    "last_audio_at": "2026-12-15T16:55:01.781385+00:00"
   }
 }
