@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49559629579",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "49579826249",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
-  "started_at": "2026-12-15T14:12:13.251208+00:00",
-  "updated_at": "2026-12-15T15:40:05.717399+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره تربیت و اخلاق",
-      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49559629579-14",
-      "sequence": 14,
-      "updated_at": "2026-12-15T14:36:06.475328+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49559629579-26",
-      "sequence": 26,
-      "updated_at": "2026-12-15T14:40:52.012569+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ازدواج و تعهدات آن در نگاه کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که ازدواج نوعی عقد سه‌گانه با خدا، همسر و خود شخص است که پذیرش مسئولیتی سنگین در محضر خداوند را به همراه دارد و انسان باید روز قیامت پاسخگوی آن باشد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49559629579-50",
-      "sequence": 50,
-      "updated_at": "2026-12-15T14:50:55.421920+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی حقوق متقابل در رساله حقوق امام سجاد",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس اسلام و رساله حقوق امام سجاد علیه‌السلام، افراد باید نسبت به یکدیگر احساس وفاداری، تکریم و احترام داشته باشند و خود را در قبال هم دارای حق بدانند؛ وی به مخاطبان پیشنهاد می‌کند برای آگاهی از این موارد، رساله حقوق را مطالعه کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49559629579-52",
-      "sequence": 52,
-      "updated_at": "2026-12-15T14:51:15.543933+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره نقش قدردانی و انصاف در افزایش نعمت‌های الهی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که قدردانی از نعمت‌های الهی موجب افزایش آن‌ها می‌شود و این امر با رعایت انصاف محقق می‌گردد. به گفته وی، خداوند بیان کرده است که با به خرج دادن انصاف، زمینه‌های لازم برای جبران و توجه فراهم می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49559629579-87",
-      "sequence": 87,
-      "updated_at": "2026-12-15T15:05:08.448288+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-15T15:44:42.791623+00:00",
+  "updated_at": "2026-12-15T16:00:00.000387+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 157,
-    "editor_attempts": 140,
-    "editor_withheld": 136,
-    "topics_published": 7,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-15T15:39:53.472905+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
