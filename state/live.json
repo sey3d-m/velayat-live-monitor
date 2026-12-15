@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T17:38:46.834153+00:00",
+  "updated_at": "2026-12-15T17:39:18.616596+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -58,16 +58,28 @@
       "sequence": 15,
       "updated_at": "2026-12-15T17:36:33.668713+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره آگاهی پیامبر از زمان تغییر قبله در قرآن",
+      "summary": "در این بخش، کارشناس درباره آگاهی پیشین پیامبر از تغییر قبله سخن می‌گوید و استدلال می‌کند که بر اساس آیه قرآن، پیامبر از اصل تغییر قبله خبر داشت اما زمان دقیق آن را نمی‌دانست و این تغییر برای مصالحی انجام گرفت تا مسلمانان به سمت کعبه بازگردند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49599696449-22",
+      "sequence": 22,
+      "updated_at": "2026-12-15T17:39:18.616574+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 19,
-    "editor_attempts": 17,
-    "editor_withheld": 15,
-    "topics_published": 4,
+    "segments_captured": 23,
+    "segments_transcribed": 20,
+    "editor_attempts": 18,
+    "editor_withheld": 16,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T17:38:42.907968+00:00"
+    "last_audio_at": "2026-12-15T17:39:08.090273+00:00"
   }
 }
