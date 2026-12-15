@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:20:36.907052+00:00",
+  "updated_at": "2026-12-15T16:21:05.821738+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت رویداد خانه امیرالمؤمنین و غیرت عرب",
@@ -19,16 +19,29 @@
       "sequence": 48,
       "updated_at": "2026-12-15T16:19:46.785098+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49579826249-52",
+      "sequence": 52,
+      "updated_at": "2026-12-15T16:21:05.821710+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 50,
-    "editor_attempts": 49,
-    "editor_withheld": 47,
-    "topics_published": 1,
+    "segments_captured": 53,
+    "segments_transcribed": 51,
+    "editor_attempts": 50,
+    "editor_withheld": 49,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:20:33.906102+00:00"
+    "last_audio_at": "2026-12-15T16:20:58.299246+00:00"
   }
 }
