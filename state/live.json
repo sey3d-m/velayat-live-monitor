@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:23:52.392829+00:00",
+  "updated_at": "2026-12-15T16:24:17.885979+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت رویداد خانه امیرالمؤمنین و غیرت عرب",
@@ -56,16 +56,29 @@
       "sequence": 58,
       "updated_at": "2026-12-15T16:23:43.297597+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49579826249-60",
+      "sequence": 60,
+      "updated_at": "2026-12-15T16:24:17.885953+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 58,
-    "editor_attempts": 56,
-    "editor_withheld": 52,
-    "topics_published": 4,
+    "segments_captured": 61,
+    "segments_transcribed": 59,
+    "editor_attempts": 57,
+    "editor_withheld": 54,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:23:48.945373+00:00"
+    "last_audio_at": "2026-12-15T16:24:13.784509+00:00"
   }
 }
