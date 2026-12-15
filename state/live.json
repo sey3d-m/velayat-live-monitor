@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49345068982",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-14",
-  "started_at": "2026-12-14T17:14:56.634884+00:00",
-  "updated_at": "2026-12-14T18:40:04.163547+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره استفاده از قدرت استثنایی و معجزه در جنگ‌ها",
-      "summary": "در این بخش کارشناس درباره نحوه تیراندازی مسلمانان و استدلال عدم استفاده دائم از قدرت استثنایی، معجزه یا علم غیب در کارها سخن می‌گوید. او در ادامه به بحث جانشینی پیامبر (ص) و اهل‌بیت (ع) اشاره می‌کند و نتیجه می‌گیرد این موارد از مطالب مطرح‌شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-140",
-      "sequence": 140,
-      "updated_at": "2026-12-14T18:26:28.877254+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره حکمت پرده‌های سفید و تلخ میان دانه‌های انار",
-      "summary": "در این بخش، کارشناس به چیدمان منظم دانه‌های انار اشاره می‌کند و این پرسش را مطرح می‌سازد که راز و حکمت وجود پرده‌های سفید و تلخ میان این دانه‌ها چیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-154",
-      "sequence": 154,
-      "updated_at": "2026-12-14T18:32:01.330709+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نقش حفاظتی پرده‌های سفید سیر در جلوگیری از فساد دانه‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که لایه‌های سفید درون سیر سرشار از مواد ضد میکروب، ضد باکتری، تانن و آنتی‌اکسیدان قوی هستند. به گفته وی، این پرده‌ها مانند قرنطینه عمل می‌کنند و هنگام آفت‌زدگی یک د مانع سرایت فساد به سایر دانه‌ها می‌شوند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-156",
-      "sequence": 156,
-      "updated_at": "2026-12-14T18:32:52.706434+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره خواص انجیر و ویژگی گل آن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که انجیر با داشتن بیشترین میزان فیبر و کلسیم، شبیه‌ترین میوه به نیازهای اسکلتی و گوارشی انسان است. همچنین به گفته کارشناس، انجیر تنها میوه‌ای است که گل‌های آن در درون خود میوه قرار دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-158",
-      "sequence": 158,
-      "updated_at": "2026-12-14T18:33:32.735560+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی تعبیر قرآن درباره روغن زیتون در آیه نور",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که قرآن در آیه سی‌وپنج سوره نور تعبیری درباره روغن زیتون دارد و بیان می‌کند که روغنش چنان زلال است که گویا بدون تماس با آتش می‌درخشد و در ادامه به فیزیک نوری اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49345068982-159",
-      "sequence": 159,
-      "updated_at": "2026-12-14T18:33:58.140028+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "49559629579",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-15",
+  "started_at": "2026-12-15T14:12:13.251208+00:00",
+  "updated_at": "2026-12-15T14:30:00.000276+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 169,
-    "editor_attempts": 160,
-    "editor_withheld": 134,
-    "topics_published": 31,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-14T18:39:52.354492+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
