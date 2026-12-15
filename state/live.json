@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T18:37:53.624665+00:00",
+  "updated_at": "2026-12-15T18:38:43.838837+00:00",
   "items": [
     {
       "title": "پرسش درباره معنای نسیان در آیه هفتاد سوره مریم",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 170,
-    "segments_transcribed": 162,
-    "editor_attempts": 153,
-    "editor_withheld": 141,
+    "segments_captured": 172,
+    "segments_transcribed": 164,
+    "editor_attempts": 154,
+    "editor_withheld": 142,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T18:37:51.909263+00:00"
+    "last_audio_at": "2026-12-15T18:38:41.361080+00:00"
   }
 }
