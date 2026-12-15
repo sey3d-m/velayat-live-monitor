@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T17:36:26.032948+00:00",
+  "updated_at": "2026-12-15T17:36:33.668735+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -46,6 +46,18 @@
       "sequence": 13,
       "updated_at": "2026-12-15T17:35:37.924151+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی معنای خبائث و حکم تحریم آن از منظر کارشناس",
+      "summary": "در این بخش کارشناس درباره معنای واژه خبائث در آیات سخن می‌گوید و استدلال می‌کند که منظور از خبائث، اموری است که ذاتاً خبیث هستند و در نگاه دین، خمر به عنوان مصداقی از خبائث معرفی و حرام شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49599696449-15",
+      "sequence": 15,
+      "updated_at": "2026-12-15T17:36:33.668713+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -53,7 +65,7 @@
     "segments_transcribed": 13,
     "editor_attempts": 11,
     "editor_withheld": 10,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
     "last_audio_at": "2026-12-15T17:36:21.418705+00:00"
