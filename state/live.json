@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T15:44:42.791623+00:00",
-  "updated_at": "2026-12-15T16:54:15.219201+00:00",
+  "updated_at": "2026-12-15T16:54:47.092995+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49579826249-75",
-      "sequence": 75,
-      "updated_at": "2026-12-15T16:30:24.160912+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره تعداد لنگه‌های درب خانه عایشه و جنس آن",
       "summary": "در این بخش کارشناس به طرح پرسشی درباره تعداد لنگه‌های درب خانه یا عایشه پرداخته و استدلال می‌کند که بر اساس روایت، این درب یک لنگه بوده است. همچنین در این گفت‌وگو بیان شد که جنس چوب این درب از درخت ساج بوده است.",
@@ -68,16 +55,29 @@
       "sequence": 134,
       "updated_at": "2026-12-15T16:53:53.036818+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49579826249-136",
+      "sequence": 136,
+      "updated_at": "2026-12-15T16:54:47.092967+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 125,
-    "editor_attempts": 119,
-    "editor_withheld": 111,
-    "topics_published": 10,
+    "segments_captured": 137,
+    "segments_transcribed": 126,
+    "editor_attempts": 120,
+    "editor_withheld": 113,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-15T16:54:12.339696+00:00"
+    "last_audio_at": "2026-12-15T16:54:37.649351+00:00"
   }
 }
