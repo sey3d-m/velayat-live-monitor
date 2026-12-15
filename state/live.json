@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-15",
   "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T18:06:59.397302+00:00",
+  "updated_at": "2026-12-15T18:07:09.810497+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تقییدهای آیه مربوط به حقوق زنان در زناشویی",
-      "summary": "در این بخش درباره ادعای مجوز کتک‌زدن زنان در قرآن پرسش شد. کارشناس استدلال می‌کند که این آیه دارای تقییدهایی است و نخستین مورد آن به مسئله زنان ناشزه در امور زناشویی مربوط می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-33",
-      "sequence": 33,
-      "updated_at": "2026-12-15T17:43:38.444316+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 79,
       "updated_at": "2026-12-15T18:02:04.542070+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره پذیرش هویت و ادعای انکارناپذیری ذات واقعیت",
+      "summary": "در این بخش، کارشناس درباره پذیرش هویت فردی و استدلال پیرامون آن سخن می‌گوید. به گفته کارشناس، اعتراف دیگران به هویت یک فرد نافی خودآگاهی و واقعیت امر نیست و نمونه آن را در آگاهی پیامبر گرامی اسلام از نبوت خود مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49599696449-91",
+      "sequence": 91,
+      "updated_at": "2026-12-15T18:07:09.810480+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 86,
+    "segments_captured": 93,
+    "segments_transcribed": 87,
     "editor_attempts": 80,
     "editor_withheld": 74,
-    "topics_published": 11,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T18:06:41.118827+00:00"
+    "last_audio_at": "2026-12-15T18:07:05.708714+00:00"
   }
 }
