@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "49836764763",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T16:08:41.340602+00:00",
-  "items": [],
+  "updated_at": "2026-12-16T16:09:10.526943+00:00",
+  "items": [
+    {
+      "title": "بررسی تعریف دینداری و مسئولیت‌پذیری اجتماعی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که حقیقت دینداری داشتن روحیه‌ای اجتماعی و مسئولیت‌پذیری در قبال دیگران است. بر اساس این گفتار، انسان باید در برنامه‌های روزانه خود از آغاز، به فکر دیگران نیز باشد و این ویژگی را به عنوان اساس دین‌داری مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49836764763-22",
+      "sequence": 22,
+      "updated_at": "2026-12-16T16:09:10.526917+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 19,
-    "editor_attempts": 18,
-    "editor_withheld": 17,
-    "topics_published": 0,
+    "segments_captured": 23,
+    "segments_transcribed": 20,
+    "editor_attempts": 19,
+    "editor_withheld": 18,
+    "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-16T16:08:38.826931+00:00"
+    "last_audio_at": "2026-12-16T16:09:02.855543+00:00"
   }
 }
