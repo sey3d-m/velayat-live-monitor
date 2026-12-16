@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T16:49:30.491189+00:00",
+  "updated_at": "2026-12-16T16:49:35.904719+00:00",
   "items": [
     {
       "title": "بررسی تعریف دینداری و مسئولیت‌پذیری اجتماعی",
@@ -55,6 +55,18 @@
       "sequence": 40,
       "updated_at": "2026-12-16T16:16:16.753968+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دیدگاه اجتماعی و گرایش سوسیالیستی علی‌الوردی",
+      "summary": "در این بخش، کارشناس درباره دیدگاه اجتماعی علی‌الوردی استدلال می‌کند و ادعا می‌کند که او یک شیعی سوسیالیست عراقی بوده و در تفکر اجتماعی تحت تأثیر مارکس و سوسیالیسم قرار داشته است؛ این مطلب فقط به عنوان ادعای مطرح‌شده در برنامه گزارش می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49836764763-123",
+      "sequence": 123,
+      "updated_at": "2026-12-16T16:49:35.904664+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -62,7 +74,7 @@
     "segments_transcribed": 114,
     "editor_attempts": 106,
     "editor_withheld": 101,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-16T16:49:28.248863+00:00"
