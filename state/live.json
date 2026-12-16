@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T17:11:49.108673+00:00",
-  "updated_at": "2026-12-16T18:23:31.123077+00:00",
+  "updated_at": "2026-12-16T18:24:01.153488+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49855778277-17",
-      "sequence": 17,
-      "updated_at": "2026-12-16T17:37:20.034007+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره عدم ذکر نام امیرالمؤمنین و اهل‌بیت در تشهد نماز",
       "summary": "در این بخش، کارشناس به پرسشی درباره علت عدم ذکر نام امیرالمؤمنین و اهل‌بیت در تشهد نماز و شهادتین پاسخ می‌دهد. بر اساس این گفت‌وگو، پرسشگر چرایی نیاوردن نام اهل‌بیت را در کنار شهادت به رسالت مطرح می‌کند و کارشناس به بررسی این نکته می‌پردازد.",
@@ -71,16 +58,29 @@
       "sequence": 114,
       "updated_at": "2026-12-16T18:15:56.313597+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49855778277-134",
+      "sequence": 134,
+      "updated_at": "2026-12-16T18:24:01.153464+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 120,
-    "editor_attempts": 113,
-    "editor_withheld": 110,
-    "topics_published": 7,
+    "segments_captured": 135,
+    "segments_transcribed": 121,
+    "editor_attempts": 114,
+    "editor_withheld": 112,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T18:23:27.067906+00:00"
+    "last_audio_at": "2026-12-16T18:23:51.451120+00:00"
   }
 }
