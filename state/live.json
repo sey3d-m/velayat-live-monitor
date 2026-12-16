@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T16:12:46.803059+00:00",
+  "updated_at": "2026-12-16T16:12:48.146540+00:00",
   "items": [
     {
       "title": "بررسی تعریف دینداری و مسئولیت‌پذیری اجتماعی",
@@ -19,6 +19,18 @@
       "sequence": 22,
       "updated_at": "2026-12-16T16:09:10.526917+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال قرآنی پیرامون نفی سلطه کافران بر مؤمنان",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که آیه «لن یجعل الله للکافرین علی المؤمنین سبیلا» نشان می‌دهد خداوند سلطه و چیرگی کافران بر جامعه اسلامی را نمی‌پذیرد و این موضوع را یک تعلیم بلند برمی‌شمارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49836764763-31",
+      "sequence": 31,
+      "updated_at": "2026-12-16T16:12:48.146519+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -26,7 +38,7 @@
     "segments_transcribed": 29,
     "editor_attempts": 28,
     "editor_withheld": 26,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-16T16:12:38.155939+00:00"
