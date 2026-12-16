@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T17:11:49.108673+00:00",
-  "updated_at": "2026-12-16T18:15:34.894953+00:00",
+  "updated_at": "2026-12-16T18:15:56.313619+00:00",
   "items": [
-    {
-      "title": "پرسش درباره نحوه خواندن نماز شب و قضای رکعات آن",
-      "summary": "در این بخش، کارشناس درباره نحوه خواندن نماز شب و چگونگی خواندن قضای رکعات آن در صورت خواندن چهار رکعت پیش از اذان صبح پرسش و گفتگو می‌کند و به بررسی وضعیت قنوت و وتر در این حالت می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49855778277-12",
-      "sequence": 12,
-      "updated_at": "2026-12-16T17:35:14.035199+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,29 @@
       "sequence": 93,
       "updated_at": "2026-12-16T18:07:34.833912+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49855778277-114",
+      "sequence": 114,
+      "updated_at": "2026-12-16T18:15:56.313597+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 100,
-    "editor_attempts": 94,
-    "editor_withheld": 91,
-    "topics_published": 6,
+    "segments_captured": 115,
+    "segments_transcribed": 101,
+    "editor_attempts": 95,
+    "editor_withheld": 93,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T18:15:23.714226+00:00"
+    "last_audio_at": "2026-12-16T18:15:47.544054+00:00"
   }
 }
