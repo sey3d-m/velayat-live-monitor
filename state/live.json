@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T15:01:53.826839+00:00",
+  "updated_at": "2026-12-16T15:02:22.605668+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تعداد رکعت‌ها و قنوت‌های نماز عید قربان",
-      "summary": "در این بخش کارشناس درباره تعداد قنوت‌های نماز عید قربان سخن می‌گوید و استدلال می‌کند که در رکعت اول پنج قنوت و در رکعت دوم چهار قنوت قرار دارد و دیدگاه‌های دیگر را اشتباه می‌داند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49816122630-24",
-      "sequence": 24,
-      "updated_at": "2026-12-16T14:40:22.846930+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره تکلیف فرد مبتلا به آلزایمر شدید و تداخل اعتکاف با حضور در خیابان‌ها",
       "summary": "در این بخش کارشناس درباره وضعیت تکالیف دینی فرد مبتلا به آلزایمر شدید استدلال می‌کند که چنین شخصی تکلیفی برای نماز و روزه ندارد و مانند کودک است. همچنین در ادامه پرسشی مطرح شد که با توجه به همزمانی اعتکاف ماه رجب و حضور مردم در خیابان‌ها، چه باید کرد.",
@@ -69,16 +57,29 @@
       "sequence": 78,
       "updated_at": "2026-12-16T15:01:32.680946+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49816122630-80",
+      "sequence": 80,
+      "updated_at": "2026-12-16T15:02:22.605645+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 80,
-    "segments_transcribed": 74,
-    "editor_attempts": 67,
-    "editor_withheld": 63,
-    "topics_published": 7,
+    "segments_captured": 81,
+    "segments_transcribed": 75,
+    "editor_attempts": 68,
+    "editor_withheld": 65,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T15:01:49.378593+00:00"
+    "last_audio_at": "2026-12-16T15:02:13.985741+00:00"
   }
 }
