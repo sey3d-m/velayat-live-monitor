@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T17:06:42.626155+00:00",
+  "updated_at": "2026-12-16T17:07:04.628087+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره نسبت دادن تعبیر افیون جامعه به دین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 167,
-    "segments_transcribed": 154,
-    "editor_attempts": 141,
+    "segments_captured": 168,
+    "segments_transcribed": 155,
+    "editor_attempts": 142,
     "editor_withheld": 131,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-16T17:06:38.176559+00:00"
+    "last_audio_at": "2026-12-16T17:07:02.321178+00:00"
   }
 }
