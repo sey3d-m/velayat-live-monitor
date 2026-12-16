@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T14:50:41.431608+00:00",
+  "updated_at": "2026-12-16T14:51:19.306020+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نماز",
@@ -45,16 +45,28 @@
       "sequence": 24,
       "updated_at": "2026-12-16T14:40:22.846930+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تکلیف فرد مبتلا به آلزایمر شدید و تداخل اعتکاف با حضور در خیابان‌ها",
+      "summary": "در این بخش کارشناس درباره وضعیت تکالیف دینی فرد مبتلا به آلزایمر شدید استدلال می‌کند که چنین شخصی تکلیفی برای نماز و روزه ندارد و مانند کودک است. همچنین در ادامه پرسشی مطرح شد که با توجه به همزمانی اعتکاف ماه رجب و حضور مردم در خیابان‌ها، چه باید کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49816122630-52",
+      "sequence": 52,
+      "updated_at": "2026-12-16T14:51:19.305998+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 47,
-    "editor_attempts": 42,
-    "editor_withheld": 40,
-    "topics_published": 3,
+    "segments_captured": 53,
+    "segments_transcribed": 48,
+    "editor_attempts": 43,
+    "editor_withheld": 41,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T14:50:36.993828+00:00"
+    "last_audio_at": "2026-12-16T14:51:01.396763+00:00"
   }
 }
