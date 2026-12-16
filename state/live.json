@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "49855778277",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T17:11:49.108673+00:00",
-  "updated_at": "2026-12-16T18:39:26.648296+00:00",
+  "updated_at": "2026-12-16T18:40:06.672216+00:00",
   "items": [
     {
       "title": "پرسش درباره عدم ذکر نام امیرالمؤمنین و اهل‌بیت در تشهد نماز",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 150,
-    "editor_attempts": 135,
-    "editor_withheld": 133,
+    "segments_captured": 175,
+    "segments_transcribed": 151,
+    "editor_attempts": 136,
+    "editor_withheld": 134,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T18:39:23.778586+00:00"
+    "last_audio_at": "2026-12-16T18:39:49.067386+00:00"
   }
 }
