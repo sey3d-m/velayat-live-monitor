@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T16:15:50.126889+00:00",
+  "updated_at": "2026-12-16T16:16:16.753994+00:00",
   "items": [
     {
       "title": "بررسی تعریف دینداری و مسئولیت‌پذیری اجتماعی",
@@ -43,16 +43,28 @@
       "sequence": 35,
       "updated_at": "2026-12-16T16:14:21.140776+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره لزوم واردات مواد ساخته‌شده و فروش مواد خام",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که کشور با وجود داشتن معادن و امکانات، نباید تنها صادرکننده مواد خام باشد و به واردات مواد ساخته‌شده از خارج وابسته بماند تا دست نیازش همیشه به سوی دیگران دراز باشد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49836764763-40",
+      "sequence": 40,
+      "updated_at": "2026-12-16T16:16:16.753968+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 37,
-    "editor_attempts": 36,
-    "editor_withheld": 32,
-    "topics_published": 3,
+    "segments_captured": 41,
+    "segments_transcribed": 38,
+    "editor_attempts": 37,
+    "editor_withheld": 33,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-16T16:15:47.401648+00:00"
+    "last_audio_at": "2026-12-16T16:16:12.640911+00:00"
   }
 }
