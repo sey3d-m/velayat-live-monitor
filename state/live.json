@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T17:03:49.133370+00:00",
+  "updated_at": "2026-12-16T17:04:38.884524+00:00",
   "items": [
     {
       "title": "بررسی استدلال قرآنی پیرامون نفی سلطه کافران بر مؤمنان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 147,
-    "editor_attempts": 135,
-    "editor_withheld": 128,
+    "segments_captured": 162,
+    "segments_transcribed": 149,
+    "editor_attempts": 136,
+    "editor_withheld": 129,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-16T17:03:47.021799+00:00"
+    "last_audio_at": "2026-12-16T17:04:35.493773+00:00"
   }
 }
