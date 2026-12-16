@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T14:40:21.056307+00:00",
+  "updated_at": "2026-12-16T14:40:22.846950+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نماز",
@@ -33,6 +33,18 @@
       "sequence": 19,
       "updated_at": "2026-12-16T14:38:13.685112+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تعداد رکعت‌ها و قنوت‌های نماز عید قربان",
+      "summary": "در این بخش کارشناس درباره تعداد قنوت‌های نماز عید قربان سخن می‌گوید و استدلال می‌کند که در رکعت اول پنج قنوت و در رکعت دوم چهار قنوت قرار دارد و دیدگاه‌های دیگر را اشتباه می‌داند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49816122630-24",
+      "sequence": 24,
+      "updated_at": "2026-12-16T14:40:22.846930+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -40,7 +52,7 @@
     "segments_transcribed": 22,
     "editor_attempts": 20,
     "editor_withheld": 19,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-16T14:40:14.522923+00:00"
