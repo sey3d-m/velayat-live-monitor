@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T14:54:41.702077+00:00",
+  "updated_at": "2026-12-16T14:54:57.453759+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نماز",
@@ -57,14 +57,27 @@
       "sequence": 52,
       "updated_at": "2026-12-16T14:51:19.305998+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تربیت و اخلاق",
+      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49816122630-61",
+      "sequence": 61,
+      "updated_at": "2026-12-16T14:54:57.453736+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 62,
     "segments_transcribed": 57,
     "editor_attempts": 52,
-    "editor_withheld": 49,
-    "topics_published": 4,
+    "editor_withheld": 50,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-16T14:54:37.227680+00:00"
