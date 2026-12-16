@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49836764763",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "49855778277",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-16",
-  "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T17:10:05.520480+00:00",
-  "items": [
-    {
-      "title": "بررسی ضرورت شناخت معنای دعا در کنار خواندن آن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خواندن دعا اگرچه توفیقی است که نیازمند شکرگزاری است، اما صرف خواندن و دانستن ظاهر الفاظ دعا کافی نیست. به گفته کارشناس، باید توجه داشت که در دعا چه چیزی گفته می‌شود و چه خواسته ای مطرح می‌گردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49836764763-161",
-      "sequence": 161,
-      "updated_at": "2026-12-16T17:04:42.330306+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره نامه‌نگاری شیخ مفید و امام زمان",
-      "summary": "در این بخش، کارشناس درباره دریافت نامه از سوی امام زمان (عج) برای شیخ مفید سخن می‌گوید و استدلال می‌کند که اگر کسی بپرسد آیا چنین نامه‌ای نوشته شده است، پاسخ مثبت داده می‌شود و به پرسش‌های مطرح‌شده پس از نماز اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49836764763-162",
-      "sequence": 162,
-      "updated_at": "2026-12-16T17:05:05.555865+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی آداب دعا و نگاه عارفانه در دعاهای ماه رجب",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در ماه رجب باید نگاهی عارفانه به ادعیه داشت و بر اساس فرازهای دعا، نخستین آداب دعا پیش از درخواست حاجت، توصیف است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49836764763-165",
-      "sequence": 165,
-      "updated_at": "2026-12-16T17:06:18.541745+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره نحوه ستایش خداوند با اسماء الحسنی و نقل‌قولی از امام صادق",
-      "summary": "در این بخش، کارشناس درباره نحوه ستایش خداوند با استفاده از اسماء الحسنی نکاتی را مطرح می‌کند. به گفته کارشناس، امام صادق (ع) خداوند را به گونه‌ای خاص توصیف و ستایش کرده و او را با ذکر عبارتی خطاب قرار داده است؛ این بحث بر شیوه دعا و ستایش پروردگار تمرکز دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49836764763-166",
-      "sequence": 166,
-      "updated_at": "2026-12-16T17:06:42.626135+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره تأسیس مجتمع‌های تجاری جامع",
-      "summary": "در این بخش کارشناس استدلال می‌کند که همان‌طور که برای تأمین نیازهای مختلف مانند گوشت، لبنیات و خیاطی به مکان‌های مختلف مراجعه می‌شود، شهر امروز به این نتیجه رسیده است که باید مکانی جامع و به‌صورت فروشگاه یا مجتمعی یکدست فراهم شود تا تمامی این نیازها را یکجا پوشش دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49836764763-168",
-      "sequence": 168,
-      "updated_at": "2026-12-16T17:07:31.497596+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-16T17:11:49.108673+00:00",
+  "updated_at": "2026-12-16T17:30:00.000264+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 162,
-    "editor_attempts": 148,
-    "editor_withheld": 137,
-    "topics_published": 11,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-16T17:09:48.139297+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
