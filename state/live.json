@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "49599696449",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-15",
-  "started_at": "2026-12-15T17:14:53.727144+00:00",
-  "updated_at": "2026-12-15T18:40:07.398914+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره معنای نسیان در آیه هفتاد سوره مریم",
-      "summary": "در این بخش کارشناس درباره معنای نسیان در ذات خداوند بحث می‌کند و استدلال می‌کند که نسیان در خداوند راه ندارد و معنای آن در انسان، به فراموشی وادار کردن بشر است. برای روشن شدن موضوع، به آیه هفتاد سوره مریم استناد شده و از حاضران خواسته می‌شود آن را بیاورند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-122",
-      "sequence": 122,
-      "updated_at": "2026-12-15T18:19:12.937602+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ورود همگان به جهنم و ناسازگاری با آیات دیگر",
-      "summary": "در این بخش، کارشناس درباره این ادعا که همه افراد وارد جهنم می‌شوند بحث کرده و استدلال می‌کند که این موضوع با آیات دیگر، از جمله آیاتی که به رزق و پاداش بی‌حساب در بهشت اشاره دارند، سازگار نیست؛ و در ادامه بیان می‌کند که محاسبه اعمال در قیامت بدون درنگ انجام می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-125",
-      "sequence": 125,
-      "updated_at": "2026-12-15T18:20:27.431243+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی معنای واژه ورود در آیه مدین",
-      "summary": "در این بخش، کارشناس درباره معنای واژه «وَرَدَ» در داستان حضور حضرت موسی بر سر چاه مدین استدلال می‌کند که این واژه به معنای مشرف شدن و رسیدن به آب است و نه لزوماً داخل شدن در آن. وی این تحلیل را بر اساس کاربرد لغوی این واژه در قرآن مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-128",
-      "sequence": 128,
-      "updated_at": "2026-12-15T18:21:40.714223+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره فلسفه ورود خوبان به جهنم پیش از بهشت",
-      "summary": "در این بخش کارشناس درباره چرایی ورود افراد خوب به جهنم پیش از ورود به بهشت استدلال می‌کند؛ به گفته وی، دیدن جهنم موجب می‌شود تا وقتی به بهشت می‌روند، لذت بهشت برایشان بیشتر باشد و اگر جهنم را نبینند این لذت حاصل نمی‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "49599696449-130",
-      "sequence": 130,
-      "updated_at": "2026-12-15T18:22:23.742638+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49599696449-164",
-      "sequence": 164,
-      "updated_at": "2026-12-15T18:36:04.590147+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "49816122630",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-16",
+  "started_at": "2026-12-16T14:10:54.835348+00:00",
+  "updated_at": "2026-12-16T14:30:00.000250+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 166,
-    "editor_attempts": 155,
-    "editor_withheld": 143,
-    "topics_published": 20,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-15T18:39:55.422343+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
