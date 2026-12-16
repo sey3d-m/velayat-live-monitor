@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T17:11:49.108673+00:00",
-  "updated_at": "2026-12-16T17:38:41.168557+00:00",
+  "updated_at": "2026-12-16T17:39:11.767457+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره نماز",
@@ -45,16 +45,28 @@
       "sequence": 17,
       "updated_at": "2026-12-16T17:37:20.034007+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره عدم ذکر نام امیرالمؤمنین و اهل‌بیت در تشهد نماز",
+      "summary": "در این بخش، کارشناس به پرسشی درباره علت عدم ذکر نام امیرالمؤمنین و اهل‌بیت در تشهد نماز و شهادتین پاسخ می‌دهد. بر اساس این گفت‌وگو، پرسشگر چرایی نیاوردن نام اهل‌بیت را در کنار شهادت به رسالت مطرح می‌کند و کارشناس به بررسی این نکته می‌پردازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "49855778277-22",
+      "sequence": 22,
+      "updated_at": "2026-12-16T17:39:11.767436+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 20,
-    "editor_attempts": 19,
-    "editor_withheld": 17,
-    "topics_published": 3,
+    "segments_captured": 23,
+    "segments_transcribed": 21,
+    "editor_attempts": 20,
+    "editor_withheld": 18,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T17:38:37.183743+00:00"
+    "last_audio_at": "2026-12-16T17:39:01.591945+00:00"
   }
 }
