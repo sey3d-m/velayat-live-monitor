@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T15:45:23.988816+00:00",
-  "updated_at": "2026-12-16T16:36:38.416486+00:00",
+  "updated_at": "2026-12-16T16:37:27.732037+00:00",
   "items": [
     {
       "title": "بررسی تعریف دینداری و مسئولیت‌پذیری اجتماعی",
@@ -58,13 +58,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 82,
-    "editor_attempts": 77,
-    "editor_withheld": 72,
+    "segments_captured": 94,
+    "segments_transcribed": 84,
+    "editor_attempts": 79,
+    "editor_withheld": 74,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-16T16:36:35.553951+00:00"
+    "last_audio_at": "2026-12-16T16:37:25.198788+00:00"
   }
 }
