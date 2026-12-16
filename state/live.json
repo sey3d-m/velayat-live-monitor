@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T15:01:15.719436+00:00",
+  "updated_at": "2026-12-16T15:01:32.680969+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "49816122630-19",
-      "sequence": 19,
-      "updated_at": "2026-12-16T14:38:13.685112+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره تعداد رکعت‌ها و قنوت‌های نماز عید قربان",
       "summary": "در این بخش کارشناس درباره تعداد قنوت‌های نماز عید قربان سخن می‌گوید و استدلال می‌کند که در رکعت اول پنج قنوت و در رکعت دوم چهار قنوت قرار دارد و دیدگاه‌های دیگر را اشتباه می‌داند.",
@@ -69,16 +56,29 @@
       "sequence": 68,
       "updated_at": "2026-12-16T14:57:36.997811+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "49816122630-78",
+      "sequence": 78,
+      "updated_at": "2026-12-16T15:01:32.680946+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 72,
-    "editor_attempts": 65,
-    "editor_withheld": 61,
-    "topics_published": 6,
+    "segments_captured": 79,
+    "segments_transcribed": 73,
+    "editor_attempts": 66,
+    "editor_withheld": 63,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T15:00:59.818031+00:00"
+    "last_audio_at": "2026-12-16T15:01:24.735467+00:00"
   }
 }
