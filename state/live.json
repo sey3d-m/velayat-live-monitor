@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T17:11:49.108673+00:00",
-  "updated_at": "2026-12-16T18:08:16.216143+00:00",
+  "updated_at": "2026-12-16T18:09:04.787469+00:00",
   "items": [
     {
       "title": "پرسش درباره نحوه خواندن نماز شب و قضای رکعات آن",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 82,
-    "editor_attempts": 79,
-    "editor_withheld": 76,
+    "segments_captured": 98,
+    "segments_transcribed": 84,
+    "editor_attempts": 81,
+    "editor_withheld": 78,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T18:08:12.242135+00:00"
+    "last_audio_at": "2026-12-16T18:09:00.900967+00:00"
   }
 }
