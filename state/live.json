@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T15:22:44.305074+00:00",
+  "updated_at": "2026-12-16T15:23:30.348985+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تربیت و اخلاق",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 132,
-    "segments_transcribed": 126,
-    "editor_attempts": 116,
-    "editor_withheld": 112,
+    "segments_captured": 134,
+    "segments_transcribed": 128,
+    "editor_attempts": 118,
+    "editor_withheld": 114,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T15:22:40.003320+00:00"
+    "last_audio_at": "2026-12-16T15:23:23.620713+00:00"
   }
 }
