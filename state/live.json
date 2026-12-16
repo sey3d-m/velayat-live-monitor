@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-16",
   "started_at": "2026-12-16T14:10:54.835348+00:00",
-  "updated_at": "2026-12-16T15:05:06.280554+00:00",
+  "updated_at": "2026-12-16T15:06:00.300210+00:00",
   "items": [
     {
       "title": "پرسش درباره تکلیف فرد مبتلا به آلزایمر شدید و تداخل اعتکاف با حضور در خیابان‌ها",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 82,
-    "editor_attempts": 75,
-    "editor_withheld": 71,
+    "segments_captured": 90,
+    "segments_transcribed": 84,
+    "editor_attempts": 77,
+    "editor_withheld": 73,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-16T15:04:59.897254+00:00"
+    "last_audio_at": "2026-12-16T15:05:49.828026+00:00"
   }
 }
