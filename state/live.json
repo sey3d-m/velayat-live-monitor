@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T17:14:40.077773+00:00",
-  "updated_at": "2026-12-17T17:46:42.470634+00:00",
+  "updated_at": "2026-12-17T17:47:06.239087+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -32,16 +32,28 @@
       "sequence": 35,
       "updated_at": "2026-12-17T17:44:22.432373+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مراحل ذکرشده در بحث تکاسور و تفاقور",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مراحل یادشده شامل اشکر لحوه، لحوه، زینت، تکاسور به معنای داشتن مال و ثروت زیاد، و در نهایت تفاقور است که به گفته وی تفاقور و تکاسور هر یک جایگاه خاص خود را دارند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50111105701-42",
+      "sequence": 42,
+      "updated_at": "2026-12-17T17:47:06.239063+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 41,
-    "editor_attempts": 37,
-    "editor_withheld": 35,
-    "topics_published": 2,
+    "segments_captured": 43,
+    "segments_transcribed": 42,
+    "editor_attempts": 38,
+    "editor_withheld": 36,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T17:46:38.311048+00:00"
+    "last_audio_at": "2026-12-17T17:47:02.693603+00:00"
   }
 }
