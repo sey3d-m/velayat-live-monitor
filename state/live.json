@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T14:50:46.747939+00:00",
+  "updated_at": "2026-12-17T14:50:56.225331+00:00",
   "items": [
-    {
-      "title": "بررسی گوناگونی آرزوهای انسان‌ها در شب لیلة‌الرغائب",
-      "summary": "در این بخش، کارشناس درباره شب لیلة‌الرغائب سخن می‌گوید و استدلال می‌کند که به تعداد تمامی آدم‌ها در شهر و روستا، آرزوهای متفاوتی وجود دارد. وی به عنوان شاهد اشاره می‌کند که ممکن است یک نفر تمایل به قبولی در رشته دانشگاهی داشته باشد، شخص دیگری به دنبال ثروت باشد و فردی دیگر آرزوی سفر زیارتی داشته باشد. در نتیجه، گستره خواسته‌های انسان‌ها در این شب بسیار متنوع است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.95,
-      "editor_mode": "audio_grounded_topic",
-      "id": "50073006258-7",
-      "sequence": 7,
-      "updated_at": "2026-12-17T14:33:11.910816+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره انتظار امام زمان و دعای روز جمعه در شب آرزوها",
       "summary": "در این بخش کارشناس ابراز امیدواری می‌کند که در روز جمعه کسی از غیبت ارباب سخن نگوید و با ذکر نام محمد و آل محمد، برای خوبی حال دل مخاطبان در شب لیلة الرغائب دعا می‌کند.",
@@ -72,14 +59,27 @@
       "sequence": 42,
       "updated_at": "2026-12-17T14:47:14.157769+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50073006258-51",
+      "sequence": 51,
+      "updated_at": "2026-12-17T14:50:56.225308+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 52,
     "segments_transcribed": 48,
     "editor_attempts": 44,
-    "editor_withheld": 43,
-    "topics_published": 5,
+    "editor_withheld": 44,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-17T14:50:42.789888+00:00"
