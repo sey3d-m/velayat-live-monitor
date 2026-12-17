@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T14:58:55.611014+00:00",
+  "updated_at": "2026-12-17T14:59:03.189037+00:00",
   "items": [
-    {
-      "title": "پرسش درباره انتظار امام زمان و دعای روز جمعه در شب آرزوها",
-      "summary": "در این بخش کارشناس ابراز امیدواری می‌کند که در روز جمعه کسی از غیبت ارباب سخن نگوید و با ذکر نام محمد و آل محمد، برای خوبی حال دل مخاطبان در شب لیلة الرغائب دعا می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "50073006258-10",
-      "sequence": 10,
-      "updated_at": "2026-12-17T14:34:28.067047+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -72,14 +59,27 @@
       "sequence": 51,
       "updated_at": "2026-12-17T14:50:56.225308+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50073006258-71",
+      "sequence": 71,
+      "updated_at": "2026-12-17T14:59:03.189014+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 72,
     "segments_transcribed": 68,
     "editor_attempts": 62,
-    "editor_withheld": 61,
-    "topics_published": 6,
+    "editor_withheld": 62,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-17T14:58:40.665970+00:00"
