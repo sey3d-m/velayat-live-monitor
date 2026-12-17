@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T14:57:06.689402+00:00",
+  "updated_at": "2026-12-17T14:57:55.641845+00:00",
   "items": [
     {
       "title": "پرسش درباره انتظار امام زمان و دعای روز جمعه در شب آرزوها",
@@ -75,13 +75,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 64,
-    "editor_attempts": 58,
-    "editor_withheld": 57,
+    "segments_captured": 70,
+    "segments_transcribed": 66,
+    "editor_attempts": 60,
+    "editor_withheld": 59,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T14:57:02.294678+00:00"
+    "last_audio_at": "2026-12-17T14:57:51.331393+00:00"
   }
 }
