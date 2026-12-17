@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T15:37:55.006710+00:00",
+  "updated_at": "2026-12-17T15:38:43.803020+00:00",
   "items": [
     {
       "title": "پرسش درباره نهی از احتکار در گفتار کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 170,
-    "segments_transcribed": 153,
-    "editor_attempts": 137,
-    "editor_withheld": 133,
+    "segments_captured": 172,
+    "segments_transcribed": 155,
+    "editor_attempts": 139,
+    "editor_withheld": 135,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T15:37:50.772311+00:00"
+    "last_audio_at": "2026-12-17T15:38:39.715954+00:00"
   }
 }
