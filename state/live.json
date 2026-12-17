@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T17:14:40.077773+00:00",
-  "updated_at": "2026-12-17T17:51:30.241772+00:00",
+  "updated_at": "2026-12-17T17:52:00.009508+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -56,16 +56,28 @@
       "sequence": 49,
       "updated_at": "2026-12-17T17:49:52.537950+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی رابطه میان خلقت و ابزارمندی در نگاه کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند برای هر موجودی پس از خلقت، ابزار متناسب با آن را عطا کرده است؛ چنان‌که برای پرندگان بال و برای انسان نیز اعضایی چون چشم قرار داده شده است تا بر اساس آن به هدفی که برایشان تعیین شده است دست یابند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50111105701-54",
+      "sequence": 54,
+      "updated_at": "2026-12-17T17:52:00.009478+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 53,
-    "editor_attempts": 48,
-    "editor_withheld": 44,
-    "topics_published": 4,
+    "segments_captured": 55,
+    "segments_transcribed": 54,
+    "editor_attempts": 49,
+    "editor_withheld": 45,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T17:51:25.305522+00:00"
+    "last_audio_at": "2026-12-17T17:51:49.599510+00:00"
   }
 }
