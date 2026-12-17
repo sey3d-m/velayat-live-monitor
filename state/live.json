@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T17:14:40.077773+00:00",
-  "updated_at": "2026-12-17T18:33:10.962635+00:00",
+  "updated_at": "2026-12-17T18:33:56.186632+00:00",
   "items": [
     {
       "title": "پرسش درباره دلبستگی به دنیا به هنگام احتضار",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 147,
-    "editor_attempts": 133,
-    "editor_withheld": 129,
+    "segments_captured": 160,
+    "segments_transcribed": 149,
+    "editor_attempts": 135,
+    "editor_withheld": 130,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T18:33:03.910275+00:00"
+    "last_audio_at": "2026-12-17T18:33:53.201455+00:00"
   }
 }
