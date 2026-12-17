@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T14:39:31.815352+00:00",
+  "updated_at": "2026-12-17T14:40:21.595811+00:00",
   "items": [
     {
       "title": "بررسی گوناگونی آرزوهای انسان‌ها در شب لیلة‌الرغائب",
@@ -49,13 +49,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 20,
-    "editor_attempts": 17,
-    "editor_withheld": 16,
+    "segments_captured": 26,
+    "segments_transcribed": 22,
+    "editor_attempts": 19,
+    "editor_withheld": 18,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T14:39:27.751032+00:00"
+    "last_audio_at": "2026-12-17T14:40:17.283801+00:00"
   }
 }
