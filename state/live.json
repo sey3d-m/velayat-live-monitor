@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T14:46:41.028420+00:00",
+  "updated_at": "2026-12-17T14:47:14.157791+00:00",
   "items": [
     {
       "title": "بررسی گوناگونی آرزوهای انسان‌ها در شب لیلة‌الرغائب",
@@ -59,16 +59,29 @@
       "sequence": 38,
       "updated_at": "2026-12-17T14:45:33.944244+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50073006258-42",
+      "sequence": 42,
+      "updated_at": "2026-12-17T14:47:14.157769+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 38,
-    "editor_attempts": 34,
-    "editor_withheld": 33,
-    "topics_published": 4,
+    "segments_captured": 43,
+    "segments_transcribed": 39,
+    "editor_attempts": 35,
+    "editor_withheld": 35,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T14:46:36.908912+00:00"
+    "last_audio_at": "2026-12-17T14:47:01.342224+00:00"
   }
 }
