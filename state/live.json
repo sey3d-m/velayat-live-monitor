@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T17:14:40.077773+00:00",
-  "updated_at": "2026-12-17T18:33:58.486093+00:00",
+  "updated_at": "2026-12-17T18:34:39.274871+00:00",
   "items": [
     {
       "title": "بررسی مراحل ذکرشده در بحث تکاسور و تفاقور",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 149,
-    "editor_attempts": 135,
-    "editor_withheld": 130,
+    "segments_captured": 162,
+    "segments_transcribed": 151,
+    "editor_attempts": 137,
+    "editor_withheld": 131,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T18:33:53.201455+00:00"
+    "last_audio_at": "2026-12-17T18:34:36.735855+00:00"
   }
 }
