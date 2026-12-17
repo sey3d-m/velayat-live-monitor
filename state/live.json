@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T15:33:06.544026+00:00",
+  "updated_at": "2026-12-17T15:33:41.317921+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50073006258-38",
-      "sequence": 38,
-      "updated_at": "2026-12-17T14:45:33.944244+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,28 @@
       "sequence": 122,
       "updated_at": "2026-12-17T15:19:08.371102+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره توجه به امام زمان در مناسبت‌ها و شب جمعه رجب",
+      "summary": "در این بخش کارشناس استدلال می‌کند که در مناسبت‌های مهم و لحظات ماه مبارک رجب، ماه امیرالمؤمنین، باید به زیارت سیدالشهدا رفت و با امام زمان (عج) ارتباط و رویکرد قلبی برقرار کرد. به گفته کارشناس، این توسل و توجه در شب‌های جمعه اهمیت ویژه‌ای دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50073006258-158",
+      "sequence": 158,
+      "updated_at": "2026-12-17T15:33:41.317899+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 145,
-    "editor_attempts": 129,
-    "editor_withheld": 127,
-    "topics_published": 8,
+    "segments_captured": 159,
+    "segments_transcribed": 146,
+    "editor_attempts": 130,
+    "editor_withheld": 128,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T15:33:02.801851+00:00"
+    "last_audio_at": "2026-12-17T15:33:27.032072+00:00"
   }
 }
