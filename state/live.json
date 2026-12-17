@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T15:37:05.718834+00:00",
+  "updated_at": "2026-12-17T15:37:32.321599+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50073006258-71",
-      "sequence": 71,
-      "updated_at": "2026-12-17T14:59:03.189014+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره نهی از احتکار در گفتار کارشناس",
       "summary": "در این بخش، کارشناس درباره نهی از احتکار توسط پیامبر اسلام استدلال می‌کند. به گفته وی، در این روایت به ماجرایی اشاره می‌شود که در آن از خرید و انبار کردن کالا برای بالا بردن قیمت نهی شده است؛ این مطلب به عنوان حکمی درباره منع احتکار در این گفتار مطرح شد.",
@@ -70,16 +57,28 @@
       "sequence": 160,
       "updated_at": "2026-12-17T15:34:29.230362+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره کیفیت زیارت از راه دور معصومین در روایات",
+      "summary": "در این بخش کارشناس به ذکر مناسبت‌های ماه رجب و سفارش‌های مربوط به زیارت امام حسین (ع) پرداخته و اشاره می‌کند که به گفته احادیث، امکان زیارت از راه دور با یک سلام وجود دارد. جزئیات حدیث در ادامه برنامه خوانده می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50073006258-168",
+      "sequence": 168,
+      "updated_at": "2026-12-17T15:37:32.321578+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 168,
-    "segments_transcribed": 151,
-    "editor_attempts": 135,
-    "editor_withheld": 132,
-    "topics_published": 11,
+    "segments_captured": 169,
+    "segments_transcribed": 152,
+    "editor_attempts": 136,
+    "editor_withheld": 133,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T15:37:02.189471+00:00"
+    "last_audio_at": "2026-12-17T15:37:26.102124+00:00"
   }
 }
