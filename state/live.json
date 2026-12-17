@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-17",
   "started_at": "2026-12-17T17:14:40.077773+00:00",
-  "updated_at": "2026-12-17T18:33:06.486744+00:00",
+  "updated_at": "2026-12-17T18:33:10.962635+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50111105701-9",
-      "sequence": 9,
-      "updated_at": "2026-12-17T17:33:54.784147+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره دلبستگی به دنیا به هنگام احتضار",
       "summary": "در این بخش کارشناس استدلال می‌کند که حقیقت دنیا همچون سراب است و انسان غافل متوجه این امر نمی‌شود. به گفته کارشناس، تنها کسی که در حال احتضار یا در آستانه مرگ است این حقیقت را درمی‌یابد، در حالی که فرد غافل همچنان به ساختان‌های بلند و زرق‌وبرق دنیا دل بسته است.",
@@ -68,14 +55,27 @@
       "sequence": 54,
       "updated_at": "2026-12-17T17:52:00.009478+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره امام حسین و عاشورا",
+      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50111105701-157",
+      "sequence": 157,
+      "updated_at": "2026-12-17T18:33:10.962611+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 158,
     "segments_transcribed": 147,
     "editor_attempts": 133,
-    "editor_withheld": 128,
-    "topics_published": 5,
+    "editor_withheld": 129,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-17T18:33:03.910275+00:00"
