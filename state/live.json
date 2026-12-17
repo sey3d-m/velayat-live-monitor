@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50073006258",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "50093209507",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-17",
-  "started_at": "2026-12-17T14:14:55.275888+00:00",
-  "updated_at": "2026-12-17T15:40:04.967794+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره توجه به امام زمان در مناسبت‌ها و شب جمعه رجب",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در مناسبت‌های مهم و لحظات ماه مبارک رجب، ماه امیرالمؤمنین، باید به زیارت سیدالشهدا رفت و با امام زمان (عج) ارتباط و رویکرد قلبی برقرار کرد. به گفته کارشناس، این توسل و توجه در شب‌های جمعه اهمیت ویژه‌ای دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50073006258-158",
-      "sequence": 158,
-      "updated_at": "2026-12-17T15:33:41.317899+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50073006258-159",
-      "sequence": 159,
-      "updated_at": "2026-12-17T15:33:56.421466+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام زمان",
-      "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50073006258-160",
-      "sequence": 160,
-      "updated_at": "2026-12-17T15:34:29.230362+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره کیفیت زیارت از راه دور معصومین در روایات",
-      "summary": "در این بخش کارشناس به ذکر مناسبت‌های ماه رجب و سفارش‌های مربوط به زیارت امام حسین (ع) پرداخته و اشاره می‌کند که به گفته احادیث، امکان زیارت از راه دور با یک سلام وجود دارد. جزئیات حدیث در ادامه برنامه خوانده می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50073006258-168",
-      "sequence": 168,
-      "updated_at": "2026-12-17T15:37:32.321578+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد به کلام امام سجاد درباره مسیر شناخت امام",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس کلامی منتوب به امام سجاد (ع)، مسیر دستیابی به امام، مسیر قرآن است. همچنین مطرح شد که یاران آخرالزمانی حضرت حجت (عج) نیز کسانی هستند که در قرآن معرفی می‌شوند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50073006258-174",
-      "sequence": 174,
-      "updated_at": "2026-12-17T15:39:59.177842+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-17T15:50:21.072203+00:00",
+  "updated_at": "2026-12-17T16:00:00.000298+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 158,
-    "editor_attempts": 142,
-    "editor_withheld": 138,
-    "topics_published": 13,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T15:39:53.402480+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
