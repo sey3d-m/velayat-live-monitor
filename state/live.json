@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:27:58.923388+00:00",
+  "updated_at": "2026-12-19T16:28:27.589694+00:00",
   "items": [
-    {
-      "title": "بررسی ادعاهای کتاب مقدس درباره برگزیدگی بنی‌اسرائیل",
-      "summary": "در این بخش کارشناس استدلال می‌کند که چهار دلیل مطرح‌شده در کتاب مقدس درباره برگزیدگی بنی‌اسرائیل بررسی شده و بر اساس خود کتاب مقدس، تمامی این ادعاها باطل و پوچ بوده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-37",
-      "sequence": 37,
-      "updated_at": "2026-12-19T16:15:07.975876+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره لزوم دفاع در برابر جنگ‌طلبی طرف مقابل",
       "summary": "در این بخش کارشناس استدلال می‌کند که وقتی طرف مقابل قصد جنگ دارد، صلح‌طلبی یک‌طرفه کارساز نیست؛ بنابراین بر اساس این پرسش مطرح شد که آیا نباید در برابر تجاوز از هویت، شرف، ناموس و خاک دفاع کرد؟",
@@ -67,16 +55,28 @@
       "sequence": 69,
       "updated_at": "2026-12-19T16:27:58.923364+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مالکیت زمین و حدود آن در کتاب مقدس",
+      "summary": "در این بخش، کارشناس درباره حدود مالکیت زمین در کتاب مقدس و اصطلاحات مطرح‌شده مانند اسرائیل بزرگ سخن می‌گوید و استدلال می‌کند که این موضوع به دو صورت از نهر تا بحر یعنی از نهر اردون تا دریای مدیترانه و همچنین از نیل تا فرات مطرح شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50506594884-70",
+      "sequence": 70,
+      "updated_at": "2026-12-19T16:28:27.589669+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 50,
-    "editor_attempts": 44,
+    "segments_captured": 71,
+    "segments_transcribed": 51,
+    "editor_attempts": 45,
     "editor_withheld": 37,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:27:54.016611+00:00"
+    "last_audio_at": "2026-12-19T16:28:19.078716+00:00"
   }
 }
