@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50111105701",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-17",
-  "started_at": "2026-12-17T17:14:40.077773+00:00",
-  "updated_at": "2026-12-17T18:40:04.508122+00:00",
-  "items": [
-    {
-      "title": "بررسی مفهوم متاع الغرور بودن دنیا در گفتار کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که آیه شریفه «وما الحیاة الدنیا الا متاع الغرور» هشدار می‌دهد تا انسان مراقب فریب‌کاری دنیا باشد. وی در ادامه به ذکر آیه‌ای دیگر برای چگونگی مواجهه با این موضوع اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50111105701-49",
-      "sequence": 49,
-      "updated_at": "2026-12-17T17:49:52.537950+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی رابطه میان خلقت و ابزارمندی در نگاه کارشناس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند برای هر موجودی پس از خلقت، ابزار متناسب با آن را عطا کرده است؛ چنان‌که برای پرندگان بال و برای انسان نیز اعضایی چون چشم قرار داده شده است تا بر اساس آن به هدفی که برایشان تعیین شده است دست یابند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50111105701-54",
-      "sequence": 54,
-      "updated_at": "2026-12-17T17:52:00.009478+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50111105701-157",
-      "sequence": 157,
-      "updated_at": "2026-12-17T18:33:10.962611+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره دعوت در شب آرزوها و دعا برای فرج",
-      "summary": "در این بخش کارشناس به طرح پرسشی درباره حضور در سفره و دعوت مجدد پرداخته و در ادامه، شب آرزوها را فرصتی برای درخواست تعجیل در فرج امام زمان (عج) دانسته و از مردم دعوت می‌کند تا برای این امر دعا کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50111105701-159",
-      "sequence": 159,
-      "updated_at": "2026-12-17T18:33:58.486074+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره توسل به مادر سادات در کربلا",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برای برآوردن حاجت‌ها باید به مادر سادات متوسل شد. به گفته کارشناس، در این برنامه به مقام پیامبران و اولیا اشاره شد و این توسل با ذکر جایگاه جد و والدین ایشان مطرح گردید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50111105701-161",
-      "sequence": 161,
-      "updated_at": "2026-12-17T18:34:43.573374+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "50497564368",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-19",
+  "started_at": "2026-12-19T14:14:57.723745+00:00",
+  "updated_at": "2026-12-19T14:30:00.000258+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 145,
-    "editor_withheld": 139,
-    "topics_published": 8,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-17T18:39:52.681269+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
