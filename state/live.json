@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T18:09:09.163983+00:00",
+  "updated_at": "2026-12-19T18:09:52.727233+00:00",
   "items": [
     {
       "title": "پرسش درباره منشأ خلقت جنیان و رابطه ابلیس با آن‌ها",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 98,
-    "segments_transcribed": 92,
-    "editor_attempts": 87,
-    "editor_withheld": 82,
+    "segments_captured": 100,
+    "segments_transcribed": 94,
+    "editor_attempts": 89,
+    "editor_withheld": 84,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T18:09:06.371330+00:00"
+    "last_audio_at": "2026-12-19T18:09:50.027584+00:00"
   }
 }
