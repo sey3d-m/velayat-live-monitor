@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:14:16.959921+00:00",
+  "updated_at": "2026-12-19T16:14:46.169903+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک ولادت امام جواد در برنامه",
@@ -32,16 +32,28 @@
       "sequence": 28,
       "updated_at": "2026-12-19T16:11:31.009739+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مبانی فکری مسیحیت صهیونیستی و نگاه قدسی به نژاد بنی‌اسرائیل",
+      "summary": "در این بخش، کارشناس درباره مبانی فکری و نظری مسیحیت صهیونیستی و نقد آن بر اساس متون مقدس سخن گفت. به گفته کارشناس، یکی از مبانی اصلی آن‌ها، نگاه قدسی و تقدیست‌گرایانه به خون و نژاد بنی‌اسرائیل است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50506594884-36",
+      "sequence": 36,
+      "updated_at": "2026-12-19T16:14:46.169878+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 17,
-    "editor_attempts": 13,
-    "editor_withheld": 11,
-    "topics_published": 2,
+    "segments_captured": 37,
+    "segments_transcribed": 18,
+    "editor_attempts": 14,
+    "editor_withheld": 12,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:14:13.934654+00:00"
+    "last_audio_at": "2026-12-19T16:14:38.195404+00:00"
   }
 }
