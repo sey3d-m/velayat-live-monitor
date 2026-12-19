@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T17:48:17.814047+00:00",
+  "updated_at": "2026-12-19T17:48:19.062684+00:00",
   "items": [
     {
       "title": "بررسی تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از ماه رجب",
@@ -57,6 +57,18 @@
       "sequence": 29,
       "updated_at": "2026-12-19T17:41:56.159317+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی جایگاه عالم برزخ میان ماده و تجرد در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که عالم برزخ به عنوان عالمی میان ماده و تجرد محض قرار دارد. به گفته وی، عالم جبروت تجرد کامل و ماده نیز تجردِ کاملِ خود را دارد، اما عالم برزخ ویژگی‌هایی از هر دو سویه ماده و مجرد را داراست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50515918039-45",
+      "sequence": 45,
+      "updated_at": "2026-12-19T17:48:19.062660+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -64,7 +76,7 @@
     "segments_transcribed": 42,
     "editor_attempts": 41,
     "editor_withheld": 38,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-19T17:48:15.064585+00:00"
