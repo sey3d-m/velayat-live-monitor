@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T17:07:32.674801+00:00",
+  "updated_at": "2026-12-19T17:07:55.788738+00:00",
   "items": [
     {
       "title": "پرسش درباره تکلیف اراضی از نیل تا فرات و استناد به کتاب مقدس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 169,
-    "segments_transcribed": 141,
-    "editor_attempts": 131,
+    "segments_captured": 170,
+    "segments_transcribed": 142,
+    "editor_attempts": 132,
     "editor_withheld": 110,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:07:28.229446+00:00"
+    "last_audio_at": "2026-12-19T17:07:52.949634+00:00"
   }
 }
