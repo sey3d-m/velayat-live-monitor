@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:45:53.075409+00:00",
+  "updated_at": "2026-12-19T14:46:43.574689+00:00",
   "items": [
     {
       "title": "پرسش درباره شرایط اجرای صیغه عقد و احکام محرمیت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 37,
-    "editor_attempts": 35,
-    "editor_withheld": 30,
+    "segments_captured": 42,
+    "segments_transcribed": 39,
+    "editor_attempts": 37,
+    "editor_withheld": 32,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T14:45:50.091960+00:00"
+    "last_audio_at": "2026-12-19T14:46:40.438193+00:00"
   }
 }
