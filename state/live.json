@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T17:03:07.343654+00:00",
+  "updated_at": "2026-12-19T17:03:55.684846+00:00",
   "items": [
     {
       "title": "بررسی خطاب الهی به یوشع بن نون پس از رحلت حضرت موسی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 131,
-    "editor_attempts": 123,
-    "editor_withheld": 103,
+    "segments_captured": 160,
+    "segments_transcribed": 133,
+    "editor_attempts": 124,
+    "editor_withheld": 104,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:03:03.151838+00:00"
+    "last_audio_at": "2026-12-19T17:03:52.518446+00:00"
   }
 }
