@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:42:42.118524+00:00",
+  "updated_at": "2026-12-19T14:43:06.400919+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "audio_grounded_topic",
-      "editor_confidence": 0.0,
-      "id": "50497564368-6",
-      "sequence": 6,
-      "updated_at": "2026-12-19T14:33:08.073777+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی راه‌های ارتباطی و پاسخگویی به سوالات شرعی",
       "summary": "در این بخش کارشناس برنامه اعلام کرد که مسیرهای ارتباطی شامل تلفن، پیامک، واتساپ و تماس صوتی برای پاسخگویی به سوالات شرعی مخاطبان فراهم است. همچنین بیان شد که صفحه اینستاگرام برنامه با شناسه زمزم احکام زیرنویس می‌شود و به صورت شبانه‌روزی در طول هفته پاسخگوی سوالات خواهد بود.",
@@ -71,16 +58,28 @@
       "sequence": 23,
       "updated_at": "2026-12-19T14:39:46.566414+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره شرایط اجرای صیغه عقد و احکام محرمیت",
+      "summary": "در این بخش کارشناس استدلال می‌کند که با اجازه مرجع تقلید و رعایت شرایط، امکان جاری کردن صیغه عقد وجود دارد تا در ادامه روابط و رفت‌وآمدهای خانوادگی، مسائل محرمیت نیز به درستی رعایت شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50497564368-32",
+      "sequence": 32,
+      "updated_at": "2026-12-19T14:43:06.400904+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 29,
-    "editor_attempts": 27,
-    "editor_withheld": 25,
-    "topics_published": 5,
+    "segments_captured": 33,
+    "segments_transcribed": 30,
+    "editor_attempts": 28,
+    "editor_withheld": 26,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T14:42:39.099371+00:00"
+    "last_audio_at": "2026-12-19T14:43:02.602047+00:00"
   }
 }
