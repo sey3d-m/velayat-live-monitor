@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:52:42.715935+00:00",
+  "updated_at": "2026-12-19T16:53:31.950360+00:00",
   "items": [
     {
       "title": "بررسی استدلال درباره بخشش زمین کنعان به ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 132,
-    "segments_transcribed": 110,
-    "editor_attempts": 103,
-    "editor_withheld": 85,
+    "segments_captured": 134,
+    "segments_transcribed": 112,
+    "editor_attempts": 105,
+    "editor_withheld": 87,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:52:39.838745+00:00"
+    "last_audio_at": "2026-12-19T16:53:28.748711+00:00"
   }
 }
