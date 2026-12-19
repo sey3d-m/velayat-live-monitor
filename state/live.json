@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T17:58:39.181747+00:00",
+  "updated_at": "2026-12-19T17:59:29.623893+00:00",
   "items": [
     {
       "title": "بررسی تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از ماه رجب",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 67,
-    "editor_attempts": 64,
-    "editor_withheld": 61,
+    "segments_captured": 74,
+    "segments_transcribed": 69,
+    "editor_attempts": 66,
+    "editor_withheld": 62,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:58:38.028024+00:00"
+    "last_audio_at": "2026-12-19T17:59:26.350815+00:00"
   }
 }
