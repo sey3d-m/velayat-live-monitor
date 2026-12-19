@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:19:06.120275+00:00",
+  "updated_at": "2026-12-19T16:19:56.448241+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک ولادت امام جواد در برنامه",
@@ -59,13 +59,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 29,
-    "editor_attempts": 24,
-    "editor_withheld": 20,
+    "segments_captured": 50,
+    "segments_transcribed": 31,
+    "editor_attempts": 26,
+    "editor_withheld": 22,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:19:03.402385+00:00"
+    "last_audio_at": "2026-12-19T16:19:53.413878+00:00"
   }
 }
