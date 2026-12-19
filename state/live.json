@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:34:19.298191+00:00",
+  "updated_at": "2026-12-19T16:35:09.323783+00:00",
   "items": [
     {
       "title": "بررسی ادعای وسعت ارضی اسرائیل در سخنان کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 66,
-    "editor_attempts": 60,
-    "editor_withheld": 46,
+    "segments_captured": 88,
+    "segments_transcribed": 68,
+    "editor_attempts": 62,
+    "editor_withheld": 48,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:34:16.414717+00:00"
+    "last_audio_at": "2026-12-19T16:35:05.629443+00:00"
   }
 }
