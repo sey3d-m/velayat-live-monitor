@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:28:27.589694+00:00",
+  "updated_at": "2026-12-19T16:28:40.917377+00:00",
   "items": [
     {
       "title": "پرسش درباره لزوم دفاع در برابر جنگ‌طلبی طرف مقابل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 71,
-    "segments_transcribed": 51,
-    "editor_attempts": 45,
+    "segments_captured": 72,
+    "segments_transcribed": 52,
+    "editor_attempts": 46,
     "editor_withheld": 37,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:28:19.078716+00:00"
+    "last_audio_at": "2026-12-19T16:28:37.753454+00:00"
   }
 }
