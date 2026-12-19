@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:53:31.950360+00:00",
+  "updated_at": "2026-12-19T16:53:57.832974+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال درباره بخشش زمین کنعان به ابراهیم",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس عبارت ذکرشده درباره بیرون آوردن از اور کلدانیان، زمین کنعان برای ارث‌بری به ابراهیم و نسل او ثابت شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-81",
-      "sequence": 81,
-      "updated_at": "2026-12-19T16:32:46.245922+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مفهوم و بازگشت در پشت چهارم بر اساس متن کارشناس",
       "summary": "در این بخش، کارشناس درباره عبارت بازگشت در پشت چهارم استدلال می‌کند که به گفته وی، گناه اموریان که قبیله بت‌پست ساکن سرزمین کنعان بودند هنوز تمام نشده بود و بر اساس متن، در پشت چهارم به آنجا بازخواهند گشت.",
@@ -67,16 +55,28 @@
       "sequence": 113,
       "updated_at": "2026-12-19T16:45:34.607163+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تقسیم‌بندی نسل‌ها به وارس و غیروارس",
+      "summary": "در این بخش کارشناس به موضوع تقسیم نسل‌ها به دو دسته وارس و غیروارس اشاره می‌کند و استدلال می‌کند که این دسته‌بندی شامل فرزندان منتسب به افراد مختلف می‌شود؛ با این حال، صحت این ادعا نیازمند بررسی دقیق و منصفانه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "50506594884-134",
+      "sequence": 134,
+      "updated_at": "2026-12-19T16:53:57.832953+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 112,
-    "editor_attempts": 105,
-    "editor_withheld": 87,
-    "topics_published": 18,
+    "segments_captured": 135,
+    "segments_transcribed": 113,
+    "editor_attempts": 106,
+    "editor_withheld": 88,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:53:28.748711+00:00"
+    "last_audio_at": "2026-12-19T16:53:54.195813+00:00"
   }
 }
