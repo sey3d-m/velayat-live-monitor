@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T17:38:43.327071+00:00",
+  "updated_at": "2026-12-19T17:39:09.534445+00:00",
   "items": [
     {
       "title": "بررسی تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از ماه رجب",
@@ -33,16 +33,28 @@
       "sequence": 10,
       "updated_at": "2026-12-19T17:34:21.851771+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره منشأ خلقت جنیان و رابطه ابلیس با آن‌ها",
+      "summary": "در این بخش درباره منشأ خلقت جنیان و این پرسش مطرح شد که آیا جنیان از نسل ابلیس هستند یا در آن زمان جنیان دیگری نیز وجود داشته‌اند. کارشناس به بررسی این موضوع پرداخت که آیا ابلیس یکی از جنیان بوده یا نسل آن‌ها از جای دیگری سرچشمه گرفته است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50515918039-22",
+      "sequence": 22,
+      "updated_at": "2026-12-19T17:39:09.534414+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 18,
-    "editor_attempts": 17,
-    "editor_withheld": 16,
-    "topics_published": 2,
+    "segments_captured": 23,
+    "segments_transcribed": 19,
+    "editor_attempts": 18,
+    "editor_withheld": 17,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:38:41.502778+00:00"
+    "last_audio_at": "2026-12-19T17:39:06.415853+00:00"
   }
 }
