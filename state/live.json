@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T18:12:21.247967+00:00",
+  "updated_at": "2026-12-19T18:12:46.216410+00:00",
   "items": [
-    {
-      "title": "پرسش درباره منشأ خلقت جنیان و رابطه ابلیس با آن‌ها",
-      "summary": "در این بخش درباره منشأ خلقت جنیان و این پرسش مطرح شد که آیا جنیان از نسل ابلیس هستند یا در آن زمان جنیان دیگری نیز وجود داشته‌اند. کارشناس به بررسی این موضوع پرداخت که آیا ابلیس یکی از جنیان بوده یا نسل آن‌ها از جای دیگری سرچشمه گرفته است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50515918039-22",
-      "sequence": 22,
-      "updated_at": "2026-12-19T17:39:09.534414+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای کارشناس درباره وسعت و احاطه عالم برزخ بر دنیا",
       "summary": "در این بخش، کارشناس استدلال می‌کند که عالم برزخ وسیع‌تر، بزرگ‌تر و معنادارتر از دنیاست و کل دنیا را احاطه کرده است. وی برای توضیح این رابطه، برزخ را به رحم مادر و دنیا را به جنین درون آن تشبیه می‌کند؛ بیانی که به عنوان ادعای مطرح‌شده در این گفت‌وگو بازنشر می‌شود.",
@@ -68,16 +56,29 @@
       "sequence": 94,
       "updated_at": "2026-12-19T18:07:56.317560+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50515918039-106",
+      "sequence": 106,
+      "updated_at": "2026-12-19T18:12:46.216384+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 100,
-    "editor_attempts": 95,
-    "editor_withheld": 90,
-    "topics_published": 7,
+    "segments_captured": 107,
+    "segments_transcribed": 101,
+    "editor_attempts": 96,
+    "editor_withheld": 92,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T18:12:18.384667+00:00"
+    "last_audio_at": "2026-12-19T18:12:42.597378+00:00"
   }
 }
