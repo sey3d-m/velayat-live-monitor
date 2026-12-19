@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50506594884",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "50515918039",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
-  "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T17:10:07.604350+00:00",
-  "items": [
-    {
-      "title": "بررسی تقسیم‌بندی نسل‌ها به وارس و غیروارس",
-      "summary": "در این بخش کارشناس به موضوع تقسیم نسل‌ها به دو دسته وارس و غیروارس اشاره می‌کند و استدلال می‌کند که این دسته‌بندی شامل فرزندان منتسب به افراد مختلف می‌شود؛ با این حال، صحت این ادعا نیازمند بررسی دقیق و منصفانه است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "50506594884-134",
-      "sequence": 134,
-      "updated_at": "2026-12-19T16:53:57.832953+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره وفا به شرط‌های خدا و انحراف تفکر از حقیقت کتاب مقدّس",
-      "summary": "در این بخش کارشناس استدلال می‌کند که عدم وفاداری به شرط‌های خدا به شکل‌گیری تفکری تحریف‌شده و منحرف از حقیقت کتاب مقدّس منجر می‌شود و نتیجه آن پدید آمدن تفکری دور از واقعیت است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-138",
-      "sequence": 138,
-      "updated_at": "2026-12-19T16:55:30.483569+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ویژگی کرامت و دشواری پاسخ‌ندادن به درخواست‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که انسان کریم و دارای ویژگی کرامت، هنگامی که با سؤال یا درخواستی روبه‌رو می‌شود، برای او دشوار است که پاسخ مثبت ندهد؛ وی این موضوع را به خداوند متعال که اکرم الاکرمین است نسبت می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-163",
-      "sequence": 163,
-      "updated_at": "2026-12-19T17:05:34.543534+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره آغازگری الهی به استناد دعای کمیل",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند سبحان آغازگر لطف و تربیت بندگان بوده است و برای این ادعا به فرازی از دعای کمیل استناد می‌کند که در آن به ذکر نعمت‌ها و تربیت الهی اشاره شده است؛ به گفته گوینده، این انسان نیست که ابتدا به خدا روی آورده بلکه خداوند آغازگر است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-168",
-      "sequence": 168,
-      "updated_at": "2026-12-19T17:07:32.674776+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تعبیر دعای عرفه و محبت خدا به بنده",
-      "summary": "در این بخش، کارشناس با استناد به تعبیری از دعای عرفه، این پرسش را مطرح می‌کند که چرا نعمت‌ها به بنده داده شده و سپس ادعا می‌کند که خداوند به بنده خود می‌فرماید «من تو را دوست دارم»، و به نمونه‌ای از حضور جوانان اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "50506594884-172",
-      "sequence": 172,
-      "updated_at": "2026-12-19T17:09:10.245427+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-19T17:15:07.837275+00:00",
+  "updated_at": "2026-12-19T17:30:00.000313+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 147,
-    "editor_attempts": 137,
-    "editor_withheld": 115,
-    "topics_published": 23,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:09:49.282785+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
