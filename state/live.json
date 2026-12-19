@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:51:37.231965+00:00",
+  "updated_at": "2026-12-19T14:51:38.541925+00:00",
   "items": [
-    {
-      "title": "پرسش درباره شرایط اجرای صیغه عقد و احکام محرمیت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که با اجازه مرجع تقلید و رعایت شرایط، امکان جاری کردن صیغه عقد وجود دارد تا در ادامه روابط و رفت‌وآمدهای خانوادگی، مسائل محرمیت نیز به درستی رعایت شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50497564368-32",
-      "sequence": 32,
-      "updated_at": "2026-12-19T14:43:06.400904+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره محرمیت دختر با برادر سرپرست در صورت محرم شدن با سرپرست",
       "summary": "در این بخش، کارشناس درباره احکام محرمیت پرسش‌شوندگان سخن می‌گوید و به این پرسش پاسخ می‌دهد که آیا محرم شدن یک دختر با سرپرست خانواده، موجب ایجاد محرمیت با برادر سرپرست نیز می‌شود یا خیر، و به گفته وی پاسخ منفی است.",
@@ -69,14 +57,27 @@
       "sequence": 38,
       "updated_at": "2026-12-19T14:45:37.399675+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50497564368-53",
+      "sequence": 53,
+      "updated_at": "2026-12-19T14:51:38.541911+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 54,
     "segments_transcribed": 51,
     "editor_attempts": 49,
-    "editor_withheld": 44,
-    "topics_published": 10,
+    "editor_withheld": 45,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-19T14:51:31.156095+00:00"
