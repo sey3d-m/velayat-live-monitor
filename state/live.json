@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "50506594884",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:11:04.701560+00:00",
-  "items": [],
+  "updated_at": "2026-12-19T16:11:10.928509+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تبریک ولادت امام جواد در برنامه",
+      "summary": "در این بخش، کارشناس به مناسبت ولادت امام جواد (ع) با عباراتی درباره فروغ مصطفی و جواد ابن الرضا سخن می‌گوید. به گفته کارشناس، عزیز مرتضی و جواد ابن الرضا آمده‌اند و این مناسبت با تعابیر مربوط به لطف و عصمت گرامی داشته می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "50506594884-27",
+      "sequence": 27,
+      "updated_at": "2026-12-19T16:11:10.928486+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 28,
     "segments_transcribed": 9,
     "editor_attempts": 5,
-    "editor_withheld": 4,
-    "topics_published": 0,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
+    "editor_withheld": 5,
+    "topics_published": 1,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
     "last_audio_at": "2026-12-19T16:11:02.381601+00:00"
   }
 }
