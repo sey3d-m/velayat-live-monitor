@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T17:06:16.528532+00:00",
+  "updated_at": "2026-12-19T17:07:05.958189+00:00",
   "items": [
     {
       "title": "بررسی استناد کارشناس به عبارت کف پای شما در رونوشت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 166,
-    "segments_transcribed": 138,
-    "editor_attempts": 128,
-    "editor_withheld": 107,
+    "segments_captured": 168,
+    "segments_transcribed": 140,
+    "editor_attempts": 130,
+    "editor_withheld": 109,
     "topics_published": 21,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:06:13.879820+00:00"
+    "last_audio_at": "2026-12-19T17:07:03.462506+00:00"
   }
 }
