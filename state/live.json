@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T15:29:52.912952+00:00",
+  "updated_at": "2026-12-19T15:30:20.807119+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50497564368-53",
-      "sequence": 53,
-      "updated_at": "2026-12-19T14:51:38.541911+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +56,28 @@
       "sequence": 115,
       "updated_at": "2026-12-19T15:16:22.857374+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی فرازهایی از زیارت و روایات در سخنان کارشناس",
+      "summary": "در این بخش، کارشناس به قرائت و اشاره به فرازهایی از عبارات دعایی و زیارات پرداخته و با استناد به این عبارات، نکاتی را درباره پایداری بر حدود الهی و شناخت حق و ضلالت مخالفان مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50497564368-150",
+      "sequence": 150,
+      "updated_at": "2026-12-19T15:30:20.807104+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 141,
-    "editor_attempts": 133,
+    "segments_captured": 151,
+    "segments_transcribed": 142,
+    "editor_attempts": 134,
     "editor_withheld": 126,
-    "topics_published": 15,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T15:29:51.612841+00:00"
+    "last_audio_at": "2026-12-19T15:30:17.042187+00:00"
   }
 }
