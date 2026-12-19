@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:35:09.323783+00:00",
+  "updated_at": "2026-12-19T16:35:34.517056+00:00",
   "items": [
-    {
-      "title": "بررسی ادعای وسعت ارضی اسرائیل در سخنان کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که مرزهای اسرائیل از نهر تا بحر یا رود اردن تا مدیترانه تنها اسرائیل اقلی را شامل می‌شود و مدعی است که اسرائیل کامل از نیل تا فرات امتداد دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-71",
-      "sequence": 71,
-      "updated_at": "2026-12-19T16:28:42.113917+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره ریشه دعای کتاب مقدس و استناد به باب پانزدهم پیدایش",
       "summary": "در این بخش کارشناس درباره ریشه دعا در کتاب مقدس پرسش مطرح می‌کند و برای استدلال، به کتاب پیدایش باب پانزدهم استناد می‌کند و از بینندگان می‌خواهد متن کتاب را مشاهده کنند.",
@@ -67,16 +55,28 @@
       "sequence": 81,
       "updated_at": "2026-12-19T16:32:46.245922+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم و بازگشت در پشت چهارم بر اساس متن کارشناس",
+      "summary": "در این بخش، کارشناس درباره عبارت بازگشت در پشت چهارم استدلال می‌کند که به گفته وی، گناه اموریان که قبیله بت‌پست ساکن سرزمین کنعان بودند هنوز تمام نشده بود و بر اساس متن، در پشت چهارم به آنجا بازخواهند گشت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50506594884-88",
+      "sequence": 88,
+      "updated_at": "2026-12-19T16:35:34.517031+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 68,
-    "editor_attempts": 62,
-    "editor_withheld": 48,
-    "topics_published": 14,
+    "segments_captured": 89,
+    "segments_transcribed": 69,
+    "editor_attempts": 63,
+    "editor_withheld": 49,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:35:05.629443+00:00"
+    "last_audio_at": "2026-12-19T16:35:29.677004+00:00"
   }
 }
