@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:43:30.604451+00:00",
+  "updated_at": "2026-12-19T14:43:56.056358+00:00",
   "items": [
-    {
-      "title": "بررسی راه‌های ارتباطی و پاسخگویی به سوالات شرعی",
-      "summary": "در این بخش کارشناس برنامه اعلام کرد که مسیرهای ارتباطی شامل تلفن، پیامک، واتساپ و تماس صوتی برای پاسخگویی به سوالات شرعی مخاطبان فراهم است. همچنین بیان شد که صفحه اینستاگرام برنامه با شناسه زمزم احکام زیرنویس می‌شود و به صورت شبانه‌روزی در طول هفته پاسخگوی سوالات خواهد بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "50497564368-8",
-      "sequence": 8,
-      "updated_at": "2026-12-19T14:33:32.754391+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی سخن امام رضا درباره ولادت امام جواد",
       "summary": "در این بخش کارشناس استدلال می‌کند که به گفته امام رضا علیه‌السلام، هیچ مولودی به مبارکی امام جواد علیه‌السلام به دنیا نیامده است.",
@@ -70,16 +58,28 @@
       "sequence": 32,
       "updated_at": "2026-12-19T14:43:06.400904+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره محرمیت دختر با برادر سرپرست در صورت محرم شدن با سرپرست",
+      "summary": "در این بخش، کارشناس درباره احکام محرمیت پرسش‌شوندگان سخن می‌گوید و به این پرسش پاسخ می‌دهد که آیا محرم شدن یک دختر با سرپرست خانواده، موجب ایجاد محرمیت با برادر سرپرست نیز می‌شود یا خیر، و به گفته وی پاسخ منفی است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50497564368-34",
+      "sequence": 34,
+      "updated_at": "2026-12-19T14:43:56.056340+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 31,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
-    "topics_published": 6,
+    "segments_captured": 35,
+    "segments_transcribed": 32,
+    "editor_attempts": 30,
+    "editor_withheld": 27,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T14:43:27.922334+00:00"
+    "last_audio_at": "2026-12-19T14:43:52.141363+00:00"
   }
 }
