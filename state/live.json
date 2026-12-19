@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T18:18:45.179498+00:00",
+  "updated_at": "2026-12-19T18:19:09.630162+00:00",
   "items": [
-    {
-      "title": "بررسی جایگاه عالم برزخ میان ماده و تجرد در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که عالم برزخ به عنوان عالمی میان ماده و تجرد محض قرار دارد. به گفته وی، عالم جبروت تجرد کامل و ماده نیز تجردِ کاملِ خود را دارد، اما عالم برزخ ویژگی‌هایی از هر دو سویه ماده و مجرد را داراست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50515918039-45",
-      "sequence": 45,
-      "updated_at": "2026-12-19T17:48:19.062660+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استدراج و توفیقات معنوی پی‌درپی",
       "summary": "در این بخش، کارشناس به طرح پرسشی درباره پدیده استدراج اشاره می‌کند و می‌پرسد که آیا ممکن است فردی توفیقات معنوی فراوان و حالات خوبی را پشت سر هم به دست آورد اما در عین حال دچار استدراج باشد.",
@@ -70,16 +58,29 @@
       "sequence": 121,
       "updated_at": "2026-12-19T18:18:45.179480+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50515918039-122",
+      "sequence": 122,
+      "updated_at": "2026-12-19T18:19:09.630136+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 116,
-    "editor_attempts": 111,
-    "editor_withheld": 107,
-    "topics_published": 9,
+    "segments_captured": 123,
+    "segments_transcribed": 117,
+    "editor_attempts": 112,
+    "editor_withheld": 108,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T18:18:40.834988+00:00"
+    "last_audio_at": "2026-12-19T18:19:05.358498+00:00"
   }
 }
