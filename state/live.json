@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50497564368",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "50506594884",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
-  "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T15:40:08.456998+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50497564368-94",
-      "sequence": 94,
-      "updated_at": "2026-12-19T15:07:55.617490+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره زمان اختصاصی خواندن نماز قفیله",
-      "summary": "در این بخش درباره وقت شرعی خواندن نماز قفیله پرسش شد. کارشناس استدلال می‌کند که وقت اختصاصی این نماز میان دو نماز مغرب و عشاء و تا پیش از از بین رفتن سفیدی یا سرخی افق است و انجام آن پس از نماز عشاء نیز مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50497564368-111",
-      "sequence": 111,
-      "updated_at": "2026-12-19T15:14:43.978447+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره حکم شرعی شرط‌بندی در مسابقات ورزشی",
-      "summary": "در این بخش، بیننده‌ای بدون ذکر نام پرسیده است که اگر در مسابقات والیبال، دو تیم شرط‌بندی کنند اما او به عنوان بازیکن هیچ دخالتی در شرط‌بندی نداشته باشد، نه پولی بگیرد و نه پولی بدهد، آیا این کار برای او اشکالی دارد یا خیر. کارشناس در این برنامه به بررسی این مسئله پرداخت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50497564368-112",
-      "sequence": 112,
-      "updated_at": "2026-12-19T15:15:10.371775+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره صحت نماز نشسته در هواپیما",
-      "summary": "در این بخش، کارشناس به پرسش درباره صحت خواندن نماز به صورت نشسته و انجام تکبیرةالإحرام در حالت نشسته داخل هواپیما پاسخ می‌دهد و شرایط ایستادن در صورت امکان بررسی می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50497564368-115",
-      "sequence": 115,
-      "updated_at": "2026-12-19T15:16:22.857374+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی فرازهایی از زیارت و روایات در سخنان کارشناس",
-      "summary": "در این بخش، کارشناس به قرائت و اشاره به فرازهایی از عبارات دعایی و زیارات پرداخته و با استناد به این عبارات، نکاتی را درباره پایداری بر حدود الهی و شناخت حق و ضلالت مخالفان مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50497564368-150",
-      "sequence": 150,
-      "updated_at": "2026-12-19T15:30:20.807104+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-19T15:44:50.344673+00:00",
+  "updated_at": "2026-12-19T16:00:00.000268+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 163,
-    "editor_attempts": 144,
-    "editor_withheld": 136,
-    "topics_published": 16,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T15:39:51.190928+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
