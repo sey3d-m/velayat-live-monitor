@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:35:34.517056+00:00",
+  "updated_at": "2026-12-19T16:35:57.681448+00:00",
   "items": [
     {
       "title": "پرسش درباره ریشه دعای کتاب مقدس و استناد به باب پانزدهم پیدایش",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 89,
-    "segments_transcribed": 69,
-    "editor_attempts": 63,
+    "segments_captured": 90,
+    "segments_transcribed": 70,
+    "editor_attempts": 64,
     "editor_withheld": 49,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:35:29.677004+00:00"
+    "last_audio_at": "2026-12-19T16:35:54.837866+00:00"
   }
 }
