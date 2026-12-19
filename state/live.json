@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T18:31:27.495149+00:00",
+  "updated_at": "2026-12-19T18:32:26.488247+00:00",
   "items": [
     {
       "title": "پرسش درباره استدراج و توفیقات معنوی پی‌درپی",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 144,
+    "segments_captured": 156,
+    "segments_transcribed": 145,
     "editor_attempts": 133,
-    "editor_withheld": 128,
+    "editor_withheld": 129,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T18:31:25.718065+00:00"
+    "last_audio_at": "2026-12-19T18:32:15.266584+00:00"
   }
 }
