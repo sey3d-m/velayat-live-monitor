@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T17:15:07.837275+00:00",
-  "updated_at": "2026-12-19T18:12:46.216410+00:00",
+  "updated_at": "2026-12-19T18:13:04.087835+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره وسعت و احاطه عالم برزخ بر دنیا",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 107,
-    "segments_transcribed": 101,
-    "editor_attempts": 96,
+    "segments_captured": 108,
+    "segments_transcribed": 102,
+    "editor_attempts": 97,
     "editor_withheld": 92,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T18:12:42.597378+00:00"
+    "last_audio_at": "2026-12-19T18:13:01.403143+00:00"
   }
 }
