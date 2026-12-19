@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:43:06.400919+00:00",
+  "updated_at": "2026-12-19T14:43:30.604451+00:00",
   "items": [
     {
       "title": "بررسی راه‌های ارتباطی و پاسخگویی به سوالات شرعی",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 33,
-    "segments_transcribed": 30,
-    "editor_attempts": 28,
+    "segments_captured": 34,
+    "segments_transcribed": 31,
+    "editor_attempts": 29,
     "editor_withheld": 26,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T14:43:02.602047+00:00"
+    "last_audio_at": "2026-12-19T14:43:27.922334+00:00"
   }
 }
