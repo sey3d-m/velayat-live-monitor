@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T15:01:09.231668+00:00",
+  "updated_at": "2026-12-19T15:01:53.315752+00:00",
   "items": [
     {
       "title": "پرسش درباره محرمیت دختر با برادر سرپرست در صورت محرم شدن با سرپرست",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 72,
-    "editor_attempts": 69,
-    "editor_withheld": 64,
+    "segments_captured": 80,
+    "segments_transcribed": 74,
+    "editor_attempts": 71,
+    "editor_withheld": 66,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T15:01:06.947924+00:00"
+    "last_audio_at": "2026-12-19T15:01:50.362853+00:00"
   }
 }
