@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:41:34.087690+00:00",
+  "updated_at": "2026-12-19T16:42:20.237603+00:00",
   "items": [
     {
       "title": "پرسش درباره شهر اور و قوم حضرت ابراهیم",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 84,
-    "editor_attempts": 78,
-    "editor_withheld": 62,
+    "segments_captured": 106,
+    "segments_transcribed": 86,
+    "editor_attempts": 80,
+    "editor_withheld": 63,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:41:27.867856+00:00"
+    "last_audio_at": "2026-12-19T16:42:17.056065+00:00"
   }
 }
