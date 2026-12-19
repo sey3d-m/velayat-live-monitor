@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:30:48.665256+00:00",
+  "updated_at": "2026-12-19T16:31:08.128833+00:00",
   "items": [
     {
       "title": "پرسش درباره ادعای نیل تا فرات و نسل ابراهیم در کتاب مقدس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 77,
-    "segments_transcribed": 57,
-    "editor_attempts": 51,
+    "segments_captured": 78,
+    "segments_transcribed": 58,
+    "editor_attempts": 52,
     "editor_withheld": 40,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:30:40.455930+00:00"
+    "last_audio_at": "2026-12-19T16:31:04.927075+00:00"
   }
 }
