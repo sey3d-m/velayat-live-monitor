@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:19:56.448241+00:00",
+  "updated_at": "2026-12-19T16:19:57.596867+00:00",
   "items": [
     {
       "title": "پرسش درباره تبریک ولادت امام جواد در برنامه",
@@ -56,6 +56,18 @@
       "sequence": 37,
       "updated_at": "2026-12-19T16:15:07.975876+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره لزوم دفاع در برابر جنگ‌طلبی طرف مقابل",
+      "summary": "در این بخش کارشناس استدلال می‌کند که وقتی طرف مقابل قصد جنگ دارد، صلح‌طلبی یک‌طرفه کارساز نیست؛ بنابراین بر اساس این پرسش مطرح شد که آیا نباید در برابر تجاوز از هویت، شرف، ناموس و خاک دفاع کرد؟",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50506594884-49",
+      "sequence": 49,
+      "updated_at": "2026-12-19T16:19:57.596843+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -63,7 +75,7 @@
     "segments_transcribed": 31,
     "editor_attempts": 26,
     "editor_withheld": 22,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-19T16:19:53.413878+00:00"
