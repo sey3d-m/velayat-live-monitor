@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:55:04.143782+00:00",
+  "updated_at": "2026-12-19T16:55:30.483593+00:00",
   "items": [
-    {
-      "title": "بررسی مفهوم و بازگشت در پشت چهارم بر اساس متن کارشناس",
-      "summary": "در این بخش، کارشناس درباره عبارت بازگشت در پشت چهارم استدلال می‌کند که به گفته وی، گناه اموریان که قبیله بت‌پست ساکن سرزمین کنعان بودند هنوز تمام نشده بود و بر اساس متن، در پشت چهارم به آنجا بازخواهند گشت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50506594884-88",
-      "sequence": 88,
-      "updated_at": "2026-12-19T16:35:34.517031+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی خطاب الهی به یوشع بن نون پس از رحلت حضرت موسی",
       "summary": "در این بخش، کارشناس استدلال می‌کند که پس از وفات موسی، خداوند خطاب به یوشع بن نون، خادم او، سخن گفته است. به گفته کارشناس، در این نقل بیان شده است که پس از درگذشت موسی، خداوند یوشع را مورد خطاب قرار داده است.",
@@ -67,16 +55,28 @@
       "sequence": 134,
       "updated_at": "2026-12-19T16:53:57.832953+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره وفا به شرط‌های خدا و انحراف تفکر از حقیقت کتاب مقدّس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که عدم وفاداری به شرط‌های خدا به شکل‌گیری تفکری تحریف‌شده و منحرف از حقیقت کتاب مقدّس منجر می‌شود و نتیجه آن پدید آمدن تفکری دور از واقعیت است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50506594884-138",
+      "sequence": 138,
+      "updated_at": "2026-12-19T16:55:30.483569+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 116,
-    "editor_attempts": 109,
-    "editor_withheld": 90,
-    "topics_published": 19,
+    "segments_captured": 139,
+    "segments_transcribed": 117,
+    "editor_attempts": 110,
+    "editor_withheld": 91,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:55:01.096451+00:00"
+    "last_audio_at": "2026-12-19T16:55:26.301177+00:00"
   }
 }
