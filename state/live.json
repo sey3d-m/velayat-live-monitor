@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:35:29.410249+00:00",
+  "updated_at": "2026-12-19T14:36:00.333749+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -45,16 +45,29 @@
       "sequence": 11,
       "updated_at": "2026-12-19T14:34:48.822946+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استفتاء مراجع تقلید درباره اعتکاف و تجمعات",
+      "summary": "در این بخش، کارشناس اشاره می‌کند که اخیراً درباره شرکت در مراسم اعتکاف و اهمیت حضور در تجمعات، استفتائاتی از مراجع معظم تقلید انجام شده و نظراتی در این زمینه ارائه گردیده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "50497564368-14",
+      "sequence": 14,
+      "updated_at": "2026-12-19T14:36:00.333731+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 11,
-    "editor_attempts": 9,
-    "editor_withheld": 7,
-    "topics_published": 3,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-19T14:35:26.755047+00:00"
+    "segments_captured": 15,
+    "segments_transcribed": 12,
+    "editor_attempts": 10,
+    "editor_withheld": 9,
+    "topics_published": 4,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-19T14:35:51.846283+00:00"
   }
 }
