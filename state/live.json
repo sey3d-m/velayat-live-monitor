@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:22:17.669850+00:00",
+  "updated_at": "2026-12-19T16:23:07.257286+00:00",
   "items": [
     {
       "title": "بررسی مبانی فکری مسیحیت صهیونیستی و نگاه قدسی به نژاد بنی‌اسرائیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 37,
-    "editor_attempts": 32,
-    "editor_withheld": 25,
+    "segments_captured": 58,
+    "segments_transcribed": 39,
+    "editor_attempts": 34,
+    "editor_withheld": 27,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:22:14.633591+00:00"
+    "last_audio_at": "2026-12-19T16:23:04.226370+00:00"
   }
 }
