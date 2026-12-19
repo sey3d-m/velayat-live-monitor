@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T14:14:57.723745+00:00",
-  "updated_at": "2026-12-19T14:44:20.301942+00:00",
+  "updated_at": "2026-12-19T14:44:21.861308+00:00",
   "items": [
-    {
-      "title": "بررسی سخن امام رضا درباره ولادت امام جواد",
-      "summary": "در این بخش کارشناس استدلال می‌کند که به گفته امام رضا علیه‌السلام، هیچ مولودی به مبارکی امام جواد علیه‌السلام به دنیا نیامده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "50497564368-11",
-      "sequence": 11,
-      "updated_at": "2026-12-19T14:34:48.822946+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استفتاء مراجع تقلید درباره اعتکاف و تجمعات",
       "summary": "در این بخش، کارشناس اشاره می‌کند که اخیراً درباره شرکت در مراسم اعتکاف و اهمیت حضور در تجمعات، استفتائاتی از مراجع معظم تقلید انجام شده و نظراتی در این زمینه ارائه گردیده است.",
@@ -70,14 +57,27 @@
       "sequence": 34,
       "updated_at": "2026-12-19T14:43:56.056340+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50497564368-35",
+      "sequence": 35,
+      "updated_at": "2026-12-19T14:44:21.861294+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 36,
     "segments_transcribed": 33,
     "editor_attempts": 31,
-    "editor_withheld": 27,
-    "topics_published": 7,
+    "editor_withheld": 28,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-19T14:44:17.682440+00:00"
