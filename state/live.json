@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:29:29.185710+00:00",
+  "updated_at": "2026-12-19T16:30:19.204815+00:00",
   "items": [
     {
       "title": "بررسی ادعای تصرف از نیل تا فرات به نام دین",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 74,
-    "segments_transcribed": 54,
-    "editor_attempts": 48,
-    "editor_withheld": 37,
+    "segments_captured": 76,
+    "segments_transcribed": 56,
+    "editor_attempts": 50,
+    "editor_withheld": 39,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:29:26.177670+00:00"
+    "last_audio_at": "2026-12-19T16:30:16.239846+00:00"
   }
 }
