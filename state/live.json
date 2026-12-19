@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T17:09:10.245450+00:00",
+  "updated_at": "2026-12-19T17:09:34.017431+00:00",
   "items": [
     {
       "title": "بررسی تقسیم‌بندی نسل‌ها به وارس و غیروارس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 173,
-    "segments_transcribed": 145,
-    "editor_attempts": 135,
+    "segments_captured": 174,
+    "segments_transcribed": 146,
+    "editor_attempts": 136,
     "editor_withheld": 113,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T17:09:06.471671+00:00"
+    "last_audio_at": "2026-12-19T17:09:31.299622+00:00"
   }
 }
