@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-19",
   "started_at": "2026-12-19T15:44:50.344673+00:00",
-  "updated_at": "2026-12-19T16:20:44.634130+00:00",
+  "updated_at": "2026-12-19T16:21:15.992539+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تبریک ولادت امام جواد در برنامه",
-      "summary": "در این بخش، کارشناس به مناسبت ولادت امام جواد (ع) با عباراتی درباره فروغ مصطفی و جواد ابن الرضا سخن می‌گوید. به گفته کارشناس، عزیز مرتضی و جواد ابن الرضا آمده‌اند و این مناسبت با تعابیر مربوط به لطف و عصمت گرامی داشته می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "50506594884-27",
-      "sequence": 27,
-      "updated_at": "2026-12-19T16:11:10.928486+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی تبریک میلاد امام جواد در آغاز برنامه",
       "summary": "در این بخش کارشناس برنامه ضمن ذکر نام و تبریک میلاد امام جواد علیه‌السلام، این شب عزیز را به همه بینندگان عزیز و مؤمن تبریک گفت.",
@@ -68,16 +55,28 @@
       "sequence": 49,
       "updated_at": "2026-12-19T16:19:57.596843+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره چرایی توقف مقاومت و ادامه جنگ بر اساس مبانی",
+      "summary": "در این بخش، کارشناس درباره این ادعا که برخی می‌گویند بر اساس مبانی قرآنی باید مقاومت را متوقف کرد و جنگ را ادامه نداد، پرسش مطرح می‌کند که آیا با دست کشیدن از مقاومت، طرف مقابل نیز واقعاً جنگ را متوقف خواهد کرد و از ادامه آن دست برمی‌دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50506594884-52",
+      "sequence": 52,
+      "updated_at": "2026-12-19T16:21:15.992515+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 33,
-    "editor_attempts": 28,
-    "editor_withheld": 23,
-    "topics_published": 5,
+    "segments_captured": 53,
+    "segments_transcribed": 34,
+    "editor_attempts": 29,
+    "editor_withheld": 24,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-19T16:20:42.160214+00:00"
+    "last_audio_at": "2026-12-19T16:21:07.909689+00:00"
   }
 }
