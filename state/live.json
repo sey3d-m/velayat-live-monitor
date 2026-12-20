@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:42:46.774582+00:00",
+  "updated_at": "2026-12-20T14:43:07.291443+00:00",
   "items": [
     {
       "title": "بررسی ماندگاری اثر و شعر در وصف امام جواد",
@@ -32,16 +32,28 @@
       "sequence": 28,
       "updated_at": "2026-12-20T14:41:35.714439+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی انگیزه شهادت‌طلبی و بصیرت مردم در جنگ",
+      "summary": "در این بخش، کارشناس با اشاره به شرایط سخت جنگ، شوق شهادت مردم را اعجاب‌انگیز توصیف می‌کند و بیان می‌کند که به ایرانی بودن و بصیرت این مردم می‌بالد و خود را قطره‌ای در این اقیانوس بی‌کران شجاعت می‌داند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50635984374-32",
+      "sequence": 32,
+      "updated_at": "2026-12-20T14:43:07.291422+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 24,
-    "editor_attempts": 22,
-    "editor_withheld": 20,
-    "topics_published": 2,
+    "segments_captured": 33,
+    "segments_transcribed": 25,
+    "editor_attempts": 23,
+    "editor_withheld": 21,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T14:42:43.742156+00:00"
+    "last_audio_at": "2026-12-20T14:43:02.055433+00:00"
   }
 }
