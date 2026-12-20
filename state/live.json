@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:08:13.589447+00:00",
+  "updated_at": "2026-12-20T18:08:38.311197+00:00",
   "items": [
-    {
-      "title": "پرسش درباره نهی از کرنش در برابر ظالمان بر اساس قرآن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس قرآن کریم نباید زیر بار حکومت ظالمان و فاسقان رفت و در برابر ظالم نباید کرنش کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-62",
-      "sequence": 62,
-      "updated_at": "2026-12-20T17:55:04.814923+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استدلال پیرامون اطاعت از اولوالامر حتی اگر زانی باشد",
       "summary": "در این بخش، کارشناس به طرح پرسشی درباره کلیپ‌های منتمنتشرشده از عالمان اهل سنت می‌پردازد که در آن استدلال می‌شود به اطاعت از اولوالامر حتی اگر زانی باشد باید تن داد؛ این ادعا به عنوان یک پرسش و گزاره مطرح‌شده در گفتار گزارش شد.",
@@ -67,16 +55,28 @@
       "sequence": 84,
       "updated_at": "2026-12-20T18:03:48.809732+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تفسیر آیه اولوالامر در تفسیر کبیر فخر رازی",
+      "summary": "در این بخش، کارشناس درباره استناد به کتاب تفسیر کبیر فخر رازی سخن می‌گوید و به طرح مطلبی پیرامون صفحه صد و چهل و هفت این کتاب در ذیل تفسیر آیه شریفه «أطیعوا الله وأطیعوا الرسول وأولی الأمر منکم» می‌پردازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-96",
+      "sequence": 96,
+      "updated_at": "2026-12-20T18:08:38.311173+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 90,
-    "editor_attempts": 69,
-    "editor_withheld": 56,
-    "topics_published": 16,
+    "segments_captured": 97,
+    "segments_transcribed": 91,
+    "editor_attempts": 70,
+    "editor_withheld": 57,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:08:10.894912+00:00"
+    "last_audio_at": "2026-12-20T18:08:35.009351+00:00"
   }
 }
