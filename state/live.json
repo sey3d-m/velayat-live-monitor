@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:27:25.576522+00:00",
+  "updated_at": "2026-12-20T18:27:52.608355+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استناد به آیه نفی ولایت یهود و نصارا",
-      "summary": "در این بخش، کارشناس به آیه‌ای درباره نهی از دوستی با یهود و نصارا اشاره می‌کند و استدلال می‌کند که مسلمانان نباید آنان را اولیای خود قرار دهند؛ این ادعا صرفاً بر اساس گزیده مطرح‌شده در گفت‌وگو گزارش می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "50655259981-71",
-      "sequence": 71,
-      "updated_at": "2026-12-20T17:58:43.281168+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استدلال آیه اولی الامر بر اثبات حجیت اجماع",
       "summary": "در این بخش، کارشناس درباره دلالت آیه «و اول الامر منکم» استدلال می‌کند که این آیه بر حجیت اجماع امت دلالت دارد؛ زیرا به گفته وی، خدای متعال در این آیه به اطاعت از اولی‌الامر به شکل جازم امر کرده است.",
@@ -67,16 +55,28 @@
       "sequence": 133,
       "updated_at": "2026-12-20T18:23:27.700227+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دلالت باد و ابر بر اساس آیه قرآن",
+      "summary": "در این بخش، کارشناس درباره آیات مربوط به گرداندن بادها و ابرها میان آسمان و زمین استدلال می‌کند و به نقل از متن، این پدیده‌ها را نشانه‌ای برای مردمی می‌داند که تعقل می‌کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-144",
+      "sequence": 144,
+      "updated_at": "2026-12-20T18:27:52.608335+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 144,
-    "segments_transcribed": 136,
-    "editor_attempts": 109,
-    "editor_withheld": 93,
-    "topics_published": 19,
+    "segments_captured": 145,
+    "segments_transcribed": 137,
+    "editor_attempts": 110,
+    "editor_withheld": 94,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:27:22.914738+00:00"
+    "last_audio_at": "2026-12-20T18:27:48.284126+00:00"
   }
 }
