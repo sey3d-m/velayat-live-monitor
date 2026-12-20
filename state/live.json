@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:37:00.383002+00:00",
+  "updated_at": "2026-12-20T17:37:01.842066+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از برکات آن",
@@ -32,6 +32,18 @@
       "sequence": 16,
       "updated_at": "2026-12-20T17:36:46.161526+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تبریک مناسبت فرخنده امام عصر",
+      "summary": "در این بخش، کارشناس ضمن تبریک ولادت امام عصر (عج) به بینندگان، از همراهی و حضور آن‌ها در برنامه‌های شبکه تشکر و قدردانی می‌کند و این مناسبت را گرامی می‌دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-17",
+      "sequence": 17,
+      "updated_at": "2026-12-20T17:37:01.842047+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 12,
     "editor_attempts": 9,
     "editor_withheld": 7,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-20T17:36:57.545887+00:00"
