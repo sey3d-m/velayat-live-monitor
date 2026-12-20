@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:12:47.943748+00:00",
+  "updated_at": "2026-12-20T16:13:08.913552+00:00",
   "items": [
     {
       "title": "بررسی ضرورت حرکت و عمل در شیعه‌بودن بر اساس خطبه متقین",
@@ -19,16 +19,28 @@
       "sequence": 24,
       "updated_at": "2026-12-20T16:09:57.910119+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره توصیف چگونگی روزه و شب مؤمن در خطبه",
+      "summary": "در این بخش، کارشناس درباره آغاز توحیدی خطبه و بخش‌های خوانده‌شده از آن صحبت می‌کند و استدلال می‌کند که خطبه به چگونگی گذراندن روز و شب مؤمن اشاره دارد. او بیان می‌کند که مؤمن روزه خود را چگونه به شب می‌رساند و شبش را چگونه سپری می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50645632669-32",
+      "sequence": 32,
+      "updated_at": "2026-12-20T16:13:08.913529+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 31,
-    "editor_attempts": 28,
-    "editor_withheld": 26,
-    "topics_published": 1,
+    "segments_captured": 33,
+    "segments_transcribed": 32,
+    "editor_attempts": 29,
+    "editor_withheld": 27,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T16:12:44.287996+00:00"
+    "last_audio_at": "2026-12-20T16:13:03.099342+00:00"
   }
 }
