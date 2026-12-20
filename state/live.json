@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:45:59.109200+00:00",
+  "updated_at": "2026-12-20T14:46:00.273500+00:00",
   "items": [
     {
       "title": "بررسی ماندگاری اثر و شعر در وصف امام جواد",
@@ -44,14 +44,27 @@
       "sequence": 32,
       "updated_at": "2026-12-20T14:43:07.291422+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50635984374-39",
+      "sequence": 39,
+      "updated_at": "2026-12-20T14:46:00.273482+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 40,
     "segments_transcribed": 32,
     "editor_attempts": 30,
-    "editor_withheld": 27,
-    "topics_published": 3,
+    "editor_withheld": 28,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-20T14:45:55.557237+00:00"
