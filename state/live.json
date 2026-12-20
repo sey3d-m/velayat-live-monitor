@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "50635984374",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:39:33.529437+00:00",
+  "updated_at": "2026-12-20T15:40:07.582704+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره احکام طهارت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 157,
+    "segments_captured": 175,
+    "segments_transcribed": 158,
     "editor_attempts": 143,
-    "editor_withheld": 136,
+    "editor_withheld": 137,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T15:39:31.420816+00:00"
+    "last_audio_at": "2026-12-20T15:39:55.806119+00:00"
   }
 }
