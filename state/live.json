@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "50655259981",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:39:28.522366+00:00",
+  "updated_at": "2026-12-20T18:40:07.411096+00:00",
   "items": [
     {
       "title": "بررسی جابجایی غبار صحرا به آمازون توسط باد",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 162,
-    "editor_attempts": 133,
-    "editor_withheld": 111,
+    "segments_captured": 175,
+    "segments_transcribed": 163,
+    "editor_attempts": 134,
+    "editor_withheld": 113,
     "topics_published": 25,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:39:25.768381+00:00"
+    "last_audio_at": "2026-12-20T18:39:50.041943+00:00"
   }
 }
