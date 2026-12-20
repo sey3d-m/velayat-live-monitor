@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50635984374",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "50645632669",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
-  "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:40:07.582704+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50635984374-77",
-      "sequence": 77,
-      "updated_at": "2026-12-20T15:01:10.701811+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی حدود اختیارات قانونی رهبری در مسائل اقتصادی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در زمینه مسائل اجرایی و اقتصادی، رهبری ناچار بود سال‌ها مسیر همراهی با شوراهای اقتصادی را طی کند تا شاید تجربه‌ای حاصل شود، در حالی که از نظر قانونی دست او در این زمینه باز نبوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50635984374-86",
-      "sequence": 86,
-      "updated_at": "2026-12-20T15:04:47.216991+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره کارنامه اقتصادی و انتقاد کارشناס",
-      "summary": "در این بخش، کارشناס استدلال می‌کند افرادی که در زمینه‌های اقتصادی کارنامه ناموفقی داشته‌اند، نباید به نقطه قوت نظام جمهوری اسلامی و ملت ایران حمله کنند. به گفته کارشناس، این افراد هم‌سنخ و هم‌صنف خود در ناکارآمدی بوده‌اند و نباید به جهان اسلام هجمه بیاورند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50635984374-88",
-      "sequence": 88,
-      "updated_at": "2026-12-20T15:05:37.329376+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره بازتاب سادگی محل اقامت رهبری در دیدار سران دنیا",
-      "summary": "در این بخش کارشناس استدلال می‌کند که سران دنیا هنگام دیدار با رهبری جمهوری اسلامی از سادگی دو اتاق و تشکیلات ایشان تعجب می‌کردند و همین ویژگی ساده‌زیستی موجب شگفتی و شکل‌گیری شخصیتی برجسته برای ایشان در سطح جهان شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50635984374-114",
-      "sequence": 114,
-      "updated_at": "2026-12-20T15:16:02.295042+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره نماز جماعت",
-      "summary": "در این بخش از برنامه، موضوع «نماز جماعت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50635984374-133",
-      "sequence": 133,
-      "updated_at": "2026-12-20T15:23:36.849280+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-20T15:44:50.679903+00:00",
+  "updated_at": "2026-12-20T16:00:00.000267+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 158,
-    "editor_attempts": 143,
-    "editor_withheld": 137,
-    "topics_published": 12,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T15:39:55.806119+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
