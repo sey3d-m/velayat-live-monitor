@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:31:28.475078+00:00",
+  "updated_at": "2026-12-20T18:31:53.730308+00:00",
   "items": [
-    {
-      "title": "بررسی دیدگاه مفسران درباره مصداق اولوالامر",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تطبیق دادن عنوان اولوالامر بر هر حاکم مسلمانی که حکومت را در دست دارد، فاصله زیادی با فهم، تدبر و ساحت تفسیر قرآن کریم دارد و این تفسیر را مردود می‌داند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-102",
-      "sequence": 102,
-      "updated_at": "2026-12-20T18:11:09.778494+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره امکان تحقق اجماع برای اطاعت از اولوا الامر",
       "summary": "در این بخش کارشناس استدلال می‌کند که اگر مراد از اولوا الامر اجماع امت باشد، هیچ مصداقی برای اطاعت از آنان باقی نمی‌ماند؛ زیرا به گفته وی حتی در مسئله خلافت نیز اجماع وجود ندارد.",
@@ -67,16 +55,28 @@
       "sequence": 152,
       "updated_at": "2026-12-20T18:31:04.326868+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نهی از دشنام دادن به باد در حدیث نبوی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که به دلیل اختیار نداشتن باد، پیامبر اسلام در حدیثی صحیح نهی کرده‌اند که به باد دشنام داده شود؛ بلکه هنگام وزیدن آن باید خیرش را از خدا خواست و از شرش به خدا پناه برد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "50655259981-154",
+      "sequence": 154,
+      "updated_at": "2026-12-20T18:31:53.730286+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 146,
-    "editor_attempts": 119,
-    "editor_withheld": 100,
-    "topics_published": 22,
+    "segments_captured": 155,
+    "segments_transcribed": 147,
+    "editor_attempts": 120,
+    "editor_withheld": 101,
+    "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:31:24.693267+00:00"
+    "last_audio_at": "2026-12-20T18:31:49.147337+00:00"
   }
 }
