@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "50645632669",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:09:31.300108+00:00",
-  "items": [],
+  "updated_at": "2026-12-20T16:09:57.910140+00:00",
+  "items": [
+    {
+      "title": "بررسی ضرورت حرکت و عمل در شیعه‌بودن بر اساس خطبه متقین",
+      "summary": "در این بخش کارشناس استدلال می‌کند که شیعه‌بودن تنها به ادعا و نشستن نیست، بلکه به حرکت و عمل نیاز دارد. وی با استناد به مطلبی از خطبه متقین بیان می‌کند که ویژگی‌های شیعیان باید در رفتار و حرکات آنان متجلی شود و صرف بیان محبت کافی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50645632669-24",
+      "sequence": 24,
+      "updated_at": "2026-12-20T16:09:57.910119+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 23,
-    "editor_attempts": 20,
-    "editor_withheld": 19,
-    "topics_published": 0,
+    "segments_captured": 25,
+    "segments_transcribed": 24,
+    "editor_attempts": 21,
+    "editor_withheld": 20,
+    "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T16:09:26.752587+00:00"
+    "last_audio_at": "2026-12-20T16:09:51.437860+00:00"
   }
 }
