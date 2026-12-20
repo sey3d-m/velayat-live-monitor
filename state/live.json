@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:59:13.435449+00:00",
+  "updated_at": "2026-12-20T14:59:37.061268+00:00",
   "items": [
     {
       "title": "بررسی انگیزه شهادت‌طلبی و بصیرت مردم در جنگ",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 73,
-    "segments_transcribed": 65,
-    "editor_attempts": 62,
+    "segments_captured": 74,
+    "segments_transcribed": 66,
+    "editor_attempts": 63,
     "editor_withheld": 59,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T14:59:07.276154+00:00"
+    "last_audio_at": "2026-12-20T14:59:31.678945+00:00"
   }
 }
