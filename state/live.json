@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:32:43.076530+00:00",
+  "updated_at": "2026-12-20T18:33:05.333063+00:00",
   "items": [
     {
       "title": "پرسش درباره دلالت باد و ابر بر اساس آیه قرآن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 157,
-    "segments_transcribed": 149,
-    "editor_attempts": 122,
+    "segments_captured": 158,
+    "segments_transcribed": 150,
+    "editor_attempts": 123,
     "editor_withheld": 102,
     "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:32:38.448954+00:00"
+    "last_audio_at": "2026-12-20T18:33:02.556027+00:00"
   }
 }
