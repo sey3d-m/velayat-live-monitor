@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:15:33.409628+00:00",
+  "updated_at": "2026-12-20T15:16:02.295066+00:00",
   "items": [
-    {
-      "title": "پرسش درباره وضعیت دشوار زندگی کودکان در چادرها حین سرما و سیل",
-      "summary": "در این بخش کارشناس به وضعیت دشوار کودکانی اشاره می‌کند که در شرایط سرما، توفان و سیل داخل چادر زندگی می‌کنند و توان تحمل این سختی‌ها را ندارند؛ در حالی که دیگران در خانه‌های گرم خود به سر می‌برند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50635984374-67",
-      "sequence": 67,
-      "updated_at": "2026-12-20T14:57:09.815425+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره امام زمان",
       "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 88,
       "updated_at": "2026-12-20T15:05:37.329376+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره بازتاب سادگی محل اقامت رهبری در دیدار سران دنیا",
+      "summary": "در این بخش کارشناس استدلال می‌کند که سران دنیا هنگام دیدار با رهبری جمهوری اسلامی از سادگی دو اتاق و تشکیلات ایشان تعجب می‌کردند و همین ویژگی ساده‌زیستی موجب شگفتی و شکل‌گیری شخصیتی برجسته برای ایشان در سطح جهان شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50635984374-114",
+      "sequence": 114,
+      "updated_at": "2026-12-20T15:16:02.295042+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 103,
-    "editor_attempts": 100,
-    "editor_withheld": 94,
-    "topics_published": 10,
+    "segments_captured": 115,
+    "segments_transcribed": 104,
+    "editor_attempts": 101,
+    "editor_withheld": 95,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T15:15:30.002727+00:00"
+    "last_audio_at": "2026-12-20T15:15:54.770345+00:00"
   }
 }
