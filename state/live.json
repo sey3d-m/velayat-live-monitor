@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:04:20.692128+00:00",
+  "updated_at": "2026-12-20T15:04:47.217013+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50635984374-39",
-      "sequence": 39,
-      "updated_at": "2026-12-20T14:46:00.273482+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,28 @@
       "sequence": 77,
       "updated_at": "2026-12-20T15:01:10.701811+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حدود اختیارات قانونی رهبری در مسائل اقتصادی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که در زمینه مسائل اجرایی و اقتصادی، رهبری ناچار بود سال‌ها مسیر همراهی با شوراهای اقتصادی را طی کند تا شاید تجربه‌ای حاصل شود، در حالی که از نظر قانونی دست او در این زمینه باز نبوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50635984374-86",
+      "sequence": 86,
+      "updated_at": "2026-12-20T15:04:47.216991+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 75,
-    "editor_attempts": 72,
-    "editor_withheld": 68,
-    "topics_published": 8,
+    "segments_captured": 87,
+    "segments_transcribed": 76,
+    "editor_attempts": 73,
+    "editor_withheld": 69,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T15:04:16.374891+00:00"
+    "last_audio_at": "2026-12-20T15:04:40.926820+00:00"
   }
 }
