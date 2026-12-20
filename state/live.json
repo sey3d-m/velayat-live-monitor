@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:39:27.951536+00:00",
+  "updated_at": "2026-12-20T17:40:16.740173+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از برکات آن",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 18,
-    "editor_attempts": 15,
-    "editor_withheld": 11,
+    "segments_captured": 26,
+    "segments_transcribed": 20,
+    "editor_attempts": 16,
+    "editor_withheld": 13,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:39:25.527996+00:00"
+    "last_audio_at": "2026-12-20T17:40:14.822655+00:00"
   }
 }
