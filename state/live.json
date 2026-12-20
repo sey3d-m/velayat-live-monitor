@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:23:27.700247+00:00",
+  "updated_at": "2026-12-20T18:24:15.325982+00:00",
   "items": [
     {
       "title": "پرسش درباره استناد به آیه نفی ولایت یهود و نصارا",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 126,
-    "editor_attempts": 99,
-    "editor_withheld": 84,
+    "segments_captured": 136,
+    "segments_transcribed": 128,
+    "editor_attempts": 101,
+    "editor_withheld": 85,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:23:23.003378+00:00"
+    "last_audio_at": "2026-12-20T18:24:12.338395+00:00"
   }
 }
