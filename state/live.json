@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:31:53.730308+00:00",
+  "updated_at": "2026-12-20T18:32:15.795398+00:00",
   "items": [
     {
       "title": "پرسش درباره امکان تحقق اجماع برای اطاعت از اولوا الامر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 155,
-    "segments_transcribed": 147,
-    "editor_attempts": 120,
+    "segments_captured": 156,
+    "segments_transcribed": 148,
+    "editor_attempts": 121,
     "editor_withheld": 101,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:31:49.147337+00:00"
+    "last_audio_at": "2026-12-20T18:32:13.192410+00:00"
   }
 }
