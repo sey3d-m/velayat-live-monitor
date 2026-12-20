@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:40:59.652323+00:00",
+  "updated_at": "2026-12-20T17:41:26.566366+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از برکات آن",
-      "summary": "در این بخش، کارشناس برنامه ضمن تبریک فرارسیدن میلاد حضرت جواد و امام رضا علیهماالسلام، ابراز امیدواری می‌کند که قلب حاضران و شنوندگان با یاد این مولود شریف خوشحال شده و همه از برکات این میلاد بهره‌مند گردند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-10",
-      "sequence": 10,
-      "updated_at": "2026-12-20T17:34:16.504851+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره میزان برکت میلاد امام جواد",
       "summary": "در این بخش کارشناس با تبریک سالروز ولادت امام جواد، به نقل از سخنی بیان می‌کند که مولودی بابرکت‌تر از ایشان برای شیعه وجود ندارد و این میلاد را بسیار بابرکت توصیف می‌کند.",
@@ -69,16 +57,28 @@
       "sequence": 22,
       "updated_at": "2026-12-20T17:39:05.040609+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تفاوت امامت و خلافت از دیدگاه مذهب امامیه",
+      "summary": "در این بخش کارشناس استدلال می‌کند که افتخار مذهب امامیه اعتقاد به امامت در برابر خلافت است و به گفته وی، خداوند امام را پس از رسول خدا منصوب کرده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "50655259981-28",
+      "sequence": 28,
+      "updated_at": "2026-12-20T17:41:26.566346+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 22,
-    "editor_attempts": 18,
-    "editor_withheld": 14,
-    "topics_published": 5,
+    "segments_captured": 29,
+    "segments_transcribed": 23,
+    "editor_attempts": 19,
+    "editor_withheld": 15,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:40:57.465767+00:00"
+    "last_audio_at": "2026-12-20T17:41:22.262972+00:00"
   }
 }
