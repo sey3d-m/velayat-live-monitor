@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:58:46.100975+00:00",
+  "updated_at": "2026-12-20T14:59:13.435449+00:00",
   "items": [
-    {
-      "title": "بررسی حضور پر شور مردم در برنامه زیر باران و سرمای شدید",
-      "summary": "در این بخش کارشناس درباره حضور مردم در یک برنامه صحبت می‌کند و ادعا می‌کند با وجود سرمای شدید و بارندگی، حضور مردم بسیار قوی، محکم و استوار بوده است؛ موضوعی که به گفته وی در مقایسه با برنامه‌های فصل گرم گذشته نیز چشمگیر بوده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50635984374-28",
-      "sequence": 28,
-      "updated_at": "2026-12-20T14:41:35.714439+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی انگیزه شهادت‌طلبی و بصیرت مردم در جنگ",
       "summary": "در این بخش، کارشناس با اشاره به شرایط سخت جنگ، شوق شهادت مردم را اعجاب‌انگیز توصیف می‌کند و بیان می‌کند که به ایرانی بودن و بصیرت این مردم می‌بالد و خود را قطره‌ای در این اقیانوس بی‌کران شجاعت می‌داند.",
@@ -69,16 +57,29 @@
       "sequence": 67,
       "updated_at": "2026-12-20T14:57:09.815425+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره امام زمان",
+      "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50635984374-72",
+      "sequence": 72,
+      "updated_at": "2026-12-20T14:59:13.435427+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 64,
-    "editor_attempts": 61,
-    "editor_withheld": 57,
-    "topics_published": 6,
+    "segments_captured": 73,
+    "segments_transcribed": 65,
+    "editor_attempts": 62,
+    "editor_withheld": 59,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T14:58:42.744354+00:00"
+    "last_audio_at": "2026-12-20T14:59:07.276154+00:00"
   }
 }
