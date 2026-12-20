@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:49:49.946178+00:00",
+  "updated_at": "2026-12-20T17:50:38.609092+00:00",
   "items": [
     {
       "title": "پرسش درباره سن امام رضا و سال تولد امام جواد",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 44,
-    "editor_attempts": 37,
-    "editor_withheld": 30,
+    "segments_captured": 52,
+    "segments_transcribed": 46,
+    "editor_attempts": 38,
+    "editor_withheld": 31,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:49:47.852800+00:00"
+    "last_audio_at": "2026-12-20T17:50:36.417344+00:00"
   }
 }
