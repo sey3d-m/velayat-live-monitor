@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "50635984374",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:35:33.074315+00:00",
-  "items": [],
+  "updated_at": "2026-12-20T14:36:10.913539+00:00",
+  "items": [
+    {
+      "title": "بررسی ماندگاری اثر و شعر در وصف امام جواد",
+      "summary": "در این بخش درباره ماندگاری یاد و شعر در وصف امام جواد علیه‌السلام گفت‌وگو شد. کارشناس استدلال می‌کند که با گذشت زمان، نام و رسم مخالفان از میان رفته و آنچه باقی مانده شور و شعر برخاسته از محبت اهل‌بیت است. در این گفت‌وگو به ابیاتی با مضمون ماندگاری نام و شعر در وصف آن حضرت استناد شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "50635984374-14",
+      "sequence": 14,
+      "updated_at": "2026-12-20T14:36:10.913517+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 6,
-    "editor_attempts": 4,
-    "editor_withheld": 3,
-    "topics_published": 0,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-20T14:35:30.944554+00:00"
+    "segments_captured": 15,
+    "segments_transcribed": 7,
+    "editor_attempts": 5,
+    "editor_withheld": 5,
+    "topics_published": 1,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-20T14:35:55.462566+00:00"
   }
 }
