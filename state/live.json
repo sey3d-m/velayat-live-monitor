@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:03:28.539185+00:00",
+  "updated_at": "2026-12-20T18:03:48.809922+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50655259981-55",
-      "sequence": 55,
-      "updated_at": "2026-12-20T17:52:14.376467+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره نهی از کرنش در برابر ظالمان بر اساس قرآن",
       "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس قرآن کریم نباید زیر بار حکومت ظالمان و فاسقان رفت و در برابر ظالم نباید کرنش کرد.",
@@ -68,16 +55,28 @@
       "sequence": 71,
       "updated_at": "2026-12-20T17:58:43.281168+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال آیه اولی الامر بر اثبات حجیت اجماع",
+      "summary": "در این بخش، کارشناس درباره دلالت آیه «و اول الامر منکم» استدلال می‌کند که این آیه بر حجیت اجماع امت دلالت دارد؛ زیرا به گفته وی، خدای متعال در این آیه به اطاعت از اولی‌الامر به شکل جازم امر کرده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-84",
+      "sequence": 84,
+      "updated_at": "2026-12-20T18:03:48.809732+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 84,
-    "segments_transcribed": 78,
-    "editor_attempts": 59,
+    "segments_captured": 85,
+    "segments_transcribed": 79,
+    "editor_attempts": 60,
     "editor_withheld": 48,
-    "topics_published": 15,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:03:26.575233+00:00"
+    "last_audio_at": "2026-12-20T18:03:46.033172+00:00"
   }
 }
