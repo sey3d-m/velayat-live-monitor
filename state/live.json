@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:08:38.311197+00:00",
+  "updated_at": "2026-12-20T18:09:02.261067+00:00",
   "items": [
     {
       "title": "پرسش درباره استدلال پیرامون اطاعت از اولوالامر حتی اگر زانی باشد",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 97,
-    "segments_transcribed": 91,
-    "editor_attempts": 70,
+    "segments_captured": 98,
+    "segments_transcribed": 92,
+    "editor_attempts": 71,
     "editor_withheld": 57,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:08:35.009351+00:00"
+    "last_audio_at": "2026-12-20T18:08:59.820322+00:00"
   }
 }
