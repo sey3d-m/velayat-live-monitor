@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:18:22.984085+00:00",
+  "updated_at": "2026-12-20T16:18:48.271334+00:00",
   "items": [
     {
       "title": "بررسی ضرورت حرکت و عمل در شیعه‌بودن بر اساس خطبه متقین",
@@ -31,16 +31,28 @@
       "sequence": 32,
       "updated_at": "2026-12-20T16:13:08.913529+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی معنای لغوی و تفاوت واژگان زلول و استصعبت در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس درباره معنای لغوی عبارتی مرتبط با نفس سخن می‌گوید و توضیح می‌دهد که واژه زلول به حیوان رام اطلاق می‌شود، در حالی که واژه استصعبت برای حیوان سرکش و رام‌نشده به کار می‌رود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50645632669-46",
+      "sequence": 46,
+      "updated_at": "2026-12-20T16:18:48.271312+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 45,
-    "editor_attempts": 41,
-    "editor_withheld": 38,
-    "topics_published": 2,
+    "segments_captured": 47,
+    "segments_transcribed": 46,
+    "editor_attempts": 42,
+    "editor_withheld": 39,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T16:18:19.194017+00:00"
+    "last_audio_at": "2026-12-20T16:18:44.270977+00:00"
   }
 }
