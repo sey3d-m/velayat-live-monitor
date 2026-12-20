@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:11:09.732123+00:00",
+  "updated_at": "2026-12-20T16:11:59.223773+00:00",
   "items": [
     {
       "title": "بررسی ضرورت حرکت و عمل در شیعه‌بودن بر اساس خطبه متقین",
@@ -22,13 +22,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 27,
-    "editor_attempts": 24,
-    "editor_withheld": 22,
+    "segments_captured": 30,
+    "segments_transcribed": 29,
+    "editor_attempts": 26,
+    "editor_withheld": 24,
     "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T16:11:05.670021+00:00"
+    "last_audio_at": "2026-12-20T16:11:55.380104+00:00"
   }
 }
