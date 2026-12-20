@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:41:26.566366+00:00",
+  "updated_at": "2026-12-20T17:41:49.707967+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره میزان برکت میلاد امام جواد",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 29,
-    "segments_transcribed": 23,
-    "editor_attempts": 19,
+    "segments_captured": 30,
+    "segments_transcribed": 24,
+    "editor_attempts": 20,
     "editor_withheld": 15,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:41:22.262972+00:00"
+    "last_audio_at": "2026-12-20T17:41:47.109465+00:00"
   }
 }
