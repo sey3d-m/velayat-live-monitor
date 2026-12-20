@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "50645632669",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T17:09:25.942593+00:00",
+  "updated_at": "2026-12-20T17:10:04.010197+00:00",
   "items": [
     {
       "title": "بررسی مهار نفس در برابر خواسته‌ها",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 160,
+    "segments_captured": 175,
+    "segments_transcribed": 161,
     "editor_attempts": 149,
-    "editor_withheld": 142,
+    "editor_withheld": 143,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:09:22.213325+00:00"
+    "last_audio_at": "2026-12-20T17:09:46.148096+00:00"
   }
 }
