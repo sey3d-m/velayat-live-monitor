@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:07:32.040937+00:00",
+  "updated_at": "2026-12-20T15:08:21.294346+00:00",
   "items": [
     {
       "title": "پرسش درباره وضعیت دشوار زندگی کودکان در چادرها حین سرما و سیل",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 94,
-    "segments_transcribed": 83,
-    "editor_attempts": 80,
-    "editor_withheld": 74,
+    "segments_captured": 96,
+    "segments_transcribed": 85,
+    "editor_attempts": 82,
+    "editor_withheld": 76,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T15:07:27.577401+00:00"
+    "last_audio_at": "2026-12-20T15:08:17.627375+00:00"
   }
 }
