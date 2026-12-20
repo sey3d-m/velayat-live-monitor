@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:54:38.797601+00:00",
+  "updated_at": "2026-12-20T17:55:04.814947+00:00",
   "items": [
-    {
-      "title": "بررسی سن امامت امام جواد در گفتار کارشناس",
-      "summary": "در این بخش کارشناس درباره امامت امام جواد در سن کودکی استدلال می‌کند. به گفته کارشناس، این امام در سن هشت سالگی به امامت رسیدند و مردم ایشان را می‌دیدند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-29",
-      "sequence": 29,
-      "updated_at": "2026-12-20T17:41:52.176518+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 55,
       "updated_at": "2026-12-20T17:52:14.376467+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نهی از کرنش در برابر ظالمان بر اساس قرآن",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس قرآن کریم نباید زیر بار حکومت ظالمان و فاسقان رفت و در برابر ظالم نباید کرنش کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-62",
+      "sequence": 62,
+      "updated_at": "2026-12-20T17:55:04.814923+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 62,
-    "segments_transcribed": 56,
-    "editor_attempts": 45,
-    "editor_withheld": 37,
-    "topics_published": 11,
+    "segments_captured": 63,
+    "segments_transcribed": 57,
+    "editor_attempts": 46,
+    "editor_withheld": 38,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:54:36.971469+00:00"
+    "last_audio_at": "2026-12-20T17:55:01.457167+00:00"
   }
 }
