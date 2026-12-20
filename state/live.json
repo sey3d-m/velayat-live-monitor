@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:32:15.795398+00:00",
+  "updated_at": "2026-12-20T18:32:43.076530+00:00",
   "items": [
-    {
-      "title": "پرسش درباره امکان تحقق اجماع برای اطاعت از اولوا الامر",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اگر مراد از اولوا الامر اجماع امت باشد، هیچ مصداقی برای اطاعت از آنان باقی نمی‌ماند؛ زیرا به گفته وی حتی در مسئله خلافت نیز اجماع وجود ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-133",
-      "sequence": 133,
-      "updated_at": "2026-12-20T18:23:27.700227+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره دلالت باد و ابر بر اساس آیه قرآن",
       "summary": "در این بخش، کارشناس درباره آیات مربوط به گرداندن بادها و ابرها میان آسمان و زمین استدلال می‌کند و به نقل از متن، این پدیده‌ها را نشانه‌ای برای مردمی می‌داند که تعقل می‌کنند.",
@@ -67,16 +55,28 @@
       "sequence": 154,
       "updated_at": "2026-12-20T18:31:53.730286+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نشانه باد در سرگذشت قوم آد",
+      "summary": "در این بخش، کارشناس با اشاره به سرگذشت قوم آد و ارسال باد نابودگر بر آنان، این پرسش را مطرح می‌کند که هنگام برخورد نسیم به صورت باید به تدبیر پشت هر وزش باد توجه کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-156",
+      "sequence": 156,
+      "updated_at": "2026-12-20T18:32:43.076509+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 156,
-    "segments_transcribed": 148,
-    "editor_attempts": 121,
-    "editor_withheld": 101,
-    "topics_published": 23,
+    "segments_captured": 157,
+    "segments_transcribed": 149,
+    "editor_attempts": 122,
+    "editor_withheld": 102,
+    "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:32:13.192410+00:00"
+    "last_audio_at": "2026-12-20T18:32:38.448954+00:00"
   }
 }
