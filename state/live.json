@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:53:50.238881+00:00",
+  "updated_at": "2026-12-20T17:54:38.797601+00:00",
   "items": [
     {
       "title": "بررسی سن امامت امام جواد در گفتار کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 54,
-    "editor_attempts": 44,
-    "editor_withheld": 36,
+    "segments_captured": 62,
+    "segments_transcribed": 56,
+    "editor_attempts": 45,
+    "editor_withheld": 37,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:53:48.191939+00:00"
+    "last_audio_at": "2026-12-20T17:54:36.971469+00:00"
   }
 }
