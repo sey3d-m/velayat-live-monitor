@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:51:04.612879+00:00",
+  "updated_at": "2026-12-20T17:51:28.269887+00:00",
   "items": [
     {
       "title": "بررسی تفاوت امامت و خلافت از دیدگاه مذهب امامیه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 53,
-    "segments_transcribed": 47,
-    "editor_attempts": 39,
+    "segments_captured": 54,
+    "segments_transcribed": 48,
+    "editor_attempts": 40,
     "editor_withheld": 32,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:51:01.023491+00:00"
+    "last_audio_at": "2026-12-20T17:51:26.041876+00:00"
   }
 }
