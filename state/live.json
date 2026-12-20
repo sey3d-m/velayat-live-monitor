@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:18:40.965649+00:00",
+  "updated_at": "2026-12-20T18:19:24.059402+00:00",
   "items": [
     {
       "title": "بررسی آیه پنجاه‌وپنج سوره مائده در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 114,
-    "editor_attempts": 88,
-    "editor_withheld": 74,
+    "segments_captured": 124,
+    "segments_transcribed": 116,
+    "editor_attempts": 90,
+    "editor_withheld": 75,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:18:38.895915+00:00"
+    "last_audio_at": "2026-12-20T18:19:21.905684+00:00"
   }
 }
