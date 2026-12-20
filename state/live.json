@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50645632669",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "50655259981",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
-  "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T17:10:04.010197+00:00",
-  "items": [
-    {
-      "title": "بررسی مهار نفس در برابر خواسته‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که مؤمن در برابر خواسته‌های نفسانی خود مقاومت می‌کند و آنچه را نفس دوست دارد به آن نمی‌دهد تا نفس را آرام کند و از کنترل خارج نشود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50645632669-59",
-      "sequence": 59,
-      "updated_at": "2026-12-20T16:23:52.601201+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50645632669-64",
-      "sequence": 64,
-      "updated_at": "2026-12-20T16:25:50.611826+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره دلایل اجتناب متقین از افراد",
-      "summary": "در این بخش کارشناس استدلال می‌کند که دوری جستن متقین از برخی انسان‌ها دو دلیل بیشتر ندارد که شامل نظافت یا موارد مشابه می‌شود؛ این پرهیز صرفاً به دوری منجر می‌گردد و مؤمنان به دلایل دیگری از دیگران اجتناب نمی‌کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "50645632669-137",
-      "sequence": 137,
-      "updated_at": "2026-12-20T16:55:06.012539+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد کارشناس به آیه رحمت للعالمین برای زمامداران",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که آیه «وما أرسلناها إلا رحمة للعالمین» خطاب به زمامداران دول اسلامی است و تأکید می‌کند که خداوند رحمت را مختص متقین، مؤمنین یا مسلمین ندانسته و رسول خدا همه را دوست دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50645632669-165",
-      "sequence": 165,
-      "updated_at": "2026-12-20T17:06:16.092214+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام زمان",
-      "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50645632669-169",
-      "sequence": 169,
-      "updated_at": "2026-12-20T17:07:54.144456+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-20T17:14:49.178071+00:00",
+  "updated_at": "2026-12-20T17:30:00.000268+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 149,
-    "editor_withheld": 143,
-    "topics_published": 8,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:09:46.148096+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
