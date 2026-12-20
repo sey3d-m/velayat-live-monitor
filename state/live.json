@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:56:12.978111+00:00",
+  "updated_at": "2026-12-20T17:57:00.551558+00:00",
   "items": [
     {
       "title": "بررسی لقب‌ها و مأموریت‌های ویژه امامان",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 60,
-    "editor_attempts": 48,
-    "editor_withheld": 38,
+    "segments_captured": 68,
+    "segments_transcribed": 62,
+    "editor_attempts": 49,
+    "editor_withheld": 39,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:56:10.022920+00:00"
+    "last_audio_at": "2026-12-20T17:56:58.440916+00:00"
   }
 }
