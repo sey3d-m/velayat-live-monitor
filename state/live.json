@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T17:06:16.092238+00:00",
+  "updated_at": "2026-12-20T17:07:03.247433+00:00",
   "items": [
     {
       "title": "بررسی معنای لغوی و تفاوت واژگان زلول و استصعبت در گفتار کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 166,
-    "segments_transcribed": 152,
-    "editor_attempts": 141,
-    "editor_withheld": 135,
+    "segments_captured": 168,
+    "segments_transcribed": 154,
+    "editor_attempts": 143,
+    "editor_withheld": 136,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:06:10.497237+00:00"
+    "last_audio_at": "2026-12-20T17:06:59.405765+00:00"
   }
 }
