@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:30:37.060842+00:00",
+  "updated_at": "2026-12-20T18:31:04.326890+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تفسیر آیه اولوالامر در تفسیر کبیر فخر رازی",
-      "summary": "در این بخش، کارشناس درباره استناد به کتاب تفسیر کبیر فخر رازی سخن می‌گوید و به طرح مطلبی پیرامون صفحه صد و چهل و هفت این کتاب در ذیل تفسیر آیه شریفه «أطیعوا الله وأطیعوا الرسول وأولی الأمر منکم» می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-96",
-      "sequence": 96,
-      "updated_at": "2026-12-20T18:08:38.311173+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی دیدگاه مفسران درباره مصداق اولوالامر",
       "summary": "در این بخش کارشناس استدلال می‌کند که تطبیق دادن عنوان اولوالامر بر هر حاکم مسلمانی که حکومت را در دست دارد، فاصله زیادی با فهم، تدبر و ساحت تفسیر قرآن کریم دارد و این تفسیر را مردود می‌داند.",
@@ -67,16 +55,28 @@
       "sequence": 149,
       "updated_at": "2026-12-20T18:29:52.375110+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره چرایی وزش باد و تفاوت فیزیک با تدبیر الهی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اگرچه فیزیک علت پیدایش باد را تفاوت دما و چرخش زمین می‌داند، اما این علوم تنها چگونگی وقوع پدیده‌ها را توضیح می‌دهند و پاسخگوی چرایی و تدبیر پشت آن‌ها نیستند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-152",
+      "sequence": 152,
+      "updated_at": "2026-12-20T18:31:04.326868+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 144,
-    "editor_attempts": 117,
-    "editor_withheld": 99,
-    "topics_published": 21,
+    "segments_captured": 153,
+    "segments_transcribed": 145,
+    "editor_attempts": 118,
+    "editor_withheld": 100,
+    "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:30:34.604913+00:00"
+    "last_audio_at": "2026-12-20T18:30:59.628491+00:00"
   }
 }
