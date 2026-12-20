@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:41:49.707967+00:00",
+  "updated_at": "2026-12-20T17:41:52.176539+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره میزان برکت میلاد امام جواد",
-      "summary": "در این بخش کارشناس با تبریک سالروز ولادت امام جواد، به نقل از سخنی بیان می‌کند که مولودی بابرکت‌تر از ایشان برای شیعه وجود ندارد و این میلاد را بسیار بابرکت توصیف می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "50655259981-16",
-      "sequence": 16,
-      "updated_at": "2026-12-20T17:36:46.161526+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره تبریک مناسبت فرخنده امام عصر",
       "summary": "در این بخش، کارشناس ضمن تبریک ولادت امام عصر (عج) به بینندگان، از همراهی و حضور آن‌ها در برنامه‌های شبکه تشکر و قدردانی می‌کند و این مناسبت را گرامی می‌دارد.",
@@ -69,6 +56,18 @@
       "sequence": 28,
       "updated_at": "2026-12-20T17:41:26.566346+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی سن امامت امام جواد در گفتار کارشناس",
+      "summary": "در این بخش کارشناس درباره امامت امام جواد در سن کودکی استدلال می‌کند. به گفته کارشناس، این امام در سن هشت سالگی به امامت رسیدند و مردم ایشان را می‌دیدند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-29",
+      "sequence": 29,
+      "updated_at": "2026-12-20T17:41:52.176518+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 24,
     "editor_attempts": 20,
     "editor_withheld": 15,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-20T17:41:47.109465+00:00"
