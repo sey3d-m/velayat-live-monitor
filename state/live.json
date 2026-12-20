@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:44:20.619295+00:00",
+  "updated_at": "2026-12-20T14:45:10.173909+00:00",
   "items": [
     {
       "title": "بررسی ماندگاری اثر و شعر در وصف امام جواد",
@@ -47,13 +47,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 28,
-    "editor_attempts": 26,
-    "editor_withheld": 23,
+    "segments_captured": 38,
+    "segments_transcribed": 30,
+    "editor_attempts": 28,
+    "editor_withheld": 25,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T14:44:17.087597+00:00"
+    "last_audio_at": "2026-12-20T14:45:06.735920+00:00"
   }
 }
