@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T17:38:38.410868+00:00",
+  "updated_at": "2026-12-20T17:39:05.040631+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک میلاد امام جواد علیه‌السلام و بهره‌مندی از برکات آن",
@@ -57,16 +57,28 @@
       "sequence": 20,
       "updated_at": "2026-12-20T17:38:14.647449+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره سن امام رضا و سال تولد امام جواد",
+      "summary": "در این بخش درباره سن امام رضا علیه‌السلام هنگام تولد فرزند و سال ولادت امام جواد علیه‌السلام پرسشی مطرح شد. به گفته کارشناس، امام رضا تا سن چهل‌وهفت‌سالگی فرزندی نداشته و امام جواد در سال دویست‌ونودپنج هجری قمری و در دهم ماه رجب به دنیا آمده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50655259981-22",
+      "sequence": 22,
+      "updated_at": "2026-12-20T17:39:05.040609+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 16,
-    "editor_attempts": 13,
-    "editor_withheld": 10,
-    "topics_published": 4,
+    "segments_captured": 23,
+    "segments_transcribed": 17,
+    "editor_attempts": 14,
+    "editor_withheld": 11,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T17:38:36.170514+00:00"
+    "last_audio_at": "2026-12-20T17:39:00.782386+00:00"
   }
 }
