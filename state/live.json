@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:25:29.993993+00:00",
+  "updated_at": "2026-12-20T16:25:50.611849+00:00",
   "items": [
     {
       "title": "بررسی ضرورت حرکت و عمل در شیعه‌بودن بر اساس خطبه متقین",
@@ -55,16 +55,29 @@
       "sequence": 59,
       "updated_at": "2026-12-20T16:23:52.601201+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50645632669-64",
+      "sequence": 64,
+      "updated_at": "2026-12-20T16:25:50.611826+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 64,
-    "segments_transcribed": 63,
-    "editor_attempts": 58,
-    "editor_withheld": 53,
-    "topics_published": 4,
+    "segments_captured": 65,
+    "segments_transcribed": 64,
+    "editor_attempts": 59,
+    "editor_withheld": 55,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T16:25:26.239139+00:00"
+    "last_audio_at": "2026-12-20T16:25:45.310899+00:00"
   }
 }
