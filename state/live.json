@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T14:41:08.500443+00:00",
+  "updated_at": "2026-12-20T14:41:35.714464+00:00",
   "items": [
     {
       "title": "بررسی ماندگاری اثر و شعر در وصف امام جواد",
@@ -20,16 +20,28 @@
       "sequence": 14,
       "updated_at": "2026-12-20T14:36:10.913517+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حضور پر شور مردم در برنامه زیر باران و سرمای شدید",
+      "summary": "در این بخش کارشناس درباره حضور مردم در یک برنامه صحبت می‌کند و ادعا می‌کند با وجود سرمای شدید و بارندگی، حضور مردم بسیار قوی، محکم و استوار بوده است؛ موضوعی که به گفته وی در مقایسه با برنامه‌های فصل گرم گذشته نیز چشمگیر بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50635984374-28",
+      "sequence": 28,
+      "updated_at": "2026-12-20T14:41:35.714439+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 20,
-    "editor_attempts": 18,
-    "editor_withheld": 17,
-    "topics_published": 1,
+    "segments_captured": 29,
+    "segments_transcribed": 21,
+    "editor_attempts": 19,
+    "editor_withheld": 18,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T14:41:05.339165+00:00"
+    "last_audio_at": "2026-12-20T14:41:29.753345+00:00"
   }
 }
