@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:55:54.342579+00:00",
+  "updated_at": "2026-12-20T16:56:37.973218+00:00",
   "items": [
     {
       "title": "پرسش درباره توصیف چگونگی روزه و شب مؤمن در خطبه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 140,
-    "segments_transcribed": 129,
-    "editor_attempts": 123,
-    "editor_withheld": 117,
+    "segments_captured": 142,
+    "segments_transcribed": 131,
+    "editor_attempts": 125,
+    "editor_withheld": 119,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T16:55:49.298620+00:00"
+    "last_audio_at": "2026-12-20T16:56:33.812927+00:00"
   }
 }
