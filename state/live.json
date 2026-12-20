@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:01:08.411828+00:00",
+  "updated_at": "2026-12-20T15:01:10.701836+00:00",
   "items": [
-    {
-      "title": "بررسی انگیزه شهادت‌طلبی و بصیرت مردم در جنگ",
-      "summary": "در این بخش، کارشناس با اشاره به شرایط سخت جنگ، شوق شهادت مردم را اعجاب‌انگیز توصیف می‌کند و بیان می‌کند که به ایرانی بودن و بصیرت این مردم می‌بالد و خود را قطره‌ای در این اقیانوس بی‌کران شجاعت می‌داند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50635984374-32",
-      "sequence": 32,
-      "updated_at": "2026-12-20T14:43:07.291422+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,14 +58,27 @@
       "sequence": 72,
       "updated_at": "2026-12-20T14:59:13.435427+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50635984374-77",
+      "sequence": 77,
+      "updated_at": "2026-12-20T15:01:10.701811+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 78,
     "segments_transcribed": 70,
     "editor_attempts": 67,
-    "editor_withheld": 63,
-    "topics_published": 7,
+    "editor_withheld": 64,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-20T15:01:04.865344+00:00"
