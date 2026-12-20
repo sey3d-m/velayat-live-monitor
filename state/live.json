@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:31:04.326890+00:00",
+  "updated_at": "2026-12-20T18:31:28.475078+00:00",
   "items": [
     {
       "title": "بررسی دیدگاه مفسران درباره مصداق اولوالامر",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 153,
-    "segments_transcribed": 145,
-    "editor_attempts": 118,
+    "segments_captured": 154,
+    "segments_transcribed": 146,
+    "editor_attempts": 119,
     "editor_withheld": 100,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:30:59.628491+00:00"
+    "last_audio_at": "2026-12-20T18:31:24.693267+00:00"
   }
 }
