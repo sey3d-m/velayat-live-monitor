@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T14:14:52.391554+00:00",
-  "updated_at": "2026-12-20T15:05:09.360842+00:00",
+  "updated_at": "2026-12-20T15:05:37.329395+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50635984374-54",
-      "sequence": 54,
-      "updated_at": "2026-12-20T14:52:08.724301+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره وضعیت دشوار زندگی کودکان در چادرها حین سرما و سیل",
       "summary": "در این بخش کارشناس به وضعیت دشوار کودکانی اشاره می‌کند که در شرایط سرما، توفان و سیل داخل چادر زندگی می‌کنند و توان تحمل این سختی‌ها را ندارند؛ در حالی که دیگران در خانه‌های گرم خود به سر می‌برند.",
@@ -70,16 +57,28 @@
       "sequence": 86,
       "updated_at": "2026-12-20T15:04:47.216991+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره کارنامه اقتصادی و انتقاد کارشناס",
+      "summary": "در این بخش، کارشناס استدلال می‌کند افرادی که در زمینه‌های اقتصادی کارنامه ناموفقی داشته‌اند، نباید به نقطه قوت نظام جمهوری اسلامی و ملت ایران حمله کنند. به گفته کارشناس، این افراد هم‌سنخ و هم‌صنف خود در ناکارآمدی بوده‌اند و نباید به جهان اسلام هجمه بیاورند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50635984374-88",
+      "sequence": 88,
+      "updated_at": "2026-12-20T15:05:37.329376+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 77,
-    "editor_attempts": 74,
-    "editor_withheld": 69,
-    "topics_published": 9,
+    "segments_captured": 89,
+    "segments_transcribed": 78,
+    "editor_attempts": 75,
+    "editor_withheld": 70,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T15:05:05.956568+00:00"
+    "last_audio_at": "2026-12-20T15:05:30.571340+00:00"
   }
 }
