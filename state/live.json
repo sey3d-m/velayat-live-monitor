@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T15:44:50.679903+00:00",
-  "updated_at": "2026-12-20T16:23:51.465732+00:00",
+  "updated_at": "2026-12-20T16:23:52.601222+00:00",
   "items": [
     {
       "title": "بررسی ضرورت حرکت و عمل در شیعه‌بودن بر اساس خطبه متقین",
@@ -43,6 +43,18 @@
       "sequence": 46,
       "updated_at": "2026-12-20T16:18:48.271312+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مهار نفس در برابر خواسته‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مؤمن در برابر خواسته‌های نفسانی خود مقاومت می‌کند و آنچه را نفس دوست دارد به آن نمی‌دهد تا نفس را آرام کند و از کنترل خارج نشود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50645632669-59",
+      "sequence": 59,
+      "updated_at": "2026-12-20T16:23:52.601201+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -50,7 +62,7 @@
     "segments_transcribed": 59,
     "editor_attempts": 54,
     "editor_withheld": 50,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-20T16:23:47.479784+00:00"
