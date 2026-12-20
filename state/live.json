@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-20",
   "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:33:07.631873+00:00",
+  "updated_at": "2026-12-20T18:33:47.827770+00:00",
   "items": [
     {
       "title": "بررسی جابجایی غبار صحرا به آمازون توسط باد",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
+    "segments_captured": 160,
     "segments_transcribed": 150,
     "editor_attempts": 123,
     "editor_withheld": 102,
     "topics_published": 25,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:33:02.556027+00:00"
+    "last_audio_at": "2026-12-20T18:33:46.383796+00:00"
   }
 }
