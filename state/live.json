@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T17:41:07.345453+00:00",
+  "updated_at": "2026-12-21T17:41:40.873295+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
@@ -32,16 +32,28 @@
       "sequence": 19,
       "updated_at": "2026-12-21T17:37:56.942637+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد کارشناس به آیات سوره آل‌عمران درباره اعتصام به حبل‌الله",
+      "summary": "در این بخش کارشناس با استناد به آیاتی از سوره مبارکه آل‌عمران، به دستور الهی درباره اعتصام به حبل‌الله و حفظ اتحاد میان اهل ایمان اشاره می‌کند و بر این اساس استدلال خود را مطرح می‌سازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50855460790-28",
+      "sequence": 28,
+      "updated_at": "2026-12-21T17:41:40.873274+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 19,
-    "editor_attempts": 18,
-    "editor_withheld": 16,
-    "topics_published": 2,
+    "segments_captured": 29,
+    "segments_transcribed": 20,
+    "editor_attempts": 19,
+    "editor_withheld": 17,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T17:41:03.741931+00:00"
+    "last_audio_at": "2026-12-21T17:41:28.844023+00:00"
   }
 }
