@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T14:51:23.194693+00:00",
+  "updated_at": "2026-12-21T14:51:49.781188+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سنت صله رحم در شب یلدا",
@@ -59,16 +59,28 @@
       "sequence": 38,
       "updated_at": "2026-12-21T14:45:31.011774+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مکان اعتکاف در صورت پُر شدن مساجد جامع",
+      "summary": "در این بخش کارشناس درباره حکم اعتکاف در مساجد محله به دلیل پُر شدن ظرفیت مساجد بزرگ مانند مسجد جامع قم، مسجد جمکران و مسجد امام حسن عسکری (ع) سخن می‌گوید و این پرسش را مطرح می‌کند که در این شرایط، افراد باید به کجا برای اعتکاف مراجعه کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50819063817-54",
+      "sequence": 54,
+      "updated_at": "2026-12-21T14:51:49.781166+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 49,
-    "editor_attempts": 48,
-    "editor_withheld": 47,
-    "topics_published": 4,
+    "segments_captured": 55,
+    "segments_transcribed": 50,
+    "editor_attempts": 49,
+    "editor_withheld": 48,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T14:51:19.475664+00:00"
+    "last_audio_at": "2026-12-21T14:51:44.499446+00:00"
   }
 }
