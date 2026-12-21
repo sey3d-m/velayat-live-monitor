@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:43:56.915042+00:00",
+  "updated_at": "2026-12-21T16:44:18.789903+00:00",
   "items": [
-    {
-      "title": "بررسی سند روایت خطبه امیرالمؤمنین علیه السلام",
-      "summary": "در این بخش، کارشناس درباره سند یک روایت منتسب به خطبه امیرالمؤمنین علیه السلام سخن می‌گوید و به نقل آن از صفحه پنجاه و هشت اشاره می‌کند. وی برای بررسی سند این روایت، به نام افرادی در سلسله سند استناد می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50837444668-25",
-      "sequence": 25,
-      "updated_at": "2026-12-21T16:10:18.822426+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,29 @@
       "sequence": 93,
       "updated_at": "2026-12-21T16:37:31.232125+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50837444668-110",
+      "sequence": 110,
+      "updated_at": "2026-12-21T16:44:18.789877+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 104,
-    "editor_attempts": 97,
-    "editor_withheld": 92,
-    "topics_published": 9,
+    "segments_captured": 111,
+    "segments_transcribed": 105,
+    "editor_attempts": 98,
+    "editor_withheld": 94,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:43:54.196409+00:00"
+    "last_audio_at": "2026-12-21T16:44:11.680301+00:00"
   }
 }
