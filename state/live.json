@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:30:44.205063+00:00",
+  "updated_at": "2026-12-21T18:31:26.753579+00:00",
   "items": [
     {
       "title": "بررسی تعریف نفاق و تفاوت آن با اشتباه در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 138,
-    "editor_attempts": 134,
+    "segments_captured": 154,
+    "segments_transcribed": 139,
+    "editor_attempts": 135,
     "editor_withheld": 118,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:30:41.906630+00:00"
+    "last_audio_at": "2026-12-21T18:31:24.567858+00:00"
   }
 }
