@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:12:45.567811+00:00",
+  "updated_at": "2026-12-21T18:13:04.223857+00:00",
   "items": [
     {
       "title": "پرسش درباره الفاظ روایات فضائل امیرالمومنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 107,
-    "segments_transcribed": 96,
-    "editor_attempts": 93,
+    "segments_captured": 108,
+    "segments_transcribed": 97,
+    "editor_attempts": 94,
     "editor_withheld": 81,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:12:35.576818+00:00"
+    "last_audio_at": "2026-12-21T18:13:00.174558+00:00"
   }
 }
