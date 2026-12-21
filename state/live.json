@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50655259981",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-20",
-  "started_at": "2026-12-20T17:14:49.178071+00:00",
-  "updated_at": "2026-12-20T18:40:07.411096+00:00",
-  "items": [
-    {
-      "title": "بررسی جابجایی غبار صحرا به آمازون توسط باد",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بادهای نامرئی مانند کامیون‌های باری، هر سال میلیون‌ها تن غبار غنی از فسفر را از صحرای بزرگ آفریقا برمی‌دارند و روی جنگل آمازون می‌پاشند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "50655259981-149",
-      "sequence": 149,
-      "updated_at": "2026-12-20T18:29:52.375110+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره چرایی وزش باد و تفاوت فیزیک با تدبیر الهی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اگرچه فیزیک علت پیدایش باد را تفاوت دما و چرخش زمین می‌داند، اما این علوم تنها چگونگی وقوع پدیده‌ها را توضیح می‌دهند و پاسخگوی چرایی و تدبیر پشت آن‌ها نیستند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-152",
-      "sequence": 152,
-      "updated_at": "2026-12-20T18:31:04.326868+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره نهی از دشنام دادن به باد در حدیث نبوی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که به دلیل اختیار نداشتن باد، پیامبر اسلام در حدیثی صحیح نهی کرده‌اند که به باد دشنام داده شود؛ بلکه هنگام وزیدن آن باید خیرش را از خدا خواست و از شرش به خدا پناه برد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "50655259981-154",
-      "sequence": 154,
-      "updated_at": "2026-12-20T18:31:53.730286+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نشانه باد در سرگذشت قوم آد",
-      "summary": "در این بخش، کارشناس با اشاره به سرگذشت قوم آد و ارسال باد نابودگر بر آنان، این پرسش را مطرح می‌کند که هنگام برخورد نسیم به صورت باید به تدبیر پشت هر وزش باد توجه کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-156",
-      "sequence": 156,
-      "updated_at": "2026-12-20T18:32:43.076509+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره آرامش بخشی یاد خدا در سختی‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که با یادآوری توجه پروردگار به تمام مخلوقات از جمله درختان آمازون، انسان در سختی‌های زندگی دیگر احساس تنهایی نمی‌کند و به گفته وی، خداوند حواسش به دغدغه‌ها و روزی بندگان نیز هست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50655259981-157",
-      "sequence": 157,
-      "updated_at": "2026-12-20T18:33:07.631853+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "50819063817",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-21",
+  "started_at": "2026-12-21T14:12:12.185715+00:00",
+  "updated_at": "2026-12-21T14:30:00.000256+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 163,
-    "editor_attempts": 134,
-    "editor_withheld": 113,
-    "topics_published": 25,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-20T18:39:50.041943+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
