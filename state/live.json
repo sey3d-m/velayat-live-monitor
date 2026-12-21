@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:19:32.423061+00:00",
+  "updated_at": "2026-12-21T18:20:00.318940+00:00",
   "items": [
-    {
-      "title": "پرسش درباره وجود تقیه در مذاهب اسلامی",
-      "summary": "در این بخش کارشناס ادعا می‌کند برخی عوام و حتی درس‌خوانده‌ها گمان می‌کنند تقیه در مذهب دیگری وجود ندارد و این جمله را به زبان می‌آورند که ما عقیده به تقیه نداریم، در حالی که به گفته کارشناس این مطلب غلط است و تقیه وجود دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50855460790-93",
-      "sequence": 93,
-      "updated_at": "2026-12-21T18:07:34.107842+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 119,
       "updated_at": "2026-12-21T18:17:55.331158+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نسبت‌دادن جریان‌های نجد به مذهب حنبلی",
+      "summary": "در این بخش درباره ریشه جریان‌های سربرآورده از نجد عربستان و غلبه آن‌ها بر حرمین مکی و مدنی گفت‌وگو شد. کارشناس استدلال می‌کند که این گروه‌ها همواره خود را به مذهب حنابله منسوب می‌کردند، اما در این زمینه به شواهد و اعتقادات پیروان این مذهب استناد می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50855460790-124",
+      "sequence": 124,
+      "updated_at": "2026-12-21T18:20:00.318915+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 113,
-    "editor_attempts": 110,
-    "editor_withheld": 95,
-    "topics_published": 17,
+    "segments_captured": 125,
+    "segments_transcribed": 114,
+    "editor_attempts": 111,
+    "editor_withheld": 96,
+    "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:19:28.888041+00:00"
+    "last_audio_at": "2026-12-21T18:19:48.033250+00:00"
   }
 }
