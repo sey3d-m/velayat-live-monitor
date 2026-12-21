@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50837444668",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "50855460790",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
-  "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T17:10:02.364356+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره پیشی‌گرفتن مخالفان در سیاست با تهدید و اموال",
-      "summary": "در این بخش کارشناس استدلال می‌کند که مخالفان با استفاده از اموال و تهدید، افراد را از صحنه خارج کردند. سپس این پرسش مطرح می‌شود که کدام‌یک از آنان توانستند در سیاست بر اساس ارزش‌ها پیشی بگیرند و در پایان پاسخ داده می‌شود که هیچ‌کدام موفق به این کار نشدند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50837444668-122",
-      "sequence": 122,
-      "updated_at": "2026-12-21T16:49:02.633180+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره فرازی از دعا در باب درخواست خیر دنیا و آخرت",
-      "summary": "در این بخش، کارشناس به قرائت و بررسی بخشی از یک دعای منقول می‌پردازد. به گفته وی، در این عبارت بر درخواست جمیع خیر دنیا و آخرت و دفع شرور تأکید شده و گوینده مفاهیم این فراز را به عنوان نمونه‌ای از خواسته‌های دعا‌کننده شرح می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50837444668-137",
-      "sequence": 137,
-      "updated_at": "2026-12-21T16:54:57.721003+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره مناجات و درخواست از خدا در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس درباره مناجات و درخواست از خدا استدلال می‌کند که انسان باید تنها از خداوند مسئلت کند و سراغ دیگران نرود. او به فرازهایی از دعا درباره عطا کردن خدا به درخواست‌کنندگان و حتی کسانی که درخواست نمی‌کنند استناد کرده و خود را در زمره این گروه توصیف می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50837444668-145",
-      "sequence": 145,
-      "updated_at": "2026-12-21T16:58:16.252460+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره بالاترین خیر دنیا و ضامن آخرت به نقل از کارشناس",
-      "summary": "در این بخش کارشناس ادعا می‌کند که بالاترین خیر در دنیا که آخرت را نیز تضمین می‌کند، تبعیت قطعی از قرآن، رسول خدا و اهل‌بیت است و در این زمینه استدلال‌هایی مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50837444668-157",
-      "sequence": 157,
-      "updated_at": "2026-12-21T17:02:59.591052+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی قاعده فقهی تقدم مهم بر مهم‌تر در سخنان کارشناس",
-      "summary": "در این بخش، کارشناس درباره قربانی کردن منافع و خیرات برای امور مهم‌تر استدلال می‌کند. به گفته وی، بر اساس قاعده فقهی تقدم مهم بر مهم‌تر، حتی اگر حداقل معاش یا معاد نیز در خطر باشد، انسان باید مهم را فدای مهم‌تر کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50837444668-169",
-      "sequence": 169,
-      "updated_at": "2026-12-21T17:07:49.327021+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-21T17:15:19.781993+00:00",
+  "updated_at": "2026-12-21T17:30:00.000269+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 164,
-    "editor_attempts": 149,
-    "editor_withheld": 140,
-    "topics_published": 15,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T17:09:52.435974+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
