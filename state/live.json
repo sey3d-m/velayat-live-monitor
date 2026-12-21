@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:12:20.964784+00:00",
+  "updated_at": "2026-12-21T18:12:45.567811+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50855460790-44",
-      "sequence": 44,
-      "updated_at": "2026-12-21T17:48:03.706547+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره الفاظ روایات فضائل امیرالمومنین",
       "summary": "در این بخش درباره الفاظ و تعابیر به کار رفته در روایات مربوط به فضائل امیرالمومنین علیه‌السلام پرسش مطرح شد. به گفته کارشناس، در منابع شیعی برخی روایات با تعابیر خاصی نقل شده و به عنوان نمونه به روایتی با عبارت «افضلکم» اشاره کرد که برتری افراد را مطرح می‌کند.",
@@ -69,16 +56,28 @@
       "sequence": 94,
       "updated_at": "2026-12-21T18:07:54.956553+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تعریف نفاق و تفاوت آن با اشتباه در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس درباره تفاوت میان خطای تکرارشونده و نفاق استدلال می‌کند. به گفته کارشناس، اگر کسی اشتباهی را تکرار کند اما باطناً مؤمن باشد، این امر نفاق محسوب نمی‌شود؛ زیرا نفاق واقعی به گفته وی مختص کسی است که ظاهرش مسلمانی و باطنش کفر است و حالت ادعا‌شده در این گفتار برعکس این است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50855460790-106",
+      "sequence": 106,
+      "updated_at": "2026-12-21T18:12:45.567790+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 95,
-    "editor_attempts": 92,
-    "editor_withheld": 80,
-    "topics_published": 14,
+    "segments_captured": 107,
+    "segments_transcribed": 96,
+    "editor_attempts": 93,
+    "editor_withheld": 81,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:12:17.340945+00:00"
+    "last_audio_at": "2026-12-21T18:12:35.576818+00:00"
   }
 }
