@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:48:34.994662+00:00",
+  "updated_at": "2026-12-21T16:49:02.633203+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره اعتقادات اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50837444668-32",
-      "sequence": 32,
-      "updated_at": "2026-12-21T16:13:04.038154+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره مراجعه مراجع به امیرالمؤمنین برای کسب علم",
       "summary": "در این بخش، کارشناس ادعا می‌کند که برخی مراجع تقلید برای کسب علم و تکلیف نزد امیرالمؤمنین زانو زده‌اند و این موضوع در منابع فریقین وجود دارد؛ وی استدلال می‌کند که این افراد از علوم حضرت استفاده می‌کرده‌اند.",
@@ -70,16 +57,28 @@
       "sequence": 110,
       "updated_at": "2026-12-21T16:44:18.789877+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره پیشی‌گرفتن مخالفان در سیاست با تهدید و اموال",
+      "summary": "در این بخش کارشناس استدلال می‌کند که مخالفان با استفاده از اموال و تهدید، افراد را از صحنه خارج کردند. سپس این پرسش مطرح می‌شود که کدام‌یک از آنان توانستند در سیاست بر اساس ارزش‌ها پیشی بگیرند و در پایان پاسخ داده می‌شود که هیچ‌کدام موفق به این کار نشدند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50837444668-122",
+      "sequence": 122,
+      "updated_at": "2026-12-21T16:49:02.633180+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 116,
-    "editor_attempts": 109,
-    "editor_withheld": 104,
-    "topics_published": 10,
+    "segments_captured": 123,
+    "segments_transcribed": 117,
+    "editor_attempts": 110,
+    "editor_withheld": 105,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:48:32.128771+00:00"
+    "last_audio_at": "2026-12-21T16:48:56.372854+00:00"
   }
 }
