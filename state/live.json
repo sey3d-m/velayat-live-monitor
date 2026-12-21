@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:12:38.471089+00:00",
+  "updated_at": "2026-12-21T16:13:04.038173+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «گفت‌وگوی مذاهب اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50837444668-0",
-      "sequence": 0,
-      "updated_at": "2026-12-21T16:00:20.129414+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی اعتبار روایت کتاب الغارات بر اساس تعارض با اسناد صحیح",
       "summary": "در این بخش کارشناس استدلال می‌کند که اگر مطلبی از نظر سند یا محتوا با مسلمات ثابت‌شده و اسناد صحیح در تعارض باشد، قابل قبول نخواهد بود؛ وی سپس برای بررسی اصل روایت به کتاب الغارات اشاره می‌کند.",
@@ -70,16 +57,29 @@
       "sequence": 25,
       "updated_at": "2026-12-21T16:10:18.822426+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50837444668-32",
+      "sequence": 32,
+      "updated_at": "2026-12-21T16:13:04.038154+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 32,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
-    "topics_published": 5,
+    "segments_captured": 33,
+    "segments_transcribed": 33,
+    "editor_attempts": 30,
+    "editor_withheld": 28,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:12:35.825840+00:00"
+    "last_audio_at": "2026-12-21T16:13:00.867499+00:00"
   }
 }
