@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T14:53:46.916613+00:00",
+  "updated_at": "2026-12-21T14:53:48.223644+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره سنت صله رحم در شب یلدا",
-      "summary": "در این بخش کارشناس اشاره می‌کند که در شب یلدا که بلندترین شب سال است، یک سنت حسنه میان مردم ایران وجود دارد که طی آن افراد به صله رحم پرداخته و به دیدار بزرگ‌ترها، پدربزرگ‌ها و مادربزرگ‌ها می‌روند تا این شب طولانی را در کنار هم بگذرانند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "50819063817-8",
-      "sequence": 8,
-      "updated_at": "2026-12-21T14:33:40.262343+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,14 +58,27 @@
       "sequence": 54,
       "updated_at": "2026-12-21T14:51:49.781166+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50819063817-59",
+      "sequence": 59,
+      "updated_at": "2026-12-21T14:53:48.223626+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 60,
     "segments_transcribed": 55,
     "editor_attempts": 54,
-    "editor_withheld": 52,
-    "topics_published": 5,
+    "editor_withheld": 53,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-21T14:53:42.614879+00:00"
