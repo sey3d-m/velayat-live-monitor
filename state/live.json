@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:37:53.377440+00:00",
+  "updated_at": "2026-12-21T18:38:41.920184+00:00",
   "items": [
     {
       "title": "پرسش درباره نسبت‌دادن جریان‌های نجد به مذهب حنبلی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 170,
-    "segments_transcribed": 155,
-    "editor_attempts": 148,
-    "editor_withheld": 129,
+    "segments_captured": 172,
+    "segments_transcribed": 156,
+    "editor_attempts": 149,
+    "editor_withheld": 130,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:37:48.776563+00:00"
+    "last_audio_at": "2026-12-21T18:38:37.829406+00:00"
   }
 }
