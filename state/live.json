@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:51:55.075117+00:00",
+  "updated_at": "2026-12-21T16:52:35.462871+00:00",
   "items": [
     {
       "title": "پرسش درباره مراجعه مراجع به امیرالمؤمنین برای کسب علم",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 123,
-    "editor_attempts": 116,
+    "segments_captured": 132,
+    "segments_transcribed": 124,
+    "editor_attempts": 117,
     "editor_withheld": 111,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:51:42.731242+00:00"
+    "last_audio_at": "2026-12-21T16:52:32.809646+00:00"
   }
 }
