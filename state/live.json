@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "50837444668",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T17:09:23.090142+00:00",
+  "updated_at": "2026-12-21T17:10:02.364356+00:00",
   "items": [
     {
       "title": "پرسش درباره پیشی‌گرفتن مخالفان در سیاست با تهدید و اموال",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 163,
+    "segments_captured": 175,
+    "segments_transcribed": 164,
     "editor_attempts": 149,
-    "editor_withheld": 139,
+    "editor_withheld": 140,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T17:09:20.689105+00:00"
+    "last_audio_at": "2026-12-21T17:09:52.435974+00:00"
   }
 }
