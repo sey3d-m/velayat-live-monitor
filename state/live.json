@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T15:28:57.316837+00:00",
+  "updated_at": "2026-12-21T15:29:46.379625+00:00",
   "items": [
     {
       "title": "بررسی حکم گرفتن روزه احتیاطی هنگام شک در ادا یا قضا بودن",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 148,
-    "segments_transcribed": 141,
-    "editor_attempts": 133,
+    "segments_captured": 150,
+    "segments_transcribed": 142,
+    "editor_attempts": 134,
     "editor_withheld": 129,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T15:28:55.266505+00:00"
+    "last_audio_at": "2026-12-21T15:29:43.664173+00:00"
   }
 }
