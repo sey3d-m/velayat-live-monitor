@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T17:44:20.541401+00:00",
+  "updated_at": "2026-12-21T17:44:45.082451+00:00",
   "items": [
-    {
-      "title": "پرسش درباره هدف بعثت پیامبر و جایگاه ایشان به عنوان آخرین سفیر الهی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند پیامبر اسلام را برای بیدار کردن کل جهان و هدایت به سوی حقایق فرستاده است. به گفته وی، نبی مکرم اسلام آخرین سفیر و نماینده الهی در روی زمین محسوب می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50855460790-19",
-      "sequence": 19,
-      "updated_at": "2026-12-21T17:37:56.942637+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد کارشناس به آیات سوره آل‌عمران درباره اعتصام به حبل‌الله",
       "summary": "در این بخش کارشناس با استناد به آیاتی از سوره مبارکه آل‌عمران، به دستور الهی درباره اعتصام به حبل‌الله و حفظ اتحاد میان اهل ایمان اشاره می‌کند و بر این اساس استدلال خود را مطرح می‌سازد.",
@@ -67,16 +55,28 @@
       "sequence": 35,
       "updated_at": "2026-12-21T17:44:20.541383+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی شعار قومیّت‌ها از دیدگاه کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند تأکید بر هویت‌هایی مانند کُرُد، ترک، ترکمن و بلوچ در شعارها، از دیدگاه او یک شعار غیر اسلامی است و به حقوق مسلمانان اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50855460790-36",
+      "sequence": 36,
+      "updated_at": "2026-12-21T17:44:45.082428+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 27,
-    "editor_attempts": 26,
+    "segments_captured": 37,
+    "segments_transcribed": 28,
+    "editor_attempts": 27,
     "editor_withheld": 21,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T17:44:15.737103+00:00"
+    "last_audio_at": "2026-12-21T17:44:40.871175+00:00"
   }
 }
