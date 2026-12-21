@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T17:45:21.392688+00:00",
+  "updated_at": "2026-12-21T17:45:51.930103+00:00",
   "items": [
     {
       "title": "پرسش درباره استناد کارشناس به آیات سوره آل‌عمران درباره اعتصام به حبل‌الله",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 38,
-    "segments_transcribed": 29,
-    "editor_attempts": 28,
-    "editor_withheld": 21,
+    "segments_captured": 40,
+    "segments_transcribed": 31,
+    "editor_attempts": 30,
+    "editor_withheld": 23,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T17:45:04.604100+00:00"
+    "last_audio_at": "2026-12-21T17:45:48.069465+00:00"
   }
 }
