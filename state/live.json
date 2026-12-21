@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:17:55.331174+00:00",
+  "updated_at": "2026-12-21T18:18:47.669171+00:00",
   "items": [
     {
       "title": "پرسش درباره وجود تقیه در مذاهب اسلامی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 109,
-    "editor_attempts": 106,
-    "editor_withheld": 92,
+    "segments_captured": 122,
+    "segments_transcribed": 111,
+    "editor_attempts": 108,
+    "editor_withheld": 93,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:17:49.615701+00:00"
+    "last_audio_at": "2026-12-21T18:18:39.841904+00:00"
   }
 }
