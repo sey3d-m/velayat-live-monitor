@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T17:47:42.269914+00:00",
+  "updated_at": "2026-12-21T17:48:03.706571+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال کارشناس درباره برابری نژادی و تقوا در آیات قرآن",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که آیات قرآن برابری انسان‌ها را تصریح کرده‌اند. به گفته کارشناس، در این زمینه هیچ‌گونه برتری نژادی میان عرب و عجم یا سفیدپوست و رنگین‌پوست وجود ندارد و معیار برتری تنها تقوا بیان شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50855460790-34",
-      "sequence": 34,
-      "updated_at": "2026-12-21T17:44:01.216875+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ملاک تقوا در برابر نژادپرستی دشمنان",
       "summary": "در این بخش کارشناس استدلال می‌کند که ملاک برتری تنها تقواست و مسائل قومیتی مانند فارس، عرب، ترک، کرد و بلوچ باید کنار گذاشته شود. به گفته کارشناس، آمریکا و اسرائیل به عنوان دشمنان اسلام در صدد تحقیر و ترویج این نژادپرستی هستند.",
@@ -67,16 +55,29 @@
       "sequence": 42,
       "updated_at": "2026-12-21T17:47:13.792921+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50855460790-44",
+      "sequence": 44,
+      "updated_at": "2026-12-21T17:48:03.706547+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 35,
-    "editor_attempts": 34,
-    "editor_withheld": 25,
-    "topics_published": 9,
+    "segments_captured": 45,
+    "segments_transcribed": 36,
+    "editor_attempts": 35,
+    "editor_withheld": 27,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T17:47:26.320488+00:00"
+    "last_audio_at": "2026-12-21T17:47:51.597397+00:00"
   }
 }
