@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:01:30.648665+00:00",
+  "updated_at": "2026-12-21T16:02:02.554470+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
@@ -20,16 +20,29 @@
       "sequence": 0,
       "updated_at": "2026-12-21T16:00:20.129414+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی اعتبار روایت کتاب الغارات بر اساس تعارض با اسناد صحیح",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اگر مطلبی از نظر سند یا محتوا با مسلمات ثابت‌شده و اسناد صحیح در تعارض باشد، قابل قبول نخواهد بود؛ وی سپس برای بررسی اصل روایت به کتاب الغارات اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "50837444668-3",
+      "sequence": 3,
+      "updated_at": "2026-12-21T16:02:02.554440+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 4,
-    "segments_transcribed": 4,
+    "segments_captured": 5,
+    "segments_transcribed": 5,
     "editor_attempts": 4,
-    "editor_withheld": 3,
-    "topics_published": 1,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-21T16:01:27.975492+00:00"
+    "editor_withheld": 4,
+    "topics_published": 2,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-21T16:01:53.965770+00:00"
   }
 }
