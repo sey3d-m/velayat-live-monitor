@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T17:46:23.181506+00:00",
+  "updated_at": "2026-12-21T17:46:40.979515+00:00",
   "items": [
     {
       "title": "بررسی تلاش دشمنان برای دامن زدن به درگیری‌های قبیله‌ای",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 41,
-    "segments_transcribed": 32,
-    "editor_attempts": 31,
+    "segments_captured": 42,
+    "segments_transcribed": 33,
+    "editor_attempts": 32,
     "editor_withheld": 24,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T17:46:13.261751+00:00"
+    "last_audio_at": "2026-12-21T17:46:37.523733+00:00"
   }
 }
