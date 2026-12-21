@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:43:07.248204+00:00",
+  "updated_at": "2026-12-21T16:43:56.915042+00:00",
   "items": [
     {
       "title": "بررسی سند روایت خطبه امیرالمؤمنین علیه السلام",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 102,
-    "editor_attempts": 95,
-    "editor_withheld": 90,
+    "segments_captured": 110,
+    "segments_transcribed": 104,
+    "editor_attempts": 97,
+    "editor_withheld": 92,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:43:04.242177+00:00"
+    "last_audio_at": "2026-12-21T16:43:54.196409+00:00"
   }
 }
