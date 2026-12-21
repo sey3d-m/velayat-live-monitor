@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T14:50:34.605186+00:00",
+  "updated_at": "2026-12-21T14:51:23.194693+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سنت صله رحم در شب یلدا",
@@ -62,13 +62,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 47,
-    "editor_attempts": 46,
-    "editor_withheld": 45,
+    "segments_captured": 54,
+    "segments_transcribed": 49,
+    "editor_attempts": 48,
+    "editor_withheld": 47,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T14:50:30.564677+00:00"
+    "last_audio_at": "2026-12-21T14:51:19.475664+00:00"
   }
 }
