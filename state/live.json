@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:34:19.778742+00:00",
+  "updated_at": "2026-12-21T16:34:21.167291+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50837444668-6",
-      "sequence": 6,
-      "updated_at": "2026-12-21T16:02:40.940554+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی اعتبار ابومخنف و هشام بن محمد کلبی در رجال اهل سنت",
       "summary": "در این بخش، کارشناس درباره اعتبار ابومخنف و هشام بن محمد کلبی دیدگاه‌ رجالی اهل سنت را مطرح می‌کند و استدلال می‌کند که این دو نفر از سوی علمای رجال اهل سنت تضعیف شده‌اند و بر همین اساس، روایت‌ها بر پایه رجال بررسی می‌شوند.",
@@ -69,14 +56,27 @@
       "sequence": 65,
       "updated_at": "2026-12-21T16:26:22.645004+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "50837444668-85",
+      "sequence": 85,
+      "updated_at": "2026-12-21T16:34:21.167272+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 86,
     "segments_transcribed": 80,
     "editor_attempts": 73,
-    "editor_withheld": 69,
-    "topics_published": 7,
+    "editor_withheld": 70,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-21T16:34:17.177997+00:00"
