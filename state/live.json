@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:05:31.217577+00:00",
+  "updated_at": "2026-12-21T16:05:55.173971+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
@@ -46,16 +46,28 @@
       "sequence": 6,
       "updated_at": "2026-12-21T16:02:40.940554+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی اعتبار ابومخنف و هشام بن محمد کلبی در رجال اهل سنت",
+      "summary": "در این بخش، کارشناس درباره اعتبار ابومخنف و هشام بن محمد کلبی دیدگاه‌ رجالی اهل سنت را مطرح می‌کند و استدلال می‌کند که این دو نفر از سوی علمای رجال اهل سنت تضعیف شده‌اند و بر همین اساس، روایت‌ها بر پایه رجال بررسی می‌شوند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50837444668-14",
+      "sequence": 14,
+      "updated_at": "2026-12-21T16:05:55.173946+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 14,
-    "editor_attempts": 13,
-    "editor_withheld": 12,
-    "topics_published": 3,
+    "segments_captured": 15,
+    "segments_transcribed": 15,
+    "editor_attempts": 14,
+    "editor_withheld": 13,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:05:27.637670+00:00"
+    "last_audio_at": "2026-12-21T16:05:50.087497+00:00"
   }
 }
