@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T15:07:00.418249+00:00",
+  "updated_at": "2026-12-21T15:07:23.471011+00:00",
   "items": [
     {
       "title": "پرسش درباره مکان اعتکاف در صورت پُر شدن مساجد جامع",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 93,
-    "segments_transcribed": 87,
-    "editor_attempts": 83,
+    "segments_captured": 94,
+    "segments_transcribed": 88,
+    "editor_attempts": 84,
     "editor_withheld": 80,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T15:06:54.770830+00:00"
+    "last_audio_at": "2026-12-21T15:07:18.784721+00:00"
   }
 }
