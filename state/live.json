@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T15:34:38.907507+00:00",
+  "updated_at": "2026-12-21T15:35:34.286392+00:00",
   "items": [
     {
       "title": "پرسش درباره مذمت خسیس بودن و انفاق نکردن به نزدیکان",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 162,
-    "segments_transcribed": 150,
+    "segments_captured": 164,
+    "segments_transcribed": 151,
     "editor_attempts": 138,
-    "editor_withheld": 133,
+    "editor_withheld": 134,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T15:34:36.241663+00:00"
+    "last_audio_at": "2026-12-21T15:35:19.045344+00:00"
   }
 }
