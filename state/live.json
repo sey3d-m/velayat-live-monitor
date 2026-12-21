@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:58:16.252478+00:00",
+  "updated_at": "2026-12-21T16:58:58.101145+00:00",
   "items": [
     {
       "title": "پرسش درباره علت شورش مخالفان علیه امیرالمؤمنین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 146,
-    "segments_transcribed": 135,
-    "editor_attempts": 124,
+    "segments_captured": 148,
+    "segments_transcribed": 137,
+    "editor_attempts": 125,
     "editor_withheld": 117,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:58:12.303140+00:00"
+    "last_audio_at": "2026-12-21T16:58:55.302725+00:00"
   }
 }
