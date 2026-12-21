@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T15:45:34.475523+00:00",
-  "updated_at": "2026-12-21T16:13:27.070624+00:00",
+  "updated_at": "2026-12-21T16:14:17.663923+00:00",
   "items": [
     {
       "title": "بررسی اعتبار روایت کتاب الغارات بر اساس تعارض با اسناد صحیح",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 34,
-    "editor_attempts": 31,
-    "editor_withheld": 28,
+    "segments_captured": 36,
+    "segments_transcribed": 36,
+    "editor_attempts": 33,
+    "editor_withheld": 30,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-21T16:13:24.844940+00:00"
+    "last_audio_at": "2026-12-21T16:14:14.750684+00:00"
   }
 }
