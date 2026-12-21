@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T17:50:41.459723+00:00",
+  "updated_at": "2026-12-21T17:51:32.194425+00:00",
   "items": [
     {
       "title": "بررسی شعار قومیّت‌ها از دیدگاه کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 43,
-    "editor_attempts": 41,
-    "editor_withheld": 31,
+    "segments_captured": 54,
+    "segments_transcribed": 45,
+    "editor_attempts": 43,
+    "editor_withheld": 33,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T17:50:37.913355+00:00"
+    "last_audio_at": "2026-12-21T17:51:27.153142+00:00"
   }
 }
