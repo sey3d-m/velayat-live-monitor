@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-21",
   "started_at": "2026-12-21T14:12:12.185715+00:00",
-  "updated_at": "2026-12-21T14:57:59.636647+00:00",
+  "updated_at": "2026-12-21T14:58:17.318157+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50819063817-20",
-      "sequence": 20,
-      "updated_at": "2026-12-21T14:38:33.179242+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,28 @@
       "sequence": 59,
       "updated_at": "2026-12-21T14:53:48.223626+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکم گرفتن روزه احتیاطی هنگام شک در ادا یا قضا بودن",
+      "summary": "در این بخش، کارشناس درباره شخصی که فراموش کرده روزه واجب بر عهده دارد یا خیر، استدلال می‌کند که اگر روزه احتیاطی بگیرد، این روزه به نیت واقع حساب می‌شود؛ یعنی اگر در واقع قضا داشته باشد قضا محسوب و گرنه روزه مستحبی به شمار می‌آید و این کار برای روزهای متعدد نیز قابل تکرار است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "50819063817-70",
+      "sequence": 70,
+      "updated_at": "2026-12-21T14:58:17.318135+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 65,
-    "editor_attempts": 64,
-    "editor_withheld": 62,
-    "topics_published": 6,
+    "segments_captured": 71,
+    "segments_transcribed": 66,
+    "editor_attempts": 65,
+    "editor_withheld": 63,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T14:57:42.379727+00:00"
+    "last_audio_at": "2026-12-21T14:58:07.845632+00:00"
   }
 }
