@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T18:22:16.198219+00:00",
+  "updated_at": "2026-12-22T18:22:41.019438+00:00",
   "items": [
     {
       "title": "بررسی نسبت فراوانی امت‌ها در بهشت بر اساس استدلال کارشناس",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 131,
-    "segments_transcribed": 119,
-    "editor_attempts": 111,
+    "segments_captured": 132,
+    "segments_transcribed": 120,
+    "editor_attempts": 112,
     "editor_withheld": 105,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T18:22:09.644269+00:00"
+    "last_audio_at": "2026-12-22T18:22:34.603611+00:00"
   }
 }
