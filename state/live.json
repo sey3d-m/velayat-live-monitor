@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "50855460790",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-21",
-  "started_at": "2026-12-21T17:15:19.781993+00:00",
-  "updated_at": "2026-12-21T18:40:03.909344+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره نسبت‌دادن جریان‌های نجد به مذهب حنبلی",
-      "summary": "در این بخش درباره ریشه جریان‌های سربرآورده از نجد عربستان و غلبه آن‌ها بر حرمین مکی و مدنی گفت‌وگو شد. کارشناس استدلال می‌کند که این گروه‌ها همواره خود را به مذهب حنابله منسوب می‌کردند، اما در این زمینه به شواهد و اعتقادات پیروان این مذهب استناد می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50855460790-124",
-      "sequence": 124,
-      "updated_at": "2026-12-21T18:20:00.318915+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد به کتاب‌های تاریخی درباره کشتار مردم",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که کشتار مردم در برخی منابع تاریخی از جمله کتاب‌های «الفتوحات الاسلامیه» و «خلاصة الکلام فی بیان امراء البلد الحرام» نقل شده است و به گفته وی، این آثار به بررسی عملکرد وهابیت و میزان تلفات مردم می‌پردازند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "50855460790-127",
-      "sequence": 127,
-      "updated_at": "2026-12-21T18:21:14.478443+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی دیدگاه امام جواد درباره قیام و لزوم داشتن زمینه",
-      "summary": "در این بخش کارشناس استدلال می‌کند که امامان با اصل قیام مخالفتی ندارند، اما تأکید می‌کنند که هر قیام باید دارای زمینه مناسب باشد و مردم نیز باید حقیقت ولایت را شناخته و مطیع امر مولای خود باشند تا خون‌ها به هدر نرود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.82,
-      "id": "50855460790-161",
-      "sequence": 161,
-      "updated_at": "2026-12-21T18:34:43.328945+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد به قیام زید بن علی و دیدگاه او درباره امام صادق",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برخی افراد، حقیقت ولایت را میراثی شخصی می‌پنداشتند و به قیام زید بن علی استناد می‌کردند؛ در حالی که به گفته کارشناس، زید بن علی اعتقاد به امامت امام صادق داشت، عالمی آگاه بود و بنا داشت پس از پیروزی قیام، امر حکومت را به امام صادق تسلیم کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "50855460790-162",
-      "sequence": 162,
-      "updated_at": "2026-12-21T18:35:13.991106+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "50855460790-163",
-      "sequence": 163,
-      "updated_at": "2026-12-21T18:35:31.156196+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "51079272768",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-22",
+  "started_at": "2026-12-22T14:14:55.618179+00:00",
+  "updated_at": "2026-12-22T14:30:00.000319+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 159,
-    "editor_attempts": 151,
-    "editor_withheld": 133,
-    "topics_published": 22,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-21T18:39:51.880415+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
