@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:56:15.437949+00:00",
+  "updated_at": "2026-12-22T17:57:05.091413+00:00",
   "items": [
     {
       "title": "بررسی تطبیق زمانی بیعت رضوان و سوره فتح",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 58,
-    "editor_attempts": 54,
-    "editor_withheld": 49,
+    "segments_captured": 68,
+    "segments_transcribed": 60,
+    "editor_attempts": 56,
+    "editor_withheld": 51,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:56:11.360492+00:00"
+    "last_audio_at": "2026-12-22T17:57:00.379144+00:00"
   }
 }
