@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "51099656234",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T17:09:34.536238+00:00",
+  "updated_at": "2026-12-22T17:10:12.765890+00:00",
   "items": [
     {
       "title": "بررسی نامه‌های امام علی به فرماندهان و والیان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 162,
-    "editor_attempts": 154,
+    "segments_captured": 175,
+    "segments_transcribed": 163,
+    "editor_attempts": 155,
     "editor_withheld": 147,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:09:29.704691+00:00"
+    "last_audio_at": "2026-12-22T17:09:55.123346+00:00"
   }
 }
