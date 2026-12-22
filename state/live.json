@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:52:16.413220+00:00",
+  "updated_at": "2026-12-22T17:52:47.660512+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51120072547-16",
-      "sequence": 16,
-      "updated_at": "2026-12-22T17:36:44.589387+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی تطبیق زمانی بیعت رضوان و سوره فتح",
       "summary": "در این بخش کارشناس استدلال می‌کند که زمان جنگ تبوک در سال نهم بوده، در حالی که بیعت رضوان در سال ششم و قبل از آن رخ داده است. به گفته وی، آیه مربوط به بیعت رضوان یعنی «لقد رضی الله عن المؤمنین اذ یبایعون» در همین زمینه نازل شده است.",
@@ -69,16 +56,28 @@
       "sequence": 47,
       "updated_at": "2026-12-22T17:49:15.876427+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد به آیه رضی‌الله عنهم برای اثبات فضیلت صحابه",
+      "summary": "در این بخش، کارشناس به طرح پرسشی پیرامون آیه «رضی‌الله عنهم» می‌پردازد و اشاره می‌کند که به گفته مطرح‌شده، این آیه دلالت بر افتخار تمام صحابه دارد؛ اما شماره آیه در متن مشخص نشده و بررسی آن به بخش دیگری از سوره موکول می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51120072547-56",
+      "sequence": 56,
+      "updated_at": "2026-12-22T17:52:47.660491+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 48,
-    "editor_attempts": 44,
-    "editor_withheld": 40,
-    "topics_published": 8,
+    "segments_captured": 57,
+    "segments_transcribed": 49,
+    "editor_attempts": 45,
+    "editor_withheld": 41,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:52:10.976735+00:00"
+    "last_audio_at": "2026-12-22T17:52:33.952340+00:00"
   }
 }
