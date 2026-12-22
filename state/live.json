@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "51120072547",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:34:39.687206+00:00",
-  "items": [],
+  "updated_at": "2026-12-22T17:34:49.197262+00:00",
+  "items": [
+    {
+      "title": "بررسی شعر خوانی درباره فضائل و نام علی",
+      "summary": "در این بخش کارشناس با استناد به ابیاتی شعری مطرح می‌کند که نام علی بر لوح سینه نقش بسته و دل به بام او پر زده است؛ همچنین در ادامه به دام افتادن آهوی قلب و غلامی علی اشاره کرده و نتیجه می‌گیرد که او امام و صاحب جام است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "51120072547-11",
+      "sequence": 11,
+      "updated_at": "2026-12-22T17:34:49.197242+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 12,
     "segments_transcribed": 4,
     "editor_attempts": 3,
-    "editor_withheld": 2,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
+    "editor_withheld": 3,
+    "topics_published": 1,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
     "last_audio_at": "2026-12-22T17:34:35.559829+00:00"
   }
 }
