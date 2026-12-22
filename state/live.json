@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T18:21:57.279727+00:00",
+  "updated_at": "2026-12-22T18:22:16.198219+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استناد به آیه رضی‌الله عنهم برای اثبات فضیلت صحابه",
-      "summary": "در این بخش، کارشناس به طرح پرسشی پیرامون آیه «رضی‌الله عنهم» می‌پردازد و اشاره می‌کند که به گفته مطرح‌شده، این آیه دلالت بر افتخار تمام صحابه دارد؛ اما شماره آیه در متن مشخص نشده و بررسی آن به بخش دیگری از سوره موکول می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51120072547-56",
-      "sequence": 56,
-      "updated_at": "2026-12-22T17:52:47.660491+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نسبت فراوانی امت‌ها در بهشت بر اساس استدلال کارشناس",
       "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس گفتار مطرح‌شده، تعداد افراد اصلاح‌شده از امت‌های پیشین در بهشت بسیار زیاد است، اما در ابطه با امت آخرالزمان با استناد به عبارت ذکرشده بیان می‌شود که عده کمتری از آنان در زمره آخرین افراد خواهند بود.",
@@ -69,16 +57,29 @@
       "sequence": 128,
       "updated_at": "2026-12-22T18:21:38.512301+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51120072547-130",
+      "sequence": 130,
+      "updated_at": "2026-12-22T18:22:16.198198+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 118,
-    "editor_attempts": 110,
-    "editor_withheld": 103,
-    "topics_published": 13,
+    "segments_captured": 131,
+    "segments_transcribed": 119,
+    "editor_attempts": 111,
+    "editor_withheld": 105,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T18:21:51.153131+00:00"
+    "last_audio_at": "2026-12-22T18:22:09.644269+00:00"
   }
 }
