@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T14:14:55.618179+00:00",
-  "updated_at": "2026-12-22T14:53:57.361269+00:00",
+  "updated_at": "2026-12-22T14:54:24.007440+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره شب ولادت امیرالمؤمنین در شبکه ولایت",
@@ -46,16 +46,28 @@
       "sequence": 39,
       "updated_at": "2026-12-22T14:46:00.541600+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره کیفیت نماز خواندن بر اساس احادیث شبکه ولایت",
+      "summary": "در این بخش، کارشناس به طرح پرسش درباره نحوه نماز خواندن فردی اشاره می‌کند که کیفیت نماز خود را تغییر داده بود. به گفته کارشناس، فرد مذکور در پاسخ به دلیل این تغییر اعلام کرده است که پس از شنیدن احادیث از اساتید شبکه ولایت، متوجه شده است که نماز باید به شکل خاصی اقامه شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51079272768-60",
+      "sequence": 60,
+      "updated_at": "2026-12-22T14:54:24.007417+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 42,
-    "editor_attempts": 35,
-    "editor_withheld": 34,
-    "topics_published": 3,
+    "segments_captured": 61,
+    "segments_transcribed": 43,
+    "editor_attempts": 36,
+    "editor_withheld": 35,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T14:53:53.456000+00:00"
+    "last_audio_at": "2026-12-22T14:54:18.238115+00:00"
   }
 }
