@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:49:30.736902+00:00",
+  "updated_at": "2026-12-22T16:50:07.499932+00:00",
   "items": [
-    {
-      "title": "پرسش درباره جمع میان حکومت و زهد در سیره امام علی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که امیرالمؤمنین با وجود داشتن صفات متضاد، هم حاکم بود و هم در اوج زهد زندگی می‌کرد. به گفته وی، تاریخ حاکمان زاهد زیادی دیده است، اما حکومت هم‌زمان با اوج زهد ویژگی خاصی است که در مدینه با جود و بخشش همراه بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51099656234-36",
-      "sequence": 36,
-      "updated_at": "2026-12-22T16:14:53.138033+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای کارشناس درباره نقش امام علی در فتنه خوارج",
       "summary": "در این بخش، کارشناس استدلال می‌کند که پس از بازگشت برخی از افراد از جنگ با خوارج، کسانی چون ابن‌ملجم باقی ماندند. به گفته وی، حضرت علی (ع) با این افراد جنگیده و اشاره کرده است که خود او چشم فتنه را از کاسه درآورده است؛ این ادعا به عنوان سخنان کارشناس مطرح شد.",
@@ -68,16 +56,29 @@
       "sequence": 78,
       "updated_at": "2026-12-22T16:31:42.876716+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51099656234-124",
+      "sequence": 124,
+      "updated_at": "2026-12-22T16:50:07.499909+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 112,
-    "editor_attempts": 108,
-    "editor_withheld": 103,
-    "topics_published": 12,
+    "segments_captured": 125,
+    "segments_transcribed": 113,
+    "editor_attempts": 109,
+    "editor_withheld": 104,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:49:28.838637+00:00"
+    "last_audio_at": "2026-12-22T16:49:53.297684+00:00"
   }
 }
