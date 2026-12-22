@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:55:10.277787+00:00",
+  "updated_at": "2026-12-22T16:55:54.880055+00:00",
   "items": [
     {
       "title": "بررسی ادعای کارشناس درباره نقش امام علی در فتنه خوارج",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 126,
-    "editor_attempts": 122,
-    "editor_withheld": 116,
+    "segments_captured": 140,
+    "segments_transcribed": 128,
+    "editor_attempts": 124,
+    "editor_withheld": 118,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:55:07.921417+00:00"
+    "last_audio_at": "2026-12-22T16:55:51.547169+00:00"
   }
 }
