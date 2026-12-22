@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T14:14:55.618179+00:00",
-  "updated_at": "2026-12-22T14:53:09.198831+00:00",
+  "updated_at": "2026-12-22T14:53:57.361269+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره شب ولادت امیرالمؤمنین در شبکه ولایت",
@@ -49,13 +49,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 40,
-    "editor_attempts": 33,
-    "editor_withheld": 32,
+    "segments_captured": 60,
+    "segments_transcribed": 42,
+    "editor_attempts": 35,
+    "editor_withheld": 34,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T14:53:05.195757+00:00"
+    "last_audio_at": "2026-12-22T14:53:53.456000+00:00"
   }
 }
