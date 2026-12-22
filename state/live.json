@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T18:18:44.851471+00:00",
+  "updated_at": "2026-12-22T18:18:50.195750+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تطبیق تاریخی و نزول آیه در جنگ تبوک",
-      "summary": "در این بخش، کارشناس درباره اشکال مطرح‌شده پیرامون آیات پیشین توضیح می‌دهد و ادعا می‌کند که آیه مورد بحث مربوط به سال نهم و جنگ تبوک است و این تطبیق تاریخی را تأیید می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51120072547-39",
-      "sequence": 39,
-      "updated_at": "2026-12-22T17:45:59.745956+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,14 +56,27 @@
       "sequence": 118,
       "updated_at": "2026-12-22T18:17:37.191694+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51120072547-121",
+      "sequence": 121,
+      "updated_at": "2026-12-22T18:18:50.195728+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 122,
     "segments_transcribed": 110,
     "editor_attempts": 103,
-    "editor_withheld": 96,
-    "topics_published": 11,
+    "editor_withheld": 97,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-22T18:18:39.704019+00:00"
