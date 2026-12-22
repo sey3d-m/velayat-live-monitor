@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:02:27.652282+00:00",
+  "updated_at": "2026-12-22T16:02:50.436678+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زیارت",
@@ -33,16 +33,29 @@
       "sequence": 3,
       "updated_at": "2026-12-22T16:01:38.010547+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نام‌گذاری و معنای رجب‌الاصب در سخنان کارشناس",
+      "summary": "در این بخش از گفت‌وگو، کارشناس به طرح نام‌های ماه رجب اشاره می‌کند و توضیح می‌دهد که یکی از این اسامی رجب‌الاصب است که به معنای ماه ریزش رحمت الهی دانسته می‌شود؛ این مطلب صرفاً بر اساس ادعای مطرح‌شده در برنامه گزارش می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "51099656234-6",
+      "sequence": 6,
+      "updated_at": "2026-12-22T16:02:50.436657+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 6,
-    "editor_attempts": 6,
-    "editor_withheld": 5,
-    "topics_published": 2,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-22T16:02:16.474464+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 7,
+    "editor_attempts": 7,
+    "editor_withheld": 7,
+    "topics_published": 3,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-22T16:02:40.729876+00:00"
   }
 }
