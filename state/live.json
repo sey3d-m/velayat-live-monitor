@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:38:40.686708+00:00",
+  "updated_at": "2026-12-22T17:39:38.868727+00:00",
   "items": [
     {
       "title": "بررسی شعر خوانی درباره فضائل و نام علی",
@@ -62,13 +62,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 14,
-    "editor_attempts": 13,
-    "editor_withheld": 12,
+    "segments_captured": 24,
+    "segments_transcribed": 16,
+    "editor_attempts": 15,
+    "editor_withheld": 14,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:38:35.580570+00:00"
+    "last_audio_at": "2026-12-22T17:39:25.353749+00:00"
   }
 }
