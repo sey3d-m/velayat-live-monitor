@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:42:42.729116+00:00",
+  "updated_at": "2026-12-22T17:43:06.831442+00:00",
   "items": [
     {
       "title": "بررسی شعر خوانی درباره فضائل و نام علی",
@@ -59,16 +59,28 @@
       "sequence": 16,
       "updated_at": "2026-12-22T17:36:44.589387+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تطبیق زمانی بیعت رضوان و سوره فتح",
+      "summary": "در این بخش کارشناس استدلال می‌کند که زمان جنگ تبوک در سال نهم بوده، در حالی که بیعت رضوان در سال ششم و قبل از آن رخ داده است. به گفته وی، آیه مربوط به بیعت رضوان یعنی «لقد رضی الله عن المؤمنین اذ یبایعون» در همین زمینه نازل شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51120072547-32",
+      "sequence": 32,
+      "updated_at": "2026-12-22T17:43:06.831426+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 24,
-    "editor_attempts": 22,
-    "editor_withheld": 21,
-    "topics_published": 4,
+    "segments_captured": 33,
+    "segments_transcribed": 25,
+    "editor_attempts": 23,
+    "editor_withheld": 22,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:42:36.666324+00:00"
+    "last_audio_at": "2026-12-22T17:43:01.240556+00:00"
   }
 }
