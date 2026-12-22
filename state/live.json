@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T14:14:55.618179+00:00",
-  "updated_at": "2026-12-22T15:13:55.616292+00:00",
+  "updated_at": "2026-12-22T15:14:45.012647+00:00",
   "items": [
     {
       "title": "پرسش درباره کیفیت نماز خواندن بر اساس احادیث شبکه ولایت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 85,
-    "editor_attempts": 76,
-    "editor_withheld": 72,
+    "segments_captured": 112,
+    "segments_transcribed": 87,
+    "editor_attempts": 78,
+    "editor_withheld": 74,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T15:13:51.456209+00:00"
+    "last_audio_at": "2026-12-22T15:14:40.458869+00:00"
   }
 }
