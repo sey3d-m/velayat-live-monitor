@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T17:08:42.551346+00:00",
+  "updated_at": "2026-12-22T17:09:32.178237+00:00",
   "items": [
     {
       "title": "بررسی شهادت برادران یکی از اصحاب امیرالمؤمنین (ع)",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 172,
-    "segments_transcribed": 160,
-    "editor_attempts": 153,
-    "editor_withheld": 146,
+    "segments_captured": 174,
+    "segments_transcribed": 162,
+    "editor_attempts": 154,
+    "editor_withheld": 147,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:08:40.210041+00:00"
+    "last_audio_at": "2026-12-22T17:09:29.704691+00:00"
   }
 }
