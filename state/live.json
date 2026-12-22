@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:15:55.692416+00:00",
+  "updated_at": "2026-12-22T16:16:41.473932+00:00",
   "items": [
     {
       "title": "پرسش درباره کنار گذاشتن کینه‌ها به احترام ماه رجب",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 40,
-    "editor_attempts": 39,
-    "editor_withheld": 35,
+    "segments_captured": 42,
+    "segments_transcribed": 41,
+    "editor_attempts": 40,
+    "editor_withheld": 37,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:15:52.619644+00:00"
+    "last_audio_at": "2026-12-22T16:16:40.252463+00:00"
   }
 }
