@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:44:03.671046+00:00",
+  "updated_at": "2026-12-22T16:44:47.223701+00:00",
   "items": [
     {
       "title": "پرسش درباره جمع میان حکومت و زهد در سیره امام علی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 98,
-    "editor_attempts": 96,
-    "editor_withheld": 90,
+    "segments_captured": 112,
+    "segments_transcribed": 100,
+    "editor_attempts": 98,
+    "editor_withheld": 92,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:43:54.669979+00:00"
+    "last_audio_at": "2026-12-22T16:44:44.389587+00:00"
   }
 }
