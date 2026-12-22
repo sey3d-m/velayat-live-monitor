@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:14:53.138057+00:00",
+  "updated_at": "2026-12-22T16:15:10.627989+00:00",
   "items": [
     {
       "title": "بررسی معنای لغوی رجب المرجب و دلیل تعظیم آن در عصر جاهلیت",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 37,
-    "segments_transcribed": 37,
-    "editor_attempts": 36,
+    "segments_captured": 38,
+    "segments_transcribed": 38,
+    "editor_attempts": 37,
     "editor_withheld": 34,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:14:43.436427+00:00"
+    "last_audio_at": "2026-12-22T16:15:07.706303+00:00"
   }
 }
