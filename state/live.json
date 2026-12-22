@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T14:14:55.618179+00:00",
-  "updated_at": "2026-12-22T15:31:31.884492+00:00",
+  "updated_at": "2026-12-22T15:32:27.123492+00:00",
   "items": [
     {
       "title": "پرسش درباره نحوه دستیابی به نهج‌البلاغه در خاطره تشرف",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 122,
-    "editor_attempts": 111,
-    "editor_withheld": 107,
+    "segments_captured": 156,
+    "segments_transcribed": 124,
+    "editor_attempts": 113,
+    "editor_withheld": 109,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T15:31:26.848225+00:00"
+    "last_audio_at": "2026-12-22T15:32:15.902591+00:00"
   }
 }
