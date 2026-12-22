@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T18:29:03.284098+00:00",
+  "updated_at": "2026-12-22T18:29:46.734833+00:00",
   "items": [
     {
       "title": "بررسی استدلال کارشناس درباره زیرکی ملکه سبا بر اساس آیات قرآن",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 148,
+    "segments_captured": 150,
     "segments_transcribed": 130,
     "editor_attempts": 121,
     "editor_withheld": 115,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T18:29:03.221426+00:00"
+    "last_audio_at": "2026-12-22T18:29:46.674272+00:00"
   }
 }
