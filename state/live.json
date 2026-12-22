@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:44:20.878657+00:00",
+  "updated_at": "2026-12-22T17:44:22.671538+00:00",
   "items": [
-    {
-      "title": "بررسی شعر خوانی درباره فضائل و نام علی",
-      "summary": "در این بخش کارشناس با استناد به ابیاتی شعری مطرح می‌کند که نام علی بر لوح سینه نقش بسته و دل به بام او پر زده است؛ همچنین در ادامه به دام افتادن آهوی قلب و غلامی علی اشاره کرده و نتیجه می‌گیرد که او امام و صاحب جام است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "editor_mode": "audio_grounded_topic",
-      "id": "51120072547-11",
-      "sequence": 11,
-      "updated_at": "2026-12-22T17:34:49.197242+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,6 +58,18 @@
       "sequence": 32,
       "updated_at": "2026-12-22T17:43:06.831426+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی قید زمانی اعلام رضایت در آیه شجرة",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اعلام رضایت در آیه به یک زمان خاص یعنی ماجرای تحت‌الشجره مقید شده است و این رضایت را محدود به همان بازه زمانی می‌داند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51120072547-35",
+      "sequence": 35,
+      "updated_at": "2026-12-22T17:44:22.671518+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -78,7 +77,7 @@
     "segments_transcribed": 28,
     "editor_attempts": 25,
     "editor_withheld": 23,
-    "topics_published": 5,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-22T17:44:15.364278+00:00"
