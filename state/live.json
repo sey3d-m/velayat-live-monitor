@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:22:21.846056+00:00",
+  "updated_at": "2026-12-22T16:22:52.159773+00:00",
   "items": [
-    {
-      "title": "بررسی مسابقه ارادت به امیرالمؤمنین (ع) در تاریخ",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در طول تاریخ مسابقه‌ای میان نویسندگان، شعرا و ارادتمندان برای ابراز ارادت و سبقت در محبت به امیرالمؤمنین (ع) و مولود کعبه وجود داشته است و هر کسی به گونه‌ای در این زمینه تلاش می‌کرده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51099656234-23",
-      "sequence": 23,
-      "updated_at": "2026-12-22T16:09:38.260895+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 48,
       "updated_at": "2026-12-22T16:19:34.124052+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نامه‌های امام علی به فرماندهان و والیان",
+      "summary": "در این بخش کارشناس استدلال می‌کند که ترجمه برخی از کتاب‌ها به دستور انجام شده که یک جلد آن با عنوان علی و اعلامیه جهانی حقوق بشر مطرح شده است؛ به گفته کارشناس، این عنوان به نامه‌ها و استانداردهای امام علی (ع) به والیان و فرماندهان نظامی اشاره دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51099656234-56",
+      "sequence": 56,
+      "updated_at": "2026-12-22T16:22:52.159749+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 55,
-    "editor_attempts": 53,
-    "editor_withheld": 48,
-    "topics_published": 10,
+    "segments_captured": 57,
+    "segments_transcribed": 56,
+    "editor_attempts": 54,
+    "editor_withheld": 49,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:22:17.949068+00:00"
+    "last_audio_at": "2026-12-22T16:22:43.438461+00:00"
   }
 }
