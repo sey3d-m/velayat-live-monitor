@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T14:14:55.618179+00:00",
-  "updated_at": "2026-12-22T15:06:46.476060+00:00",
+  "updated_at": "2026-12-22T15:07:13.221796+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51079272768-18",
-      "sequence": 18,
-      "updated_at": "2026-12-22T14:37:37.373045+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره زیارت",
       "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 86,
       "updated_at": "2026-12-22T15:04:50.627490+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی چگونگی الگوگیری از دستورهای دینی برای زندگی اجتماعی و اقتصادی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که پس از پیامبر اسلام، کامل‌ترین نمونه برای الگوبرداری و استخراج برنامه‌های زندگی دینی، اجتماعی و اقتصادی از معارف الهی ارائه شده است. به گفته وی، این الگو جامع‌ترین برنامه‌ها را برای اداره شئون مختلف زندگی به دست می‌دهد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51079272768-92",
+      "sequence": 92,
+      "updated_at": "2026-12-22T15:07:13.221772+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 67,
-    "editor_attempts": 58,
-    "editor_withheld": 55,
-    "topics_published": 6,
+    "segments_captured": 93,
+    "segments_transcribed": 68,
+    "editor_attempts": 59,
+    "editor_withheld": 56,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T15:06:42.556248+00:00"
+    "last_audio_at": "2026-12-22T15:07:07.312922+00:00"
   }
 }
