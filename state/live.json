@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:31:10.268744+00:00",
+  "updated_at": "2026-12-22T16:31:42.876738+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51099656234-25",
-      "sequence": 25,
-      "updated_at": "2026-12-22T16:10:47.692849+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره جمع میان حکومت و زهد در سیره امام علی",
       "summary": "در این بخش کارشناس استدلال می‌کند که امیرالمؤمنین با وجود داشتن صفات متضاد، هم حاکم بود و هم در اوج زهد زندگی می‌کرد. به گفته وی، تاریخ حاکمان زاهد زیادی دیده است، اما حکومت هم‌زمان با اوج زهد ویژگی خاصی است که در مدینه با جود و بخشش همراه بود.",
@@ -68,16 +55,29 @@
       "sequence": 56,
       "updated_at": "2026-12-22T16:22:52.159749+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51099656234-78",
+      "sequence": 78,
+      "updated_at": "2026-12-22T16:31:42.876716+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 76,
-    "editor_attempts": 74,
-    "editor_withheld": 68,
-    "topics_published": 11,
+    "segments_captured": 79,
+    "segments_transcribed": 77,
+    "editor_attempts": 75,
+    "editor_withheld": 70,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:31:07.064740+00:00"
+    "last_audio_at": "2026-12-22T16:31:32.750279+00:00"
   }
 }
