@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T17:47:31.377792+00:00",
+  "updated_at": "2026-12-22T17:48:30.768099+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تبریک مناسبت و شب میلاد امام علی (ع)",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 36,
-    "editor_attempts": 33,
-    "editor_withheld": 29,
+    "segments_captured": 46,
+    "segments_transcribed": 38,
+    "editor_attempts": 35,
+    "editor_withheld": 31,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T17:47:25.258976+00:00"
+    "last_audio_at": "2026-12-22T17:48:15.324770+00:00"
   }
 }
