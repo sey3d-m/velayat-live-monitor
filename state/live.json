@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T14:14:55.618179+00:00",
-  "updated_at": "2026-12-22T15:11:34.607089+00:00",
+  "updated_at": "2026-12-22T15:11:36.466200+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51079272768-39",
-      "sequence": 39,
-      "updated_at": "2026-12-22T14:46:00.541600+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره کیفیت نماز خواندن بر اساس احادیث شبکه ولایت",
       "summary": "در این بخش، کارشناس به طرح پرسش درباره نحوه نماز خواندن فردی اشاره می‌کند که کیفیت نماز خود را تغییر داده بود. به گفته کارشناس، فرد مذکور در پاسخ به دلیل این تغییر اعلام کرده است که پس از شنیدن احادیث از اساتید شبکه ولایت، متوجه شده است که نماز باید به شکل خاصی اقامه شود.",
@@ -69,14 +56,27 @@
       "sequence": 92,
       "updated_at": "2026-12-22T15:07:13.221772+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره تربیت و اخلاق",
+      "summary": "در این بخش از برنامه، موضوع «تربیت و اخلاق» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51079272768-103",
+      "sequence": 103,
+      "updated_at": "2026-12-22T15:11:36.466180+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 104,
     "segments_transcribed": 79,
     "editor_attempts": 70,
-    "editor_withheld": 66,
-    "topics_published": 7,
+    "editor_withheld": 67,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-22T15:11:30.125471+00:00"
