@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T15:45:34.352680+00:00",
-  "updated_at": "2026-12-22T16:12:47.804065+00:00",
+  "updated_at": "2026-12-22T16:13:29.918923+00:00",
   "items": [
     {
       "title": "بررسی نام‌گذاری و معنای رجب‌الاصب در سخنان کارشناس",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 32,
-    "editor_attempts": 31,
-    "editor_withheld": 29,
+    "segments_captured": 34,
+    "segments_transcribed": 34,
+    "editor_attempts": 33,
+    "editor_withheld": 31,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T16:12:44.618177+00:00"
+    "last_audio_at": "2026-12-22T16:13:27.591148+00:00"
   }
 }
