@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-22",
   "started_at": "2026-12-22T17:14:57.926838+00:00",
-  "updated_at": "2026-12-22T18:09:01.647081+00:00",
+  "updated_at": "2026-12-22T18:09:48.945349+00:00",
   "items": [
     {
       "title": "بررسی قید زمانی اعلام رضایت در آیه شجرة",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 98,
+    "segments_captured": 100,
     "segments_transcribed": 89,
     "editor_attempts": 82,
     "editor_withheld": 77,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-22T18:08:57.777197+00:00"
+    "last_audio_at": "2026-12-22T18:09:46.658735+00:00"
   }
 }
