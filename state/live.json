@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T18:19:31.943015+00:00",
+  "updated_at": "2026-12-23T18:19:54.972352+00:00",
   "items": [
-    {
-      "title": "بررسی استناد به کلام منسوب در تسلای دل",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در سیاهی دنیا و سختی عالم، دل انسان به کلامی خاص آرام می‌گیرد. به گفته کارشناس، جمله منسوب با عبارت فمن یموت یرنی ذکر شده و نتیجه گرفته می‌شود که با تمسک به این کلام، دل انسان نمی‌لرزد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51391609588-5",
-      "sequence": 5,
-      "updated_at": "2026-12-23T17:32:25.680474+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,28 @@
       "sequence": 119,
       "updated_at": "2026-12-23T18:17:59.671239+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره چگونگی زنده‌شدن مردگان توسط حضرت ابراهیم علیه‌السلام",
+      "summary": "در این بخش کارشناس به طرح این پرسش می‌پردازد که حضرت ابراهیم (ع) با وجود مشاهده ملکوت آسمان و زمین، چگونه از خداوند درخواست کرد کیفیت زنده کردن مردگان را به او نشان دهد تا قلبش آرام گیرد؛ این مسأله بر اساس متن مطرح‌شده در گفت‌وگو بررسی شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51391609588-124",
+      "sequence": 124,
+      "updated_at": "2026-12-23T18:19:54.972330+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 117,
-    "editor_attempts": 112,
-    "editor_withheld": 109,
-    "topics_published": 5,
+    "segments_captured": 125,
+    "segments_transcribed": 118,
+    "editor_attempts": 113,
+    "editor_withheld": 110,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T18:19:28.458734+00:00"
+    "last_audio_at": "2026-12-23T18:19:48.304146+00:00"
   }
 }
