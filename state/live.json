@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T18:33:51.624842+00:00",
+  "updated_at": "2026-12-23T18:34:17.603748+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51391609588-26",
-      "sequence": 26,
-      "updated_at": "2026-12-23T17:40:43.720926+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 130,
       "updated_at": "2026-12-23T18:22:30.947703+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی زنجیره روایی و حدیث منسوب به پیامبر در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس به ذکر سلسله روات حدیثی پرداخته و آن را از طریق پدران خود تا امام حسین (ع)، امام علی (ع) و در نهایت از رسول خدا نقل می‌کند و مدعی است خداوند سبحان در آن فرموده است که کلمه لا اله الا الله حصن من است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51391609588-160",
+      "sequence": 160,
+      "updated_at": "2026-12-23T18:34:17.603728+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 160,
-    "segments_transcribed": 147,
-    "editor_attempts": 135,
-    "editor_withheld": 131,
-    "topics_published": 7,
+    "segments_captured": 161,
+    "segments_transcribed": 148,
+    "editor_attempts": 136,
+    "editor_withheld": 132,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T18:33:47.168030+00:00"
+    "last_audio_at": "2026-12-23T18:34:11.888582+00:00"
   }
 }
