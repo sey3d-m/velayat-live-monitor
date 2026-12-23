@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "status": "starting",
+  "status": "reviewing",
   "network": "velayat_farsi",
   "session": "51391609588",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T17:30:00.000284+00:00",
+  "updated_at": "2026-12-23T17:30:52.613442+00:00",
   "items": [],
   "progress": {
-    "segments_captured": 0,
-    "segments_transcribed": 0,
+    "segments_captured": 2,
+    "segments_transcribed": 1,
     "editor_attempts": 0,
     "editor_withheld": 0,
     "topics_published": 0,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": null
+    "last_audio_at": "2026-12-23T17:30:35.960016+00:00"
   }
 }
