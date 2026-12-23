@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "51353205077",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "51372421750",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-23",
-  "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T15:40:46.175326+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره حضور جناب آقای زیارتی و تلاوت قرآن در استودیو",
-      "summary": "در این بخش کارشناس برنامه به حضور جناب آقای زیارتی در استودیو برای تلاوت آیات قرآن کریم اشاره می‌کند و بیان می‌دارد که دل و جان با شنیدن آیات نورانی قرآن مصفا می‌شود و قرآن جز وصف عالی آیه ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51353205077-12",
-      "sequence": 12,
-      "updated_at": "2026-12-23T14:35:51.571404+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51353205077-24",
-      "sequence": 24,
-      "updated_at": "2026-12-23T14:40:41.491898+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره آغاز هفدهمین سال تأسیس شبکه جهانی ولایت",
-      "summary": "در این بخش کارشناس به آغاز هفدهمین سال فعالیت شبکه جهانی ولایت اشاره می‌کند و بیان می‌کند که هفده سال گذشتن از آغاز این امر خیر مدت زمان زیادی محسوب می‌شود و این شبکه اکنون وارد هفدهمین سال فعالیت خود شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51353205077-26",
-      "sequence": 26,
-      "updated_at": "2026-12-23T14:41:36.234032+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ولادت امام علی (ع) در کعبه و استدلال کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که ولادت امام علی (ع) در خانه کعبه، فضیلتی است که به گفته وی، جز ایشان برای کس دیگری ثبت نشده و این مسئله به عنوان یک حقیقت مطرح شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51353205077-68",
-      "sequence": 68,
-      "updated_at": "2026-12-23T14:58:17.535299+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
-      "summary": "در این بخش از برنامه، موضوع «گفت‌وگوی مذاهب اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51353205077-72",
-      "sequence": 72,
-      "updated_at": "2026-12-23T14:59:50.088697+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-23T15:44:57.372676+00:00",
+  "updated_at": "2026-12-23T16:00:00.000307+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 151,
-    "editor_attempts": 132,
-    "editor_withheld": 128,
-    "topics_published": 8,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T15:40:34.636493+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
