@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "51391609588",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T17:32:16.786979+00:00",
-  "items": [],
+  "updated_at": "2026-12-23T17:32:25.680496+00:00",
+  "items": [
+    {
+      "title": "بررسی استناد به کلام منسوب در تسلای دل",
+      "summary": "در این بخش کارشناس استدلال می‌کند که در سیاهی دنیا و سختی عالم، دل انسان به کلامی خاص آرام می‌گیرد. به گفته کارشناس، جمله منسوب با عبارت فمن یموت یرنی ذکر شده و نتیجه گرفته می‌شود که با تمسک به این کلام، دل انسان نمی‌لرزد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51391609588-5",
+      "sequence": 5,
+      "updated_at": "2026-12-23T17:32:25.680474+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 6,
     "segments_transcribed": 5,
     "editor_attempts": 3,
     "editor_withheld": 2,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
     "last_audio_at": "2026-12-23T17:32:14.045687+00:00"
