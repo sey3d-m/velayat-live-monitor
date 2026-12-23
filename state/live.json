@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T14:41:07.669157+00:00",
+  "updated_at": "2026-12-23T14:41:36.234054+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره سالروز ولادت امام علی (ع) در برنامه زنده",
-      "summary": "در این بخش، کارشناس به مناسبت سیزدهمین روز از ماه رجب، به طرح موضوع سالروز ولادت مولای متقیان در برنامه زنده شبکه ولایت پرداخت و این مناسبت را گرامی داشت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51353205077-7",
-      "sequence": 7,
-      "updated_at": "2026-12-23T14:33:55.092337+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,28 @@
       "sequence": 24,
       "updated_at": "2026-12-23T14:40:41.491898+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره آغاز هفدهمین سال تأسیس شبکه جهانی ولایت",
+      "summary": "در این بخش کارشناس به آغاز هفدهمین سال فعالیت شبکه جهانی ولایت اشاره می‌کند و بیان می‌کند که هفده سال گذشتن از آغاز این امر خیر مدت زمان زیادی محسوب می‌شود و این شبکه اکنون وارد هفدهمین سال فعالیت خود شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51353205077-26",
+      "sequence": 26,
+      "updated_at": "2026-12-23T14:41:36.234032+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 17,
-    "editor_attempts": 13,
-    "editor_withheld": 10,
-    "topics_published": 5,
+    "segments_captured": 27,
+    "segments_transcribed": 18,
+    "editor_attempts": 14,
+    "editor_withheld": 11,
+    "topics_published": 6,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-23T14:40:58.071401+00:00"
+    "last_audio_at": "2026-12-23T14:41:23.042063+00:00"
   }
 }
