@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T15:25:46.658693+00:00",
+  "updated_at": "2026-12-23T15:26:41.352428+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره حضور جناب آقای زیارتی و تلاوت قرآن در استودیو",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 128,
-    "editor_attempts": 111,
-    "editor_withheld": 106,
+    "segments_captured": 140,
+    "segments_transcribed": 130,
+    "editor_attempts": 113,
+    "editor_withheld": 108,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T15:25:41.567426+00:00"
+    "last_audio_at": "2026-12-23T15:26:31.511447+00:00"
   }
 }
