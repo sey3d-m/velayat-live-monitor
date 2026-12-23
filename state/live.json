@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T17:39:32.764027+00:00",
+  "updated_at": "2026-12-23T17:39:53.235344+00:00",
   "items": [
     {
       "title": "بررسی استناد به کلام منسوب در تسلای دل",
@@ -19,16 +19,29 @@
       "sequence": 5,
       "updated_at": "2026-12-23T17:32:25.680474+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51391609588-24",
+      "sequence": 24,
+      "updated_at": "2026-12-23T17:39:53.235320+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 22,
-    "editor_attempts": 19,
-    "editor_withheld": 17,
-    "topics_published": 1,
+    "segments_captured": 25,
+    "segments_transcribed": 23,
+    "editor_attempts": 20,
+    "editor_withheld": 19,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T17:39:28.463277+00:00"
+    "last_audio_at": "2026-12-23T17:39:47.167795+00:00"
   }
 }
