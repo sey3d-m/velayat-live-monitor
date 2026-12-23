@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T18:35:30.400259+00:00",
+  "updated_at": "2026-12-23T18:35:31.857777+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51391609588-90",
-      "sequence": 90,
-      "updated_at": "2026-12-23T18:06:26.086647+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره مقایسه مقام حضرت ابراهیم با مقام دیگران",
       "summary": "در این بخش، کارشناس به طرح پرسشی درباره مقایسه مقام نبوت و امامت حضرت ابراهیم (ع) با مقام شخصیتی دیگر می‌پردازد و این پرسش مطرح می‌شود که چرا مقام ذکرشده برتر از مقام حضرت ابراهیم دانسته شده است.",
@@ -69,6 +56,18 @@
       "sequence": 160,
       "updated_at": "2026-12-23T18:34:17.603728+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی معیار برتری انسان‌ها بر اساس تقوا",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که برتری افراد بر یکدیگر تنها به تقوابستگی دارد و تفاوتی میان نژادها وجود ندارد. او برای نمونه به خاطره‌ای از حضور در بیابان و نبود آب در هنگام نماز اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51391609588-163",
+      "sequence": 163,
+      "updated_at": "2026-12-23T18:35:31.857759+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 151,
     "editor_attempts": 139,
     "editor_withheld": 134,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-23T18:35:27.260115+00:00"
