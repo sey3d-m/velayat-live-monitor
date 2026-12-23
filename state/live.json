@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T15:44:57.372676+00:00",
-  "updated_at": "2026-12-23T17:07:11.936550+00:00",
+  "updated_at": "2026-12-23T17:08:01.436940+00:00",
   "items": [
     {
       "title": "بررسی مسئولیت پاسخگویی در قیامت درباره فعالیت شبکه جهانی ولایت",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 168,
-    "segments_transcribed": 155,
-    "editor_attempts": 143,
-    "editor_withheld": 140,
+    "segments_captured": 170,
+    "segments_transcribed": 157,
+    "editor_attempts": 144,
+    "editor_withheld": 141,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T17:07:02.662680+00:00"
+    "last_audio_at": "2026-12-23T17:07:52.500118+00:00"
   }
 }
