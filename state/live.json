@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T14:40:25.310912+00:00",
+  "updated_at": "2026-12-23T14:40:41.491923+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز ولادت امام علی (ع) در برنامه زنده",
@@ -57,16 +57,29 @@
       "sequence": 12,
       "updated_at": "2026-12-23T14:35:51.571404+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51353205077-24",
+      "sequence": 24,
+      "updated_at": "2026-12-23T14:40:41.491898+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 15,
-    "editor_attempts": 11,
-    "editor_withheld": 8,
-    "topics_published": 4,
+    "segments_captured": 25,
+    "segments_transcribed": 16,
+    "editor_attempts": 12,
+    "editor_withheld": 10,
+    "topics_published": 5,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-23T14:40:08.061174+00:00"
+    "last_audio_at": "2026-12-23T14:40:33.055008+00:00"
   }
 }
