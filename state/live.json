@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T18:35:31.857777+00:00",
+  "updated_at": "2026-12-23T18:36:30.987855+00:00",
   "items": [
     {
       "title": "پرسش درباره مقایسه مقام حضرت ابراهیم با مقام دیگران",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 164,
-    "segments_transcribed": 151,
-    "editor_attempts": 139,
-    "editor_withheld": 134,
+    "segments_captured": 166,
+    "segments_transcribed": 153,
+    "editor_attempts": 140,
+    "editor_withheld": 135,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T18:35:27.260115+00:00"
+    "last_audio_at": "2026-12-23T18:36:16.982396+00:00"
   }
 }
