@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T18:17:59.671261+00:00",
+  "updated_at": "2026-12-23T18:18:45.727810+00:00",
   "items": [
     {
       "title": "بررسی استناد به کلام منسوب در تسلای دل",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 113,
-    "editor_attempts": 108,
-    "editor_withheld": 106,
+    "segments_captured": 122,
+    "segments_transcribed": 115,
+    "editor_attempts": 110,
+    "editor_withheld": 107,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T18:17:48.727407+00:00"
+    "last_audio_at": "2026-12-23T18:18:38.740418+00:00"
   }
 }
