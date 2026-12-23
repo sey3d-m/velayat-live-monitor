@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "51353205077",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T14:33:53.518166+00:00",
-  "items": [],
+  "updated_at": "2026-12-23T14:33:55.092361+00:00",
+  "items": [
+    {
+      "title": "گفت‌وگو درباره سالروز ولادت امام علی (ع) در برنامه زنده",
+      "summary": "در این بخش، کارشناس به مناسبت سیزدهمین روز از ماه رجب، به طرح موضوع سالروز ولادت مولای متقیان در برنامه زنده شبکه ولایت پرداخت و این مناسبت را گرامی داشت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51353205077-7",
+      "sequence": 7,
+      "updated_at": "2026-12-23T14:33:55.092337+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 8,
     "segments_transcribed": 5,
     "editor_attempts": 4,
     "editor_withheld": 3,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-23T14:33:45.635406+00:00"
