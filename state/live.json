@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T14:35:51.571425+00:00",
+  "updated_at": "2026-12-23T14:36:23.541378+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره سالروز ولادت امام علی (ع) در برنامه زنده",
@@ -60,13 +60,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 13,
-    "segments_transcribed": 10,
-    "editor_attempts": 9,
+    "segments_captured": 14,
+    "segments_transcribed": 11,
+    "editor_attempts": 10,
     "editor_withheld": 7,
     "topics_published": 4,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
-    "last_audio_at": "2026-12-23T14:35:42.640389+00:00"
+    "last_audio_at": "2026-12-23T14:36:07.911963+00:00"
   }
 }
