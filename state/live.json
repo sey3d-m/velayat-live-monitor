@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T15:44:57.372676+00:00",
-  "updated_at": "2026-12-23T16:31:05.495232+00:00",
+  "updated_at": "2026-12-23T16:31:07.082539+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تفاوت ذات و جایگاه انسان با نور خدا",
@@ -33,6 +33,18 @@
       "sequence": 32,
       "updated_at": "2026-12-23T16:13:11.070857+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مسئولیت پاسخگویی در قیامت درباره فعالیت شبکه جهانی ولایت",
+      "summary": "در این بخش کارشناس استدلال می‌کند که در روز قیامت باید پاسخگوی کم‌کاری‌ها در زمینه بهره‌گیری از امکانات مالی، ابزارها و شبکه جهانیِ فعال به چندین زبان برای ابلاغ پیام امیرالمؤمنین باشیم و این پرسش مطرح می‌شود که چرا در این امر کوتاهی شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "51372421750-77",
+      "sequence": 77,
+      "updated_at": "2026-12-23T16:31:07.082521+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -40,7 +52,7 @@
     "segments_transcribed": 69,
     "editor_attempts": 64,
     "editor_withheld": 63,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-23T16:30:58.970706+00:00"
