@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T15:44:57.372676+00:00",
-  "updated_at": "2026-12-23T16:51:55.076146+00:00",
+  "updated_at": "2026-12-23T16:52:42.981075+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره تفاوت ذات و جایگاه انسان با نور خدا",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 117,
-    "editor_attempts": 107,
-    "editor_withheld": 106,
+    "segments_captured": 132,
+    "segments_transcribed": 119,
+    "editor_attempts": 109,
+    "editor_withheld": 107,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T16:51:47.413591+00:00"
+    "last_audio_at": "2026-12-23T16:52:36.661272+00:00"
   }
 }
