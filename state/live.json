@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-23",
   "started_at": "2026-12-23T14:30:40.734659+00:00",
-  "updated_at": "2026-12-23T14:57:51.693787+00:00",
+  "updated_at": "2026-12-23T14:58:17.535322+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51353205077-8",
-      "sequence": 8,
-      "updated_at": "2026-12-23T14:34:23.397574+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره امام زمان",
       "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 26,
       "updated_at": "2026-12-23T14:41:36.234032+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ولادت امام علی (ع) در کعبه و استدلال کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که ولادت امام علی (ع) در خانه کعبه، فضیلتی است که به گفته وی، جز ایشان برای کس دیگری ثبت نشده و این مسئله به عنوان یک حقیقت مطرح شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51353205077-68",
+      "sequence": 68,
+      "updated_at": "2026-12-23T14:58:17.535299+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 58,
-    "editor_attempts": 49,
-    "editor_withheld": 45,
-    "topics_published": 6,
+    "segments_captured": 69,
+    "segments_transcribed": 59,
+    "editor_attempts": 50,
+    "editor_withheld": 46,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T14:57:45.617310+00:00"
+    "last_audio_at": "2026-12-23T14:58:10.205924+00:00"
   }
 }
