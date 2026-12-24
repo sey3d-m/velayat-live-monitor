@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T17:14:48.259780+00:00",
-  "updated_at": "2026-12-24T17:43:29.053965+00:00",
+  "updated_at": "2026-12-24T17:43:58.152198+00:00",
   "items": [
     {
       "title": "پرسش درباره سلام و تحیت به حضرت زینب در شبکه ولایت",
@@ -57,16 +57,29 @@
       "sequence": 31,
       "updated_at": "2026-12-24T17:42:41.073200+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51632279835-34",
+      "sequence": 34,
+      "updated_at": "2026-12-24T17:43:58.152181+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 34,
-    "segments_transcribed": 32,
-    "editor_attempts": 29,
-    "editor_withheld": 26,
-    "topics_published": 4,
+    "segments_captured": 35,
+    "segments_transcribed": 33,
+    "editor_attempts": 30,
+    "editor_withheld": 28,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-24T17:43:26.884847+00:00"
+    "last_audio_at": "2026-12-24T17:43:51.607940+00:00"
   }
 }
