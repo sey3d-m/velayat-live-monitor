@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T17:14:48.259780+00:00",
-  "updated_at": "2026-12-24T18:17:57.764052+00:00",
+  "updated_at": "2026-12-24T18:18:38.784086+00:00",
   "items": [
     {
       "title": "بررسی تفاوت مصائب دین‌داری و گناه در سخنان کارشناس",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 115,
-    "editor_attempts": 109,
-    "editor_withheld": 105,
+    "segments_captured": 122,
+    "segments_transcribed": 117,
+    "editor_attempts": 110,
+    "editor_withheld": 107,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-24T18:17:54.313030+00:00"
+    "last_audio_at": "2026-12-24T18:18:37.444779+00:00"
   }
 }
