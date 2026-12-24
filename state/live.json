@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:55:09.698136+00:00",
+  "updated_at": "2026-12-24T16:55:59.339863+00:00",
   "items": [
     {
       "title": "پرسش درباره نسبت‌دادن دروغ و استناد به آن در گفتگو",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 128,
-    "editor_attempts": 115,
-    "editor_withheld": 100,
+    "segments_captured": 140,
+    "segments_transcribed": 130,
+    "editor_attempts": 117,
+    "editor_withheld": 102,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:55:05.102478+00:00"
+    "last_audio_at": "2026-12-24T16:55:54.533302+00:00"
   }
 }
