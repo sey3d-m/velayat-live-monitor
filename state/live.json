@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:27:55.685199+00:00",
+  "updated_at": "2026-12-24T16:28:44.964060+00:00",
   "items": [
     {
       "title": "پرسش درباره شهادت‌گونه بودن ارتحال حضرت زینب و پیوستن به شهدا",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 70,
-    "segments_transcribed": 66,
-    "editor_attempts": 57,
-    "editor_withheld": 50,
+    "segments_captured": 72,
+    "segments_transcribed": 68,
+    "editor_attempts": 59,
+    "editor_withheld": 52,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:27:51.481692+00:00"
+    "last_audio_at": "2026-12-24T16:28:39.829078+00:00"
   }
 }
