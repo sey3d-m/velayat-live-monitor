@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:40:42.431797+00:00",
+  "updated_at": "2026-12-24T16:41:31.434384+00:00",
   "items": [
     {
       "title": "بررسی شرایط سیاسی و فرصت ظهور مکتب اهل‌بیت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 93,
-    "editor_attempts": 81,
-    "editor_withheld": 69,
+    "segments_captured": 104,
+    "segments_transcribed": 95,
+    "editor_attempts": 83,
+    "editor_withheld": 71,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:40:36.964823+00:00"
+    "last_audio_at": "2026-12-24T16:41:26.402863+00:00"
   }
 }
