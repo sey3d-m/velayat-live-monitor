@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:29:15.087022+00:00",
+  "updated_at": "2026-12-24T16:29:33.923351+00:00",
   "items": [
     {
       "title": "بررسی نقش عصر آل بویه در نشر معارف اهل‌بیت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 73,
-    "segments_transcribed": 69,
-    "editor_attempts": 60,
+    "segments_captured": 74,
+    "segments_transcribed": 70,
+    "editor_attempts": 61,
     "editor_withheld": 52,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:29:04.848765+00:00"
+    "last_audio_at": "2026-12-24T16:29:28.666655+00:00"
   }
 }
