@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:48:41.775060+00:00",
+  "updated_at": "2026-12-24T16:48:46.247487+00:00",
   "items": [
-    {
-      "title": "بررسی نقش آل بویه در گردآوری و تبویب کتب حدیثی",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که در زمان آل‌بویه فرصتی به دست آمد تا آثار حدیثی از سینه‌ها و کتب گردآوری، تبویب و منظم شوند و نشر پیدا کنند؛ وی از آثار حدیثی مانند اصول کافی و من له‌یحضره نام می‌برد و معتقد است این روند باعث نشر معارف شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-73",
-      "sequence": 73,
-      "updated_at": "2026-12-24T16:29:39.241966+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره علت غیبت و نحوه امدادرسانی پنهان",
       "summary": "در این بخش، کارشناس درباره علت غیبت امام و چگونگی دیده‌نشدن ایشان در عین حضور و کمک به مؤمنان مطالبی مطرح می‌کند و استدلال می‌کند که این امر بر اساس قدرت پروردگار است.",
@@ -68,14 +56,27 @@
       "sequence": 109,
       "updated_at": "2026-12-24T16:43:54.859535+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51618264840-121",
+      "sequence": 121,
+      "updated_at": "2026-12-24T16:48:46.247466+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 122,
     "segments_transcribed": 113,
     "editor_attempts": 100,
-    "editor_withheld": 87,
-    "topics_published": 14,
+    "editor_withheld": 88,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-24T16:48:36.812839+00:00"
