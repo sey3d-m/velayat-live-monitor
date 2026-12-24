@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T14:15:05.623202+00:00",
-  "updated_at": "2026-12-24T14:47:32.306907+00:00",
+  "updated_at": "2026-12-24T14:47:58.366024+00:00",
   "items": [
     {
       "title": "بررسی مناسبت‌ها و حوادث تاریخی هفته در برنامه",
@@ -59,16 +59,28 @@
       "sequence": 40,
       "updated_at": "2026-12-24T14:46:21.753341+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقل‌قول تاریخی پیامبر درباره فتح خیبر و بازگشت جعفر",
+      "summary": "در این بخش، کارشناس به نقل روایتی از پیامبر می‌پردازد که فرمودند دو خبر شادکننده یعنی فتح خیبر و بازگشت جعفر به دست ایشان رسیده است و گوینده ابراز تردید می‌کند که کدام‌یک بیشتر مایه سرور بوده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51602357658-44",
+      "sequence": 44,
+      "updated_at": "2026-12-24T14:47:58.365983+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 41,
-    "editor_attempts": 41,
-    "editor_withheld": 40,
-    "topics_published": 4,
+    "segments_captured": 45,
+    "segments_transcribed": 42,
+    "editor_attempts": 42,
+    "editor_withheld": 41,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T14:47:27.984721+00:00"
+    "last_audio_at": "2026-12-24T14:47:52.637926+00:00"
   }
 }
