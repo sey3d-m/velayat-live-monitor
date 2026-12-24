@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T17:14:48.259780+00:00",
-  "updated_at": "2026-12-24T18:01:03.533318+00:00",
+  "updated_at": "2026-12-24T18:01:52.603934+00:00",
   "items": [
     {
       "title": "بررسی رابطه صبر و ایمان در برابر مصائب",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 76,
-    "editor_attempts": 72,
-    "editor_withheld": 69,
+    "segments_captured": 80,
+    "segments_transcribed": 78,
+    "editor_attempts": 74,
+    "editor_withheld": 71,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-24T18:01:00.946692+00:00"
+    "last_audio_at": "2026-12-24T18:01:50.189444+00:00"
   }
 }
