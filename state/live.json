@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T17:14:48.259780+00:00",
-  "updated_at": "2026-12-24T17:42:41.073215+00:00",
+  "updated_at": "2026-12-24T17:43:29.053965+00:00",
   "items": [
     {
       "title": "پرسش درباره سلام و تحیت به حضرت زینب در شبکه ولایت",
@@ -60,13 +60,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 30,
-    "editor_attempts": 27,
-    "editor_withheld": 25,
+    "segments_captured": 34,
+    "segments_transcribed": 32,
+    "editor_attempts": 29,
+    "editor_withheld": 26,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-24T17:42:37.336398+00:00"
+    "last_audio_at": "2026-12-24T17:43:26.884847+00:00"
   }
 }
