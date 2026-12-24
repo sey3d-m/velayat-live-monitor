@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:44:42.515041+00:00",
+  "updated_at": "2026-12-24T16:45:30.896706+00:00",
   "items": [
     {
       "title": "بررسی نقش آل بویه در گردآوری و تبویب کتب حدیثی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 112,
-    "segments_transcribed": 103,
-    "editor_attempts": 90,
-    "editor_withheld": 77,
+    "segments_captured": 114,
+    "segments_transcribed": 105,
+    "editor_attempts": 92,
+    "editor_withheld": 79,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:44:37.139735+00:00"
+    "last_audio_at": "2026-12-24T16:45:26.170506+00:00"
   }
 }
