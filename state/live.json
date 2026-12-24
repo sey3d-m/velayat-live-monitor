@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "51602357658",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T14:15:05.623202+00:00",
-  "updated_at": "2026-12-24T14:32:19.788954+00:00",
-  "items": [],
+  "updated_at": "2026-12-24T14:32:24.178083+00:00",
+  "items": [
+    {
+      "title": "بررسی مناسبت‌ها و حوادث تاریخی هفته در برنامه",
+      "summary": "در این بخش کارشناس اشاره می‌کند که پیش از شروع برنامه، تقویم هفته را بررسی کرده و متوجه حجم بالایی از اتفاقات و حوادث تاریخی در این بازه زمانی شده است. وی در گفت‌وگو به وجود رویدادهای گوناگون تاریخی در طول هفته اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "51602357658-5",
+      "sequence": 5,
+      "updated_at": "2026-12-24T14:32:24.178066+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 6,
     "segments_transcribed": 3,
     "editor_attempts": 3,
-    "editor_withheld": 2,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
+    "editor_withheld": 3,
+    "topics_published": 1,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
     "last_audio_at": "2026-12-24T14:32:14.817513+00:00"
   }
 }
