@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:49:41.295067+00:00",
+  "updated_at": "2026-12-24T16:49:58.382564+00:00",
   "items": [
-    {
-      "title": "پرسش درباره علت غیبت و نحوه امدادرسانی پنهان",
-      "summary": "در این بخش، کارشناس درباره علت غیبت امام و چگونگی دیده‌نشدن ایشان در عین حضور و کمک به مؤمنان مطالبی مطرح می‌کند و استدلال می‌کند که این امر بر اساس قدرت پروردگار است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-95",
-      "sequence": 95,
-      "updated_at": "2026-12-24T16:38:27.627243+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مفهوم غیبت امام و تفاوت آن با عدم حضور",
       "summary": "در این بخش کارشناس استدلال می‌کند که غیبت امام به معنای نبودن یا غایب بودن فیزیکی ایشان نیست، بلکه به این معناست که امامان برای ما ناشناخته هستند و در حال غیبت به سر می‌برند، نه اینکه از نظر وجودی غایب شده باشند.",
@@ -69,16 +57,28 @@
       "sequence": 121,
       "updated_at": "2026-12-24T16:48:46.247466+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره استدلال فخر راضی از آیات شهادت بر لزوم حجت الهی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس بررسی آیات شهادت توسط فخر راضی، در هر زمان باید حجتی از جانب خدا روی زمین وجود داشته باشد و در غیراین‌صورت تسلسل و دور لازم می‌آید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51618264840-124",
+      "sequence": 124,
+      "updated_at": "2026-12-24T16:49:58.382541+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 115,
-    "editor_attempts": 102,
-    "editor_withheld": 89,
-    "topics_published": 15,
+    "segments_captured": 125,
+    "segments_transcribed": 116,
+    "editor_attempts": 103,
+    "editor_withheld": 90,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:49:26.097323+00:00"
+    "last_audio_at": "2026-12-24T16:49:50.615722+00:00"
   }
 }
