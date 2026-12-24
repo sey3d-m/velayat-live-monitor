@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:23:57.227603+00:00",
+  "updated_at": "2026-12-24T16:24:46.393530+00:00",
   "items": [
     {
       "title": "بررسی سالروز شهادت حضرت زینب کبری در برنامه گامی به‌سوی ظهور",
@@ -59,13 +59,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 56,
-    "editor_attempts": 47,
-    "editor_withheld": 43,
+    "segments_captured": 62,
+    "segments_transcribed": 58,
+    "editor_attempts": 49,
+    "editor_withheld": 45,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:23:52.250427+00:00"
+    "last_audio_at": "2026-12-24T16:24:41.652327+00:00"
   }
 }
