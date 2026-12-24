@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:43:53.408812+00:00",
+  "updated_at": "2026-12-24T16:43:54.859553+00:00",
   "items": [
-    {
-      "title": "بررسی وجود کتاب‌های اصحاب ائمه علیهم‌السلام و موانع بروز آن",
-      "summary": "در این بخش، کارشناس ادعا می‌کند که در اصول اربعه اربعمائه، چهارصد کتاب در زمینه رسالب و استطلاق نگاشته‌شده توسط اصحاب ائمه علیهم‌السلام وجود داشته است، اما به گفته وی این آثار فرصت بروز و ظهور پیدا نکرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-72",
-      "sequence": 72,
-      "updated_at": "2026-12-24T16:29:15.086998+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نقش آل بویه در گردآوری و تبویب کتب حدیثی",
       "summary": "در این بخش، کارشناس استدلال می‌کند که در زمان آل‌بویه فرصتی به دست آمد تا آثار حدیثی از سینه‌ها و کتب گردآوری، تبویب و منظم شوند و نشر پیدا کنند؛ وی از آثار حدیثی مانند اصول کافی و من له‌یحضره نام می‌برد و معتقد است این روند باعث نشر معارف شد.",
@@ -67,14 +55,27 @@
       "sequence": 104,
       "updated_at": "2026-12-24T16:42:01.837245+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51618264840-109",
+      "sequence": 109,
+      "updated_at": "2026-12-24T16:43:54.859535+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 110,
     "segments_transcribed": 101,
     "editor_attempts": 89,
-    "editor_withheld": 76,
-    "topics_published": 13,
+    "editor_withheld": 77,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-24T16:43:48.313042+00:00"
