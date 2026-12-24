@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:48:46.247487+00:00",
+  "updated_at": "2026-12-24T16:49:41.295067+00:00",
   "items": [
     {
       "title": "پرسش درباره علت غیبت و نحوه امدادرسانی پنهان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 113,
-    "editor_attempts": 100,
-    "editor_withheld": 88,
+    "segments_captured": 124,
+    "segments_transcribed": 115,
+    "editor_attempts": 102,
+    "editor_withheld": 89,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:48:36.812839+00:00"
+    "last_audio_at": "2026-12-24T16:49:26.097323+00:00"
   }
 }
