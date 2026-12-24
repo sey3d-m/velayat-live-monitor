@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T17:03:07.677569+00:00",
+  "updated_at": "2026-12-24T17:03:56.158580+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 146,
-    "editor_attempts": 129,
-    "editor_withheld": 112,
+    "segments_captured": 160,
+    "segments_transcribed": 148,
+    "editor_attempts": 131,
+    "editor_withheld": 114,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T17:03:02.642663+00:00"
+    "last_audio_at": "2026-12-24T17:03:51.641518+00:00"
   }
 }
