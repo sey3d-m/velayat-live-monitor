@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:31:05.978176+00:00",
+  "updated_at": "2026-12-24T16:31:54.792071+00:00",
   "items": [
     {
       "title": "بررسی ارتباط میان دوره حصر و فرصت تبیین معارف",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 74,
-    "editor_attempts": 64,
-    "editor_withheld": 54,
+    "segments_captured": 80,
+    "segments_transcribed": 76,
+    "editor_attempts": 66,
+    "editor_withheld": 56,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:31:00.647135+00:00"
+    "last_audio_at": "2026-12-24T16:31:49.878957+00:00"
   }
 }
