@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:50:20.508672+00:00",
+  "updated_at": "2026-12-24T16:51:20.385318+00:00",
   "items": [
     {
       "title": "بررسی مفهوم غیبت امام و تفاوت آن با عدم حضور",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 117,
-    "editor_attempts": 104,
-    "editor_withheld": 90,
+    "segments_captured": 128,
+    "segments_transcribed": 119,
+    "editor_attempts": 106,
+    "editor_withheld": 92,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:50:15.737072+00:00"
+    "last_audio_at": "2026-12-24T16:51:04.736092+00:00"
   }
 }
