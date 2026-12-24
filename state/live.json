@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T14:15:05.623202+00:00",
-  "updated_at": "2026-12-24T14:46:01.204832+00:00",
+  "updated_at": "2026-12-24T14:46:21.753365+00:00",
   "items": [
     {
       "title": "بررسی مناسبت‌ها و حوادث تاریخی هفته در برنامه",
@@ -46,16 +46,29 @@
       "sequence": 33,
       "updated_at": "2026-12-24T14:43:31.871423+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره امام حسین و عاشورا",
+      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51602357658-40",
+      "sequence": 40,
+      "updated_at": "2026-12-24T14:46:21.753341+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 37,
-    "editor_attempts": 37,
-    "editor_withheld": 36,
-    "topics_published": 3,
+    "segments_captured": 41,
+    "segments_transcribed": 38,
+    "editor_attempts": 38,
+    "editor_withheld": 38,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T14:45:48.666641+00:00"
+    "last_audio_at": "2026-12-24T14:46:13.578239+00:00"
   }
 }
