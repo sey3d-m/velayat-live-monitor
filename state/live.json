@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "51618264840",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:02:23.444057+00:00",
-  "items": [],
+  "updated_at": "2026-12-24T16:02:50.060673+00:00",
+  "items": [
+    {
+      "title": "بررسی سالروز شهادت حضرت زینب کبری در برنامه گامی به‌سوی ظهور",
+      "summary": "در این بخش از برنامه، کارشناس ضمن خوش‌آمدگویی به بینندگان، فرارسیدن سالروز شهادت حضرت زینب کبری سلام‌الله علیها را به پیشگاه مخاطبان تسلیت گفت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "51618264840-6",
+      "sequence": 6,
+      "updated_at": "2026-12-24T16:02:50.060650+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 2,
-    "editor_attempts": 2,
-    "editor_withheld": 1,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-24T16:02:17.867248+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 3,
+    "editor_attempts": 3,
+    "editor_withheld": 3,
+    "topics_published": 1,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-24T16:02:36.078528+00:00"
   }
 }
