@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T17:14:48.259780+00:00",
-  "updated_at": "2026-12-24T17:53:54.178276+00:00",
+  "updated_at": "2026-12-24T17:54:22.424795+00:00",
   "items": [
-    {
-      "title": "پرسش درباره سلام و تحیت به حضرت زینب در شبکه ولایت",
-      "summary": "در این بخش از برنامه، کارشناس شبکه جهانی ولایت با سلام و تحیت به حضور بینندگان، یاد و نام حضرت زینب کبری سلام‌الله‌علیها را با تعابیر خاص گرامی می‌دارد و به ذکر سلام بر قلب صبور و لسان شکور آن حضرت می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "51632279835-7",
-      "sequence": 7,
-      "updated_at": "2026-12-24T17:33:15.582763+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی رابطه صبر و ایمان در برابر مصائب",
       "summary": "در این بخش کارشناس استدلال می‌کند که افراد صبور دارای ایمان هستند، در حالی که انسان‌های کم‌ایمان یا بی‌ایمان با کوچک‌ترین مصیبت و مشکل، فریاد بلند کرده و دچار کفر می‌شوند یا با عمل خود کفر را بیان می‌کنند.",
@@ -70,16 +57,29 @@
       "sequence": 34,
       "updated_at": "2026-12-24T17:43:58.152181+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51632279835-60",
+      "sequence": 60,
+      "updated_at": "2026-12-24T17:54:22.424775+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 58,
-    "editor_attempts": 54,
-    "editor_withheld": 51,
-    "topics_published": 5,
+    "segments_captured": 61,
+    "segments_transcribed": 59,
+    "editor_attempts": 55,
+    "editor_withheld": 53,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-24T17:53:51.705518+00:00"
+    "last_audio_at": "2026-12-24T17:54:16.558822+00:00"
   }
 }
