@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "51618264840",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T17:09:33.128732+00:00",
+  "updated_at": "2026-12-24T17:10:11.746173+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره استدلال فخر راضی از آیات شهادت بر لزوم حجت الهی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 162,
-    "editor_attempts": 143,
+    "segments_captured": 175,
+    "segments_transcribed": 163,
+    "editor_attempts": 144,
     "editor_withheld": 126,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T17:09:29.121666+00:00"
+    "last_audio_at": "2026-12-24T17:09:53.492781+00:00"
   }
 }
