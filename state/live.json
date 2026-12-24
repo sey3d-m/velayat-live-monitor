@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T14:15:05.623202+00:00",
-  "updated_at": "2026-12-24T14:38:43.870832+00:00",
+  "updated_at": "2026-12-24T14:39:32.408196+00:00",
   "items": [
     {
       "title": "بررسی مناسبت‌ها و حوادث تاریخی هفته در برنامه",
@@ -36,13 +36,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 19,
-    "editor_attempts": 19,
-    "editor_withheld": 18,
+    "segments_captured": 24,
+    "segments_transcribed": 21,
+    "editor_attempts": 21,
+    "editor_withheld": 20,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T14:38:39.778139+00:00"
+    "last_audio_at": "2026-12-24T14:39:28.929368+00:00"
   }
 }
