@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "51391609588",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-23",
-  "started_at": "2026-12-23T17:14:54.830100+00:00",
-  "updated_at": "2026-12-23T18:40:06.515190+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره مقایسه مقام حضرت ابراهیم با مقام دیگران",
-      "summary": "در این بخش، کارشناس به طرح پرسشی درباره مقایسه مقام نبوت و امامت حضرت ابراهیم (ع) با مقام شخصیتی دیگر می‌پردازد و این پرسش مطرح می‌شود که چرا مقام ذکرشده برتر از مقام حضرت ابراهیم دانسته شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51391609588-119",
-      "sequence": 119,
-      "updated_at": "2026-12-23T18:17:59.671239+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره چگونگی زنده‌شدن مردگان توسط حضرت ابراهیم علیه‌السلام",
-      "summary": "در این بخش کارشناس به طرح این پرسش می‌پردازد که حضرت ابراهیم (ع) با وجود مشاهده ملکوت آسمان و زمین، چگونه از خداوند درخواست کرد کیفیت زنده کردن مردگان را به او نشان دهد تا قلبش آرام گیرد؛ این مسأله بر اساس متن مطرح‌شده در گفت‌وگو بررسی شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51391609588-124",
-      "sequence": 124,
-      "updated_at": "2026-12-23T18:19:54.972330+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51391609588-130",
-      "sequence": 130,
-      "updated_at": "2026-12-23T18:22:30.947703+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی زنجیره روایی و حدیث منسوب به پیامبر در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس به ذکر سلسله روات حدیثی پرداخته و آن را از طریق پدران خود تا امام حسین (ع)، امام علی (ع) و در نهایت از رسول خدا نقل می‌کند و مدعی است خداوند سبحان در آن فرموده است که کلمه لا اله الا الله حصن من است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51391609588-160",
-      "sequence": 160,
-      "updated_at": "2026-12-23T18:34:17.603728+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی معیار برتری انسان‌ها بر اساس تقوا",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که برتری افراد بر یکدیگر تنها به تقوابستگی دارد و تفاوتی میان نژادها وجود ندارد. او برای نمونه به خاطره‌ای از حضور در بیابان و نبود آب در هنگام نماز اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51391609588-163",
-      "sequence": 163,
-      "updated_at": "2026-12-23T18:35:31.857759+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "51602357658",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-24",
+  "started_at": "2026-12-24T14:15:05.623202+00:00",
+  "updated_at": "2026-12-24T14:30:00.000275+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 147,
-    "editor_withheld": 142,
-    "topics_published": 9,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-23T18:39:48.470449+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
