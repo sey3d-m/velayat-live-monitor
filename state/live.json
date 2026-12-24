@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T16:41:31.434384+00:00",
+  "updated_at": "2026-12-24T16:42:01.837267+00:00",
   "items": [
-    {
-      "title": "بررسی شرایط سیاسی و فرصت ظهور مکتب اهل‌بیت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خفقان و شرایط سیاسی ایجادشده توسط خلفا مانع بروز و ظهور مکتب اهل‌بیت (ع) شده بود، اما این شرایط در دوران شیخ صدوق، شیخ مفید، سید مرتضی، شیخ طوسی و دیگر اعلام تغییر کرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-71",
-      "sequence": 71,
-      "updated_at": "2026-12-24T16:28:46.382979+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی وجود کتاب‌های اصحاب ائمه علیهم‌السلام و موانع بروز آن",
       "summary": "در این بخش، کارشناس ادعا می‌کند که در اصول اربعه اربعمائه، چهارصد کتاب در زمینه رسالب و استطلاق نگاشته‌شده توسط اصحاب ائمه علیهم‌السلام وجود داشته است، اما به گفته وی این آثار فرصت بروز و ظهور پیدا نکرده‌اند.",
@@ -67,16 +55,28 @@
       "sequence": 98,
       "updated_at": "2026-12-24T16:39:34.528482+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره نسبت‌دادن دروغ و استناد به آن در گفتگو",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برخی افراد خودشان دروغی را می‌سازند و منتشر می‌کنند و سپس به همان دروغ احتجاج می‌نمایند؛ وی این شیوه را مایه تمسخر می‌داند که کسی دروغی بگوید و بر مبنای آن به گفتگو بپردازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51618264840-104",
+      "sequence": 104,
+      "updated_at": "2026-12-24T16:42:01.837245+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 95,
-    "editor_attempts": 83,
-    "editor_withheld": 71,
-    "topics_published": 12,
+    "segments_captured": 105,
+    "segments_transcribed": 96,
+    "editor_attempts": 84,
+    "editor_withheld": 72,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T16:41:26.402863+00:00"
+    "last_audio_at": "2026-12-24T16:41:51.172472+00:00"
   }
 }
