@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "51618264840",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "51632279835",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
-  "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T17:10:11.746173+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره استدلال فخر راضی از آیات شهادت بر لزوم حجت الهی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس بررسی آیات شهادت توسط فخر راضی، در هر زمان باید حجتی از جانب خدا روی زمین وجود داشته باشد و در غیراین‌صورت تسلسل و دور لازم می‌آید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-124",
-      "sequence": 124,
-      "updated_at": "2026-12-24T16:49:58.382541+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره استدلال علمای اهل سنت بر ضرورت وجود حجت الهی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در برابر آیات قرآن و احتجاجات، حتی برخی علمای اهل سنت مانند فخر رازی و آلوسی بغدادی نیز به لزوم وجود حجتی از جانب خداوند بر روی زمین اعتراف کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-129",
-      "sequence": 129,
-      "updated_at": "2026-12-24T16:52:03.445615+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی فرازی از دعا در شبکه ولایت",
-      "summary": "در این بخش، کارشناس به قرائت و بررسی فرازی از یک دعا می‌پردازد و درخواست خیر دنیا و آخرت و دفع شرور را مطرح می‌کند. به گفته کارشناس، در این دعا بر درخواست فزونی از فضل الهی و تووجه به صفات جلال و کرم خداوند تأکید شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-151",
-      "sequence": 151,
-      "updated_at": "2026-12-24T17:00:42.429040+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره دعای من ارجوه و ویژگی‌های آن",
-      "summary": "در این بخش، کارشناس درباره دعای معروف من ارجوه که منتسب به محمد بن ذکبان است، نکاتی را مطرح می‌کند و به توصیفات خداوند و اسامی حسنای الهی در آن اشاره دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-154",
-      "sequence": 154,
-      "updated_at": "2026-12-24T17:01:56.714355+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره پیامد تربیتی تکیه بر اسماء و رحمانیت الهی بر گناه",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اسماء حسنی، کرامت و رحمانیت خداوند نباید دستاویزی برای توجیه گناه یا تشویق انسان به ارتکاب معصیت شود، و در ادامه این پرسش را مطرح می‌کند که در این صورت تکلیف تأسی به رسول خدا چه خواهد شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51618264840-167",
-      "sequence": 167,
-      "updated_at": "2026-12-24T17:07:08.053609+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-24T17:14:48.259780+00:00",
+  "updated_at": "2026-12-24T17:30:00.000241+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 163,
-    "editor_attempts": 144,
-    "editor_withheld": 126,
-    "topics_published": 20,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T17:09:53.492781+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
