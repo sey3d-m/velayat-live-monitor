@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T14:15:05.623202+00:00",
-  "updated_at": "2026-12-24T14:48:21.355943+00:00",
+  "updated_at": "2026-12-24T14:48:22.708544+00:00",
   "items": [
-    {
-      "title": "بررسی مناسبت‌ها و حوادث تاریخی هفته در برنامه",
-      "summary": "در این بخش کارشناس اشاره می‌کند که پیش از شروع برنامه، تقویم هفته را بررسی کرده و متوجه حجم بالایی از اتفاقات و حوادث تاریخی در این بازه زمانی شده است. وی در گفت‌وگو به وجود رویدادهای گوناگون تاریخی در طول هفته اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "51602357658-5",
-      "sequence": 5,
-      "updated_at": "2026-12-24T14:32:24.178066+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,14 +58,27 @@
       "sequence": 44,
       "updated_at": "2026-12-24T14:47:58.365983+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51602357658-45",
+      "sequence": 45,
+      "updated_at": "2026-12-24T14:48:22.708526+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 46,
     "segments_transcribed": 43,
     "editor_attempts": 43,
-    "editor_withheld": 41,
-    "topics_published": 5,
+    "editor_withheld": 42,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-24T14:48:16.784133+00:00"
