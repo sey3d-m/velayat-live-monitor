@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T15:49:10.286621+00:00",
-  "updated_at": "2026-12-24T17:01:28.439252+00:00",
+  "updated_at": "2026-12-24T17:01:56.714382+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51618264840-109",
-      "sequence": 109,
-      "updated_at": "2026-12-24T16:43:54.859535+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +56,28 @@
       "sequence": 151,
       "updated_at": "2026-12-24T17:00:42.429040+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دعای من ارجوه و ویژگی‌های آن",
+      "summary": "در این بخش، کارشناس درباره دعای معروف من ارجوه که منتسب به محمد بن ذکبان است، نکاتی را مطرح می‌کند و به توصیفات خداوند و اسامی حسنای الهی در آن اشاره دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51618264840-154",
+      "sequence": 154,
+      "updated_at": "2026-12-24T17:01:56.714355+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 142,
-    "editor_attempts": 125,
-    "editor_withheld": 109,
-    "topics_published": 18,
+    "segments_captured": 155,
+    "segments_transcribed": 143,
+    "editor_attempts": 126,
+    "editor_withheld": 110,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-24T17:01:25.130060+00:00"
+    "last_audio_at": "2026-12-24T17:01:49.835555+00:00"
   }
 }
