@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-24",
   "started_at": "2026-12-24T17:14:48.259780+00:00",
-  "updated_at": "2026-12-24T17:38:39.129472+00:00",
+  "updated_at": "2026-12-24T17:38:43.794403+00:00",
   "items": [
     {
       "title": "پرسش درباره سلام و تحیت به حضرت زینب در شبکه ولایت",
@@ -20,6 +20,18 @@
       "sequence": 7,
       "updated_at": "2026-12-24T17:33:15.582763+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی رابطه صبر و ایمان در برابر مصائب",
+      "summary": "در این بخش کارشناس استدلال می‌کند که افراد صبور دارای ایمان هستند، در حالی که انسان‌های کم‌ایمان یا بی‌ایمان با کوچک‌ترین مصیبت و مشکل، فریاد بلند کرده و دچار کفر می‌شوند یا با عمل خود کفر را بیان می‌کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51632279835-21",
+      "sequence": 21,
+      "updated_at": "2026-12-24T17:38:43.794385+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -27,7 +39,7 @@
     "segments_transcribed": 20,
     "editor_attempts": 17,
     "editor_withheld": 16,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-24T17:38:37.003227+00:00"
