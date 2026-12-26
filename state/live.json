@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:21:26.640346+00:00",
+  "updated_at": "2026-12-26T16:22:16.003443+00:00",
   "items": [
     {
       "title": "پرسش درباره وعده سرزمین در سفر یوشع",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 46,
-    "editor_attempts": 43,
-    "editor_withheld": 35,
+    "segments_captured": 56,
+    "segments_transcribed": 48,
+    "editor_attempts": 45,
+    "editor_withheld": 37,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:21:23.829865+00:00"
+    "last_audio_at": "2026-12-26T16:22:13.538331+00:00"
   }
 }
