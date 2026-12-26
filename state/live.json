@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:22:16.003443+00:00",
+  "updated_at": "2026-12-26T16:22:46.530969+00:00",
   "items": [
-    {
-      "title": "پرسش درباره وعده سرزمین در سفر یوشع",
-      "summary": "در این بخش، کارشناس به این نکته اشاره می‌کند که در سفر یوشع، خداوند به حضرت یوشع دستور می‌دهد قوم را از رود اردن عبور دهد تا به سرزمینی بروند که به پدرانشان وعده داده شده بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-41",
-      "sequence": 41,
-      "updated_at": "2026-12-26T16:16:42.600011+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ماجرای ساره و درخواست اخراج فرزند کنیز در گفتار کارشناس",
       "summary": "در این بخش کارشناس درباره سخن منتسب به ساره به حضرت ابراهیم مبنی بر عدم وراثت فرزند کنیز و لزوم بیرون راندن آنان از سرزمین کنعان نکاتی را مطرح می‌کند و استدلال خود را بر اساس این روایت پیش می‌برد.",
@@ -67,16 +55,28 @@
       "sequence": 50,
       "updated_at": "2026-12-26T16:20:15.028792+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مالکیت حقیقی زمین به گفته کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس وعده الهی، زمین به گروهی واگذار شده و آن‌ها مالک آن سرزمین شده‌اند؛ اما در ادامه تأکید می‌کند که مالک اصلی هستی خداوند است و انسان‌ها در آن غریب و مهمان به شمار می‌روند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-56",
+      "sequence": 56,
+      "updated_at": "2026-12-26T16:22:46.530950+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 56,
-    "segments_transcribed": 48,
-    "editor_attempts": 45,
-    "editor_withheld": 37,
-    "topics_published": 9,
+    "segments_captured": 57,
+    "segments_transcribed": 49,
+    "editor_attempts": 46,
+    "editor_withheld": 38,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:22:13.538331+00:00"
+    "last_audio_at": "2026-12-26T16:22:38.285534+00:00"
   }
 }
