@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:06:20.868561+00:00",
+  "updated_at": "2026-12-26T16:06:22.083232+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -20,6 +20,18 @@
       "sequence": 2,
       "updated_at": "2026-12-26T16:01:05.422687+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقد مبناهای مسیحیت صهیونیستی در برنامه زنده",
+      "summary": "در این بخش، کارشناس برنامه به موضوع نقد مبناهای مسیحیت صهیونیستی اشاره می‌کند و از آغاز بحث درباره این موضوع در برنامه خبر می‌دهد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-15",
+      "sequence": 15,
+      "updated_at": "2026-12-26T16:06:22.083211+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -27,7 +39,7 @@
     "segments_transcribed": 8,
     "editor_attempts": 7,
     "editor_withheld": 6,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-26T16:06:17.575700+00:00"
