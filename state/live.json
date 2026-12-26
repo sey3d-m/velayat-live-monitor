@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T14:39:26.233829+00:00",
+  "updated_at": "2026-12-26T14:39:50.094854+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -46,16 +46,28 @@
       "sequence": 14,
       "updated_at": "2026-12-26T14:35:55.012799+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم رضایت وراث و سهم وصیت",
+      "summary": "در این بخش، کارشناس درباره وضعیت وصیت و نقش رضایت وراث پرسش می‌کند و استدلال می‌کند که اگر وراث رضایت ندهند یا حضور نداشته باشند، تکلیف سهم وصیت چه خواهد شد و آیا به وراث تعلق می‌گیرد یا خیر.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "51959594901-24",
+      "sequence": 24,
+      "updated_at": "2026-12-26T14:39:50.094830+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 20,
-    "editor_attempts": 19,
-    "editor_withheld": 18,
-    "topics_published": 3,
+    "segments_captured": 25,
+    "segments_transcribed": 21,
+    "editor_attempts": 20,
+    "editor_withheld": 19,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T14:39:23.319086+00:00"
+    "last_audio_at": "2026-12-26T14:39:43.715817+00:00"
   }
 }
