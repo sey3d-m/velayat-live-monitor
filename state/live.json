@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:19:07.979209+00:00",
+  "updated_at": "2026-12-26T16:19:56.094900+00:00",
   "items": [
     {
       "title": "بررسی ادعای بخشش سرزمین نیل تا فرات به نسل ابراهیم در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 40,
-    "editor_attempts": 37,
-    "editor_withheld": 31,
+    "segments_captured": 50,
+    "segments_transcribed": 42,
+    "editor_attempts": 39,
+    "editor_withheld": 32,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:19:04.665125+00:00"
+    "last_audio_at": "2026-12-26T16:19:53.750109+00:00"
   }
 }
