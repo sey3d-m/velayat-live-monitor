@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T17:02:19.849749+00:00",
+  "updated_at": "2026-12-26T17:03:08.605436+00:00",
   "items": [
     {
       "title": "بررسی عهد الهی درباره سرزمین فلسطین در سفر لاویان",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 156,
-    "segments_transcribed": 142,
-    "editor_attempts": 134,
+    "segments_captured": 158,
+    "segments_transcribed": 144,
+    "editor_attempts": 135,
     "editor_withheld": 112,
     "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T17:02:16.720393+00:00"
+    "last_audio_at": "2026-12-26T17:03:06.139542+00:00"
   }
 }
