@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "51970084104",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T17:09:29.201111+00:00",
+  "updated_at": "2026-12-26T17:10:03.573192+00:00",
   "items": [
     {
       "title": "پرسش درباره استواری عهد الهی با ابراهیم، اسحاق و یعقوب",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 160,
-    "editor_attempts": 149,
-    "editor_withheld": 125,
+    "segments_captured": 175,
+    "segments_transcribed": 161,
+    "editor_attempts": 150,
+    "editor_withheld": 126,
     "topics_published": 26,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T17:09:27.046024+00:00"
+    "last_audio_at": "2026-12-26T17:09:51.332578+00:00"
   }
 }
