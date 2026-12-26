@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T17:00:45.159116+00:00",
+  "updated_at": "2026-12-26T17:01:29.222474+00:00",
   "items": [
     {
       "title": "بررسی استناد کارشناس به آیه یاد کردن از نعمت الهی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 152,
-    "segments_transcribed": 139,
+    "segments_captured": 154,
+    "segments_transcribed": 141,
     "editor_attempts": 133,
-    "editor_withheld": 111,
+    "editor_withheld": 112,
     "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T17:00:37.874712+00:00"
+    "last_audio_at": "2026-12-26T17:01:27.818546+00:00"
   }
 }
