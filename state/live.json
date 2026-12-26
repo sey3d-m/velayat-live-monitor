@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:17:33.300021+00:00",
+  "updated_at": "2026-12-26T16:17:57.947796+00:00",
   "items": [
-    {
-      "title": "بررسی نقد مبناهای مسیحیت صهیونیستی در برنامه زنده",
-      "summary": "در این بخش، کارشناس برنامه به موضوع نقد مبناهای مسیحیت صهیونیستی اشاره می‌کند و از آغاز بحث درباره این موضوع در برنامه خبر می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-15",
-      "sequence": 15,
-      "updated_at": "2026-12-26T16:06:22.083211+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی مبنای نگاه مقدس‌گرایانه و نژادپرستانه بنی‌اسرائیل",
       "summary": "در این بخش، کارشناس استدلال می‌کند که نخستین مبنای مورد بحث، نگاه مقدس‌گرایانه به خون و نژاد بنی‌اسرائیل بوده است که به تعبیر امروزی نوعی نژادپرستی محسوب می‌شود. وی بر بررسی منصفانه این موضوع بر اساس منابع مورد قبول خود آن‌ها تأکید می‌کند.",
@@ -68,16 +56,28 @@
       "sequence": 43,
       "updated_at": "2026-12-26T16:17:33.299997+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ارث نسل اسماعیل در کتاب مقدس",
+      "summary": "در این بخش، کارشناس درباره ارث نسل اسماعیل استدلال می‌کند و با استناد به کتاب مقدس، باب شانزدهم کتاب پیدایش، نکاتی را درباره زمین ارثی مطرح می‌سازد و به این موضوع می‌پردازد که آیا این نسل وارث هستند یا خیر.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "51970084104-44",
+      "sequence": 44,
+      "updated_at": "2026-12-26T16:17:57.947769+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 44,
-    "segments_transcribed": 36,
-    "editor_attempts": 33,
+    "segments_captured": 45,
+    "segments_transcribed": 37,
+    "editor_attempts": 34,
     "editor_withheld": 29,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:17:25.259852+00:00"
+    "last_audio_at": "2026-12-26T16:17:50.453880+00:00"
   }
 }
