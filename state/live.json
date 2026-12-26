@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:09:02.000915+00:00",
+  "updated_at": "2026-12-26T15:09:06.215043+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51959594901-75",
-      "sequence": 75,
-      "updated_at": "2026-12-26T15:00:16.285305+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم شک بین دو و چهار رکعت در نماز چهار رکعتی",
       "summary": "در این بخش کارشناس به طرح پرسش درباره احکام شک در تعداد رکعت‌های نماز چهار رکعتی می‌پردازد و به عنوان مثال، شک میان خواندن دو رکعت یا چهار رکعت را پیش از انجام دو سجده مطرح می‌کند و به بررسی این فرض می‌پردازد.",
@@ -68,6 +55,18 @@
       "sequence": 93,
       "updated_at": "2026-12-26T15:07:33.344480+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره کفایت سنگ و کلوخ برای طهارت در بیابان",
+      "summary": "در این بخش کارشناس پرسش می‌کند که اگر کسی در بیابان برای تطهیر از سنگ و کلوخ استفاده کند، آیا این کار برای ادرار کافی است یا خیر. به گفته وی، آب پاک‌کننده است و برای ادرار حتماً باید از آب استفاده کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51959594901-97",
+      "sequence": 97,
+      "updated_at": "2026-12-26T15:09:06.215017+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -75,7 +74,7 @@
     "segments_transcribed": 93,
     "editor_attempts": 88,
     "editor_withheld": 81,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T15:08:58.990848+00:00"
