@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T17:37:54.825512+00:00",
+  "updated_at": "2026-12-26T17:38:00.038119+00:00",
   "items": [
     {
       "title": "بررسی آغاز برنامه و خیرمقدم به استاد محمد شاهرودی",
@@ -33,6 +33,18 @@
       "sequence": 16,
       "updated_at": "2026-12-26T17:36:40.905058+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نقش نفس انسان در درک بیماری به گفته کارشناس",
+      "summary": "در این بخش کارشناс استدلال می‌کند که بدن تنها ابزاری است که سرما یا بیماری را می‌گیرد، اما آنچه بیماری را مطلقاً درک می‌کند، نفس انسان است نه غیر آن، و هر بیماری که باشد توسط نفس شناخته می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "51980924232-19",
+      "sequence": 19,
+      "updated_at": "2026-12-26T17:38:00.038100+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -40,7 +52,7 @@
     "segments_transcribed": 18,
     "editor_attempts": 16,
     "editor_withheld": 15,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T17:37:52.466562+00:00"
