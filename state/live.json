@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "51980924232",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T17:32:18.239819+00:00",
-  "items": [],
+  "updated_at": "2026-12-26T17:32:48.695943+00:00",
+  "items": [
+    {
+      "title": "بررسی آغاز برنامه و خیرمقدم به استاد محمد شاهرودی",
+      "summary": "در این بخش، کارشناس برنامه آغاز گفت‌وگو را با ذکر صلوات بر محمد و آل محمد (ص) متبرک ساخته و به استاد محمد شاهرودی خیرمقدم و زیارت قبول عرض می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.95,
+      "editor_mode": "audio_grounded_topic",
+      "id": "51980924232-6",
+      "sequence": 6,
+      "updated_at": "2026-12-26T17:32:48.695928+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 4,
-    "editor_attempts": 3,
-    "editor_withheld": 2,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-26T17:32:15.565715+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 5,
+    "editor_attempts": 4,
+    "editor_withheld": 4,
+    "topics_published": 1,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-26T17:32:40.388729+00:00"
   }
 }
