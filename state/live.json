@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:13:01.002830+00:00",
+  "updated_at": "2026-12-26T15:13:51.769596+00:00",
   "items": [
     {
       "title": "پرسش درباره وظیفه نمازگزار هنگام بروز شک در نماز",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 103,
-    "editor_attempts": 98,
-    "editor_withheld": 90,
+    "segments_captured": 110,
+    "segments_transcribed": 105,
+    "editor_attempts": 100,
+    "editor_withheld": 92,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T15:12:58.338005+00:00"
+    "last_audio_at": "2026-12-26T15:13:47.778580+00:00"
   }
 }
