@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:19:56.094900+00:00",
+  "updated_at": "2026-12-26T16:20:15.028811+00:00",
   "items": [
-    {
-      "title": "بررسی ادعای بخشش سرزمین نیل تا فرات به نسل ابراهیم در گفتار کارشناس",
-      "summary": "در این بخش مطرح شد که بحث نسل ابراهیم اختصاص به فرزندان اسرائیل ندارد و کارشناس استدلال می‌کند که خداوند سرزمین بین نیل تا فرات را به نسل ابراهیم بخشیده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-39",
-      "sequence": 39,
-      "updated_at": "2026-12-26T16:15:53.411852+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره وعده سرزمین در سفر یوشع",
       "summary": "در این بخش، کارشناس به این نکته اشاره می‌کند که در سفر یوشع، خداوند به حضرت یوشع دستور می‌دهد قوم را از رود اردن عبور دهد تا به سرزمینی بروند که به پدرانشان وعده داده شده بود.",
@@ -67,16 +55,28 @@
       "sequence": 47,
       "updated_at": "2026-12-26T16:19:07.979189+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استناد کارشناس به متن کتاب مقدس",
+      "summary": "در این بخش کارشناس ادعا می‌کند که بر اساس متن کتاب مقدس، اگر نسلی به وظایف خود عمل نکند، خداوند زمین را پس گرفته و به نسل اسماعیل خواهد سپرد؛ وی در پایان مخاطبان را به بررسی متن کتاب مقدس ارجاع می‌دهد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "51970084104-50",
+      "sequence": 50,
+      "updated_at": "2026-12-26T16:20:15.028792+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 50,
-    "segments_transcribed": 42,
-    "editor_attempts": 39,
-    "editor_withheld": 32,
-    "topics_published": 8,
+    "segments_captured": 51,
+    "segments_transcribed": 43,
+    "editor_attempts": 40,
+    "editor_withheld": 33,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:19:53.750109+00:00"
+    "last_audio_at": "2026-12-26T16:20:11.760852+00:00"
   }
 }
