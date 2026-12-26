@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:17:29.156863+00:00",
+  "updated_at": "2026-12-26T16:17:33.300021+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "audio_grounded_topic",
-      "editor_confidence": 0.0,
-      "id": "51970084104-2",
-      "sequence": 2,
-      "updated_at": "2026-12-26T16:01:05.422687+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نقد مبناهای مسیحیت صهیونیستی در برنامه زنده",
       "summary": "در این بخش، کارشناس برنامه به موضوع نقد مبناهای مسیحیت صهیونیستی اشاره می‌کند و از آغاز بحث درباره این موضوع در برنامه خبر می‌دهد.",
@@ -69,6 +56,18 @@
       "sequence": 41,
       "updated_at": "2026-12-26T16:16:42.600011+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ماجرای ساره و درخواست اخراج فرزند کنیز در گفتار کارشناس",
+      "summary": "در این بخش کارشناس درباره سخن منتسب به ساره به حضرت ابراهیم مبنی بر عدم وراثت فرزند کنیز و لزوم بیرون راندن آنان از سرزمین کنعان نکاتی را مطرح می‌کند و استدلال خود را بر اساس این روایت پیش می‌برد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-43",
+      "sequence": 43,
+      "updated_at": "2026-12-26T16:17:33.299997+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 36,
     "editor_attempts": 33,
     "editor_withheld": 29,
-    "topics_published": 5,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T16:17:25.259852+00:00"
