@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T17:06:19.429691+00:00",
+  "updated_at": "2026-12-26T17:07:08.100863+00:00",
   "items": [
     {
       "title": "بررسی بند سوم و احکام فقر و رحمت در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 166,
-    "segments_transcribed": 152,
-    "editor_attempts": 143,
-    "editor_withheld": 119,
+    "segments_captured": 168,
+    "segments_transcribed": 154,
+    "editor_attempts": 145,
+    "editor_withheld": 121,
     "topics_published": 25,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T17:06:16.994160+00:00"
+    "last_audio_at": "2026-12-26T17:07:05.769108+00:00"
   }
 }
