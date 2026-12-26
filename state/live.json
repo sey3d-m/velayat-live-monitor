@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:34:19.487099+00:00",
+  "updated_at": "2026-12-26T16:35:08.923014+00:00",
   "items": [
     {
       "title": "پرسش درباره تصریح کتاب مقدس به تشکیل امت عظیم از نسل اسماعیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 75,
-    "editor_attempts": 72,
-    "editor_withheld": 58,
+    "segments_captured": 88,
+    "segments_transcribed": 77,
+    "editor_attempts": 74,
+    "editor_withheld": 60,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:34:17.194185+00:00"
+    "last_audio_at": "2026-12-26T16:35:06.487340+00:00"
   }
 }
