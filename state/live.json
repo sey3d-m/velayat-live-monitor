@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T18:34:22.041144+00:00",
+  "updated_at": "2026-12-26T18:34:41.470666+00:00",
   "items": [
     {
       "title": "پرسش درباره تفاوت حکومت اسلامی با حکومت‌های غیر اسلامی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 161,
-    "segments_transcribed": 157,
-    "editor_attempts": 153,
+    "segments_captured": 162,
+    "segments_transcribed": 158,
+    "editor_attempts": 154,
     "editor_withheld": 147,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T18:34:14.386282+00:00"
+    "last_audio_at": "2026-12-26T18:34:39.352011+00:00"
   }
 }
