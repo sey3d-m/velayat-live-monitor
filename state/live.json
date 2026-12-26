@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T17:46:40.614302+00:00",
+  "updated_at": "2026-12-26T17:47:28.167686+00:00",
   "items": [
     {
       "title": "بررسی آغاز برنامه و خیرمقدم به استاد محمد شاهرودی",
@@ -61,13 +61,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 40,
-    "editor_attempts": 36,
-    "editor_withheld": 34,
+    "segments_captured": 44,
+    "segments_transcribed": 42,
+    "editor_attempts": 38,
+    "editor_withheld": 36,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T17:46:35.276417+00:00"
+    "last_audio_at": "2026-12-26T17:47:25.497660+00:00"
   }
 }
