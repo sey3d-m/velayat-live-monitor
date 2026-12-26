@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T18:15:29.093828+00:00",
+  "updated_at": "2026-12-26T18:15:54.109347+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51980924232-16",
-      "sequence": 16,
-      "updated_at": "2026-12-26T17:36:40.905058+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نقش نفس انسان در درک بیماری به گفته کارشناس",
       "summary": "در این بخش کارشناс استدلال می‌کند که بدن تنها ابزاری است که سرما یا بیماری را می‌گیرد، اما آنچه بیماری را مطلقاً درک می‌کند، نفس انسان است نه غیر آن، و هر بیماری که باشد توسط نفس شناخته می‌شود.",
@@ -71,16 +58,28 @@
       "sequence": 64,
       "updated_at": "2026-12-26T17:55:48.659226+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تفاوت حکومت اسلامی با حکومت‌های غیر اسلامی",
+      "summary": "در این بخش، کارشناس در پاسخ به پرسش درباره تفاوت حکومت اسلامی با حکومت‌های غیر اسلامی، استدلال می‌کند که پس از دوران امام معصوم تا زمان حاضر، حکومت اسلامی به معنای واقعی مورد قبول خدا و قرآن نداشته‌ایم و در ادامه دلایلی را در حمایت از این نظام مطرح می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51980924232-114",
+      "sequence": 114,
+      "updated_at": "2026-12-26T18:15:54.109322+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 110,
-    "editor_attempts": 106,
-    "editor_withheld": 104,
-    "topics_published": 6,
+    "segments_captured": 115,
+    "segments_transcribed": 111,
+    "editor_attempts": 107,
+    "editor_withheld": 105,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T18:15:25.958277+00:00"
+    "last_audio_at": "2026-12-26T18:15:50.371559+00:00"
   }
 }
