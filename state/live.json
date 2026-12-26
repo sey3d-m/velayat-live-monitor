@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:36:43.628518+00:00",
+  "updated_at": "2026-12-26T16:37:28.759101+00:00",
   "items": [
     {
       "title": "پرسش درباره فاصله مکانی نسل اسماعیل و کتاب محمد در تورات و انجیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 81,
-    "editor_attempts": 78,
-    "editor_withheld": 62,
+    "segments_captured": 94,
+    "segments_transcribed": 83,
+    "editor_attempts": 80,
+    "editor_withheld": 64,
     "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:36:37.423081+00:00"
+    "last_audio_at": "2026-12-26T16:37:26.199075+00:00"
   }
 }
