@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:16:40.443340+00:00",
+  "updated_at": "2026-12-26T16:16:42.600036+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -57,6 +57,18 @@
       "sequence": 39,
       "updated_at": "2026-12-26T16:15:53.411852+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره وعده سرزمین در سفر یوشع",
+      "summary": "در این بخش، کارشناس به این نکته اشاره می‌کند که در سفر یوشع، خداوند به حضرت یوشع دستور می‌دهد قوم را از رود اردن عبور دهد تا به سرزمینی بروند که به پدرانشان وعده داده شده بود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-41",
+      "sequence": 41,
+      "updated_at": "2026-12-26T16:16:42.600011+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -64,7 +76,7 @@
     "segments_transcribed": 34,
     "editor_attempts": 31,
     "editor_withheld": 28,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T16:16:37.756642+00:00"
