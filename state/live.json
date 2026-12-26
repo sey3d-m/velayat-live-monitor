@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T18:36:23.884519+00:00",
+  "updated_at": "2026-12-26T18:37:02.673373+00:00",
   "items": [
     {
       "title": "پرسش درباره تفاوت رنگ‌ها در خلقت و استناد به آیه قرآن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 166,
+    "segments_captured": 168,
     "segments_transcribed": 162,
     "editor_attempts": 158,
     "editor_withheld": 149,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T18:36:18.351363+00:00"
+    "last_audio_at": "2026-12-26T18:37:01.374834+00:00"
   }
 }
