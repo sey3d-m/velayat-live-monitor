@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:05:04.571183+00:00",
+  "updated_at": "2026-12-26T15:05:07.893912+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51959594901-14",
-      "sequence": 14,
-      "updated_at": "2026-12-26T14:35:55.012799+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم رضایت وراث و سهم وصیت",
       "summary": "در این بخش، کارشناس درباره وضعیت وصیت و نقش رضایت وراث پرسش می‌کند و استدلال می‌کند که اگر وراث رضایت ندهند یا حضور نداشته باشند، تکلیف سهم وصیت چه خواهد شد و آیا به وراث تعلق می‌گیرد یا خیر.",
@@ -69,6 +56,18 @@
       "sequence": 86,
       "updated_at": "2026-12-26T15:04:39.692341+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره وظیفه نمازگزار هنگام بروز شک در نماز",
+      "summary": "در این بخش درباره حکم به هم نزدن فوری نماز هنگام بروز شک مطرح شد؛ کارشناس استدلال می‌کند که نباید بلافاصله نماز را به هم زد، بلکه بایدکمی فکر کرد تا شاید موضوع یاد آدم بیاید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "51959594901-87",
+      "sequence": 87,
+      "updated_at": "2026-12-26T15:05:07.893857+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 84,
     "editor_attempts": 79,
     "editor_withheld": 75,
-    "topics_published": 7,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T15:04:59.926990+00:00"
