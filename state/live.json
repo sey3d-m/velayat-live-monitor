@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "51959594901",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "51970084104",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
-  "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:40:05.185115+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51959594901-111",
-      "sequence": 111,
-      "updated_at": "2026-12-26T15:14:54.251360+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی مفهوم و حکم ربا و استدلال به جنگ با خدا",
-      "summary": "در این بخش کارشناس درباره مسئله ربا و اخذ سود در قبال قرض سخن می‌گوید و استدلال می‌کند که این موضوع در قرآن به عنوان جنگ با خدا توصیف شده است؛ به گفته وی، گرفتن سود در ازای قرض دادن مصداق ربا محسوب می‌شود و آسیب‌های فراوانی به همراه دارد که باید به آن توجه شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51959594901-122",
-      "sequence": 122,
-      "updated_at": "2026-12-26T15:19:17.149673+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره فرازهای دعا و درخواست مقام والا برای معصوم",
-      "summary": "در این بخش کارشناس به ذکر فرازهایی از دعا در درخواست مقام فضل، فضیلت، وسیله و درجات رفعت برای اهل‌بیت می‌پردازد و به گفته وی، درخواست مقام محمود و غبطه خوردن اولین و آخرین به این جایگاه مطرح می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51959594901-150",
-      "sequence": 150,
-      "updated_at": "2026-12-26T15:30:17.710946+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره استدلال به آیه استغفار در گفتار کارشناס",
-      "summary": "در این بخش، کارشناس به آیه شریفه «و لو انهم اذ ظلموا انفسهم...» اشاره می‌کند و در ادامه مطالبی درباره مراجعه به پیامبر برای استغفار بیان می‌نماید. این مباحث به عنوان ادعاها و استدلال‌های مطرح‌شده در برنامه گزارش می‌شود و صحت تاریخی یا تفسیری آن تأیید نمی‌گردد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51959594901-152",
-      "sequence": 152,
-      "updated_at": "2026-12-26T15:31:00.426600+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ثواب ذکر صلوات در روز و شب جمعه",
-      "summary": "در این بخش درباره فضیلت ذکر صلوات در روز و شب جمعه گفت‌وگو شد. کارشناس استدلال می‌کند که بر اساس روایتی از امام صادق (ع)، اگر کسی در روز یا شب جمعه صد مرتبه صلوات بفرستد، خداوند شش حاجت از حوائج دنیا و آخرت او را برآورده می‌فرماید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51959594901-163",
-      "sequence": 163,
-      "updated_at": "2026-12-26T15:35:25.320036+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-26T15:44:41.917866+00:00",
+  "updated_at": "2026-12-26T16:00:00.000274+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 163,
-    "editor_attempts": 146,
-    "editor_withheld": 135,
-    "topics_published": 17,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T15:39:57.574288+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
