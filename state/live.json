@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "51980924232",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T18:39:28.201798+00:00",
+  "updated_at": "2026-12-26T18:40:02.535057+00:00",
   "items": [
     {
       "title": "پرسش درباره تفاوت رنگ‌ها در خلقت و استناد به آیه قرآن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 166,
+    "segments_captured": 175,
+    "segments_transcribed": 167,
     "editor_attempts": 160,
-    "editor_withheld": 150,
+    "editor_withheld": 151,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T18:39:25.712110+00:00"
+    "last_audio_at": "2026-12-26T18:39:51.308814+00:00"
   }
 }
