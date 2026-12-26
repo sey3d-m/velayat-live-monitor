@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:54:13.722689+00:00",
+  "updated_at": "2026-12-26T16:55:00.114921+00:00",
   "items": [
     {
       "title": "بررسی کتاب تسنیم در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 124,
-    "editor_attempts": 120,
-    "editor_withheld": 100,
+    "segments_captured": 138,
+    "segments_transcribed": 126,
+    "editor_attempts": 122,
+    "editor_withheld": 101,
     "topics_published": 22,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:54:09.623098+00:00"
+    "last_audio_at": "2026-12-26T16:54:57.183499+00:00"
   }
 }
