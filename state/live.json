@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:28:42.393808+00:00",
+  "updated_at": "2026-12-26T16:29:09.604591+00:00",
   "items": [
-    {
-      "title": "بررسی اختصاص وعده اررض موعود به نسل ابراهیم یا اسحاق",
-      "summary": "در این بخش کارشناس استدلال می‌کند که وعده سرزمین از نهر تا بحر و از نیل تا فرات، مختص نسل اسحاق نبوده و شامل تمامی نسل حضرت ابراهیم می‌شود و به نسل اسحاق اختصاص ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-47",
-      "sequence": 47,
-      "updated_at": "2026-12-26T16:19:07.979189+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد کارشناس به متن کتاب مقدس",
       "summary": "در این بخش کارشناس ادعا می‌کند که بر اساس متن کتاب مقدس، اگر نسلی به وظایف خود عمل نکند، خداوند زمین را پس گرفته و به نسل اسماعیل خواهد سپرد؛ وی در پایان مخاطبان را به بررسی متن کتاب مقدس ارجاع می‌دهد.",
@@ -67,16 +55,28 @@
       "sequence": 63,
       "updated_at": "2026-12-26T16:25:31.806210+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره فاصله مکانی نسل اسماعیل و کتاب محمد در تورات و انجیل",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که برای اثبات تعلق پیامبر اسلام از نسل اسماعیل، جداسازی نسل و فاصله مکانی لازم است و فرزندان اسماعیل در حجاز ساکن بوده‌اند. همچنین به کتابی منتسب به اسقف بنیامین کلدانی درباره محمد در تورات و انجیل اشاره می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-72",
+      "sequence": 72,
+      "updated_at": "2026-12-26T16:29:09.604566+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 72,
-    "segments_transcribed": 64,
-    "editor_attempts": 61,
-    "editor_withheld": 50,
-    "topics_published": 12,
+    "segments_captured": 73,
+    "segments_transcribed": 65,
+    "editor_attempts": 62,
+    "editor_withheld": 51,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:28:39.803114+00:00"
+    "last_audio_at": "2026-12-26T16:29:03.645186+00:00"
   }
 }
