@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "51970084104",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "51980924232",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
-  "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T17:10:03.573192+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره استواری عهد الهی با ابراهیم، اسحاق و یعقوب",
-      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند به بارور کردن و کثیر ساختن انسان‌ها وعده داده و عهد خود را استوار می‌کند؛ به گفته وی این عهد همان عهدی است که به ابراهیم، اسحاق و یعقوب قسم خورده شده و زمین از نهر تا بحر و از نیل تا فرات به آنان داده خواهد شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-135",
-      "sequence": 135,
-      "updated_at": "2026-12-26T16:54:13.722670+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره عواقب سرپیچی از اوامر الهی در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که اگر کسی احکام و فرایض الهی را رد کند و عهد خود را بشکند، خداوند بلاها را نازل خواهد کرد. این ادعا بر اساس متن مطرح‌شده در برنامه بیان شد و به عنوان حقیقت قطعی تأیید نمی‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-137",
-      "sequence": 137,
-      "updated_at": "2026-12-26T16:55:03.392172+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره آخرین بخش از دعای یوما ارجوه",
-      "summary": "در این بخش، کارشناس به آخرین بخش از دعایی با عبارت «یوما ارجوه» اشاره می‌کند و عبارت‌هایی از آن را قرائت و بررسی می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-155",
-      "sequence": 155,
-      "updated_at": "2026-12-26T17:02:19.849732+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ویژگی‌های زبانی و عدم وجود فرمان در یک دعا",
-      "summary": "در این بخش کارشناس استدلال می‌کند که زبان دعا با مطهر شدن زبان بیان شده است، اما بر اساس گفته وی، در این دعا فرمان و دستورالعملی وجود ندارد و به همین دلیل از نظر زبانی ویژگی خاصی ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "51970084104-161",
-      "sequence": 161,
-      "updated_at": "2026-12-26T17:04:46.012127+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره حرمت محاسن و موی سفید بر آتش در روایات",
-      "summary": "در این بخش کارشناس به طرح پرسشی پیرامون روایاتی می‌پردازد که در آن‌ها حرام شدن محاسن و موی سفید بر آتش مطرح شده است. او برای تبیین لطافت این تعابیر و تشابه‌آفرینی در آیات آفاقی و انفس، به مثالی دنیوی درباره نزدیک شدن به آتش و آسیب دیدن دست اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-172",
-      "sequence": 172,
-      "updated_at": "2026-12-26T17:09:06.940059+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-26T17:15:06.544494+00:00",
+  "updated_at": "2026-12-26T17:30:00.000241+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 161,
-    "editor_attempts": 150,
-    "editor_withheld": 126,
-    "topics_published": 26,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T17:09:51.332578+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
