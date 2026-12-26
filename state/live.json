@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:21:53.254767+00:00",
+  "updated_at": "2026-12-26T15:22:42.029497+00:00",
   "items": [
     {
       "title": "پرسش درباره مسئولیت شرعی سرکشی به فرزند درگیر اعتیاد",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 125,
-    "editor_attempts": 119,
-    "editor_withheld": 110,
+    "segments_captured": 132,
+    "segments_transcribed": 127,
+    "editor_attempts": 121,
+    "editor_withheld": 112,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T15:21:48.585234+00:00"
+    "last_audio_at": "2026-12-26T15:22:37.801137+00:00"
   }
 }
