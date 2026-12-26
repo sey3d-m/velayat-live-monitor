@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:15:51.290241+00:00",
+  "updated_at": "2026-12-26T16:15:53.411877+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -45,6 +45,18 @@
       "sequence": 18,
       "updated_at": "2026-12-26T16:07:31.648111+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ادعای بخشش سرزمین نیل تا فرات به نسل ابراهیم در گفتار کارشناس",
+      "summary": "در این بخش مطرح شد که بحث نسل ابراهیم اختصاص به فرزندان اسرائیل ندارد و کارشناس استدلال می‌کند که خداوند سرزمین بین نیل تا فرات را به نسل ابراهیم بخشیده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-39",
+      "sequence": 39,
+      "updated_at": "2026-12-26T16:15:53.411852+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 32,
     "editor_attempts": 29,
     "editor_withheld": 27,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T16:15:49.012528+00:00"
