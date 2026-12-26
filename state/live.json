@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T18:31:28.840420+00:00",
+  "updated_at": "2026-12-26T18:31:30.959629+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51980924232-37",
-      "sequence": 37,
-      "updated_at": "2026-12-26T17:45:01.104502+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,6 +57,18 @@
       "sequence": 117,
       "updated_at": "2026-12-26T18:17:06.563637+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکمت رنگارنگی جهان در کلام کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که انسان از یکنواختی دچار افسردگی می‌شود و اگر پدیده‌های زمین همگی یک‌رنگ بودند، دنیا به زندانی سرد تبدیل می‌شد؛ بر همین اساس، او بیان می‌کند که خداوند این جهان را رنگارنگ آفریده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51980924232-153",
+      "sequence": 153,
+      "updated_at": "2026-12-26T18:31:30.959603+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -77,7 +76,7 @@
     "segments_transcribed": 150,
     "editor_attempts": 146,
     "editor_withheld": 142,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T18:31:26.469930+00:00"
