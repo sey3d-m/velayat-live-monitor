@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T14:51:23.349675+00:00",
+  "updated_at": "2026-12-26T14:51:54.533844+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -58,16 +58,28 @@
       "sequence": 24,
       "updated_at": "2026-12-26T14:39:50.094830+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم چیدن نارنج از درختان خیابان",
+      "summary": "در این بخش درباره حکم شرعی چیدن نارنج از درختان موجود در خیابان پرسش شد. کارشناس در پاسخ به پیام‌های دریافتی، به این پرسش جزئی مردمی پرداخت که آیا چیدن نارنج از درختان شهری اشکال دارد یا خیر، بدون اینکه حکم قطعی یا فتوای مستقل تأییدشده‌ای در این زمینه صادر شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51959594901-54",
+      "sequence": 54,
+      "updated_at": "2026-12-26T14:51:54.533819+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 54,
-    "segments_transcribed": 50,
-    "editor_attempts": 46,
-    "editor_withheld": 44,
-    "topics_published": 4,
+    "segments_captured": 55,
+    "segments_transcribed": 51,
+    "editor_attempts": 47,
+    "editor_withheld": 45,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T14:51:18.551930+00:00"
+    "last_audio_at": "2026-12-26T14:51:47.674658+00:00"
   }
 }
