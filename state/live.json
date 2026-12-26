@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:48:39.505708+00:00",
+  "updated_at": "2026-12-26T16:49:27.772135+00:00",
   "items": [
     {
       "title": "بررسی استناد کتاب مقدس به نسل ابراهیم و اسماعیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 122,
-    "segments_transcribed": 110,
-    "editor_attempts": 106,
-    "editor_withheld": 88,
+    "segments_captured": 124,
+    "segments_transcribed": 112,
+    "editor_attempts": 108,
+    "editor_withheld": 90,
     "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:48:36.404827+00:00"
+    "last_audio_at": "2026-12-26T16:49:25.047832+00:00"
   }
 }
