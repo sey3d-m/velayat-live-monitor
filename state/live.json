@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:14:52.963268+00:00",
+  "updated_at": "2026-12-26T15:14:54.251382+00:00",
   "items": [
-    {
-      "title": "پرسش درباره وظیفه نمازگزار هنگام بروز شک در نماز",
-      "summary": "در این بخش درباره حکم به هم نزدن فوری نماز هنگام بروز شک مطرح شد؛ کارشناس استدلال می‌کند که نباید بلافاصله نماز را به هم زد، بلکه بایدکمی فکر کرد تا شاید موضوع یاد آدم بیاید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "51959594901-87",
-      "sequence": 87,
-      "updated_at": "2026-12-26T15:05:07.893857+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم محرمیت داماد و نامادری همسر",
       "summary": "در این بخش، پرسشی درباره محرمیت داماد با نامادری همسر مطرح شد. کارشناس در این باره استدلال می‌کند که چون آن فرد مادر واقعی همسر نیست و عنوان نامادری دارد، وضعیت محرمیت او با داماد متفاوت است و عناوین در این حکم اهمیت دارند.",
@@ -68,14 +56,27 @@
       "sequence": 98,
       "updated_at": "2026-12-26T15:09:30.303532+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51959594901-111",
+      "sequence": 111,
+      "updated_at": "2026-12-26T15:14:54.251360+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 112,
     "segments_transcribed": 107,
     "editor_attempts": 102,
-    "editor_withheld": 94,
-    "topics_published": 12,
+    "editor_withheld": 95,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-26T15:14:40.223829+00:00"
