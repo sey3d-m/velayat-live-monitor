@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T14:34:34.788971+00:00",
+  "updated_at": "2026-12-26T14:34:36.054712+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -20,14 +20,27 @@
       "sequence": 0,
       "updated_at": "2026-12-26T14:30:18.247540+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "51959594901-11",
+      "sequence": 11,
+      "updated_at": "2026-12-26T14:34:36.054687+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 12,
     "segments_transcribed": 8,
     "editor_attempts": 7,
-    "editor_withheld": 6,
-    "topics_published": 1,
+    "editor_withheld": 7,
+    "topics_published": 2,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-26T14:34:31.542375+00:00"
