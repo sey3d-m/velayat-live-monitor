@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:05:51.499052+00:00",
+  "updated_at": "2026-12-26T15:06:18.787364+00:00",
   "items": [
-    {
-      "title": "پرسش درباره حکم رضایت وراث و سهم وصیت",
-      "summary": "در این بخش، کارشناس درباره وضعیت وصیت و نقش رضایت وراث پرسش می‌کند و استدلال می‌کند که اگر وراث رضایت ندهند یا حضور نداشته باشند، تکلیف سهم وصیت چه خواهد شد و آیا به وراث تعلق می‌گیرد یا خیر.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "51959594901-24",
-      "sequence": 24,
-      "updated_at": "2026-12-26T14:39:50.094830+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حکم چیدن نارنج از درختان خیابان",
       "summary": "در این بخش درباره حکم شرعی چیدن نارنج از درختان موجود در خیابان پرسش شد. کارشناس در پاسخ به پیام‌های دریافتی، به این پرسش جزئی مردمی پرداخت که آیا چیدن نارنج از درختان شهری اشکال دارد یا خیر، بدون اینکه حکم قطعی یا فتوای مستقل تأییدشده‌ای در این زمینه صادر شود.",
@@ -68,16 +56,28 @@
       "sequence": 87,
       "updated_at": "2026-12-26T15:05:07.893857+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم محرمیت داماد و نامادری همسر",
+      "summary": "در این بخش، پرسشی درباره محرمیت داماد با نامادری همسر مطرح شد. کارشناس در این باره استدلال می‌کند که چون آن فرد مادر واقعی همسر نیست و عنوان نامادری دارد، وضعیت محرمیت او با داماد متفاوت است و عناوین در این حکم اهمیت دارند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "51959594901-90",
+      "sequence": 90,
+      "updated_at": "2026-12-26T15:06:18.787341+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 90,
-    "segments_transcribed": 86,
-    "editor_attempts": 81,
-    "editor_withheld": 76,
-    "topics_published": 8,
+    "segments_captured": 91,
+    "segments_transcribed": 87,
+    "editor_attempts": 82,
+    "editor_withheld": 77,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T15:05:49.344846+00:00"
+    "last_audio_at": "2026-12-26T15:06:12.672627+00:00"
   }
 }
