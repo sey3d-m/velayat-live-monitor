@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:38:15.809160+00:00",
+  "updated_at": "2026-12-26T16:39:05.360165+00:00",
   "items": [
     {
       "title": "بررسی استدلال درباره استمرار نسل اسماعیل و بشارت‌های الهی",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 85,
-    "editor_attempts": 82,
-    "editor_withheld": 65,
+    "segments_captured": 98,
+    "segments_transcribed": 87,
+    "editor_attempts": 84,
+    "editor_withheld": 67,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:38:13.381742+00:00"
+    "last_audio_at": "2026-12-26T16:39:02.611461+00:00"
   }
 }
