@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:51:57.718846+00:00",
+  "updated_at": "2026-12-26T16:52:43.993775+00:00",
   "items": [
     {
       "title": "پرسش درباره ادعای کتاب مقدس پیرامون مالکیت سرزمین بنی‌اسرائیل",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 118,
-    "editor_attempts": 114,
-    "editor_withheld": 95,
+    "segments_captured": 132,
+    "segments_transcribed": 120,
+    "editor_attempts": 116,
+    "editor_withheld": 97,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:51:54.488473+00:00"
+    "last_audio_at": "2026-12-26T16:52:41.144800+00:00"
   }
 }
