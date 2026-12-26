@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:24:41.967569+00:00",
+  "updated_at": "2026-12-26T16:25:30.612896+00:00",
   "items": [
     {
       "title": "پرسش درباره ارث نسل اسماعیل در کتاب مقدس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 62,
-    "segments_transcribed": 54,
-    "editor_attempts": 51,
-    "editor_withheld": 41,
+    "segments_captured": 64,
+    "segments_transcribed": 56,
+    "editor_attempts": 53,
+    "editor_withheld": 43,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:24:38.948475+00:00"
+    "last_audio_at": "2026-12-26T16:25:27.938799+00:00"
   }
 }
