@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:23:04.418478+00:00",
+  "updated_at": "2026-12-26T16:23:30.853283+00:00",
   "items": [
-    {
-      "title": "بررسی ماجرای ساره و درخواست اخراج فرزند کنیز در گفتار کارشناس",
-      "summary": "در این بخش کارشناس درباره سخن منتسب به ساره به حضرت ابراهیم مبنی بر عدم وراثت فرزند کنیز و لزوم بیرون راندن آنان از سرزمین کنعان نکاتی را مطرح می‌کند و استدلال خود را بر اساس این روایت پیش می‌برد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51970084104-43",
-      "sequence": 43,
-      "updated_at": "2026-12-26T16:17:33.299997+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره ارث نسل اسماعیل در کتاب مقدس",
       "summary": "در این بخش، کارشناس درباره ارث نسل اسماعیل استدلال می‌کند و با استناد به کتاب مقدس، باب شانزدهم کتاب پیدایش، نکاتی را درباره زمین ارثی مطرح می‌سازد و به این موضوع می‌پردازد که آیا این نسل وارث هستند یا خیر.",
@@ -67,16 +55,28 @@
       "sequence": 56,
       "updated_at": "2026-12-26T16:22:46.530950+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تصریح کتاب مقدس به تشکیل امت عظیم از نسل اسماعیل",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند متعال در کتاب مقدس تصریح کرده است که از نسل اسماعیل، فرزند ابراهیم، امتی عظیم به وجود خواهد آورد؛ زیرا او نسل ابراهیم است. این ادعا بر اساس متن منتسب به کتاب مقدس مطرح شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51970084104-58",
+      "sequence": 58,
+      "updated_at": "2026-12-26T16:23:30.853257+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 50,
-    "editor_attempts": 47,
-    "editor_withheld": 38,
-    "topics_published": 10,
+    "segments_captured": 59,
+    "segments_transcribed": 51,
+    "editor_attempts": 48,
+    "editor_withheld": 39,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:23:01.760042+00:00"
+    "last_audio_at": "2026-12-26T16:23:26.622556+00:00"
   }
 }
