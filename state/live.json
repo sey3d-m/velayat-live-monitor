@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:22:46.530969+00:00",
+  "updated_at": "2026-12-26T16:23:04.418478+00:00",
   "items": [
     {
       "title": "بررسی ماجرای ساره و درخواست اخراج فرزند کنیز در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 57,
-    "segments_transcribed": 49,
-    "editor_attempts": 46,
+    "segments_captured": 58,
+    "segments_transcribed": 50,
+    "editor_attempts": 47,
     "editor_withheld": 38,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:22:38.285534+00:00"
+    "last_audio_at": "2026-12-26T16:23:01.760042+00:00"
   }
 }
