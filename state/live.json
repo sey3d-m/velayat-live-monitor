@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T14:15:08.076398+00:00",
-  "updated_at": "2026-12-26T15:04:14.147043+00:00",
+  "updated_at": "2026-12-26T15:04:39.692365+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خمس و زکات",
-      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "51959594901-11",
-      "sequence": 11,
-      "updated_at": "2026-12-26T14:34:36.054687+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 75,
       "updated_at": "2026-12-26T15:00:16.285305+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم شک بین دو و چهار رکعت در نماز چهار رکعتی",
+      "summary": "در این بخش کارشناس به طرح پرسش درباره احکام شک در تعداد رکعت‌های نماز چهار رکعتی می‌پردازد و به عنوان مثال، شک میان خواندن دو رکعت یا چهار رکعت را پیش از انجام دو سجده مطرح می‌کند و به بررسی این فرض می‌پردازد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "51959594901-86",
+      "sequence": 86,
+      "updated_at": "2026-12-26T15:04:39.692341+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 82,
-    "editor_attempts": 77,
-    "editor_withheld": 74,
-    "topics_published": 6,
+    "segments_captured": 87,
+    "segments_transcribed": 83,
+    "editor_attempts": 78,
+    "editor_withheld": 75,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T15:04:10.807756+00:00"
+    "last_audio_at": "2026-12-26T15:04:34.409641+00:00"
   }
 }
