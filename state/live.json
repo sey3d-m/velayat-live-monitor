@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-26",
   "started_at": "2026-12-26T15:44:41.917866+00:00",
-  "updated_at": "2026-12-26T16:35:32.612075+00:00",
+  "updated_at": "2026-12-26T16:35:52.320865+00:00",
   "items": [
     {
       "title": "بررسی بازتاب شادمانی اسماعیل و واکنش ساره در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 89,
-    "segments_transcribed": 78,
-    "editor_attempts": 75,
+    "segments_captured": 90,
+    "segments_transcribed": 79,
+    "editor_attempts": 76,
     "editor_withheld": 61,
     "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T16:35:26.072907+00:00"
+    "last_audio_at": "2026-12-26T16:35:49.789973+00:00"
   }
 }
