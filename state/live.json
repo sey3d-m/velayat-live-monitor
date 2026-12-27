@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:55:04.526862+00:00",
+  "updated_at": "2026-12-27T17:55:22.154639+00:00",
   "items": [
     {
       "title": "بررسی شیوه تفسیر آیات و ارجاع به تفاسیر کهن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 63,
-    "segments_transcribed": 59,
-    "editor_attempts": 46,
+    "segments_captured": 64,
+    "segments_transcribed": 60,
+    "editor_attempts": 47,
     "editor_withheld": 36,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:55:01.476252+00:00"
+    "last_audio_at": "2026-12-27T17:55:19.823157+00:00"
   }
 }
