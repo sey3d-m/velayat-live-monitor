@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:36:40.059096+00:00",
+  "updated_at": "2026-12-27T16:37:22.460418+00:00",
   "items": [
     {
       "title": "بررسی نقش خدافراموشی در ایجاد انحراف و گرفتاری‌ها",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 91,
-    "editor_attempts": 86,
-    "editor_withheld": 75,
+    "segments_captured": 94,
+    "segments_transcribed": 93,
+    "editor_attempts": 87,
+    "editor_withheld": 76,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:36:36.130421+00:00"
+    "last_audio_at": "2026-12-27T16:37:20.345576+00:00"
   }
 }
