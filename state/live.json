@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "51980924232",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-26",
-  "started_at": "2026-12-26T17:15:06.544494+00:00",
-  "updated_at": "2026-12-26T18:40:02.535057+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره تفاوت رنگ‌ها در خلقت و استناد به آیه قرآن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که تنوع رنگ‌ها در خلقت، از گل‌ها و دریاها تا رنگ پوست انسان‌ها، نشانه‌ای برای درک زیبایی خلقت است و در این زمینه به آیه قرآن استناد می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "51980924232-157",
-      "sequence": 157,
-      "updated_at": "2026-12-26T18:33:02.476444+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی تطابق رنگ زرد با یافته‌های علم امروز در کلام کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که علم امروز نشان می‌دهد رنگ زرد خالص و درخشان بیشترین حس نشاط، انرژی و شادی را در انسان ایجاد می‌کند؛ به گفته وی، در این زمینه واژه‌ای به کار رفته که به معنای درخشان و روشن است و بلافاصله اثر روانی آن بیان می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51980924232-160",
-      "sequence": 160,
-      "updated_at": "2026-12-26T18:34:22.041119+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره آیه صبغة الله و مفهوم رنگ الهی",
-      "summary": "در این بخش کارشناس درباره آیه شریفه صبغة الله و مفهوم رنگ الهی نکاتی را مطرح می‌کند و استدلال می‌کند که این رنگ الهی هرگز کهنه و بی‌پیرایه نمی‌شود. در این گفت‌وگو به آیه مربوطه در رونوشت اشاره شده و کارشناس تأکید می‌کند که هیچ رنگی زیباتر و ماندگارتر از رنگ الهی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51980924232-163",
-      "sequence": 163,
-      "updated_at": "2026-12-26T18:35:28.610165+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره معنای رنگ خدایی و ایمان خالصانه",
-      "summary": "در این بخش کارشناس درباره معنای رنگ خدا بحث می‌کند و استدلال می‌کند که رنگ خدا به معنای ایمان، پاکی قلب، صداقت و بندگی خالصانه است. به گفته وی، وقتی انسان به این صبغت آراسته شود، تفاوت‌های ظاهری مانند رنگ پوست، نژاد و لباس اهمیت خود را از دست می‌دهد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "51980924232-164",
-      "sequence": 164,
-      "updated_at": "2026-12-26T18:35:58.159231+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی هدف از زیبایی‌های آفرینش در جهان",
-      "summary": "در این بخش کارشناس استدلال می‌کند که رنگ‌آمیزی دقیق و زیبایی‌های جهان تصادفی نیستند؛ به گفته وی، این جلوه‌ها و زیبایی‌ها برای بیدار کردن دل‌ها قرار داده شده‌اند و انسان را در دنیا و آخرت به نوری درخشان تبدیل می‌کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "51980924232-165",
-      "sequence": 165,
-      "updated_at": "2026-12-26T18:36:23.884498+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "52121105879",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-27",
+  "started_at": "2026-12-27T14:14:54.108525+00:00",
+  "updated_at": "2026-12-27T14:30:00.000246+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 167,
-    "editor_attempts": 160,
-    "editor_withheld": 151,
-    "topics_published": 14,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-26T18:39:51.308814+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
