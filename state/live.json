@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:25:27.233098+00:00",
+  "updated_at": "2026-12-27T16:26:17.144597+00:00",
   "items": [
     {
       "title": "پرسش درباره نوع اتصال به خدا از طریق سبب در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 64,
-    "segments_transcribed": 64,
-    "editor_attempts": 60,
-    "editor_withheld": 49,
+    "segments_captured": 66,
+    "segments_transcribed": 66,
+    "editor_attempts": 62,
+    "editor_withheld": 51,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:25:23.656727+00:00"
+    "last_audio_at": "2026-12-27T16:26:13.595016+00:00"
   }
 }
