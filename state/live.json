@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:01:03.519839+00:00",
+  "updated_at": "2026-12-27T18:01:51.686092+00:00",
   "items": [
     {
       "title": "بررسی اختلاف مفسران در معنا و مصداق اولوالامر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 74,
-    "editor_attempts": 57,
-    "editor_withheld": 45,
+    "segments_captured": 80,
+    "segments_transcribed": 76,
+    "editor_attempts": 59,
+    "editor_withheld": 47,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:01:00.440440+00:00"
+    "last_audio_at": "2026-12-27T18:01:49.428539+00:00"
   }
 }
