@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:43:02.241914+00:00",
+  "updated_at": "2026-12-27T16:43:03.579736+00:00",
   "items": [
-    {
-      "title": "بررسی نقش خدافراموشی در ایجاد انحراف و گرفتاری‌ها",
-      "summary": "در این بخش کارشناس استدلال می‌کند که ریشه گرفتاری‌های انسان در خدافراموشی و قطع ارتباط با اله قرار دارد؛ به گفته وی، اگر خدا فراموش نمی‌شد کار به این مرحله نمی‌رسید و انسان به هیچ سببی چنگ نمی‌زد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-35",
-      "sequence": 35,
-      "updated_at": "2026-12-27T16:14:22.702161+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی واژه فیئه و کاربرد آن در نهج‌البلاغه",
       "summary": "در این بخش کارشناس درباره واژه فیئه و اهمیت آن گفتگو می‌کند و استدلال می‌کند که این واژه به معنای داشتن یک لشکر یا گروه سازمان‌یافته، چه آشکار و چه پنهان، است. وی برای این نکته به فرازی از امیرالمؤمنین استناد می‌کند که در آن عبارت مربوط به لشکر و گروه باغی ذکر شده است.",
@@ -68,14 +56,27 @@
       "sequence": 91,
       "updated_at": "2026-12-27T16:36:40.059077+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52132213086-107",
+      "sequence": 107,
+      "updated_at": "2026-12-27T16:43:03.579717+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 108,
     "segments_transcribed": 107,
     "editor_attempts": 98,
-    "editor_withheld": 86,
-    "topics_published": 13,
+    "editor_withheld": 87,
+    "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T16:42:59.252024+00:00"
