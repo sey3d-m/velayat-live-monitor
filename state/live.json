@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T15:32:12.676476+00:00",
+  "updated_at": "2026-12-27T15:32:56.187283+00:00",
   "items": [
     {
       "title": "بررسی ادعای یهودیان درباره عدم ورود به آتش بر اساس آیات قرآن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 156,
+    "segments_captured": 158,
     "segments_transcribed": 145,
     "editor_attempts": 136,
     "editor_withheld": 128,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T15:32:11.160883+00:00"
+    "last_audio_at": "2026-12-27T15:32:54.436999+00:00"
   }
 }
