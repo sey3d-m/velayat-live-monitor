@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:53:01.147715+00:00",
+  "updated_at": "2026-12-27T17:53:27.372132+00:00",
   "items": [
-    {
-      "title": "بررسی کتاب‌های تفسیری اهل سنت در گفتار کارشناس",
-      "summary": "در این بخش کارشناس ادعا می‌کند که خوانندگان کتاب‌های تفسیری اهل سنت با دیدن آن‌ها دچار تعجب می‌شوند و قصد دارد نمونه‌هایی از این تفاسیر را به بینندگان نشان دهد تا تفاوت تفسیر حقیقی مشخص شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-32",
-      "sequence": 32,
-      "updated_at": "2026-12-27T17:43:02.339404+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره دیدگاه فخر رازی درباره اولوالامر",
       "summary": "در این بخش کارشناس استدلال می‌کند که فخر راضی در تفسیر کبیر، منظور از اولوالامر را اجماع امت دانسته است؛ زیرا اطاعت از اولوالامر در قرآن مطرح شده است.",
@@ -67,16 +55,29 @@
       "sequence": 45,
       "updated_at": "2026-12-27T17:48:17.277830+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52143365002-58",
+      "sequence": 58,
+      "updated_at": "2026-12-27T17:53:27.372106+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 54,
-    "editor_attempts": 42,
-    "editor_withheld": 33,
-    "topics_published": 10,
+    "segments_captured": 59,
+    "segments_transcribed": 55,
+    "editor_attempts": 43,
+    "editor_withheld": 35,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:52:59.024032+00:00"
+    "last_audio_at": "2026-12-27T17:53:23.786938+00:00"
   }
 }
