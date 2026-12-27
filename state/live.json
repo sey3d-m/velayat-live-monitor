@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "52143365002",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:39:25.699386+00:00",
+  "updated_at": "2026-12-27T18:40:04.710493+00:00",
   "items": [
     {
       "title": "پرسش درباره حد اختیار سلطان در منع فتوا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 157,
+    "segments_captured": 175,
+    "segments_transcribed": 158,
     "editor_attempts": 123,
-    "editor_withheld": 105,
+    "editor_withheld": 106,
     "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:39:23.050057+00:00"
+    "last_audio_at": "2026-12-27T18:39:41.166809+00:00"
   }
 }
