@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:41:46.930050+00:00",
+  "updated_at": "2026-12-27T17:42:29.108229+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زیارت",
@@ -57,16 +57,28 @@
       "sequence": 27,
       "updated_at": "2026-12-27T17:41:04.509835+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تفسیر اولوالامر به سلاطین در تفاسیر اهل سنت",
+      "summary": "در این بخش کارشناس اشاره می‌کند که در برخی تفاسیر، مراد از اولوالامر پادشاهان و سلاطین دانسته شده است؛ وی می‌افزاید که هنگام طرح این موضوع با برخی از افراد اهل سنت که آشنایی کمتری با کتاب‌های تفسیری خود دارند، چنین برداشتی را نمی‌پذیرند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52143365002-30",
+      "sequence": 30,
+      "updated_at": "2026-12-27T17:42:29.108203+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 30,
-    "segments_transcribed": 26,
-    "editor_attempts": 20,
+    "segments_captured": 31,
+    "segments_transcribed": 27,
+    "editor_attempts": 21,
     "editor_withheld": 18,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:41:44.792653+00:00"
+    "last_audio_at": "2026-12-27T17:42:09.394281+00:00"
   }
 }
