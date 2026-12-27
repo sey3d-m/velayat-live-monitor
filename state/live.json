@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:21:02.129228+00:00",
+  "updated_at": "2026-12-27T18:21:44.062632+00:00",
   "items": [
     {
       "title": "بررسی تفسیر طبری درباره خشم و لعنت الهی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 128,
-    "segments_transcribed": 123,
-    "editor_attempts": 96,
-    "editor_withheld": 82,
+    "segments_captured": 130,
+    "segments_transcribed": 125,
+    "editor_attempts": 97,
+    "editor_withheld": 83,
     "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:20:58.361743+00:00"
+    "last_audio_at": "2026-12-27T18:21:41.996087+00:00"
   }
 }
