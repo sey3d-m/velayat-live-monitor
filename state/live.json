@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T17:07:53.765374+00:00",
+  "updated_at": "2026-12-27T17:07:55.183301+00:00",
   "items": [
-    {
-      "title": "پرسش درباره لزوم تغییر رفتار پس از نزدیکی به خدا",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که نزدیکی واقعی به خداوند باید با تغییر در رفتار انسان همراه باشد؛ به‌طوری‌که اگر کسی مدعی تقرب است، اما همچنان به رفتارهای خطای گذشته ادامه می‌دهد، این ادعا نیازمند بازنگری است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-120",
-      "sequence": 120,
-      "updated_at": "2026-12-27T16:48:17.146861+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نام‌گذاری ماه‌های رجب، شعبان و رمضان در احادیث",
       "summary": "در این بخش، کارشناس درباره تعابیر احادیث گوناگون درباره ماه‌های رجب، شعبان و رمضان صحبت می‌کند. به گفته کارشناس، در روایتی ماه رجب ماه خدا، ماه شعبان ماه رسول‌الله و ماه رمضان ماه بندگان خدا خوانده شده است.",
@@ -67,14 +55,27 @@
       "sequence": 166,
       "updated_at": "2026-12-27T17:06:41.560939+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52132213086-169",
+      "sequence": 169,
+      "updated_at": "2026-12-27T17:07:55.183282+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 170,
     "segments_transcribed": 165,
     "editor_attempts": 145,
-    "editor_withheld": 128,
-    "topics_published": 19,
+    "editor_withheld": 129,
+    "topics_published": 20,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T17:07:49.654414+00:00"
