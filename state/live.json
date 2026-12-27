@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52121105879",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "52132213086",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
-  "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T15:40:05.064115+00:00",
-  "items": [
-    {
-      "title": "بررسی ادعای یهودیان درباره عدم ورود به آتش بر اساس آیات قرآن",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که به گفته قرآن، یهودیان مدعی بودند آتش دوزخ جز چند روز معدود به آن‌ها نمی‌رسد و خود را برتر می‌دانستند. گوینده برای این ادعا به آیه «لن تمسنا النار إلا أیاماً معدودات» استناد می‌کند و می‌گوید با مخالفان درباره این ادعای برتری‌طلبی و عدم عذاب مجادله شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52121105879-48",
-      "sequence": 48,
-      "updated_at": "2026-12-27T14:49:28.742906+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی واگذاری حیات اقتصادی به شرکت‌های خارجی در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که واگذاری رایگان حیات اقتصادی به شرکت‌های انگلیسی به معنای امضای سند مرگ است. وی همچنین به عنوان شاهد اشاره می‌کند که پیش از انقلاب نیز آمریکا ایران را پایگاه تسلیحاتی خود کرده بود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "52121105879-99",
-      "sequence": 99,
-      "updated_at": "2026-12-27T15:09:54.641687+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی مقایسه ویژگی‌ها و جان‌فشانی‌های ارتش جمهوری اسلامی با ارتش‌های دنیا",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که جان‌فشانی‌ها و هزینه‌های ارتش جمهوری اسلامی در هشت سال دفاع مقدس و درگیری‌های دیگر، قابل ستایش است. به گفته کارشناس، نوع زندگی، زیست و رزم ارتش ایران با هیچ‌یک از ارتش‌های دیگر در سراسر دنیا قابل مقایسه نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52121105879-123",
-      "sequence": 123,
-      "updated_at": "2026-12-27T15:19:31.187429+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره ترورهای عراق و لبنان و شهادت رئیس ستاد کل نیروهای نظامی لبنان",
-      "summary": "در این بخش، پرسشی درباره موضوع ترورهای انجام‌شده در عراق و لبنان مطرح شد و کارشناس اشاره کرد که ظاهراً دومین رئیس ستاد کل نیروهای نظامی لبنان نیز به شهادت رسیده است؛ جزئیات بیشتر این رویداد در این گفت‌وگو بررسی شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52121105879-124",
-      "sequence": 124,
-      "updated_at": "2026-12-27T15:19:49.358924+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی ادعای کارشناس درباره دخالت ایالات متحده در عراق",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که کنترل امور مالی، پایگاه‌های نظامی، مخابرات اینترنت و تصمیم‌گیری‌های عراق در دست ایالات متحده است و بر اساس این شواهد، مدعی است که دخالت‌کننده اصلی در عراق آمریکا است و نه ایران.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52121105879-139",
-      "sequence": 139,
-      "updated_at": "2026-12-27T15:25:54.560010+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-27T15:44:55.293042+00:00",
+  "updated_at": "2026-12-27T16:00:00.000255+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 151,
-    "editor_attempts": 139,
-    "editor_withheld": 130,
-    "topics_published": 10,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T15:39:47.486776+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
