@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:42:35.744469+00:00",
+  "updated_at": "2026-12-27T17:43:02.339431+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52143365002-5",
-      "sequence": 5,
-      "updated_at": "2026-12-27T17:32:10.263168+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +56,28 @@
       "sequence": 30,
       "updated_at": "2026-12-27T17:42:29.108203+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی کتاب‌های تفسیری اهل سنت در گفتار کارشناس",
+      "summary": "در این بخش کارشناس ادعا می‌کند که خوانندگان کتاب‌های تفسیری اهل سنت با دیدن آن‌ها دچار تعجب می‌شوند و قصد دارد نمونه‌هایی از این تفاسیر را به بینندگان نشان دهد تا تفاوت تفسیر حقیقی مشخص شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52143365002-32",
+      "sequence": 32,
+      "updated_at": "2026-12-27T17:43:02.339404+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 28,
-    "editor_attempts": 22,
-    "editor_withheld": 18,
-    "topics_published": 5,
+    "segments_captured": 33,
+    "segments_transcribed": 29,
+    "editor_attempts": 23,
+    "editor_withheld": 19,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:42:33.476750+00:00"
+    "last_audio_at": "2026-12-27T17:42:58.127433+00:00"
   }
 }
