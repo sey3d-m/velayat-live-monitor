@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T17:01:35.617960+00:00",
+  "updated_at": "2026-12-27T17:01:51.599437+00:00",
   "items": [
-    {
-      "title": "پرسش درباره علت تکرار نماز و تمثیل باتری",
-      "summary": "در این بخش، کارشناس در پاسخ به این پرسش که چرا با وجود تکرار، نماز می‌خوانیم، استدلال می‌کند که این کار تکرار بیهوده نیست؛ بلکه همانند شارژ کردن باتری گوشی یا لپ‌تاپ در طول هفته است که اگر انجام نشود، انرژی آن تمام و خاموش می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-78",
-      "sequence": 78,
-      "updated_at": "2026-12-27T16:31:35.722517+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره زیارت",
       "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 153,
       "updated_at": "2026-12-27T17:01:35.617937+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ویژگی ماه شعبان و رحمت الهی در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند در ماه رجب رحمت خود را نازل می‌کند و در ماه شعبان که ماه رسول خداست، پیامبر خود را برای رحمت جهانیان می‌فرستد. در این گفتگو، به آیه مربوط به رحمت للعالمین استناد شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52132213086-154",
+      "sequence": 154,
+      "updated_at": "2026-12-27T17:01:51.599415+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 154,
-    "segments_transcribed": 149,
-    "editor_attempts": 133,
+    "segments_captured": 155,
+    "segments_transcribed": 150,
+    "editor_attempts": 134,
     "editor_withheld": 120,
-    "topics_published": 16,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:01:28.785396+00:00"
+    "last_audio_at": "2026-12-27T17:01:46.942243+00:00"
   }
 }
