@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T15:06:35.681842+00:00",
+  "updated_at": "2026-12-27T15:07:27.055377+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره بازتاب و سوزش دشمنان از حضور مردم و پرچم جمهوری اسلامی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 92,
-    "segments_transcribed": 86,
-    "editor_attempts": 81,
-    "editor_withheld": 77,
+    "segments_captured": 94,
+    "segments_transcribed": 88,
+    "editor_attempts": 83,
+    "editor_withheld": 78,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T15:06:33.934349+00:00"
+    "last_audio_at": "2026-12-27T15:07:23.675972+00:00"
   }
 }
