@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:12:16.600998+00:00",
+  "updated_at": "2026-12-27T16:12:40.061687+00:00",
   "items": [
     {
       "title": "بررسی شباهت جملات حضرت با قرآن و بحث اقتباس و بینامتنیت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 31,
-    "segments_transcribed": 31,
-    "editor_attempts": 28,
+    "segments_captured": 32,
+    "segments_transcribed": 32,
+    "editor_attempts": 29,
     "editor_withheld": 22,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:12:12.571516+00:00"
+    "last_audio_at": "2026-12-27T16:12:36.884062+00:00"
   }
 }
