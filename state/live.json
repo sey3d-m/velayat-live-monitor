@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:25:44.465465+00:00",
+  "updated_at": "2026-12-27T18:26:11.583340+00:00",
   "items": [
-    {
-      "title": "بررسی کتاب‌های تفسیری اهل سنت در برنامه",
-      "summary": "در این بخش کارشناس اشاره می‌کند که در برنامه امشب کتاب‌های تفسیری اهل سنت بررسی می‌شود. به گفته وی، پس از تفسیر طبری، به سراغ کتاب الجامع لأحکام القرآن تفسیر قرطوی که از تفاسیر معتبر نزد اهل سنت است می‌روند تا جلد ششم آن را به آیه مورد بحث اختصاص دهند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-119",
-      "sequence": 119,
-      "updated_at": "2026-12-27T18:17:50.639826+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حضرت عباس",
       "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,16 +56,28 @@
       "sequence": 135,
       "updated_at": "2026-12-27T18:24:14.299168+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به آیه استماع قول و تبعیت از احسن",
+      "summary": "در این بخش کارشناس با استناد به عبارت «الذین یستمعون القول فیتبعون أحسنه» استدلال می‌کند که بندگان شایسته کسانی هستند که سخن حساب‌شده و صحیح را می‌شنوند و آن را می‌پذیرند. در نتیجه، این روش به عنوان معیاری برای گزینش بهترین سخن مطرح شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52143365002-140",
+      "sequence": 140,
+      "updated_at": "2026-12-27T18:26:11.583316+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 140,
-    "segments_transcribed": 135,
-    "editor_attempts": 106,
-    "editor_withheld": 89,
-    "topics_published": 22,
+    "segments_captured": 141,
+    "segments_transcribed": 136,
+    "editor_attempts": 107,
+    "editor_withheld": 90,
+    "topics_published": 23,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:25:42.396231+00:00"
+    "last_audio_at": "2026-12-27T18:26:06.722881+00:00"
   }
 }
