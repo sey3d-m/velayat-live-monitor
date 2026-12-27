@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:09:50.543672+00:00",
+  "updated_at": "2026-12-27T18:09:52.873887+00:00",
   "items": [
-    {
-      "title": "بررسی اختلاف مفسران در معنا و مصداق اولوالامر",
-      "summary": "در این بخش کارشناس اشاره می‌کند که مفسران در تبیین معنای اولوالامر و اینکه منظور از آنان چه کسانی است، دچار اختلاف نظر شده‌اند و دیدگاه‌های متفاوتی را در اول امر بیان کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-45",
-      "sequence": 45,
-      "updated_at": "2026-12-27T17:48:17.277830+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -68,14 +56,27 @@
       "sequence": 75,
       "updated_at": "2026-12-27T18:00:14.846448+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52143365002-99",
+      "sequence": 99,
+      "updated_at": "2026-12-27T18:09:52.873859+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 100,
     "segments_transcribed": 96,
     "editor_attempts": 74,
-    "editor_withheld": 62,
-    "topics_published": 14,
+    "editor_withheld": 63,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T18:09:47.866301+00:00"
