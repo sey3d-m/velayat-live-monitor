@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:16:13.978580+00:00",
+  "updated_at": "2026-12-27T18:16:39.423128+00:00",
   "items": [
-    {
-      "title": "بررسی تطبیق روایات و آیات درباره خالد بن ولید",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برخی روایات با آیات تناقض دارند و توجه نمی‌کنند که منظور از روایات، خالد بن ولید است. به گفته وی، برای درک این موضوع باید روایات و آیات را در کنار یکدیگر بررسی کرد تا دلیل این انطباق مشخص شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-60",
-      "sequence": 60,
-      "updated_at": "2026-12-27T17:54:16.394289+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حضور عمار یاسر در لشکر خالد بن ولید",
       "summary": "در این بخش کارشناس استدلال می‌کند که در میان لشکریانی که خالد بن ولید فرماندهی آن را بر عهده داشت، عمار یاسر نیز به عنوان یکی از سربازان در رکاب او حضور داشته است.",
@@ -68,16 +56,29 @@
       "sequence": 107,
       "updated_at": "2026-12-27T18:13:03.762534+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52143365002-116",
+      "sequence": 116,
+      "updated_at": "2026-12-27T18:16:39.423101+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 111,
-    "editor_attempts": 85,
-    "editor_withheld": 72,
-    "topics_published": 16,
+    "segments_captured": 117,
+    "segments_transcribed": 112,
+    "editor_attempts": 86,
+    "editor_withheld": 74,
+    "topics_published": 17,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:16:11.455861+00:00"
+    "last_audio_at": "2026-12-27T18:16:35.397248+00:00"
   }
 }
