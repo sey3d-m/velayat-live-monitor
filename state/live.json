@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:40:58.930064+00:00",
+  "updated_at": "2026-12-27T17:41:04.509857+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زیارت",
@@ -45,6 +45,18 @@
       "sequence": 21,
       "updated_at": "2026-12-27T17:38:43.197261+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ادعای اجماع امت در خلافت خلیفه اول",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تحقق اجماع امت در هر مسئله‌ای ممکن نیست و مخالفان تلاش می‌کنند اثبات کنند از آنجا که خلافت خلیفه اول بر اساس ادعای اجماع امت مطرح شده، بنابراین در این زمینه با مشکل مواجه است و چنین اجماعی محقق نشده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52143365002-27",
+      "sequence": 27,
+      "updated_at": "2026-12-27T17:41:04.509835+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 24,
     "editor_attempts": 19,
     "editor_withheld": 17,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T17:40:56.343259+00:00"
