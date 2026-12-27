@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:47:03.388973+00:00",
+  "updated_at": "2026-12-27T17:47:19.625875+00:00",
   "items": [
     {
       "title": "بررسی تفسیر اولوالامر به سلاطین در تفاسیر اهل سنت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 43,
-    "segments_transcribed": 39,
+    "segments_captured": 44,
+    "segments_transcribed": 40,
     "editor_attempts": 32,
     "editor_withheld": 25,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:46:58.013369+00:00"
+    "last_audio_at": "2026-12-27T17:47:17.525634+00:00"
   }
 }
