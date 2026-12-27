@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T15:19:31.187453+00:00",
+  "updated_at": "2026-12-27T15:19:49.358947+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52121105879-42",
-      "sequence": 42,
-      "updated_at": "2026-12-27T14:47:05.271976+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ریشه استکبار و ادعای برتری‌طلبی در نگاه کارشناس",
       "summary": "در این بخش، کارشناس استدلال می‌کند که ادعای برتری‌طلبی و ارباب دانستن خود در دنیا، ریشه در استکبار ورزیدن شیطان دارد. به گفته وی، پیروان شیطان نیز با قرار دادن خود در مقامی بالاتر، به دنبال این هستند که دیگران را به عنوان برده و خدمتکار خود در نظر بگیرند.",
@@ -68,16 +55,28 @@
       "sequence": 123,
       "updated_at": "2026-12-27T15:19:31.187429+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ترورهای عراق و لبنان و شهادت رئیس ستاد کل نیروهای نظامی لبنان",
+      "summary": "در این بخش، پرسشی درباره موضوع ترورهای انجام‌شده در عراق و لبنان مطرح شد و کارشناس اشاره کرد که ظاهراً دومین رئیس ستاد کل نیروهای نظامی لبنان نیز به شهادت رسیده است؛ جزئیات بیشتر این رویداد در این گفت‌وگو بررسی شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52121105879-124",
+      "sequence": 124,
+      "updated_at": "2026-12-27T15:19:49.358924+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 118,
-    "editor_attempts": 113,
+    "segments_captured": 125,
+    "segments_transcribed": 119,
+    "editor_attempts": 114,
     "editor_withheld": 107,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T15:19:21.264270+00:00"
+    "last_audio_at": "2026-12-27T15:19:45.346580+00:00"
   }
 }
