@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:47:50.012172+00:00",
+  "updated_at": "2026-12-27T16:48:17.146883+00:00",
   "items": [
-    {
-      "title": "بررسی واژه فیئه و کاربرد آن در نهج‌البلاغه",
-      "summary": "در این بخش کارشناس درباره واژه فیئه و اهمیت آن گفتگو می‌کند و استدلال می‌کند که این واژه به معنای داشتن یک لشکر یا گروه سازمان‌یافته، چه آشکار و چه پنهان، است. وی برای این نکته به فرازی از امیرالمؤمنین استناد می‌کند که در آن عبارت مربوط به لشکر و گروه باغی ذکر شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-38",
-      "sequence": 38,
-      "updated_at": "2026-12-27T16:15:30.216544+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره سرنوشت محتصبان صدر اسلام در گفتار کارشناس",
       "summary": "در این بخش، کارشناس درباره سرنوشت محتصبانی که روزی در رکاب پیامبر شمشیر می‌زدند پرسش مطرح می‌کند و استدلال می‌کند که جایگاه کنونی آن‌ها تغییر کرده است.",
@@ -69,16 +57,28 @@
       "sequence": 107,
       "updated_at": "2026-12-27T16:43:03.579717+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره لزوم تغییر رفتار پس از نزدیکی به خدا",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که نزدیکی واقعی به خداوند باید با تغییر در رفتار انسان همراه باشد؛ به‌طوری‌که اگر کسی مدعی تقرب است، اما همچنان به رفتارهای خطای گذشته ادامه می‌دهد، این ادعا نیازمند بازنگری است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52132213086-120",
+      "sequence": 120,
+      "updated_at": "2026-12-27T16:48:17.146861+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 119,
-    "editor_attempts": 110,
-    "editor_withheld": 98,
-    "topics_published": 14,
+    "segments_captured": 121,
+    "segments_transcribed": 120,
+    "editor_attempts": 111,
+    "editor_withheld": 99,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:47:46.829745+00:00"
+    "last_audio_at": "2026-12-27T16:48:11.356860+00:00"
   }
 }
