@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:15:53.500790+00:00",
+  "updated_at": "2026-12-27T16:16:36.225545+00:00",
   "items": [
     {
       "title": "بررسی تأثیر واژه‌های قرآنی در سخنان امیرالمؤمنین در کوفه",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 40,
-    "editor_attempts": 37,
-    "editor_withheld": 27,
+    "segments_captured": 42,
+    "segments_transcribed": 42,
+    "editor_attempts": 39,
+    "editor_withheld": 29,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:15:50.646168+00:00"
+    "last_audio_at": "2026-12-27T16:16:33.129788+00:00"
   }
 }
