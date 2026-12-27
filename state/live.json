@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T17:06:13.412137+00:00",
+  "updated_at": "2026-12-27T17:06:41.560990+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52132213086-107",
-      "sequence": 107,
-      "updated_at": "2026-12-27T16:43:03.579717+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره لزوم تغییر رفتار پس از نزدیکی به خدا",
       "summary": "در این بخش، کارشناس استدلال می‌کند که نزدیکی واقعی به خداوند باید با تغییر در رفتار انسان همراه باشد؛ به‌طوری‌که اگر کسی مدعی تقرب است، اما همچنان به رفتارهای خطای گذشته ادامه می‌دهد، این ادعا نیازمند بازنگری است.",
@@ -68,16 +55,28 @@
       "sequence": 156,
       "updated_at": "2026-12-27T17:02:39.374386+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره عبارت علم گذشته و آینده در دعای ندبه",
+      "summary": "در این بخش درباره فراز «أودعته علم ما کان وما یکون» در دعای ندبه گفتگو شد. کارشناس استدلال می‌کند که بر اساس این عبارت در دعای مذکور، علم به گذشته و آینده تا زمان انقضای خلق الهی به امام زمان (عج) سپرده شده است؛ موضوعی که در این بخش به عنوان یک نکته دعایی مطرح گردید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52132213086-166",
+      "sequence": 166,
+      "updated_at": "2026-12-27T17:06:41.560939+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 166,
-    "segments_transcribed": 161,
-    "editor_attempts": 141,
-    "editor_withheld": 125,
-    "topics_published": 18,
+    "segments_captured": 167,
+    "segments_transcribed": 162,
+    "editor_attempts": 142,
+    "editor_withheld": 126,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:06:10.883341+00:00"
+    "last_audio_at": "2026-12-27T17:06:35.726853+00:00"
   }
 }
