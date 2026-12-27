@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:53:27.372132+00:00",
+  "updated_at": "2026-12-27T17:53:52.853763+00:00",
   "items": [
     {
       "title": "پرسش درباره دیدگاه فخر رازی درباره اولوالامر",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 59,
-    "segments_transcribed": 55,
+    "segments_captured": 60,
+    "segments_transcribed": 56,
     "editor_attempts": 43,
     "editor_withheld": 35,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:53:23.786938+00:00"
+    "last_audio_at": "2026-12-27T17:53:47.747721+00:00"
   }
 }
