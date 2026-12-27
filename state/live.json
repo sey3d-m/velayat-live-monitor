@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "52121105879",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T14:33:53.222771+00:00",
-  "items": [],
+  "updated_at": "2026-12-27T14:34:32.426988+00:00",
+  "items": [
+    {
+      "title": "گفت‌وگو درباره استمرار حضور مردم در خیابان‌ها در برنامه امت اسلام",
+      "summary": "در این بخش از برنامه، کارشناس به حضور مردم در خیابان‌ها اشاره می‌کند و استدلال می‌کند که سیصد و دومین شبی است که ملت در خیابان‌ها حضور دارند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "52121105879-10",
+      "sequence": 10,
+      "updated_at": "2026-12-27T14:34:32.426965+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 6,
-    "editor_attempts": 4,
-    "editor_withheld": 3,
-    "topics_published": 0,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
-    "last_audio_at": "2026-12-27T14:33:49.101374+00:00"
+    "segments_captured": 11,
+    "segments_transcribed": 7,
+    "editor_attempts": 5,
+    "editor_withheld": 5,
+    "topics_published": 1,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
+    "last_audio_at": "2026-12-27T14:34:14.460103+00:00"
   }
 }
