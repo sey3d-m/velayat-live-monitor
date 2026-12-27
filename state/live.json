@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:50:38.541587+00:00",
+  "updated_at": "2026-12-27T17:51:22.449015+00:00",
   "items": [
     {
       "title": "بررسی کتاب‌های تفسیری اهل سنت در گفتار کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 48,
-    "editor_attempts": 38,
-    "editor_withheld": 29,
+    "segments_captured": 54,
+    "segments_transcribed": 50,
+    "editor_attempts": 39,
+    "editor_withheld": 31,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:50:36.028422+00:00"
+    "last_audio_at": "2026-12-27T17:51:20.632429+00:00"
   }
 }
