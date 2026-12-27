@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:54:16.394314+00:00",
+  "updated_at": "2026-12-27T17:54:38.886370+00:00",
   "items": [
     {
       "title": "بررسی استناد وهابیت به اطاعت از حاکم فاسد در تفاسیر اهل‌سنت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 61,
-    "segments_transcribed": 57,
-    "editor_attempts": 44,
+    "segments_captured": 62,
+    "segments_transcribed": 58,
+    "editor_attempts": 45,
     "editor_withheld": 35,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:54:12.231940+00:00"
+    "last_audio_at": "2026-12-27T17:54:36.731788+00:00"
   }
 }
