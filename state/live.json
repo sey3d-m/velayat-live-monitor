@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52132213086",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "52143365002",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
-  "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T17:10:15.277305+00:00",
-  "items": [
-    {
-      "title": "بررسی ویژگی ماه شعبان و رحمت الهی در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که خداوند در ماه رجب رحمت خود را نازل می‌کند و در ماه شعبان که ماه رسول خداست، پیامبر خود را برای رحمت جهانیان می‌فرستد. در این گفتگو، به آیه مربوط به رحمت للعالمین استناد شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-154",
-      "sequence": 154,
-      "updated_at": "2026-12-27T17:01:51.599415+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره معنای واژه و فراز دعای خاب الوافدون",
-      "summary": "در این بخش، کارشناس درباره معنای واژه «وافدون» در دعای مذکور سخن می‌گوید و استدلال می‌کند که این واژه به معنای کسانی است که وارد می‌شوند و ریشه آن ورود است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-156",
-      "sequence": 156,
-      "updated_at": "2026-12-27T17:02:39.374386+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره عبارت علم گذشته و آینده در دعای ندبه",
-      "summary": "در این بخش درباره فراز «أودعته علم ما کان وما یکون» در دعای ندبه گفتگو شد. کارشناس استدلال می‌کند که بر اساس این عبارت در دعای مذکور، علم به گذشته و آینده تا زمان انقضای خلق الهی به امام زمان (عج) سپرده شده است؛ موضوعی که در این بخش به عنوان یک نکته دعایی مطرح گردید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-166",
-      "sequence": 166,
-      "updated_at": "2026-12-27T17:06:41.560939+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52132213086-169",
-      "sequence": 169,
-      "updated_at": "2026-12-27T17:07:55.183282+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تفاوت کلاس وحی و تجربه در سخنان کارشناس",
-      "summary": "در این بخش، کارشناس درباره مفهوم کلاس وحی و تفاوت آن با کلاس تجربه استدلال می‌کند و نمونه‌هایی مانند مراجعه به سلیمان پیغمبر و رسول‌الله را مطرح می‌کند تا به گفته وی این آموزش‌ها پیش از خسارت‌ها آموخته شود، اما نتیجه نهایی این مقایسه به صورت پرسشی مطرح می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-172",
-      "sequence": 172,
-      "updated_at": "2026-12-27T17:09:10.578926+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-27T17:14:53.098314+00:00",
+  "updated_at": "2026-12-27T17:30:00.000264+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 169,
-    "editor_attempts": 149,
-    "editor_withheld": 132,
-    "topics_published": 21,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T17:09:51.748940+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
