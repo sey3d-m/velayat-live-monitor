@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:20:10.943341+00:00",
+  "updated_at": "2026-12-27T18:20:12.299651+00:00",
   "items": [
-    {
-      "title": "بررسی فرار یک شخص و خانواده‌اش پیش از حمله لشکر اسلام",
-      "summary": "در این بخش کارشناس استدلال می‌کند که پیش از حمله لشکر اسلام به قوم مورد بحث، به آن‌ها خبر داده شد و تمامی افراد به جز یک نفر با خانواده‌اش فرار کردند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "52143365002-75",
-      "sequence": 75,
-      "updated_at": "2026-12-27T18:00:14.846448+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,14 +57,27 @@
       "sequence": 119,
       "updated_at": "2026-12-27T18:17:50.639826+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حضرت عباس",
+      "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52143365002-125",
+      "sequence": 125,
+      "updated_at": "2026-12-27T18:20:12.299631+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 126,
     "segments_transcribed": 121,
     "editor_attempts": 95,
-    "editor_withheld": 81,
-    "topics_published": 18,
+    "editor_withheld": 82,
+    "topics_published": 19,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T18:20:08.660149+00:00"
