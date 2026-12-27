@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T15:21:04.760712+00:00",
+  "updated_at": "2026-12-27T15:22:01.572163+00:00",
   "items": [
     {
       "title": "بررسی ریشه استکبار و ادعای برتری‌طلبی در نگاه کارشناس",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 128,
-    "segments_transcribed": 122,
-    "editor_attempts": 117,
-    "editor_withheld": 109,
+    "segments_captured": 130,
+    "segments_transcribed": 124,
+    "editor_attempts": 119,
+    "editor_withheld": 111,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T15:20:59.215800+00:00"
+    "last_audio_at": "2026-12-27T15:21:42.534798+00:00"
   }
 }
