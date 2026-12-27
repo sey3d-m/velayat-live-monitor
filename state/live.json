@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T15:09:54.641712+00:00",
+  "updated_at": "2026-12-27T15:10:40.703501+00:00",
   "items": [
     {
       "title": "بررسی ریشه قرآنی ایستادگی و عمل به قرآن در گفتار کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 100,
-    "segments_transcribed": 94,
-    "editor_attempts": 89,
-    "editor_withheld": 84,
+    "segments_captured": 102,
+    "segments_transcribed": 96,
+    "editor_attempts": 91,
+    "editor_withheld": 85,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T15:09:46.770921+00:00"
+    "last_audio_at": "2026-12-27T15:10:35.768736+00:00"
   }
 }
