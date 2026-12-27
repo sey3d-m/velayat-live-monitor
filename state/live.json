@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:45:05.504687+00:00",
+  "updated_at": "2026-12-27T17:45:09.921745+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52143365002-18",
-      "sequence": 18,
-      "updated_at": "2026-12-27T17:37:25.928158+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استدلال فخر راضی در تفسیر کبیر پیرامون عصمت اولواالأمر",
       "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس نقل کتاب تفسیر کبیر، فخر راضی از آیه مربوطه نتیجه گرفته است که اولواالأمر معصوم هستند.",
@@ -68,6 +55,18 @@
       "sequence": 32,
       "updated_at": "2026-12-27T17:43:02.339404+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دیدگاه فخر رازی درباره اولوالامر",
+      "summary": "در این بخش کارشناس استدلال می‌کند که فخر راضی در تفسیر کبیر، منظور از اولوالامر را اجماع امت دانسته است؛ زیرا اطاعت از اولوالامر در قرآن مطرح شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52143365002-37",
+      "sequence": 37,
+      "updated_at": "2026-12-27T17:45:09.921721+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -75,7 +74,7 @@
     "segments_transcribed": 34,
     "editor_attempts": 28,
     "editor_withheld": 23,
-    "topics_published": 6,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T17:45:02.945483+00:00"
