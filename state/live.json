@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:54:17.273433+00:00",
+  "updated_at": "2026-12-27T16:55:02.315775+00:00",
   "items": [
     {
       "title": "پرسش درباره سرنوشت محتصبان صدر اسلام در گفتار کارشناس",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 136,
-    "segments_transcribed": 135,
-    "editor_attempts": 126,
-    "editor_withheld": 113,
+    "segments_captured": 138,
+    "segments_transcribed": 137,
+    "editor_attempts": 127,
+    "editor_withheld": 115,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:54:13.145451+00:00"
+    "last_audio_at": "2026-12-27T16:55:00.237005+00:00"
   }
 }
