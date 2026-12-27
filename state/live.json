@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:14:22.702184+00:00",
+  "updated_at": "2026-12-27T16:15:05.495226+00:00",
   "items": [
     {
       "title": "پرسش درباره مصداق حبل‌الله در روایات و تمسک به اهل‌بیت",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 36,
-    "editor_attempts": 33,
-    "editor_withheld": 25,
+    "segments_captured": 38,
+    "segments_transcribed": 38,
+    "editor_attempts": 35,
+    "editor_withheld": 26,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:14:14.360890+00:00"
+    "last_audio_at": "2026-12-27T16:15:01.845432+00:00"
   }
 }
