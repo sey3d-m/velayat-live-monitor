@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T17:38:37.783652+00:00",
+  "updated_at": "2026-12-27T17:38:43.197287+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زیارت",
@@ -33,6 +33,18 @@
       "sequence": 18,
       "updated_at": "2026-12-27T17:37:25.928158+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال فخر راضی در تفسیر کبیر پیرامون عصمت اولواالأمر",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس نقل کتاب تفسیر کبیر، فخر راضی از آیه مربوطه نتیجه گرفته است که اولواالأمر معصوم هستند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52143365002-21",
+      "sequence": 21,
+      "updated_at": "2026-12-27T17:38:43.197261+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -40,7 +52,7 @@
     "segments_transcribed": 18,
     "editor_attempts": 13,
     "editor_withheld": 12,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T17:38:34.392929+00:00"
