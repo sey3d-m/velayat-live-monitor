@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T14:42:38.064351+00:00",
+  "updated_at": "2026-12-27T14:43:20.254671+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره استمرار حضور مردم در خیابان‌ها در برنامه امت اسلام",
@@ -35,13 +35,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 28,
+    "segments_captured": 34,
+    "segments_transcribed": 29,
     "editor_attempts": 26,
-    "editor_withheld": 24,
+    "editor_withheld": 25,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T14:42:35.205587+00:00"
+    "last_audio_at": "2026-12-27T14:43:18.572553+00:00"
   }
 }
