@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:47:00.475018+00:00",
+  "updated_at": "2026-12-27T16:47:50.012172+00:00",
   "items": [
     {
       "title": "بررسی واژه فیئه و کاربرد آن در نهج‌البلاغه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 117,
-    "editor_attempts": 108,
-    "editor_withheld": 96,
+    "segments_captured": 120,
+    "segments_transcribed": 119,
+    "editor_attempts": 110,
+    "editor_withheld": 98,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:46:57.676433+00:00"
+    "last_audio_at": "2026-12-27T16:47:46.829745+00:00"
   }
 }
