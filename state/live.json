@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:36:38.837606+00:00",
+  "updated_at": "2026-12-27T16:36:40.059096+00:00",
   "items": [
-    {
-      "title": "پرسش درباره توحید و ضرورت ابتغای وسیله به خدا",
-      "summary": "در این بخش کارشناس با استناد به سخنان امیرالمؤمنین (ع) این پرسش را مطرح می‌کند که پس از کنار گذاشتن سبب، با چه وسیله‌ای می‌خواهید به خدا برسید؛ و استدلال می‌کند که توحید بدون ابتغای وسیله به سوی خدا وجود ندارد و این موضوع در کلام آن حضرت به آن اشاره شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52132213086-33",
-      "sequence": 33,
-      "updated_at": "2026-12-27T16:13:29.271130+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نقش خدافراموشی در ایجاد انحراف و گرفتاری‌ها",
       "summary": "در این بخش کارشناس استدلال می‌کند که ریشه گرفتاری‌های انسان در خدافراموشی و قطع ارتباط با اله قرار دارد؛ به گفته وی، اگر خدا فراموش نمی‌شد کار به این مرحله نمی‌رسید و انسان به هیچ سببی چنگ نمی‌زد.",
@@ -67,14 +55,27 @@
       "sequence": 78,
       "updated_at": "2026-12-27T16:31:35.722517+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52132213086-91",
+      "sequence": 91,
+      "updated_at": "2026-12-27T16:36:40.059077+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 92,
     "segments_transcribed": 91,
     "editor_attempts": 86,
-    "editor_withheld": 74,
-    "topics_published": 12,
+    "editor_withheld": 75,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T16:36:36.130421+00:00"
