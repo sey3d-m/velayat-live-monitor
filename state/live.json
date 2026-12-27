@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:36:14.457078+00:00",
+  "updated_at": "2026-12-27T18:36:15.858282+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حضرت عباس",
-      "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52143365002-125",
-      "sequence": 125,
-      "updated_at": "2026-12-27T18:20:12.299631+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره حد اختیار سلطان در منع فتوا",
       "summary": "در این بخش، کارشناس درباره حدود اختیار پادشاه یا سلطان در منع مفتی و مجتهد از صدور فتوا و بیان حکم بحث می‌کند. او به استناد عبارتی منتسب به قرطوبی استدلال می‌کند که اگر سلطان به مرجع تقلید بگوید فتوایی صادر نکند، حق ندارد آن حکم را بیان کند.",
@@ -68,14 +55,27 @@
       "sequence": 140,
       "updated_at": "2026-12-27T18:26:11.583316+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52143365002-165",
+      "sequence": 165,
+      "updated_at": "2026-12-27T18:36:15.858262+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 166,
     "segments_transcribed": 149,
     "editor_attempts": 116,
-    "editor_withheld": 98,
-    "topics_published": 23,
+    "editor_withheld": 99,
+    "topics_published": 24,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T18:36:12.247329+00:00"
