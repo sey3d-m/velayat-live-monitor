@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:05:29.353232+00:00",
+  "updated_at": "2026-12-27T16:05:59.644171+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -20,16 +20,28 @@
       "sequence": 3,
       "updated_at": "2026-12-27T16:01:28.282661+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مخاطبان خاص خطبه و ارتباط آن با جنگ جمل",
+      "summary": "در این بخش کارشناس استدلال می‌کند که محتوای خطبه نشان می‌دهد مخاطب خاص آن افرادی هستند که به دشمن پیوسته و جنگ جمل را برپا کردند؛ هرچند به گفته کارشناس، حضرت در این خطبه به شخص خاصی اشاره مستقیم نمی‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52132213086-14",
+      "sequence": 14,
+      "updated_at": "2026-12-27T16:05:59.644145+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 14,
-    "segments_transcribed": 14,
-    "editor_attempts": 11,
-    "editor_withheld": 10,
-    "topics_published": 1,
+    "segments_captured": 15,
+    "segments_transcribed": 15,
+    "editor_attempts": 12,
+    "editor_withheld": 11,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:05:26.381153+00:00"
+    "last_audio_at": "2026-12-27T16:05:51.575959+00:00"
   }
 }
