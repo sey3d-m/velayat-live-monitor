@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:19:21.549839+00:00",
+  "updated_at": "2026-12-27T18:20:10.943341+00:00",
   "items": [
     {
       "title": "بررسی فرار یک شخص و خانواده‌اش پیش از حمله لشکر اسلام",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 119,
-    "editor_attempts": 93,
-    "editor_withheld": 79,
+    "segments_captured": 126,
+    "segments_transcribed": 121,
+    "editor_attempts": 95,
+    "editor_withheld": 81,
     "topics_published": 18,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:19:19.442192+00:00"
+    "last_audio_at": "2026-12-27T18:20:08.660149+00:00"
   }
 }
