@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T14:14:54.108525+00:00",
-  "updated_at": "2026-12-27T14:38:40.501013+00:00",
+  "updated_at": "2026-12-27T14:38:42.719891+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره استمرار حضور مردم در خیابان‌ها در برنامه امت اسلام",
@@ -20,6 +20,18 @@
       "sequence": 10,
       "updated_at": "2026-12-27T14:34:32.426965+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره بازتاب و سوزش دشمنان از حضور مردم و پرچم جمهوری اسلامی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که حضور مردم در کف خیابان و به‌ویژه در دست گرفتن پرچم جمهوری اسلامی توسط اقشار مختلف نظیر ورزشکاران و المپیادی‌ها، عامل اصلی ناراحتی و سوختن مخالفان است. او به بازنشر تصاویر و فیلم‌های این حضور اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52121105879-21",
+      "sequence": 21,
+      "updated_at": "2026-12-27T14:38:42.719865+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -27,7 +39,7 @@
     "segments_transcribed": 18,
     "editor_attempts": 16,
     "editor_withheld": 15,
-    "topics_published": 1,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-27T14:38:36.433842+00:00"
