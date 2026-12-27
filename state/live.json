@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-27",
   "started_at": "2026-12-27T15:44:55.293042+00:00",
-  "updated_at": "2026-12-27T16:33:24.574289+00:00",
+  "updated_at": "2026-12-27T16:34:13.697825+00:00",
   "items": [
     {
       "title": "پرسش درباره توحید و ضرورت ابتغای وسیله به خدا",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 84,
-    "segments_transcribed": 84,
-    "editor_attempts": 80,
-    "editor_withheld": 68,
+    "segments_captured": 86,
+    "segments_transcribed": 86,
+    "editor_attempts": 81,
+    "editor_withheld": 69,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T16:33:21.617896+00:00"
+    "last_audio_at": "2026-12-27T16:34:10.304403+00:00"
   }
 }
