@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T14:37:04.068638+00:00",
+  "updated_at": "2026-12-28T14:37:06.408864+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زمزمه احکام",
@@ -46,14 +46,27 @@
       "sequence": 13,
       "updated_at": "2026-12-28T14:35:31.899989+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره روزه",
+      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52312791154-17",
+      "sequence": 17,
+      "updated_at": "2026-12-28T14:37:06.408840+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 18,
     "segments_transcribed": 16,
     "editor_attempts": 14,
-    "editor_withheld": 13,
-    "topics_published": 3,
+    "editor_withheld": 14,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-28T14:37:00.399331+00:00"
