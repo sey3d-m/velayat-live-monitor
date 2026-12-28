@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:28:42.506546+00:00",
+  "updated_at": "2026-12-28T16:28:50.866416+00:00",
   "items": [
-    {
-      "title": "پرسش درباره تقدم سنت پیامبر بر آیه وضو در سوره مائده",
-      "summary": "در این بخش کارشناس پرسش می‌کند که آیا وضو گرفتن صحابه در دوران پیامبر براساس آیه بوده یا سنت ایشان؟ او استدلال می‌کند که سنت پیامبر مقدم بوده، زیرا سوره مائده در سال نهم هجری نازل شده، در حالی که مسلمانان پیش از آن سال‌ها در مدینه نماز می‌خوانده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "52328972917-2",
-      "sequence": 2,
-      "updated_at": "2026-12-28T16:01:10.409471+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,14 +57,27 @@
       "sequence": 41,
       "updated_at": "2026-12-28T16:16:39.810140+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52328972917-71",
+      "sequence": 71,
+      "updated_at": "2026-12-28T16:28:50.866393+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 72,
     "segments_transcribed": 72,
     "editor_attempts": 71,
-    "editor_withheld": 67,
-    "topics_published": 5,
+    "editor_withheld": 68,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-28T16:28:39.026971+00:00"
