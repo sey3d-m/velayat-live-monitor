@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:03:52.914042+00:00",
+  "updated_at": "2026-12-28T16:04:30.221175+00:00",
   "items": [
     {
       "title": "پرسش درباره تقدم سنت پیامبر بر آیه وضو در سوره مائده",
@@ -32,16 +32,29 @@
       "sequence": 5,
       "updated_at": "2026-12-28T16:02:22.816552+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال علمای اهل‌سنت درباره دلالت آیه وضو بر آرنج",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس اعتراف برخی علمای اهل‌سنت، اینکه انتهای شستن دست‌ها در وضو تا آرنج در نظر گرفته می‌شود، از سنت گرفته شده و دلالت آیه قرآن نیست؛ موضوعی که گوینده می‌گوید در ادامه بیشتر به آن خواهد پرداخت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "52328972917-10",
+      "sequence": 10,
+      "updated_at": "2026-12-28T16:04:30.221150+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 10,
-    "editor_attempts": 10,
-    "editor_withheld": 8,
-    "topics_published": 2,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-28T16:03:49.123855+00:00"
+    "segments_captured": 11,
+    "segments_transcribed": 11,
+    "editor_attempts": 11,
+    "editor_withheld": 10,
+    "topics_published": 3,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-28T16:04:13.558467+00:00"
   }
 }
