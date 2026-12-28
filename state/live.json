@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:08:20.700694+00:00",
+  "updated_at": "2026-12-28T18:08:48.017828+00:00",
   "items": [
-    {
-      "title": "بررسی استناد کارشناس به آیه برائت و قراردادهای مشرکین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس آیه قرآن، بیزاری خدا و رسول از مشرکین در ایام حج اعلام شد. وی همچنین به استثنا شدن گروهی از مشرکین که با آن‌ها قرارداد وجود داشته است، اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52345163442-45",
-      "sequence": 45,
-      "updated_at": "2026-12-28T17:48:22.736939+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 94,
       "updated_at": "2026-12-28T18:08:00.275608+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی تأمین نیازهای غریزی در سفر تحصیلی و عدم حضور همسر",
+      "summary": "در این بخش، کارشناس درباره مشکلات ناشی از عدم حضور همسر برای فردی که به قصد تحصیل به کشور دیگری سفر کرده است، گفتگو می‌کند و نیازهای غریزی را به عنوان یک نیاز طبیعی مطرح می‌سازد که در چنین شرایطی ممکن است تأمین آن با چالش مواجه شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52345163442-96",
+      "sequence": 96,
+      "updated_at": "2026-12-28T18:08:48.017806+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 96,
-    "segments_transcribed": 86,
-    "editor_attempts": 82,
-    "editor_withheld": 77,
-    "topics_published": 8,
+    "segments_captured": 97,
+    "segments_transcribed": 87,
+    "editor_attempts": 83,
+    "editor_withheld": 78,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:08:16.692406+00:00"
+    "last_audio_at": "2026-12-28T18:08:41.048135+00:00"
   }
 }
