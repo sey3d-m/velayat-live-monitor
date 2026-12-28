@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T17:08:41.383357+00:00",
+  "updated_at": "2026-12-28T17:09:28.586757+00:00",
   "items": [
     {
       "title": "پرسش درباره استناد به آیه یا روایت برای مسح روی خفین",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 172,
-    "segments_transcribed": 165,
-    "editor_attempts": 156,
-    "editor_withheld": 149,
+    "segments_captured": 174,
+    "segments_transcribed": 167,
+    "editor_attempts": 158,
+    "editor_withheld": 150,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T17:08:37.004788+00:00"
+    "last_audio_at": "2026-12-28T17:09:25.824366+00:00"
   }
 }
