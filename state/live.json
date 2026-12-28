@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:13:07.349460+00:00",
+  "updated_at": "2026-12-28T18:13:52.428124+00:00",
   "items": [
     {
       "title": "بررسی ادعای ابوحنیفه درباره علم امام صادق (ع)",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 108,
-    "segments_transcribed": 98,
-    "editor_attempts": 94,
-    "editor_withheld": 88,
+    "segments_captured": 110,
+    "segments_transcribed": 100,
+    "editor_attempts": 96,
+    "editor_withheld": 90,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:13:03.185563+00:00"
+    "last_audio_at": "2026-12-28T18:13:48.074724+00:00"
   }
 }
