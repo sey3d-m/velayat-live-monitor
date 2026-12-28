@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52143365002",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-27",
-  "started_at": "2026-12-27T17:14:53.098314+00:00",
-  "updated_at": "2026-12-27T18:40:04.710493+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره حد اختیار سلطان در منع فتوا",
-      "summary": "در این بخش، کارشناس درباره حدود اختیار پادشاه یا سلطان در منع مفتی و مجتهد از صدور فتوا و بیان حکم بحث می‌کند. او به استناد عبارتی منتسب به قرطوبی استدلال می‌کند که اگر سلطان به مرجع تقلید بگوید فتوایی صادر نکند، حق ندارد آن حکم را بیان کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-127",
-      "sequence": 127,
-      "updated_at": "2026-12-27T18:21:02.129209+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره پیروی از سلطان جائر از منظر آیات قرآن",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برخی علما با دادن فتوا و مسکوت گذاشتن شرایط، از آیات قرآن فاصله گرفته و بر تبعیت از سلطان جائر و طاغوت تأکید کرده‌اند؛ به گفته وی، اطاعت از چنین سلطانی مورد نظر این جریان است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-130",
-      "sequence": 130,
-      "updated_at": "2026-12-27T18:22:09.677823+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تناقض تفاسیر اهل سنت در اطاعت از امیر جائر",
-      "summary": "در این بخش، کارشناس به طرح پرسشی پیرامون تناقض در تفاسیر مخالفان می‌پردازد و استدلال می‌کند که از یک سو گفته می‌شود از امیر فاسق و ظالم اطاعت نکنید و از سوی دیگر بر اطاعت از امیر جائر تا زمانی که علم است تأکید می‌شود؛ موضوعی که به گفته وی نشان‌دهنده تناقضات موجود در تفاسیر آنان است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-135",
-      "sequence": 135,
-      "updated_at": "2026-12-27T18:24:14.299168+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی استناد به آیه استماع قول و تبعیت از احسن",
-      "summary": "در این بخش کارشناس با استناد به عبارت «الذین یستمعون القول فیتبعون أحسنه» استدلال می‌کند که بندگان شایسته کسانی هستند که سخن حساب‌شده و صحیح را می‌شنوند و آن را می‌پذیرند. در نتیجه، این روش به عنوان معیاری برای گزینش بهترین سخن مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52143365002-140",
-      "sequence": 140,
-      "updated_at": "2026-12-27T18:26:11.583316+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52143365002-165",
-      "sequence": 165,
-      "updated_at": "2026-12-27T18:36:15.858262+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "52312791154",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-28",
+  "started_at": "2026-12-28T14:14:52.236678+00:00",
+  "updated_at": "2026-12-28T14:30:00.000326+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 158,
-    "editor_attempts": 123,
-    "editor_withheld": 106,
-    "topics_published": 24,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-27T18:39:41.166809+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
