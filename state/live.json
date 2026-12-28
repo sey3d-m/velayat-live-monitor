@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:37:41.363593+00:00",
+  "updated_at": "2026-12-28T16:38:16.234986+00:00",
   "items": [
     {
       "title": "بررسی استناد به سنت در کنار آیه و نمونه تفسیر اهل سنت",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 94,
-    "segments_transcribed": 94,
-    "editor_attempts": 92,
-    "editor_withheld": 86,
+    "segments_captured": 96,
+    "segments_transcribed": 96,
+    "editor_attempts": 94,
+    "editor_withheld": 88,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T16:37:23.662179+00:00"
+    "last_audio_at": "2026-12-28T16:38:13.059574+00:00"
   }
 }
