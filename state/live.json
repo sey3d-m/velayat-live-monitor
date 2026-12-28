@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52328972917",
-  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
+  "session": "52345163442",
+  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
-  "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T17:10:01.968178+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره جواز مسح روی پا بر اساس آیه وضو",
-      "summary": "در این بخش کارشناس درباره استدلال به آیه وضو پرسش می‌کند که آیا آیه دلالت بر جواز مسح روی پا و کعبین دارد یا خیر. به گفته کارشناس، در آیه اشاره‌ای به مسح روی کفش یا کیفیت دقیق کشیدن دست روی کعبین دیده نمی‌شود و این موضوع را به چالش می‌کشد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-78",
-      "sequence": 78,
-      "updated_at": "2026-12-28T16:31:33.933425+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52328972917-103",
-      "sequence": 103,
-      "updated_at": "2026-12-28T16:41:34.691638+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره مناجات و توسل به درگاه الهی و اهل‌بیت",
-      "summary": "در این بخش کارشناس به ذکر عباراتی در مناجات و توسل پرداخته و استدلال می‌کند که پناه بردن و درخواست از غیر خداوند و اهل‌بیت موجب ناامیدی و زیان است، و در مقابل تأکید می‌کند که درِ رحمت و بخشش الهی همواره به روی جویندگان باز است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-138",
-      "sequence": 138,
-      "updated_at": "2026-12-28T16:55:31.344948+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی سرنوشت قارون و نمرود در برابر عذاب الهی",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که ثروت‌های قارون مانع از فرو رفتن او در خاک نشد و ادعاهای نمرود نیز با پشه‌ای زمین‌گیر شد تا نمونه‌ای از عذاب الهی بیان شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-171",
-      "sequence": 171,
-      "updated_at": "2026-12-28T17:08:41.383338+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره معنای واژه اواب در استدلال کارشناس",
-      "summary": "در این بخش کارشناس درباره معنای واژه «اوّاب» سخن می‌گوید و استدلال می‌کند که این واژه به بنده‌ای اشاره دارد که وقتی در نعمت فراوان قرار می‌گیرد، خدا را در نظر دارد. این تحلیل بر اساس توصیف بندگان خوب در گفتار مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-174",
-      "sequence": 174,
-      "updated_at": "2026-12-28T17:09:56.368838+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-28T17:14:50.287562+00:00",
+  "updated_at": "2026-12-28T17:30:00.000253+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 168,
-    "editor_attempts": 159,
-    "editor_withheld": 151,
-    "topics_published": 12,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T17:09:50.382795+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
