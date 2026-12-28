@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T15:15:28.774708+00:00",
+  "updated_at": "2026-12-28T15:15:54.703389+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره زیارت",
-      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52312791154-26",
-      "sequence": 26,
-      "updated_at": "2026-12-28T14:40:46.190265+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,16 +58,28 @@
       "sequence": 93,
       "updated_at": "2026-12-28T15:07:32.611177+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره لزوم بررسی سال خمسی و ارتباط با دفتر مرجع تقلید",
+      "summary": "در این بخش کارشناس درباره فردی که سال خمسی نداشته است، استدلال می‌کند که باید با دفتر مرجع تقلید یا فضای مربوطه ارتباط گرفته شود تا بررسی صورت گیرد؛ این به معنای بدهکار بودن قطعی نیست و مشخص شدن بدهکاری خمسی نیازمند بررسی معین است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52312791154-114",
+      "sequence": 114,
+      "updated_at": "2026-12-28T15:15:54.703366+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 109,
-    "editor_attempts": 106,
-    "editor_withheld": 104,
-    "topics_published": 10,
+    "segments_captured": 115,
+    "segments_transcribed": 110,
+    "editor_attempts": 107,
+    "editor_withheld": 105,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T15:15:24.764153+00:00"
+    "last_audio_at": "2026-12-28T15:15:49.210163+00:00"
   }
 }
