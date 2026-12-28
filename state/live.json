@@ -1,21 +1,34 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "52328972917",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:00:44.858904+00:00",
-  "items": [],
+  "updated_at": "2026-12-28T16:01:10.409493+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره تقدم سنت پیامبر بر آیه وضو در سوره مائده",
+      "summary": "در این بخش کارشناس پرسش می‌کند که آیا وضو گرفتن صحابه در دوران پیامبر براساس آیه بوده یا سنت ایشان؟ او استدلال می‌کند که سنت پیامبر مقدم بوده، زیرا سوره مائده در سال نهم هجری نازل شده، در حالی که مسلمانان پیش از آن سال‌ها در مدینه نماز می‌خوانده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "52328972917-2",
+      "sequence": 2,
+      "updated_at": "2026-12-28T16:01:10.409471+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 2,
-    "segments_transcribed": 2,
-    "editor_attempts": 2,
-    "editor_withheld": 1,
-    "topics_published": 0,
+    "segments_captured": 3,
+    "segments_transcribed": 3,
+    "editor_attempts": 3,
+    "editor_withheld": 2,
+    "topics_published": 1,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-28T16:00:40.149123+00:00"
+    "last_audio_at": "2026-12-28T16:01:04.374166+00:00"
   }
 }
