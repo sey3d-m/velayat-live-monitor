@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:18:40.673435+00:00",
+  "updated_at": "2026-12-28T18:18:42.045657+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52345163442-76",
-      "sequence": 76,
-      "updated_at": "2026-12-28T18:00:48.435834+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی نقل‌قول آلوسی در تفسیر روح‌المعانی درباره ازدواج منقطع",
       "summary": "در این بخش، کارشناس به نقل از آلوسی در تفسیر «روح‌المعانی» و همچنین دیدگاه منتسب به حضرت علی (ع) درباره ازدواج منقطع اشاره می‌کند و استدلال می‌کند که بر اساس این نقل‌قول، اگر این ازدواج نهی نشده بود، کسی مرتکب فحشا نمی‌شد.",
@@ -69,14 +56,27 @@
       "sequence": 120,
       "updated_at": "2026-12-28T18:18:18.366807+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حضرت عباس",
+      "summary": "در این بخش از برنامه، موضوع «حضرت عباس» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52345163442-121",
+      "sequence": 121,
+      "updated_at": "2026-12-28T18:18:42.045640+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 122,
     "segments_transcribed": 112,
     "editor_attempts": 108,
-    "editor_withheld": 101,
-    "topics_published": 11,
+    "editor_withheld": 102,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-28T18:18:35.587140+00:00"
