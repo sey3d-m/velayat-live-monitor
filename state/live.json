@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:10:42.237026+00:00",
+  "updated_at": "2026-12-28T18:10:43.520710+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52345163442-60",
-      "sequence": 60,
-      "updated_at": "2026-12-28T17:54:20.503239+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای ابوحنیفه درباره علم امام صادق (ع)",
       "summary": "در این بخش، کارشناس استدلال می‌کند که بزرگان و از جمله ابوحنیفه برای امام صادق (ع) احترام قائل بوده و او را برتر می‌دانستند؛ به گفته کارشناس، ابوحنیفه اظهار داشته است که کسی را دانشمندتر از امام صادق ندیده است.",
@@ -69,14 +56,27 @@
       "sequence": 96,
       "updated_at": "2026-12-28T18:08:48.017806+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52345163442-101",
+      "sequence": 101,
+      "updated_at": "2026-12-28T18:10:43.520692+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 102,
     "segments_transcribed": 92,
     "editor_attempts": 88,
-    "editor_withheld": 82,
-    "topics_published": 9,
+    "editor_withheld": 83,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-28T18:10:37.010349+00:00"
