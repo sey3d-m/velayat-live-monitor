@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T17:44:17.502073+00:00",
+  "updated_at": "2026-12-28T17:44:45.590073+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -33,16 +33,28 @@
       "sequence": 17,
       "updated_at": "2026-12-28T17:37:08.059777+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکم پذیرش پیمان با دشمن بر اساس سوره انفال و توبه",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که به گفته قرآن در سوره‌های انفال و توبه، اگر افرادی که پیش‌تر با آن‌ها قراردادی نبوده، پیشنهاد بستن پیمان صلح بدهند، باید پذیرفته شود تا تمایل آن‌ها به صلح مانع از جنگ و درگیری گردد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52345163442-36",
+      "sequence": 36,
+      "updated_at": "2026-12-28T17:44:45.590050+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 36,
-    "segments_transcribed": 28,
-    "editor_attempts": 26,
-    "editor_withheld": 25,
-    "topics_published": 2,
+    "segments_captured": 37,
+    "segments_transcribed": 29,
+    "editor_attempts": 27,
+    "editor_withheld": 26,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T17:44:13.176156+00:00"
+    "last_audio_at": "2026-12-28T17:44:38.644146+00:00"
   }
 }
