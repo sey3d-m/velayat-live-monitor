@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:00:48.435855+00:00",
+  "updated_at": "2026-12-28T18:01:04.785700+00:00",
   "items": [
     {
       "title": "بررسی حکم پذیرش پیمان با دشمن بر اساس سوره انفال و توبه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 77,
-    "segments_transcribed": 68,
-    "editor_attempts": 65,
+    "segments_captured": 78,
+    "segments_transcribed": 69,
+    "editor_attempts": 66,
     "editor_withheld": 62,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:00:36.458874+00:00"
+    "last_audio_at": "2026-12-28T18:01:00.943386+00:00"
   }
 }
