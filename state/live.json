@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:17:50.463892+00:00",
+  "updated_at": "2026-12-28T18:18:18.366830+00:00",
   "items": [
-    {
-      "title": "بررسی ادعای ابوحنیفه درباره علم امام صادق (ع)",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که بزرگان و از جمله ابوحنیفه برای امام صادق (ع) احترام قائل بوده و او را برتر می‌دانستند؛ به گفته کارشناس، ابوحنیفه اظهار داشته است که کسی را دانشمندتر از امام صادق ندیده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52345163442-63",
-      "sequence": 63,
-      "updated_at": "2026-12-28T17:55:30.812410+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 101,
       "updated_at": "2026-12-28T18:10:43.520692+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره وجود روایتی در صحیح مسلم و کتاب راغب اصفهانی",
+      "summary": "در این بخش، کارشناس ادعا می‌کند که بخشی از روایت در صحیح مسلم نیامده، بلکه در کتاب منتسب به راغب اصفهانی، عالم شافعی، وجود دارد و ذکر می‌کند که این کتاب را در سنندج دیده است؛ با این حال، جزئیات دقیق مکتوب و صحت انتساب این مطلب نیازمند بررسی است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52345163442-120",
+      "sequence": 120,
+      "updated_at": "2026-12-28T18:18:18.366807+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 110,
-    "editor_attempts": 106,
-    "editor_withheld": 100,
-    "topics_published": 10,
+    "segments_captured": 121,
+    "segments_transcribed": 111,
+    "editor_attempts": 107,
+    "editor_withheld": 101,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:17:46.528163+00:00"
+    "last_audio_at": "2026-12-28T18:18:10.672393+00:00"
   }
 }
