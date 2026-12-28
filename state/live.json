@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:21:53.949917+00:00",
+  "updated_at": "2026-12-28T18:22:37.424511+00:00",
   "items": [
     {
       "title": "بررسی نقل‌قول آلوسی در تفسیر روح‌المعانی درباره ازدواج منقطع",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 130,
-    "segments_transcribed": 120,
-    "editor_attempts": 116,
-    "editor_withheld": 109,
+    "segments_captured": 132,
+    "segments_transcribed": 122,
+    "editor_attempts": 118,
+    "editor_withheld": 111,
     "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:21:50.010811+00:00"
+    "last_audio_at": "2026-12-28T18:22:33.035128+00:00"
   }
 }
