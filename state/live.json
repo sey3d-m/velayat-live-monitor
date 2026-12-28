@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:41:32.317728+00:00",
+  "updated_at": "2026-12-28T16:41:34.691668+00:00",
   "items": [
-    {
-      "title": "بررسی استناد به سنت در کنار آیه و نمونه تفسیر اهل سنت",
-      "summary": "در این بخش کارشناس استدلال می‌کند که معنای آیه از خود آن قابل برداشت نیست و باید به سنت نیز استناد کرد. وی در این زمینه به دیدگاه ابن عثیمین اشاره کرده و برای بررسی بیشتر، به نمونه‌ای از تفاسیر اهل سنت مانند تفسیر بغوی (معالم التنزیل) استناد می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-33",
-      "sequence": 33,
-      "updated_at": "2026-12-28T16:13:33.622192+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی معنای واژه در آیه و استناد به تفسیر جامع‌البیان",
       "summary": "در این بخش کارشناس درباره معنای واژه در آیه توضیح می‌دهد و استدلال می‌کند که منظور از آن معنای معیت است. وی در این زمینه به کتاب جامع‌البیان فی تفسیر القرآن به عنوان شاهد استناد می‌کند تا دیدگاه مطرح‌شده را بررسی نماید.",
@@ -68,14 +56,27 @@
       "sequence": 78,
       "updated_at": "2026-12-28T16:31:33.933425+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52328972917-103",
+      "sequence": 103,
+      "updated_at": "2026-12-28T16:41:34.691638+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 104,
     "segments_transcribed": 104,
     "editor_attempts": 102,
-    "editor_withheld": 96,
-    "topics_published": 8,
+    "editor_withheld": 97,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-28T16:41:28.960665+00:00"
