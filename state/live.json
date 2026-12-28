@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T17:55:29.353838+00:00",
+  "updated_at": "2026-12-28T17:55:30.812427+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره ولایت و غدیر",
-      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52345163442-2",
-      "sequence": 2,
-      "updated_at": "2026-12-28T17:31:08.686317+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
       "summary": "در این بخش از برنامه، موضوع «گفت‌وگوی مذاهب اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,6 +57,18 @@
       "sequence": 60,
       "updated_at": "2026-12-28T17:54:20.503239+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ادعای ابوحنیفه درباره علم امام صادق (ع)",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که بزرگان و از جمله ابوحنیفه برای امام صادق (ع) احترام قائل بوده و او را برتر می‌دانستند؛ به گفته کارشناس، ابوحنیفه اظهار داشته است که کسی را دانشمندتر از امام صادق ندیده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52345163442-63",
+      "sequence": 63,
+      "updated_at": "2026-12-28T17:55:30.812410+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -77,7 +76,7 @@
     "segments_transcribed": 56,
     "editor_attempts": 53,
     "editor_withheld": 50,
-    "topics_published": 5,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-28T17:55:25.740279+00:00"
