@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T14:40:18.856182+00:00",
+  "updated_at": "2026-12-28T14:40:46.190287+00:00",
   "items": [
-    {
-      "title": "پرسش درباره احکام شرعی در برنامه زمزمه احکام",
-      "summary": "در این بخش از برنامه زنده زمزمه احکام شبکه جهانی ولایت، کارشناس برنامه ضمن سلام و ارادت به بینندگان، به موضوع پاسخ‌گویی به سوالات شرعی و احکام مخاطبان در روزهای زوج هفته اشاره می‌کند و از بینندگان می‌خواهد که سوالات خود را مطرح کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.95,
-      "editor_mode": "audio_grounded_topic",
-      "id": "52312791154-6",
-      "sequence": 6,
-      "updated_at": "2026-12-28T14:32:58.389927+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -72,16 +59,29 @@
       "sequence": 21,
       "updated_at": "2026-12-28T14:38:38.698193+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52312791154-26",
+      "sequence": 26,
+      "updated_at": "2026-12-28T14:40:46.190265+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 26,
-    "segments_transcribed": 24,
-    "editor_attempts": 22,
-    "editor_withheld": 21,
-    "topics_published": 5,
+    "segments_captured": 27,
+    "segments_transcribed": 25,
+    "editor_attempts": 23,
+    "editor_withheld": 23,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T14:40:11.245747+00:00"
+    "last_audio_at": "2026-12-28T14:40:36.164801+00:00"
   }
 }
