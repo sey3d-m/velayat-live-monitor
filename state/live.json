@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:13:32.236408+00:00",
+  "updated_at": "2026-12-28T16:13:33.622210+00:00",
   "items": [
     {
       "title": "پرسش درباره تقدم سنت پیامبر بر آیه وضو در سوره مائده",
@@ -45,6 +45,18 @@
       "sequence": 10,
       "updated_at": "2026-12-28T16:04:30.221150+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به سنت در کنار آیه و نمونه تفسیر اهل سنت",
+      "summary": "در این بخش کارشناس استدلال می‌کند که معنای آیه از خود آن قابل برداشت نیست و باید به سنت نیز استناد کرد. وی در این زمینه به دیدگاه ابن عثیمین اشاره کرده و برای بررسی بیشتر، به نمونه‌ای از تفاسیر اهل سنت مانند تفسیر بغوی (معالم التنزیل) استناد می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52328972917-33",
+      "sequence": 33,
+      "updated_at": "2026-12-28T16:13:33.622192+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 34,
     "editor_attempts": 34,
     "editor_withheld": 32,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-28T16:13:28.409983+00:00"
