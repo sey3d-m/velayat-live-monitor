@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:50:22.616543+00:00",
+  "updated_at": "2026-12-28T16:51:05.762524+00:00",
   "items": [
     {
       "title": "بررسی معنای واژه در آیه و استناد به تفسیر جامع‌البیان",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 126,
-    "editor_attempts": 122,
-    "editor_withheld": 116,
+    "segments_captured": 128,
+    "segments_transcribed": 128,
+    "editor_attempts": 124,
+    "editor_withheld": 118,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T16:50:19.254594+00:00"
+    "last_audio_at": "2026-12-28T16:51:02.452517+00:00"
   }
 }
