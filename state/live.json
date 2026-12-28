@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T14:37:06.408864+00:00",
+  "updated_at": "2026-12-28T14:37:48.117315+00:00",
   "items": [
     {
       "title": "پرسش درباره احکام شرعی در برنامه زمزمه احکام",
@@ -62,13 +62,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 18,
-    "segments_transcribed": 16,
-    "editor_attempts": 14,
-    "editor_withheld": 14,
+    "segments_captured": 20,
+    "segments_transcribed": 18,
+    "editor_attempts": 16,
+    "editor_withheld": 15,
     "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T14:37:00.399331+00:00"
+    "last_audio_at": "2026-12-28T14:37:44.665146+00:00"
   }
 }
