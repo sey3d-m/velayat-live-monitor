@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:23:26.898537+00:00",
+  "updated_at": "2026-12-28T18:24:18.298913+00:00",
   "items": [
     {
       "title": "بررسی تأمین نیازهای غریزی در سفر تحصیلی و عدم حضور همسر",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 134,
-    "segments_transcribed": 124,
-    "editor_attempts": 120,
-    "editor_withheld": 112,
+    "segments_captured": 136,
+    "segments_transcribed": 126,
+    "editor_attempts": 122,
+    "editor_withheld": 114,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:23:22.615835+00:00"
+    "last_audio_at": "2026-12-28T18:24:13.752055+00:00"
   }
 }
