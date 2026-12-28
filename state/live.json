@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T18:08:00.275632+00:00",
+  "updated_at": "2026-12-28T18:08:20.700694+00:00",
   "items": [
     {
       "title": "بررسی استناد کارشناس به آیه برائت و قراردادهای مشرکین",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 95,
-    "segments_transcribed": 85,
-    "editor_attempts": 81,
+    "segments_captured": 96,
+    "segments_transcribed": 86,
+    "editor_attempts": 82,
     "editor_withheld": 77,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T18:07:52.664174+00:00"
+    "last_audio_at": "2026-12-28T18:08:16.692406+00:00"
   }
 }
