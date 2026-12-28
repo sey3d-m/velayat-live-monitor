@@ -1,21 +1,35 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "52312791154",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T14:32:18.167138+00:00",
-  "items": [],
+  "updated_at": "2026-12-28T14:32:58.389949+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره احکام شرعی در برنامه زمزمه احکام",
+      "summary": "در این بخش از برنامه زنده زمزمه احکام شبکه جهانی ولایت، کارشناس برنامه ضمن سلام و ارادت به بینندگان، به موضوع پاسخ‌گویی به سوالات شرعی و احکام مخاطبان در روزهای زوج هفته اشاره می‌کند و از بینندگان می‌خواهد که سوالات خود را مطرح کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.95,
+      "editor_mode": "audio_grounded_topic",
+      "id": "52312791154-6",
+      "sequence": 6,
+      "updated_at": "2026-12-28T14:32:58.389927+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 4,
-    "editor_attempts": 3,
-    "editor_withheld": 2,
-    "topics_published": 0,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-28T14:32:15.790487+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 5,
+    "editor_attempts": 4,
+    "editor_withheld": 4,
+    "topics_published": 1,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
+    "last_audio_at": "2026-12-28T14:32:40.475675+00:00"
   }
 }
