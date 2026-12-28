@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52312791154",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "52328972917",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
-  "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T15:40:04.346114+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52312791154-64",
-      "sequence": 64,
-      "updated_at": "2026-12-28T14:55:53.093163+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره خمس و زکات",
-      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52312791154-71",
-      "sequence": 71,
-      "updated_at": "2026-12-28T14:58:38.422387+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره مقدار و احکام پرداخت کفاره روزه",
-      "summary": "در این بخش، کارشناس درباره مقدار کفاره روزه نکاتی را مطرح می‌کند و توضیح می‌دهد که کفاره سال‌های گذشته تا ماه رمضان سال آینده باید پرداخت شود. همچنین به میزان تقریبی آن بر اساس گندم، نان یا برنج اشاره کرده و یادآوری می‌کند که توجه به این مسئله اهمیت دارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "52312791154-93",
-      "sequence": 93,
-      "updated_at": "2026-12-28T15:07:32.611177+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره لزوم بررسی سال خمسی و ارتباط با دفتر مرجع تقلید",
-      "summary": "در این بخش کارشناس درباره فردی که سال خمسی نداشته است، استدلال می‌کند که باید با دفتر مرجع تقلید یا فضای مربوطه ارتباط گرفته شود تا بررسی صورت گیرد؛ این به معنای بدهکار بودن قطعی نیست و مشخص شدن بدهکاری خمسی نیازمند بررسی معین است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52312791154-114",
-      "sequence": 114,
-      "updated_at": "2026-12-28T15:15:54.703366+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تعریف سادات و نسب منتسب به هاشم بن عبد مناف",
-      "summary": "در این بخش، کارشناس در پاسخ به پرسشی درباره احکام و موارد مرتبط با سادات، استدلال می‌کند که سادات کسانی هستند که نسبشان از طریق پدر به هاشم بن عبد مناف، جد چهارم پیامبر، می‌رسد و صرف دعا کردن کافی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.82,
-      "id": "52312791154-118",
-      "sequence": 118,
-      "updated_at": "2026-12-28T15:17:30.594740+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-28T15:44:56.948009+00:00",
+  "updated_at": "2026-12-28T16:00:00.000286+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 149,
-    "editor_attempts": 138,
-    "editor_withheld": 135,
-    "topics_published": 12,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T15:39:47.167667+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
