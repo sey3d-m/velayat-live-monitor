@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T17:56:18.484510+00:00",
+  "updated_at": "2026-12-28T17:57:01.213269+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره گفت‌وگوی مذاهب اسلامی",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 66,
-    "segments_transcribed": 58,
-    "editor_attempts": 55,
-    "editor_withheld": 51,
+    "segments_captured": 68,
+    "segments_transcribed": 60,
+    "editor_attempts": 57,
+    "editor_withheld": 53,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T17:56:14.201581+00:00"
+    "last_audio_at": "2026-12-28T17:56:56.919924+00:00"
   }
 }
