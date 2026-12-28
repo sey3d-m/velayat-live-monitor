@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T17:08:39.904251+00:00",
+  "updated_at": "2026-12-28T17:08:41.383357+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52328972917-71",
-      "sequence": 71,
-      "updated_at": "2026-12-28T16:28:50.866393+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره استناد به آیه یا روایت برای مسح روی خفین",
       "summary": "در این بخش، کارشناس درباره وجود آیه‌ای یا روایتی پیرامون امکان مسح کشیدن روی کفش یا خفین پرسش می‌کند و به جستجوی این مطلب در اینترنت اشاره می‌کند.",
@@ -69,6 +56,18 @@
       "sequence": 138,
       "updated_at": "2026-12-28T16:55:31.344948+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی سرنوشت قارون و نمرود در برابر عذاب الهی",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که ثروت‌های قارون مانع از فرو رفتن او در خاک نشد و ادعاهای نمرود نیز با پشه‌ای زمین‌گیر شد تا نمونه‌ای از عذاب الهی بیان شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52328972917-171",
+      "sequence": 171,
+      "updated_at": "2026-12-28T17:08:41.383338+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 165,
     "editor_attempts": 156,
     "editor_withheld": 149,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
     "last_audio_at": "2026-12-28T17:08:37.004788+00:00"
