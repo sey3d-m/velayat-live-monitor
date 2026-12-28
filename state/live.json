@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T15:17:09.903321+00:00",
+  "updated_at": "2026-12-28T15:17:30.594759+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52312791154-44",
-      "sequence": 44,
-      "updated_at": "2026-12-28T14:47:53.365079+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 114,
       "updated_at": "2026-12-28T15:15:54.703366+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تعریف سادات و نسب منتسب به هاشم بن عبد مناف",
+      "summary": "در این بخش، کارشناس در پاسخ به پرسشی درباره احکام و موارد مرتبط با سادات، استدلال می‌کند که سادات کسانی هستند که نسبشان از طریق پدر به هاشم بن عبد مناف، جد چهارم پیامبر، می‌رسد و صرف دعا کردن کافی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.82,
+      "id": "52312791154-118",
+      "sequence": 118,
+      "updated_at": "2026-12-28T15:17:30.594740+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 113,
-    "editor_attempts": 110,
-    "editor_withheld": 107,
-    "topics_published": 11,
+    "segments_captured": 119,
+    "segments_transcribed": 114,
+    "editor_attempts": 111,
+    "editor_withheld": 108,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T15:16:58.164803+00:00"
+    "last_audio_at": "2026-12-28T15:17:23.187623+00:00"
   }
 }
