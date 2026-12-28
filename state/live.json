@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:30:47.842851+00:00",
+  "updated_at": "2026-12-28T16:31:04.048849+00:00",
   "items": [
     {
       "title": "بررسی استدلال علمای اهل‌سنت درباره دلالت آیه وضو بر آرنج",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 77,
-    "segments_transcribed": 77,
-    "editor_attempts": 76,
+    "segments_captured": 78,
+    "segments_transcribed": 78,
+    "editor_attempts": 77,
     "editor_withheld": 72,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T16:30:36.654214+00:00"
+    "last_audio_at": "2026-12-28T16:31:00.988250+00:00"
   }
 }
