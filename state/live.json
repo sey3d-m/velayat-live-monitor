@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T17:14:50.287562+00:00",
-  "updated_at": "2026-12-28T17:48:19.466736+00:00",
+  "updated_at": "2026-12-28T17:48:22.736960+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -45,6 +45,18 @@
       "sequence": 36,
       "updated_at": "2026-12-28T17:44:45.590050+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد کارشناس به آیه برائت و قراردادهای مشرکین",
+      "summary": "در این بخش کارشناس استدلال می‌کند که بر اساس آیه قرآن، بیزاری خدا و رسول از مشرکین در ایام حج اعلام شد. وی همچنین به استثنا شدن گروهی از مشرکین که با آن‌ها قرارداد وجود داشته است، اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52345163442-45",
+      "sequence": 45,
+      "updated_at": "2026-12-28T17:48:22.736939+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 38,
     "editor_attempts": 36,
     "editor_withheld": 34,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-28T17:48:15.711718+00:00"
