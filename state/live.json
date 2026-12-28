@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:11:56.762795+00:00",
+  "updated_at": "2026-12-28T16:12:44.419108+00:00",
   "items": [
     {
       "title": "پرسش درباره تقدم سنت پیامبر بر آیه وضو در سوره مائده",
@@ -48,13 +48,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 30,
-    "segments_transcribed": 30,
-    "editor_attempts": 30,
-    "editor_withheld": 28,
+    "segments_captured": 32,
+    "segments_transcribed": 32,
+    "editor_attempts": 32,
+    "editor_withheld": 30,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T16:11:53.559210+00:00"
+    "last_audio_at": "2026-12-28T16:12:39.399469+00:00"
   }
 }
