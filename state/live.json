@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:55:02.039173+00:00",
+  "updated_at": "2026-12-28T16:55:31.344971+00:00",
   "items": [
-    {
-      "title": "بررسی معنای واژه در آیه و استناد به تفسیر جامع‌البیان",
-      "summary": "در این بخش کارشناس درباره معنای واژه در آیه توضیح می‌دهد و استدلال می‌کند که منظور از آن معنای معیت است. وی در این زمینه به کتاب جامع‌البیان فی تفسیر القرآن به عنوان شاهد استناد می‌کند تا دیدگاه مطرح‌شده را بررسی نماید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-41",
-      "sequence": 41,
-      "updated_at": "2026-12-28T16:16:39.810140+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +57,28 @@
       "sequence": 103,
       "updated_at": "2026-12-28T16:41:34.691638+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره مناجات و توسل به درگاه الهی و اهل‌بیت",
+      "summary": "در این بخش کارشناس به ذکر عباراتی در مناجات و توسل پرداخته و استدلال می‌کند که پناه بردن و درخواست از غیر خداوند و اهل‌بیت موجب ناامیدی و زیان است، و در مقابل تأکید می‌کند که درِ رحمت و بخشش الهی همواره به روی جویندگان باز است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52328972917-138",
+      "sequence": 138,
+      "updated_at": "2026-12-28T16:55:31.344948+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 138,
-    "segments_transcribed": 134,
-    "editor_attempts": 129,
+    "segments_captured": 139,
+    "segments_transcribed": 135,
+    "editor_attempts": 130,
     "editor_withheld": 124,
-    "topics_published": 9,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T16:55:00.131245+00:00"
+    "last_audio_at": "2026-12-28T16:55:24.300968+00:00"
   }
 }
