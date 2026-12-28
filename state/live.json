@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T15:11:26.176529+00:00",
+  "updated_at": "2026-12-28T15:12:17.095155+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره زیارت",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 104,
-    "segments_transcribed": 100,
-    "editor_attempts": 97,
-    "editor_withheld": 95,
+    "segments_captured": 106,
+    "segments_transcribed": 102,
+    "editor_attempts": 99,
+    "editor_withheld": 97,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-28T15:11:23.598792+00:00"
+    "last_audio_at": "2026-12-28T15:12:13.348544+00:00"
   }
 }
