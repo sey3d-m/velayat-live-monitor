@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T14:14:52.236678+00:00",
-  "updated_at": "2026-12-28T15:07:29.112402+00:00",
+  "updated_at": "2026-12-28T15:07:32.611197+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52312791154-21",
-      "sequence": 21,
-      "updated_at": "2026-12-28T14:38:38.698193+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره زیارت",
       "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -72,6 +59,18 @@
       "sequence": 71,
       "updated_at": "2026-12-28T14:58:38.422387+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره مقدار و احکام پرداخت کفاره روزه",
+      "summary": "در این بخش، کارشناس درباره مقدار کفاره روزه نکاتی را مطرح می‌کند و توضیح می‌دهد که کفاره سال‌های گذشته تا ماه رمضان سال آینده باید پرداخت شود. همچنین به میزان تقریبی آن بر اساس گندم، نان یا برنج اشاره کرده و یادآوری می‌کند که توجه به این مسئله اهمیت دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.8,
+      "id": "52312791154-93",
+      "sequence": 93,
+      "updated_at": "2026-12-28T15:07:32.611177+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -79,7 +78,7 @@
     "segments_transcribed": 90,
     "editor_attempts": 87,
     "editor_withheld": 86,
-    "topics_published": 9,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-28T15:07:23.712027+00:00"
