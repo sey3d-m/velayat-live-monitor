@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T17:09:28.586757+00:00",
+  "updated_at": "2026-12-28T17:09:56.368863+00:00",
   "items": [
-    {
-      "title": "پرسش درباره استناد به آیه یا روایت برای مسح روی خفین",
-      "summary": "در این بخش، کارشناس درباره وجود آیه‌ای یا روایتی پیرامون امکان مسح کشیدن روی کفش یا خفین پرسش می‌کند و به جستجوی این مطلب در اینترنت اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52328972917-76",
-      "sequence": 76,
-      "updated_at": "2026-12-28T16:30:47.842828+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره جواز مسح روی پا بر اساس آیه وضو",
       "summary": "در این بخش کارشناس درباره استدلال به آیه وضو پرسش می‌کند که آیا آیه دلالت بر جواز مسح روی پا و کعبین دارد یا خیر. به گفته کارشناس، در آیه اشاره‌ای به مسح روی کفش یا کیفیت دقیق کشیدن دست روی کعبین دیده نمی‌شود و این موضوع را به چالش می‌کشد.",
@@ -68,16 +56,28 @@
       "sequence": 171,
       "updated_at": "2026-12-28T17:08:41.383338+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره معنای واژه اواب در استدلال کارشناس",
+      "summary": "در این بخش کارشناس درباره معنای واژه «اوّاب» سخن می‌گوید و استدلال می‌کند که این واژه به بنده‌ای اشاره دارد که وقتی در نعمت فراوان قرار می‌گیرد، خدا را در نظر دارد. این تحلیل بر اساس توصیف بندگان خوب در گفتار مطرح شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52328972917-174",
+      "sequence": 174,
+      "updated_at": "2026-12-28T17:09:56.368838+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 167,
-    "editor_attempts": 158,
-    "editor_withheld": 150,
-    "topics_published": 11,
+    "segments_captured": 175,
+    "segments_transcribed": 168,
+    "editor_attempts": 159,
+    "editor_withheld": 151,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T17:09:25.824366+00:00"
+    "last_audio_at": "2026-12-28T17:09:50.382795+00:00"
   }
 }
