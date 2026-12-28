@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-28",
   "started_at": "2026-12-28T15:44:56.948009+00:00",
-  "updated_at": "2026-12-28T16:31:04.048849+00:00",
+  "updated_at": "2026-12-28T16:31:33.933447+00:00",
   "items": [
-    {
-      "title": "بررسی استدلال علمای اهل‌سنت درباره دلالت آیه وضو بر آرنج",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که بر اساس اعتراف برخی علمای اهل‌سنت، اینکه انتهای شستن دست‌ها در وضو تا آرنج در نظر گرفته می‌شود، از سنت گرفته شده و دلالت آیه قرآن نیست؛ موضوعی که گوینده می‌گوید در ادامه بیشتر به آن خواهد پرداخت.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "52328972917-10",
-      "sequence": 10,
-      "updated_at": "2026-12-28T16:04:30.221150+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی استناد به سنت در کنار آیه و نمونه تفسیر اهل سنت",
       "summary": "در این بخش کارشناس استدلال می‌کند که معنای آیه از خود آن قابل برداشت نیست و باید به سنت نیز استناد کرد. وی در این زمینه به دیدگاه ابن عثیمین اشاره کرده و برای بررسی بیشتر، به نمونه‌ای از تفاسیر اهل سنت مانند تفسیر بغوی (معالم التنزیل) استناد می‌کند.",
@@ -69,16 +56,28 @@
       "sequence": 76,
       "updated_at": "2026-12-28T16:30:47.842828+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره جواز مسح روی پا بر اساس آیه وضو",
+      "summary": "در این بخش کارشناس درباره استدلال به آیه وضو پرسش می‌کند که آیا آیه دلالت بر جواز مسح روی پا و کعبین دارد یا خیر. به گفته کارشناس، در آیه اشاره‌ای به مسح روی کفش یا کیفیت دقیق کشیدن دست روی کعبین دیده نمی‌شود و این موضوع را به چالش می‌کشد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52328972917-78",
+      "sequence": 78,
+      "updated_at": "2026-12-28T16:31:33.933425+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 78,
-    "editor_attempts": 77,
-    "editor_withheld": 72,
-    "topics_published": 7,
+    "segments_captured": 79,
+    "segments_transcribed": 79,
+    "editor_attempts": 78,
+    "editor_withheld": 73,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-28T16:31:00.988250+00:00"
+    "last_audio_at": "2026-12-28T16:31:26.322044+00:00"
   }
 }
