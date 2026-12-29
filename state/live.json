@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:33:08.219999+00:00",
+  "updated_at": "2026-12-29T18:33:17.735144+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52572427178-71",
-      "sequence": 71,
-      "updated_at": "2026-12-29T17:58:45.307883+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره دسترسی به کتاب مکنون بر اساس آیه قرآن",
       "summary": "در این بخش کارشناس درباره آیه «لا یمسّه إلّا المطهرون» استدلال می‌کند که قرآن کریم در کتابی مکنون و مستور از دسترس دیگران قرار دارد و پرسش می‌کند که چه کسانی به آن کتاب دسترسی دارند.",
@@ -68,6 +55,18 @@
       "sequence": 150,
       "updated_at": "2026-12-29T18:30:23.593106+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی نهنگ آبی به عنوان نشانه قدرت الهی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که وجود نهنگ آبی و تپش‌های قلب این موجود، نشانه ز زنده‌ای بر قدرت و علم بی‌نایان خداوند است و غفلت انسان‌ها از این نشانه‌های آشکار مورد نقد قرار می‌گیرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52572427178-157",
+      "sequence": 157,
+      "updated_at": "2026-12-29T18:33:17.735122+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -75,7 +74,7 @@
     "segments_transcribed": 148,
     "editor_attempts": 143,
     "editor_withheld": 137,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-29T18:33:04.747329+00:00"
