@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T15:20:16.705542+00:00",
+  "updated_at": "2026-12-29T15:21:06.583936+00:00",
   "items": [
     {
       "title": "پرسش درباره عدم ایجاد منگنه و اجبار برای طرف مقابل در گفتگو",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 126,
-    "segments_transcribed": 120,
-    "editor_attempts": 116,
-    "editor_withheld": 112,
+    "segments_captured": 128,
+    "segments_transcribed": 122,
+    "editor_attempts": 118,
+    "editor_withheld": 114,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T15:20:13.648542+00:00"
+    "last_audio_at": "2026-12-29T15:21:03.778646+00:00"
   }
 }
