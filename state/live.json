@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T17:08:40.775422+00:00",
+  "updated_at": "2026-12-29T17:09:13.744187+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52555591576-160",
-      "sequence": 160,
-      "updated_at": "2026-12-29T17:04:22.845255+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره معنای لغوی و مصداق الماعون",
       "summary": "در این بخش کارشناس درباره معنای واژه الماعون استدلال می‌کند و آن را به نیازهای ساده و دم‌دستی روزمره مانند امانت گرفتن ظرف میان همسایگان نسبت می‌دهد که هزینه زیادی ندارد.",
@@ -68,16 +55,28 @@
       "sequence": 170,
       "updated_at": "2026-12-29T17:08:18.628325+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی معنای لطیف و خبیر در صفات الهی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که خداوند لطیف است؛ بدین معنا که کوچک‌ترین و کم‌ترین نیاز انسان را می‌داند. همچنین بیان شد که خداوندی که از ویژگی لطافت برخوردار است، خبیر نیز محسوب می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52555591576-172",
+      "sequence": 172,
+      "updated_at": "2026-12-29T17:09:13.744163+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 172,
-    "segments_transcribed": 157,
-    "editor_attempts": 147,
-    "editor_withheld": 137,
-    "topics_published": 14,
+    "segments_captured": 173,
+    "segments_transcribed": 158,
+    "editor_attempts": 148,
+    "editor_withheld": 138,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T17:08:38.088971+00:00"
+    "last_audio_at": "2026-12-29T17:09:03.064327+00:00"
   }
 }
