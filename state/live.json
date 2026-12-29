@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T15:04:17.643537+00:00",
+  "updated_at": "2026-12-29T15:05:05.707151+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 81,
-    "editor_attempts": 79,
-    "editor_withheld": 75,
+    "segments_captured": 88,
+    "segments_transcribed": 83,
+    "editor_attempts": 81,
+    "editor_withheld": 77,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T15:04:14.421991+00:00"
+    "last_audio_at": "2026-12-29T15:05:02.429966+00:00"
   }
 }
