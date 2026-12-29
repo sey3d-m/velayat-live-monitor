@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:02:42.416127+00:00",
+  "updated_at": "2026-12-29T18:03:31.153538+00:00",
   "items": [
     {
       "title": "بررسی روایت تلاوت سوره مومنون توسط امام علی پس از تولد",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 82,
-    "segments_transcribed": 73,
-    "editor_attempts": 69,
-    "editor_withheld": 67,
+    "segments_captured": 84,
+    "segments_transcribed": 75,
+    "editor_attempts": 71,
+    "editor_withheld": 69,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:02:38.488921+00:00"
+    "last_audio_at": "2026-12-29T18:03:26.928018+00:00"
   }
 }
