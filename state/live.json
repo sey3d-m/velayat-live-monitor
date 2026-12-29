@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T17:41:57.748030+00:00",
+  "updated_at": "2026-12-29T17:42:00.066861+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
@@ -45,14 +45,27 @@
       "sequence": 24,
       "updated_at": "2026-12-29T17:40:01.490498+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره حدیث و روایت",
+      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52572427178-29",
+      "sequence": 29,
+      "updated_at": "2026-12-29T17:42:00.066837+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 30,
     "segments_transcribed": 22,
     "editor_attempts": 21,
-    "editor_withheld": 19,
-    "topics_published": 3,
+    "editor_withheld": 20,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-29T17:41:54.063359+00:00"
