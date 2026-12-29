@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:35:29.530351+00:00",
+  "updated_at": "2026-12-29T18:36:20.272716+00:00",
   "items": [
     {
       "title": "پرسش درباره دسترسی به کتاب مکنون بر اساس آیه قرآن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 164,
-    "segments_transcribed": 153,
-    "editor_attempts": 145,
+    "segments_captured": 166,
+    "segments_transcribed": 154,
+    "editor_attempts": 146,
     "editor_withheld": 139,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:35:27.056601+00:00"
+    "last_audio_at": "2026-12-29T18:36:15.377817+00:00"
   }
 }
