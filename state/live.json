@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:17:58.881650+00:00",
+  "updated_at": "2026-12-29T18:18:17.010566+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52572427178-29",
-      "sequence": 29,
-      "updated_at": "2026-12-29T17:42:00.066837+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 110,
       "updated_at": "2026-12-29T18:14:26.237095+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی وحدت صفات الهی و اسماء کریم و مجید",
+      "summary": "در این بخش کارشناس استدلال می‌کند که صفات خدا متعدد نیستند و خداوند یگانه است. وی با اشاره به نام‌های کریم و رحیم و رحمن، بیان می‌کند که مجید نیز اسم خدا و توصیف‌کننده ذات الهی است و چون هر دو اسم واصف قرآن نیز محسوب شده‌اند، از این رو فرقی میان آن‌ها وجود ندارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52572427178-120",
+      "sequence": 120,
+      "updated_at": "2026-12-29T18:18:17.010543+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 120,
-    "segments_transcribed": 110,
-    "editor_attempts": 105,
-    "editor_withheld": 101,
-    "topics_published": 8,
+    "segments_captured": 121,
+    "segments_transcribed": 111,
+    "editor_attempts": 106,
+    "editor_withheld": 102,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:17:47.463851+00:00"
+    "last_audio_at": "2026-12-29T18:18:11.273074+00:00"
   }
 }
