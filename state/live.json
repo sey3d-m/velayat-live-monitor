@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T17:58:44.031742+00:00",
+  "updated_at": "2026-12-29T17:58:45.307902+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52572427178-13",
-      "sequence": 13,
-      "updated_at": "2026-12-29T17:35:30.995507+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی روایت تلاوت سوره مومنون توسط امام علی پس از تولد",
       "summary": "در این بخش درباره روایتی مطرح شد که به گفته کارشناس، حاکی از آن است که امیرالمومنین علی علیه السلام در زمان تولد و هنگام خروج از خانه کعبه، سوره مومنون را تلاوت کرده‌اند.",
@@ -71,14 +58,27 @@
       "sequence": 56,
       "updated_at": "2026-12-29T17:52:52.173665+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره احکام طهارت",
+      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52572427178-71",
+      "sequence": 71,
+      "updated_at": "2026-12-29T17:58:45.307883+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 72,
     "segments_transcribed": 63,
     "editor_attempts": 59,
-    "editor_withheld": 57,
-    "topics_published": 5,
+    "editor_withheld": 58,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-29T17:58:40.196857+00:00"
