@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T16:53:58.433305+00:00",
+  "updated_at": "2026-12-29T16:54:20.032969+00:00",
   "items": [
     {
       "title": "بررسی بازتاب گریه حضرت فاطمه در مدینه بر اساس استدلال کارشناس",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 135,
-    "segments_transcribed": 122,
-    "editor_attempts": 118,
+    "segments_captured": 136,
+    "segments_transcribed": 123,
+    "editor_attempts": 119,
     "editor_withheld": 114,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T16:53:52.097369+00:00"
+    "last_audio_at": "2026-12-29T16:54:16.690854+00:00"
   }
 }
