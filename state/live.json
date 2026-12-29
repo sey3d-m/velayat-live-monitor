@@ -1,84 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52538851405",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "52555591576",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
-  "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T15:40:02.899095+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52538851405-30",
-      "sequence": 30,
-      "updated_at": "2026-12-29T14:42:21.588946+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی فرمول گفت‌وگو و درسا‌های نماز",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در بحث نماز یک فرمول گفت‌وگو به نمایش گذاشته می‌شود و در حقیقت، نماز از اول تا آخر شامل درس‌های مختلفی از جمله لحظه لغزش، آرامش و گفت‌وگو است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52538851405-58",
-      "sequence": 58,
-      "updated_at": "2026-12-29T14:53:32.875409+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی پیشنهاد قدردانی روزانه زن و شوهر از یکدیگر",
-      "summary": "در این بخش کارشناس پیشنهاد می‌کند که زوج‌ها در طول سی روز، هر روز یک رفتار ساده یکدیگر را ببینند و به خاطر آن قدردانی و تشکر کنند تا فرهنگ قدردانی در خانواده نهادینه شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.9,
-      "id": "52538851405-80",
-      "sequence": 80,
-      "updated_at": "2026-12-29T15:02:23.754699+00:00",
-      "speaker": null
-    },
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52538851405-99",
-      "sequence": 99,
-      "updated_at": "2026-12-29T15:10:00.272905+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تفاوت لحن درخواست و دستور در گفتار",
-      "summary": "در این بخش کارشناس استدلال می‌کند که درخواست و دستور نتیجه واحدی دارند، اما درخواست با لحنی مؤدبانه‌تر مطرح می‌شود. او برای نمونه به تفاوت میان دو عبارت اشاره می‌کند که یکی به شکل دستور و دیگری با لحنی متفاوت بیان می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52538851405-129",
-      "sequence": 129,
-      "updated_at": "2026-12-29T15:21:58.669656+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-29T15:45:41.759073+00:00",
+  "updated_at": "2026-12-29T16:00:00.000266+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 155,
-    "editor_attempts": 135,
-    "editor_withheld": 131,
-    "topics_published": 8,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T15:39:50.735853+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
