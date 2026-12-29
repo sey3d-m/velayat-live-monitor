@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T14:53:05.526950+00:00",
+  "updated_at": "2026-12-29T14:53:32.875423+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره احکام طهارت",
@@ -58,16 +58,28 @@
       "sequence": 30,
       "updated_at": "2026-12-29T14:42:21.588946+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی فرمول گفت‌وگو و درسا‌های نماز",
+      "summary": "در این بخش کارشناس استدلال می‌کند که در بحث نماز یک فرمول گفت‌وگو به نمایش گذاشته می‌شود و در حقیقت، نماز از اول تا آخر شامل درس‌های مختلفی از جمله لحظه لغزش، آرامش و گفت‌وگو است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52538851405-58",
+      "sequence": 58,
+      "updated_at": "2026-12-29T14:53:32.875409+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 58,
-    "segments_transcribed": 55,
-    "editor_attempts": 54,
-    "editor_withheld": 52,
-    "topics_published": 4,
+    "segments_captured": 59,
+    "segments_transcribed": 56,
+    "editor_attempts": 55,
+    "editor_withheld": 53,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T14:53:02.850809+00:00"
+    "last_audio_at": "2026-12-29T14:53:27.705970+00:00"
   }
 }
