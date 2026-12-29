@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T17:03:01.978991+00:00",
+  "updated_at": "2026-12-29T17:03:51.340846+00:00",
   "items": [
     {
       "title": "بررسی استناد به روایت مظلومیت امیرالمؤمنین در دیدار ام‌سلمه",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 158,
-    "segments_transcribed": 143,
-    "editor_attempts": 134,
-    "editor_withheld": 128,
+    "segments_captured": 160,
+    "segments_transcribed": 145,
+    "editor_attempts": 136,
+    "editor_withheld": 130,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T17:02:59.365000+00:00"
+    "last_audio_at": "2026-12-29T17:03:48.426772+00:00"
   }
 }
