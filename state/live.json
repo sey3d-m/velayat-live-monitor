@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T16:39:03.376987+00:00",
+  "updated_at": "2026-12-29T16:39:35.512830+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -46,16 +46,28 @@
       "sequence": 55,
       "updated_at": "2026-12-29T16:22:20.031299+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی بازتاب گریه حضرت فاطمه در مدینه بر اساس استدلال کارشناس",
+      "summary": "در این بخش کارشناس استدلال می‌کند که اقدامات انجام‌گرفته برای سکوت دادن و جلوگیری از گریه فاطمه در خانه حزین، بر خلاف خواست طراحان، به زیان آن‌ها تمام شد؛ چرا که این امر موجب جلب توجه بیشتر مردم مدینه و برجسته‌تر شدن موضوع در انظار عمومی گشت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52555591576-98",
+      "sequence": 98,
+      "updated_at": "2026-12-29T16:39:35.512807+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 98,
-    "segments_transcribed": 85,
-    "editor_attempts": 82,
-    "editor_withheld": 81,
-    "topics_published": 3,
+    "segments_captured": 99,
+    "segments_transcribed": 86,
+    "editor_attempts": 83,
+    "editor_withheld": 82,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T16:39:00.199834+00:00"
+    "last_audio_at": "2026-12-29T16:39:24.777806+00:00"
   }
 }
