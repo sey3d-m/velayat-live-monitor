@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T17:09:31.103689+00:00",
+  "updated_at": "2026-12-29T17:10:01.065426+00:00",
   "items": [
-    {
-      "title": "پرسش درباره معنای لغوی و مصداق الماعون",
-      "summary": "در این بخش کارشناس درباره معنای واژه الماعون استدلال می‌کند و آن را به نیازهای ساده و دم‌دستی روزمره مانند امانت گرفتن ظرف میان همسایگان نسبت می‌دهد که هزینه زیادی ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52555591576-161",
-      "sequence": 161,
-      "updated_at": "2026-12-29T17:04:46.013183+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره درخواست کوچک‌ترین نیازها از خدا",
       "summary": "در این بخش کارشناس استدلال می‌کند که برخلاف شرم از درخواست از بزرگان، انسان باید حتی کوچک‌ترین نیازهای خود را از خدا درخواست کند؛ چراکه همه‌چیز به دست اوست و این قاعده برای خداوند به‌گونه‌ای دیگر صادق است.",
@@ -67,16 +55,28 @@
       "sequence": 172,
       "updated_at": "2026-12-29T17:09:13.744163+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استدلال کارشناس درباره آیه قرب و نزدیکی خدا به انسان",
+      "summary": "در این بخش کارشناس با استناد به مفهومی درباره نزدیکی خداوند، ادعا می‌کند که او از رگ گردن هم به انسان نزدیک‌تر و از خود انسان به او داناتر است؛ به طوری که گاهی برخی نیازهای انسان را خود او نیز نمی‌داند اما خداوند از آن آگاه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52555591576-174",
+      "sequence": 174,
+      "updated_at": "2026-12-29T17:10:01.065401+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 159,
-    "editor_attempts": 149,
-    "editor_withheld": 138,
-    "topics_published": 15,
+    "segments_captured": 175,
+    "segments_transcribed": 160,
+    "editor_attempts": 150,
+    "editor_withheld": 139,
+    "topics_published": 16,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T17:09:28.207730+00:00"
+    "last_audio_at": "2026-12-29T17:09:53.405257+00:00"
   }
 }
