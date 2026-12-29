@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:12:13.700564+00:00",
+  "updated_at": "2026-12-29T18:13:02.470736+00:00",
   "items": [
     {
       "title": "بررسی روایت ولادت امام علی (ع) در کعبه در منابع اهل‌سنت",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 106,
-    "segments_transcribed": 96,
-    "editor_attempts": 91,
-    "editor_withheld": 88,
+    "segments_captured": 108,
+    "segments_transcribed": 98,
+    "editor_attempts": 93,
+    "editor_withheld": 90,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:12:09.111050+00:00"
+    "last_audio_at": "2026-12-29T18:12:58.448287+00:00"
   }
 }
