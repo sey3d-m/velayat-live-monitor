@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T16:49:31.972735+00:00",
+  "updated_at": "2026-12-29T16:49:52.365360+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52555591576-16",
-      "sequence": 16,
-      "updated_at": "2026-12-29T16:06:41.171047+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 113,
       "updated_at": "2026-12-29T16:45:31.124894+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره منافات گریه شدید حضرت زهرا با اوصاف کمالی",
+      "summary": "در این بخش کارشناس پرسش و اشکالی را مطرح می‌کند که بر اساس آن، با توجه به اوصاف کمالی حضرت فاطمه که راضی به رضای خدا بوده، چطور ممکن است ایشان تنها به خاطر غم از دست دادن پیامبر تا آستانه جان دادن گریه کرده باشد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52555591576-124",
+      "sequence": 124,
+      "updated_at": "2026-12-29T16:49:52.365335+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 111,
-    "editor_attempts": 108,
-    "editor_withheld": 105,
-    "topics_published": 6,
+    "segments_captured": 125,
+    "segments_transcribed": 112,
+    "editor_attempts": 109,
+    "editor_withheld": 106,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T16:49:21.739784+00:00"
+    "last_audio_at": "2026-12-29T16:49:45.372525+00:00"
   }
 }
