@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T15:34:56+00:00",
+  "updated_at": "2026-12-29T17:04:24+00:00",
   "years": [
     {
       "year": "2026",
       "path": "archive-2026.json",
-      "program_count": 146,
+      "program_count": 147,
       "question_count": 290
     }
   ],
-  "total_programs": 146,
+  "total_programs": 147,
   "total_questions": 290,
   "source": "Velayat Live Monitor – public archive"
 }
