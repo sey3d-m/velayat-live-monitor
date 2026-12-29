@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:13:52.323272+00:00",
+  "updated_at": "2026-12-29T18:14:26.237116+00:00",
   "items": [
-    {
-      "title": "بررسی روایت ولادت امام علی (ع) در کعبه در منابع اهل‌سنت",
-      "summary": "در این بخش، کارشناس استدلال می‌کند که موضوع ولادت امیرالمؤمنین علی بن ابی‌طالب (ع) در داخل کعبه، بر اساس منابع اهل‌سنت نیز قابل طرح است و به مدت زمان مشخصی در این زمینه اشاره می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52572427178-24",
-      "sequence": 24,
-      "updated_at": "2026-12-29T17:40:01.490498+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره حدیث و روایت",
       "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,28 @@
       "sequence": 88,
       "updated_at": "2026-12-29T18:05:35.021433+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی چگونگی نزول و چینش سوره بقره به دستور پیامبر",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برخی سوره‌ها به صورت دفعی نازل شده‌اند، اما سوره بقره طی سه تا پنج سال و به صورت تدریجی نازل شده است. همچنین به گفته کارشناس، چینش آیات در قرآن همه جا به دستور پیامبر اکرم انجام گرفته است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52572427178-110",
+      "sequence": 110,
+      "updated_at": "2026-12-29T18:14:26.237095+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 110,
-    "segments_transcribed": 100,
-    "editor_attempts": 95,
-    "editor_withheld": 92,
-    "topics_published": 7,
+    "segments_captured": 111,
+    "segments_transcribed": 101,
+    "editor_attempts": 96,
+    "editor_withheld": 93,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:13:48.028939+00:00"
+    "last_audio_at": "2026-12-29T18:14:12.677048+00:00"
   }
 }
