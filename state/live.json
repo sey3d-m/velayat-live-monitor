@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T17:04:41.557760+00:00",
+  "updated_at": "2026-12-29T17:04:46.013207+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره حدیث و روایت",
-      "summary": "در این بخش از برنامه، موضوع «حدیث و روایت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52555591576-113",
-      "sequence": 113,
-      "updated_at": "2026-12-29T16:45:31.124894+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره منافات گریه شدید حضرت زهرا با اوصاف کمالی",
       "summary": "در این بخش کارشناس پرسش و اشکالی را مطرح می‌کند که بر اساس آن، با توجه به اوصاف کمالی حضرت فاطمه که راضی به رضای خدا بوده، چطور ممکن است ایشان تنها به خاطر غم از دست دادن پیامبر تا آستانه جان دادن گریه کرده باشد.",
@@ -69,6 +56,18 @@
       "sequence": 160,
       "updated_at": "2026-12-29T17:04:22.845255+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره معنای لغوی و مصداق الماعون",
+      "summary": "در این بخش کارشناس درباره معنای واژه الماعون استدلال می‌کند و آن را به نیازهای ساده و دم‌دستی روزمره مانند امانت گرفتن ظرف میان همسایگان نسبت می‌دهد که هزینه زیادی ندارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52555591576-161",
+      "sequence": 161,
+      "updated_at": "2026-12-29T17:04:46.013183+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -76,7 +75,7 @@
     "segments_transcribed": 147,
     "editor_attempts": 138,
     "editor_withheld": 132,
-    "topics_published": 10,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-29T17:04:38.578820+00:00"
