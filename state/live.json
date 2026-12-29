@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T15:09:57.746419+00:00",
+  "updated_at": "2026-12-29T15:10:00.272920+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خانواده و ازدواج",
-      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52538851405-8",
-      "sequence": 8,
-      "updated_at": "2026-12-29T14:33:37.976209+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره عدم ایجاد منگنه و اجبار برای طرف مقابل در گفتگو",
       "summary": "در این بخش کارشناس استدلال می‌کند که هنگام گفتگو و بحث، نباید طرف مقابل را در منگنه و اجبار قرار داد؛ به گفته ویژه‌ای که مطرح شد، این روش به ویژه زمانی که شخصیت طرف مقابل هیجانی باشد مانع از برخورد هجومی او می‌شود.",
@@ -69,14 +56,27 @@
       "sequence": 80,
       "updated_at": "2026-12-29T15:02:23.754699+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره امام حسین و عاشورا",
+      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52538851405-99",
+      "sequence": 99,
+      "updated_at": "2026-12-29T15:10:00.272905+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 100,
     "segments_transcribed": 95,
     "editor_attempts": 93,
-    "editor_withheld": 89,
-    "topics_published": 6,
+    "editor_withheld": 90,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-29T15:09:54.609103+00:00"
