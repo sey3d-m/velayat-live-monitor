@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T17:04:46.013207+00:00",
+  "updated_at": "2026-12-29T17:05:30.023467+00:00",
   "items": [
     {
       "title": "پرسش درباره منافات گریه شدید حضرت زهرا با اوصاف کمالی",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 162,
-    "segments_transcribed": 147,
-    "editor_attempts": 138,
-    "editor_withheld": 132,
+    "segments_captured": 164,
+    "segments_transcribed": 149,
+    "editor_attempts": 140,
+    "editor_withheld": 133,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T17:04:38.578820+00:00"
+    "last_audio_at": "2026-12-29T17:05:27.124435+00:00"
   }
 }
