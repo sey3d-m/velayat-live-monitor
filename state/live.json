@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T14:41:08.326050+00:00",
+  "updated_at": "2026-12-29T14:41:34.500500+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره احکام طهارت",
@@ -33,16 +33,28 @@
       "sequence": 8,
       "updated_at": "2026-12-29T14:33:37.976209+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره عدم ایجاد منگنه و اجبار برای طرف مقابل در گفتگو",
+      "summary": "در این بخش کارشناس استدلال می‌کند که هنگام گفتگو و بحث، نباید طرف مقابل را در منگنه و اجبار قرار داد؛ به گفته ویژه‌ای که مطرح شد، این روش به ویژه زمانی که شخصیت طرف مقابل هیجانی باشد مانع از برخورد هجومی او می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52538851405-28",
+      "sequence": 28,
+      "updated_at": "2026-12-29T14:41:34.500484+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 28,
-    "segments_transcribed": 25,
-    "editor_attempts": 24,
-    "editor_withheld": 23,
-    "topics_published": 2,
+    "segments_captured": 29,
+    "segments_transcribed": 26,
+    "editor_attempts": 25,
+    "editor_withheld": 24,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T14:41:05.653261+00:00"
+    "last_audio_at": "2026-12-29T14:41:29.709949+00:00"
   }
 }
