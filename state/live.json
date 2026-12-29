@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T15:01:59.297031+00:00",
+  "updated_at": "2026-12-29T15:02:23.754714+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره احکام طهارت",
-      "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52538851405-7",
-      "sequence": 7,
-      "updated_at": "2026-12-29T14:33:14.181699+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره خانواده و ازدواج",
       "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 58,
       "updated_at": "2026-12-29T14:53:32.875409+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی پیشنهاد قدردانی روزانه زن و شوهر از یکدیگر",
+      "summary": "در این بخش کارشناس پیشنهاد می‌کند که زوج‌ها در طول سی روز، هر روز یک رفتار ساده یکدیگر را ببینند و به خاطر آن قدردانی و تشکر کنند تا فرهنگ قدردانی در خانواده نهادینه شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "52538851405-80",
+      "sequence": 80,
+      "updated_at": "2026-12-29T15:02:23.754699+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 80,
-    "segments_transcribed": 75,
-    "editor_attempts": 73,
-    "editor_withheld": 70,
-    "topics_published": 5,
+    "segments_captured": 81,
+    "segments_transcribed": 76,
+    "editor_attempts": 74,
+    "editor_withheld": 71,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T15:01:55.727242+00:00"
+    "last_audio_at": "2026-12-29T15:02:17.040531+00:00"
   }
 }
