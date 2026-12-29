@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "status": "live",
+  "status": "ended",
   "network": "velayat_farsi",
   "session": "52538851405",
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T14:14:52.761729+00:00",
-  "updated_at": "2026-12-29T15:39:34.104645+00:00",
+  "updated_at": "2026-12-29T15:40:02.899095+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره روزه",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 154,
+    "segments_captured": 175,
+    "segments_transcribed": 155,
     "editor_attempts": 135,
-    "editor_withheld": 130,
+    "editor_withheld": 131,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T15:39:32.660611+00:00"
+    "last_audio_at": "2026-12-29T15:39:50.735853+00:00"
   }
 }
