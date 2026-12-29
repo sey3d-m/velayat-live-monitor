@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T16:51:03.844167+00:00",
+  "updated_at": "2026-12-29T16:51:53.081337+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره احکام طهارت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 128,
-    "segments_transcribed": 115,
-    "editor_attempts": 111,
-    "editor_withheld": 107,
+    "segments_captured": 130,
+    "segments_transcribed": 117,
+    "editor_attempts": 113,
+    "editor_withheld": 109,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T16:50:59.809827+00:00"
+    "last_audio_at": "2026-12-29T16:51:49.157494+00:00"
   }
 }
