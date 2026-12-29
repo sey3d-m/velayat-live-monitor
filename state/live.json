@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:29:54.282068+00:00",
+  "updated_at": "2026-12-29T18:30:23.593128+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52572427178-56",
-      "sequence": 56,
-      "updated_at": "2026-12-29T17:52:52.173665+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره احکام طهارت",
       "summary": "در این بخش از برنامه، موضوع «احکام طهارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -69,16 +56,28 @@
       "sequence": 120,
       "updated_at": "2026-12-29T18:18:17.010543+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی شگفتی‌های آفرینش و تغذیه نهنگ آبی",
+      "summary": "در این بخش کارشناس درباره نشانه‌های قدرت الهی در تاریکی اعماق دریا سخن می‌گوید. او استدلال می‌کند که هر ذره از جهان گواه لطف الهی است و به عنوان نمونه ادعا می‌کند که نهنگ آبی با وجود نداشتن دندان، روزانه چهار تن غذا می‌خورد. این موارد به عنوان نشانه‌های خلقت مطرح شد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52572427178-150",
+      "sequence": 150,
+      "updated_at": "2026-12-29T18:30:23.593106+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 150,
-    "segments_transcribed": 140,
-    "editor_attempts": 135,
-    "editor_withheld": 130,
-    "topics_published": 9,
+    "segments_captured": 151,
+    "segments_transcribed": 141,
+    "editor_attempts": 136,
+    "editor_withheld": 131,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:29:50.328251+00:00"
+    "last_audio_at": "2026-12-29T18:30:16.562774+00:00"
   }
 }
