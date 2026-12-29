@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:05:17.811415+00:00",
+  "updated_at": "2026-12-29T18:05:35.021455+00:00",
   "items": [
-    {
-      "title": "بررسی روایت تلاوت سوره مومنون توسط امام علی پس از تولد",
-      "summary": "در این بخش درباره روایتی مطرح شد که به گفته کارشناس، حاکی از آن است که امیرالمومنین علی علیه السلام در زمان تولد و هنگام خروج از خانه کعبه، سوره مومنون را تلاوت کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "52572427178-16",
-      "sequence": 16,
-      "updated_at": "2026-12-29T17:36:50.286790+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی روایت ولادت امام علی (ع) در کعبه در منابع اهل‌سنت",
       "summary": "در این بخش، کارشناس استدلال می‌کند که موضوع ولادت امیرالمؤمنین علی بن ابی‌طالب (ع) در داخل کعبه، بر اساس منابع اهل‌سنت نیز قابل طرح است و به مدت زمان مشخصی در این زمینه اشاره می‌کند.",
@@ -71,16 +58,28 @@
       "sequence": 71,
       "updated_at": "2026-12-29T17:58:45.307883+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره دسترسی به کتاب مکنون بر اساس آیه قرآن",
+      "summary": "در این بخش کارشناس درباره آیه «لا یمسّه إلّا المطهرون» استدلال می‌کند که قرآن کریم در کتابی مکنون و مستور از دسترس دیگران قرار دارد و پرسش می‌کند که چه کسانی به آن کتاب دسترسی دارند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52572427178-88",
+      "sequence": 88,
+      "updated_at": "2026-12-29T18:05:35.021433+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 79,
-    "editor_attempts": 75,
-    "editor_withheld": 73,
-    "topics_published": 6,
+    "segments_captured": 89,
+    "segments_transcribed": 80,
+    "editor_attempts": 76,
+    "editor_withheld": 74,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:05:04.965995+00:00"
+    "last_audio_at": "2026-12-29T18:05:30.127728+00:00"
   }
 }
