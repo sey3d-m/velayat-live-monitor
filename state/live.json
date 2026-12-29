@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T17:09:13.744187+00:00",
+  "updated_at": "2026-12-29T17:09:31.103689+00:00",
   "items": [
     {
       "title": "پرسش درباره معنای لغوی و مصداق الماعون",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 173,
-    "segments_transcribed": 158,
-    "editor_attempts": 148,
+    "segments_captured": 174,
+    "segments_transcribed": 159,
+    "editor_attempts": 149,
     "editor_withheld": 138,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T17:09:03.064327+00:00"
+    "last_audio_at": "2026-12-29T17:09:28.207730+00:00"
   }
 }
