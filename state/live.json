@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-29",
   "started_at": "2026-12-29T15:45:41.759073+00:00",
-  "updated_at": "2026-12-29T16:44:42.758506+00:00",
+  "updated_at": "2026-12-29T16:44:44.266894+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -58,6 +58,18 @@
       "sequence": 98,
       "updated_at": "2026-12-29T16:39:35.512807+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی استناد به روایت مظلومیت امیرالمؤمنین در دیدار ام‌سلمه",
+      "summary": "در این بخش کارشناس درباره مسئله گریه و فراق پدر سخن می‌گوید و استدلال می‌کند که بر اساس تصریح خود حضرت، مسئله مظلومیت امیرالمؤمنین از جمله مسائلی است که ایشان در دیدار با ام‌سلمه گرفتار آن بوده‌اند و در ادامه به یک روایت مشهور اشاره می‌کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52555591576-111",
+      "sequence": 111,
+      "updated_at": "2026-12-29T16:44:44.266875+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -65,7 +77,7 @@
     "segments_transcribed": 99,
     "editor_attempts": 96,
     "editor_withheld": 94,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-29T16:44:38.298663+00:00"
