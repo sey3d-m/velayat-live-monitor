@@ -1,82 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52572427178",
-  "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
-  "program_date": "2026-12-29",
-  "started_at": "2026-12-29T17:15:17.320848+00:00",
-  "updated_at": "2026-12-29T18:40:02.820646+00:00",
-  "items": [
-    {
-      "title": "پرسش درباره دسترسی به کتاب مکنون بر اساس آیه قرآن",
-      "summary": "در این بخش کارشناس درباره آیه «لا یمسّه إلّا المطهرون» استدلال می‌کند که قرآن کریم در کتابی مکنون و مستور از دسترس دیگران قرار دارد و پرسش می‌کند که چه کسانی به آن کتاب دسترسی دارند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52572427178-88",
-      "sequence": 88,
-      "updated_at": "2026-12-29T18:05:35.021433+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی چگونگی نزول و چینش سوره بقره به دستور پیامبر",
-      "summary": "در این بخش کارشناس استدلال می‌کند که برخی سوره‌ها به صورت دفعی نازل شده‌اند، اما سوره بقره طی سه تا پنج سال و به صورت تدریجی نازل شده است. همچنین به گفته کارشناس، چینش آیات در قرآن همه جا به دستور پیامبر اکرم انجام گرفته است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52572427178-110",
-      "sequence": 110,
-      "updated_at": "2026-12-29T18:14:26.237095+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی وحدت صفات الهی و اسماء کریم و مجید",
-      "summary": "در این بخش کارشناس استدلال می‌کند که صفات خدا متعدد نیستند و خداوند یگانه است. وی با اشاره به نام‌های کریم و رحیم و رحمن، بیان می‌کند که مجید نیز اسم خدا و توصیف‌کننده ذات الهی است و چون هر دو اسم واصف قرآن نیز محسوب شده‌اند، از این رو فرقی میان آن‌ها وجود ندارد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52572427178-120",
-      "sequence": 120,
-      "updated_at": "2026-12-29T18:18:17.010543+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی شگفتی‌های آفرینش و تغذیه نهنگ آبی",
-      "summary": "در این بخش کارشناس درباره نشانه‌های قدرت الهی در تاریکی اعماق دریا سخن می‌گوید. او استدلال می‌کند که هر ذره از جهان گواه لطف الهی است و به عنوان نمونه ادعا می‌کند که نهنگ آبی با وجود نداشتن دندان، روزانه چهار تن غذا می‌خورد. این موارد به عنوان نشانه‌های خلقت مطرح شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52572427178-150",
-      "sequence": 150,
-      "updated_at": "2026-12-29T18:30:23.593106+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی نهنگ آبی به عنوان نشانه قدرت الهی",
-      "summary": "در این بخش کارشناس استدلال می‌کند که وجود نهنگ آبی و تپش‌های قلب این موجود، نشانه ز زنده‌ای بر قدرت و علم بی‌نایان خداوند است و غفلت انسان‌ها از این نشانه‌های آشکار مورد نقد قرار می‌گیرد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52572427178-157",
-      "sequence": 157,
-      "updated_at": "2026-12-29T18:33:17.735122+00:00",
-      "speaker": null
-    }
-  ],
+  "session": "52767634425",
+  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "program_date": "2026-12-30",
+  "started_at": "2026-12-30T14:14:58.457587+00:00",
+  "updated_at": "2026-12-30T14:30:00.000278+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 163,
-    "editor_attempts": 155,
-    "editor_withheld": 149,
-    "topics_published": 11,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-29T18:39:45.196383+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
