@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:58:44.664768+00:00",
+  "updated_at": "2026-12-30T14:58:45.905731+00:00",
   "items": [
-    {
-      "title": "بررسی شکست نقشه‌های دشمن در ایجاد التهاب",
-      "summary": "در این بخش کارشناس استدلال می‌کند که با وجود توطئه‌ها و تلاش‌های گوناگون برای ایجاد التهاب در جامعه، نقشه‌های دشمنان بر آب شده است. به گفته وی، مردم با حضور پرشکوه خود در این برنامه‌ها و گذر از سختی‌ها، باتجربه‌تر، قوی‌تر و محکم‌تر شده و در برابر این تحرکات ایستادگی کرده‌اند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52767634425-15",
-      "sequence": 15,
-      "updated_at": "2026-12-30T14:36:14.975661+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره قرآن و تفسیر",
       "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,14 +58,27 @@
       "sequence": 63,
       "updated_at": "2026-12-30T14:55:29.392347+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خمس و زکات",
+      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52767634425-71",
+      "sequence": 71,
+      "updated_at": "2026-12-30T14:58:45.905710+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 72,
     "segments_transcribed": 66,
     "editor_attempts": 61,
-    "editor_withheld": 57,
-    "topics_published": 7,
+    "editor_withheld": 58,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-30T14:58:33.283509+00:00"
