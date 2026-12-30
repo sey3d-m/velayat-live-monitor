@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:46:18.776380+00:00",
+  "updated_at": "2026-12-30T16:46:37.317778+00:00",
   "items": [
-    {
-      "title": "بررسی انگیزش‌ها و تعالیم دین در هدایت امام",
-      "summary": "در این بخش کارشناس استدلال می‌کند که دین در این زمینه هم دارای انگیزش‌های بالایی است و هم تعالیم متعددی دارد که در مقام امام، راه‌نمایی می‌کند که چگونه عمل کند و به دیگران خدمت نماید، همراه با نظام پاداش که در گفتار ذکر شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52783764699-24",
-      "sequence": 24,
-      "updated_at": "2026-12-30T16:09:52.476561+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره هدف آمدن دین و آزادی انسان‌ها",
       "summary": "در این بخش کارشناس استدلال می‌کند که وجود مناسبات و جمعیت ناسالم مطرح است و دین آمده است تا انسان‌ها آزاد باشند، زندگی شرافتمندانه‌ای داشته باشند و بتوانند استقلال داشته و خوب فکر کنند.",
@@ -67,16 +55,28 @@
       "sequence": 111,
       "updated_at": "2026-12-30T16:44:44.934704+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ادعای کارشناس درباره نقش دین در حفظ وضع موجود",
+      "summary": "در این بخش کارشناس استدلال می‌کند که دین برای حفاظت از وضع موجود نگه داشته می‌شود و نقشش خدمت به اقشار قوی و اقویا است؛ به گفته او نگاه دین در این دیدگاه کاملاً محافظه‌کارانه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52783764699-116",
+      "sequence": 116,
+      "updated_at": "2026-12-30T16:46:37.317762+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 116,
-    "segments_transcribed": 107,
-    "editor_attempts": 103,
-    "editor_withheld": 95,
-    "topics_published": 7,
+    "segments_captured": 117,
+    "segments_transcribed": 108,
+    "editor_attempts": 104,
+    "editor_withheld": 96,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T16:46:16.048660+00:00"
+    "last_audio_at": "2026-12-30T16:46:33.948425+00:00"
   }
 }
