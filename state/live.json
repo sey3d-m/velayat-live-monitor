@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:57:21.054801+00:00",
+  "updated_at": "2026-12-30T14:58:16.875865+00:00",
   "items": [
     {
       "title": "بررسی شکست نقشه‌های دشمن در ایجاد التهاب",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 62,
-    "editor_attempts": 57,
-    "editor_withheld": 53,
+    "segments_captured": 70,
+    "segments_transcribed": 64,
+    "editor_attempts": 59,
+    "editor_withheld": 55,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T14:56:56.920150+00:00"
+    "last_audio_at": "2026-12-30T14:57:51.396358+00:00"
   }
 }
