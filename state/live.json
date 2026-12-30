@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "52783764699",
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:07:52.269699+00:00",
-  "items": [],
+  "updated_at": "2026-12-30T16:07:58.861998+00:00",
+  "items": [
+    {
+      "title": "بررسی ضرورت خیرخواهی و احساس مسئولیت در جامعه",
+      "summary": "در این بخش کارشناس استدلال می‌کند که همان‌طور که انسان برای دفع مشکلات و حل مسائل خود تلاش می‌کند، باید نسبت به دیگران نیز دیدگاه خیرخواهانه داشته باشد و با احساس مسئولیت در برابر آنان، به ترویج افتادگی و فروتنی در جامعه کمک کند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52783764699-19",
+      "sequence": 19,
+      "updated_at": "2026-12-30T16:07:58.861979+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 20,
     "segments_transcribed": 19,
     "editor_attempts": 18,
     "editor_withheld": 17,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-30T16:07:49.533641+00:00"
