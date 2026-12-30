@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:05:58.643888+00:00",
+  "updated_at": "2026-12-30T15:06:25.866893+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره نماز",
-      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52767634425-32",
-      "sequence": 32,
-      "updated_at": "2026-12-30T14:43:14.731869+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای نقش استعمار انگلیس در ایجاد تفرقه‌ها",
       "summary": "در این بخش کارشناس استدلال می‌کند که فرقهسازی‌ها و ایجاد تفرقه‌ها به گفته او ساخته دست استعمار پیر یعنی انگلیس است. وی هدف از این اقدامات را برهم زدن اتحاد مسلمانان و ایجاد اختلاف میان مردم عنوان می‌کند.",
@@ -69,16 +56,29 @@
       "sequence": 86,
       "updated_at": "2026-12-30T15:04:40.760880+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره خانواده و ازدواج",
+      "summary": "در این بخش از برنامه، موضوع «خانواده و ازدواج» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52767634425-90",
+      "sequence": 90,
+      "updated_at": "2026-12-30T15:06:25.866871+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 90,
-    "segments_transcribed": 84,
-    "editor_attempts": 77,
-    "editor_withheld": 71,
-    "topics_published": 10,
+    "segments_captured": 91,
+    "segments_transcribed": 85,
+    "editor_attempts": 78,
+    "editor_withheld": 73,
+    "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T15:05:46.462518+00:00"
+    "last_audio_at": "2026-12-30T15:06:10.786136+00:00"
   }
 }
