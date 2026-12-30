@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T17:15:12.979282+00:00",
-  "updated_at": "2026-12-30T17:49:00.299994+00:00",
+  "updated_at": "2026-12-30T17:49:50.334504+00:00",
   "items": [
     {
       "title": "پرسش درباره پناه بردن به خدا از علم غیرمفید",
@@ -34,13 +34,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 48,
-    "segments_transcribed": 43,
-    "editor_attempts": 38,
-    "editor_withheld": 35,
+    "segments_captured": 50,
+    "segments_transcribed": 45,
+    "editor_attempts": 40,
+    "editor_withheld": 37,
     "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T17:48:56.303409+00:00"
+    "last_audio_at": "2026-12-30T17:49:46.507921+00:00"
   }
 }
