@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:40:18.239759+00:00",
+  "updated_at": "2026-12-30T14:40:19.444596+00:00",
   "items": [
     {
       "title": "پرسش درباره برنامه پاسخگویی به احکام شرعی در شبکه ولایت",
@@ -44,14 +44,27 @@
       "sequence": 15,
       "updated_at": "2026-12-30T14:36:14.975661+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قرآن و تفسیر",
+      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52767634425-25",
+      "sequence": 25,
+      "updated_at": "2026-12-30T14:40:19.444580+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 26,
     "segments_transcribed": 21,
     "editor_attempts": 18,
-    "editor_withheld": 15,
-    "topics_published": 3,
+    "editor_withheld": 16,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-30T14:40:11.030414+00:00"
