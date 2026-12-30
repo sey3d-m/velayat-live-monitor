@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:30:15.084771+00:00",
+  "updated_at": "2026-12-30T16:30:16.618090+00:00",
   "items": [
     {
       "title": "بررسی ضرورت خیرخواهی و احساس مسئولیت در جامعه",
@@ -55,6 +55,18 @@
       "sequence": 74,
       "updated_at": "2026-12-30T16:29:53.807722+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم استقلال همه‌جانبه در اداره زندگی و جامعه",
+      "summary": "در این بخش کارشناس استدلال می‌کند که برای برنامه‌ریزی و زندگی بهتر باید استقلال فرهنگی، سیاسی، اقتصادی و نظامی وجود داشته باشد؛ اما به گفته کارشناس این استقلال به معنای قطع کامل ارتباط با دیگران و انزوا نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52783764699-75",
+      "sequence": 75,
+      "updated_at": "2026-12-30T16:30:16.618076+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -62,7 +74,7 @@
     "segments_transcribed": 74,
     "editor_attempts": 71,
     "editor_withheld": 66,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-30T16:30:12.273471+00:00"
