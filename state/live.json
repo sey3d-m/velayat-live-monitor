@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:49:27.881957+00:00",
+  "updated_at": "2026-12-30T16:50:12.843174+00:00",
   "items": [
     {
       "title": "پرسش درباره هدف آمدن دین و آزادی انسان‌ها",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 115,
-    "editor_attempts": 111,
-    "editor_withheld": 102,
+    "segments_captured": 126,
+    "segments_transcribed": 117,
+    "editor_attempts": 113,
+    "editor_withheld": 104,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T16:49:25.630056+00:00"
+    "last_audio_at": "2026-12-30T16:50:10.104117+00:00"
   }
 }
