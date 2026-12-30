@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "status": "reviewing",
+  "status": "live",
   "network": "velayat_farsi",
   "session": "52800098705",
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T17:15:12.979282+00:00",
-  "updated_at": "2026-12-30T17:35:25.734103+00:00",
-  "items": [],
+  "updated_at": "2026-12-30T17:35:27.115994+00:00",
+  "items": [
+    {
+      "title": "پرسش درباره پناه بردن به خدا از علم غیرمفید",
+      "summary": "در این بخش کارشناس استدلال می‌کند که همان‌طور که از شیطان باید به خدا پناه برد، از علم غیرمفید نیز باید به خدا پناه برد؛ به گفته وی نمونه این علم در بسیاری از رسانه‌های دین‌ستیز یا سکولار و فضای مجازی وجود دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52800098705-13",
+      "sequence": 13,
+      "updated_at": "2026-12-30T17:35:27.115978+00:00",
+      "speaker": null
+    }
+  ],
   "progress": {
     "segments_captured": 14,
     "segments_transcribed": 10,
     "editor_attempts": 9,
     "editor_withheld": 8,
-    "topics_published": 0,
+    "topics_published": 1,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-30T17:35:22.499048+00:00"
