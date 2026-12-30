@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:39:27.388707+00:00",
+  "updated_at": "2026-12-30T14:40:18.239759+00:00",
   "items": [
     {
       "title": "پرسش درباره برنامه پاسخگویی به احکام شرعی در شبکه ولایت",
@@ -47,13 +47,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 19,
-    "editor_attempts": 16,
-    "editor_withheld": 13,
+    "segments_captured": 26,
+    "segments_transcribed": 21,
+    "editor_attempts": 18,
+    "editor_withheld": 15,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T14:39:21.571829+00:00"
+    "last_audio_at": "2026-12-30T14:40:11.030414+00:00"
   }
 }
