@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:25:50.024356+00:00",
+  "updated_at": "2026-12-30T15:26:42.717227+00:00",
   "items": [
     {
       "title": "پرسش درباره استقلال دو معامله و شرط آزادی آن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 140,
-    "segments_transcribed": 134,
-    "editor_attempts": 123,
-    "editor_withheld": 114,
+    "segments_captured": 142,
+    "segments_transcribed": 136,
+    "editor_attempts": 125,
+    "editor_withheld": 116,
     "topics_published": 14,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T15:25:44.188012+00:00"
+    "last_audio_at": "2026-12-30T15:26:36.727367+00:00"
   }
 }
