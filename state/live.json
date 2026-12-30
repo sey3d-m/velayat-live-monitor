@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:15:25.320330+00:00",
+  "updated_at": "2026-12-30T15:15:59.557454+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره خمس و زکات",
-      "summary": "در این بخش از برنامه، موضوع «خمس و زکات» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52767634425-71",
-      "sequence": 71,
-      "updated_at": "2026-12-30T14:58:45.905710+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی حکم فقهی فروش ماشین به شرط بازگرداندن",
       "summary": "در این بخش کارشناس به پرسش بیننده‌ای از افغانستان درباره احکام معاملات پاسخ می‌دهد. پرسش مطرح‌شده درباره فردی است که ماشینی را به مبلغ دو هزار دلار می‌فروشد و شرط می‌کند که اگر خریدار پس از یک ماه خواست ماشین را بازگرداند، شرایط خاصی اعمال شود.",
@@ -69,16 +56,28 @@
       "sequence": 105,
       "updated_at": "2026-12-30T15:12:27.218615+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره حکم شرعی سود سپرده‌گذاری در بانک‌ها",
+      "summary": "در این بخش، پرسش درباره حکم شرعی سود سپرده‌گذاری در بانک‌های جمهوری اسلامی ایران مطرح شد. کارشناس در پاسخ اشاره می‌کند که از قوانین آن به‌خوبی مطلع نیست، اما سپرده‌گذاری در نظام جمهوری اسلامی قواعدی دارد و در این زمینه به موضوع عقد مودت اشاره کرد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52767634425-114",
+      "sequence": 114,
+      "updated_at": "2026-12-30T15:15:59.557432+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 114,
-    "segments_transcribed": 108,
-    "editor_attempts": 98,
+    "segments_captured": 115,
+    "segments_transcribed": 109,
+    "editor_attempts": 99,
     "editor_withheld": 92,
-    "topics_published": 12,
+    "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T15:15:21.580359+00:00"
+    "last_audio_at": "2026-12-30T15:15:46.951889+00:00"
   }
 }
