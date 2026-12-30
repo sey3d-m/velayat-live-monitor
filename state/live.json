@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:29:25.158016+00:00",
+  "updated_at": "2026-12-30T16:29:53.807739+00:00",
   "items": [
     {
       "title": "بررسی ضرورت خیرخواهی و احساس مسئولیت در جامعه",
@@ -43,16 +43,28 @@
       "sequence": 24,
       "updated_at": "2026-12-30T16:09:52.476561+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره هدف آمدن دین و آزادی انسان‌ها",
+      "summary": "در این بخش کارشناس استدلال می‌کند که وجود مناسبات و جمعیت ناسالم مطرح است و دین آمده است تا انسان‌ها آزاد باشند، زندگی شرافتمندانه‌ای داشته باشند و بتوانند استقلال داشته و خوب فکر کنند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52783764699-74",
+      "sequence": 74,
+      "updated_at": "2026-12-30T16:29:53.807722+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 74,
-    "segments_transcribed": 72,
-    "editor_attempts": 69,
-    "editor_withheld": 65,
-    "topics_published": 3,
+    "segments_captured": 75,
+    "segments_transcribed": 73,
+    "editor_attempts": 70,
+    "editor_withheld": 66,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T16:29:22.929820+00:00"
+    "last_audio_at": "2026-12-30T16:29:46.675844+00:00"
   }
 }
