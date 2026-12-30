@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:10:42.415390+00:00",
+  "updated_at": "2026-12-30T15:11:38.255423+00:00",
   "items": [
     {
       "title": "بررسی ادعای نقش استعمار انگلیس در ایجاد تفرقه‌ها",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 102,
-    "segments_transcribed": 96,
-    "editor_attempts": 88,
-    "editor_withheld": 82,
+    "segments_captured": 104,
+    "segments_transcribed": 98,
+    "editor_attempts": 89,
+    "editor_withheld": 83,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T15:10:35.421178+00:00"
+    "last_audio_at": "2026-12-30T15:11:28.599155+00:00"
   }
 }
