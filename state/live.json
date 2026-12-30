@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:08:35.629293+00:00",
+  "updated_at": "2026-12-30T16:09:00.392140+00:00",
   "items": [
     {
       "title": "بررسی ضرورت خیرخواهی و احساس مسئولیت در جامعه",
@@ -19,16 +19,28 @@
       "sequence": 19,
       "updated_at": "2026-12-30T16:07:58.861979+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی شرط مسئولیت اجتماعی در دینداری",
+      "summary": "در این بخش کارشناس استدلال می‌کند که دروغ‌گویی با حقیقت دینداری و مسلمان شناختن منافات دارد و از حوزه دین‌داری خارج است. وی بیان می‌کند که حقیقت دینداری در داشتن روحیه اجتماعی و مسئولیت‌پذیری اجتماعی در برنامه‌های روزانه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52783764699-22",
+      "sequence": 22,
+      "updated_at": "2026-12-30T16:09:00.392116+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 22,
-    "segments_transcribed": 21,
-    "editor_attempts": 20,
-    "editor_withheld": 18,
-    "topics_published": 1,
+    "segments_captured": 23,
+    "segments_transcribed": 22,
+    "editor_attempts": 21,
+    "editor_withheld": 19,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T16:08:32.949884+00:00"
+    "last_audio_at": "2026-12-30T16:08:56.012558+00:00"
   }
 }
