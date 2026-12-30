@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T17:15:12.979282+00:00",
-  "updated_at": "2026-12-30T18:05:02.817506+00:00",
+  "updated_at": "2026-12-30T18:05:28.145593+00:00",
   "items": [
-    {
-      "title": "پرسش درباره امکان بازگشت روح به کالبدی دیگر پس از مرگ",
-      "summary": "در این بخش کارشناس به این پرسش جزئی می‌پردازد که آیا پس از مرگ و جدایی روح از کالبد، امکان حضور مجدد آن در کالبدی دیگر وجود دارد یا خیر. این پرسش درباره کیفیت حیات پس از مرگ و وضعیت ارواح مطرح شده است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52800098705-42",
-      "sequence": 42,
-      "updated_at": "2026-12-30T17:46:59.234911+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره اعتقادات اسلامی",
       "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,29 @@
       "sequence": 78,
       "updated_at": "2026-12-30T18:01:26.236501+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره امام زمان",
+      "summary": "در این بخش از برنامه، موضوع «امام زمان» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52800098705-88",
+      "sequence": 88,
+      "updated_at": "2026-12-30T18:05:28.145571+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 88,
-    "segments_transcribed": 81,
-    "editor_attempts": 72,
-    "editor_withheld": 68,
-    "topics_published": 6,
+    "segments_captured": 89,
+    "segments_transcribed": 82,
+    "editor_attempts": 73,
+    "editor_withheld": 70,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T18:04:58.637394+00:00"
+    "last_audio_at": "2026-12-30T18:05:23.098200+00:00"
   }
 }
