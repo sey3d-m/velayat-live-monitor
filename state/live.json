@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T16:12:39.470987+00:00",
+  "updated_at": "2026-12-30T16:13:29.710205+00:00",
   "items": [
     {
       "title": "بررسی ضرورت خیرخواهی و احساس مسئولیت در جامعه",
@@ -46,13 +46,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 31,
-    "editor_attempts": 30,
-    "editor_withheld": 26,
+    "segments_captured": 34,
+    "segments_transcribed": 33,
+    "editor_attempts": 32,
+    "editor_withheld": 28,
     "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T16:12:37.128469+00:00"
+    "last_audio_at": "2026-12-30T16:13:27.259182+00:00"
   }
 }
