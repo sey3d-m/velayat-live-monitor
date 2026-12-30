@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:19:31.099360+00:00",
+  "updated_at": "2026-12-30T15:20:14.655831+00:00",
   "items": [
     {
       "title": "بررسی حکم فقهی فروش ماشین به شرط بازگرداندن",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 124,
-    "segments_transcribed": 118,
-    "editor_attempts": 107,
-    "editor_withheld": 99,
+    "segments_captured": 126,
+    "segments_transcribed": 120,
+    "editor_attempts": 109,
+    "editor_withheld": 101,
     "topics_published": 13,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T15:19:24.105357+00:00"
+    "last_audio_at": "2026-12-30T15:20:07.535652+00:00"
   }
 }
