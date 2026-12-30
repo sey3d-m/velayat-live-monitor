@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:34:44.317380+00:00",
+  "updated_at": "2026-12-30T14:34:45.746790+00:00",
   "items": [
     {
       "title": "پرسش درباره برنامه پاسخگویی به احکام شرعی در شبکه ولایت",
@@ -19,14 +19,27 @@
       "sequence": 8,
       "updated_at": "2026-12-30T14:33:37.109240+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52767634425-11",
+      "sequence": 11,
+      "updated_at": "2026-12-30T14:34:45.746772+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 12,
     "segments_transcribed": 7,
     "editor_attempts": 6,
-    "editor_withheld": 4,
-    "topics_published": 1,
+    "editor_withheld": 5,
+    "topics_published": 2,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
     "last_audio_at": "2026-12-30T14:34:34.143913+00:00"
