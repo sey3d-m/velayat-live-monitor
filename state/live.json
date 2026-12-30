@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T17:15:12.979282+00:00",
-  "updated_at": "2026-12-30T17:50:39.268375+00:00",
+  "updated_at": "2026-12-30T17:51:13.300364+00:00",
   "items": [
     {
       "title": "پرسش درباره پناه بردن به خدا از علم غیرمفید",
@@ -44,16 +44,28 @@
       "sequence": 50,
       "updated_at": "2026-12-30T17:50:21.297427+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره علت تشبیه همسران به لباس در سوره بقره",
+      "summary": "در این بخش درباره علت تعبیر «هن لباس لکم و انتم لباس لهن» در سوره بقره پرسش شد. به گفته کارشناس، از آنجا که لباس ویژگی‌هایی همچون حفظ شخصیت انسان دارد، زن و شوهر نیز به عنوان لباس یکدیگر معرفی شده‌اند تا برخی خصوصیات مشترک را بازتاب دهند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52800098705-52",
+      "sequence": 52,
+      "updated_at": "2026-12-30T17:51:13.300342+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 52,
-    "segments_transcribed": 47,
-    "editor_attempts": 42,
-    "editor_withheld": 39,
-    "topics_published": 3,
+    "segments_captured": 53,
+    "segments_transcribed": 48,
+    "editor_attempts": 43,
+    "editor_withheld": 40,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T17:50:33.894868+00:00"
+    "last_audio_at": "2026-12-30T17:51:01.152272+00:00"
   }
 }
