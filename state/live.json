@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T17:09:26.833770+00:00",
+  "updated_at": "2026-12-30T17:10:00.409979+00:00",
   "items": [
-    {
-      "title": "بررسی سازماندهی فرهنگ بر اساس منافع سرمایه‌داران",
-      "summary": "در این بخش کارشناس استدلال می‌کند که در جامعه سرمایه‌داری، سرمایه کلان و سرمایه‌داران فرهنگ و همه چیز را مطابق منافع خود و برای حفظ آن سازماندهی می‌کنند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52783764699-111",
-      "sequence": 111,
-      "updated_at": "2026-12-30T16:44:44.934704+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ادعای کارشناس درباره نقش دین در حفظ وضع موجود",
       "summary": "در این بخش کارشناس استدلال می‌کند که دین برای حفاظت از وضع موجود نگه داشته می‌شود و نقشش خدمت به اقشار قوی و اقویا است؛ به گفته او نگاه دین در این دیدگاه کاملاً محافظه‌کارانه است.",
@@ -67,16 +55,28 @@
       "sequence": 168,
       "updated_at": "2026-12-30T17:07:31.603728+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی مفهوم و معنای فضل الهی و خیر مطلق در گفتار کارشناس",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که جویندگان فضل الهی، آن را خیر و خوبی مطلق می‌دانند که کمال آن نزد خداوند است. به گفته وی، بهره دیگران از خیرات به اندازه ظرفیت خودشان است و خوشا به حال کسانی که می‌دانند اتمام و اتمّ خیرات و نعمات به دست خداوند است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "id": "52783764699-174",
+      "sequence": 174,
+      "updated_at": "2026-12-30T17:10:00.409955+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 174,
-    "segments_transcribed": 160,
-    "editor_attempts": 145,
+    "segments_captured": 175,
+    "segments_transcribed": 161,
+    "editor_attempts": 146,
     "editor_withheld": 134,
-    "topics_published": 11,
+    "topics_published": 12,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T17:09:24.909741+00:00"
+    "last_audio_at": "2026-12-30T17:09:50.235341+00:00"
   }
 }
