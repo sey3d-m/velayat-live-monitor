@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:04:17.207007+00:00",
+  "updated_at": "2026-12-30T15:04:40.760901+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره روزه",
-      "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52767634425-27",
-      "sequence": 27,
-      "updated_at": "2026-12-30T14:41:07.639350+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره نماز",
       "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +57,28 @@
       "sequence": 81,
       "updated_at": "2026-12-30T15:02:46.330126+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره استقلال دو معامله و شرط آزادی آن",
+      "summary": "در این بخش، کارشناس درباره استقلال یا عدم استقلال دو معامله و لزوم یا عدم لزوم شرط کردن در آن‌ها نکاتی را مطرح می‌کند. به گفته او، برخلاف نظر برخی که معامله اول را آزاد می‌دانند، در این باره دیدگاه‌های متفاوتی وجود دارد و موضوع با استناد به سخنان برخی افراد بررسی می‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52767634425-86",
+      "sequence": 86,
+      "updated_at": "2026-12-30T15:04:40.760880+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 86,
-    "segments_transcribed": 80,
-    "editor_attempts": 73,
-    "editor_withheld": 68,
-    "topics_published": 9,
+    "segments_captured": 87,
+    "segments_transcribed": 81,
+    "editor_attempts": 74,
+    "editor_withheld": 69,
+    "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T15:04:10.117434+00:00"
+    "last_audio_at": "2026-12-30T15:04:34.361084+00:00"
   }
 }
