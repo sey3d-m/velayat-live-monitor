@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T17:15:12.979282+00:00",
-  "updated_at": "2026-12-30T18:38:38.606099+00:00",
+  "updated_at": "2026-12-30T18:39:27.163445+00:00",
   "items": [
     {
       "title": "پرسش درباره علت تشبیه همسران به لباس در سوره بقره",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 172,
-    "segments_transcribed": 149,
-    "editor_attempts": 134,
-    "editor_withheld": 129,
+    "segments_captured": 174,
+    "segments_transcribed": 151,
+    "editor_attempts": 136,
+    "editor_withheld": 131,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T18:38:34.653158+00:00"
+    "last_audio_at": "2026-12-30T18:39:23.101134+00:00"
   }
 }
