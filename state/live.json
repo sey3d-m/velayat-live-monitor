@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:36:13.671819+00:00",
+  "updated_at": "2026-12-30T14:36:14.975683+00:00",
   "items": [
     {
       "title": "پرسش درباره برنامه پاسخگویی به احکام شرعی در شبکه ولایت",
@@ -32,6 +32,18 @@
       "sequence": 11,
       "updated_at": "2026-12-30T14:34:45.746772+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی شکست نقشه‌های دشمن در ایجاد التهاب",
+      "summary": "در این بخش کارشناس استدلال می‌کند که با وجود توطئه‌ها و تلاش‌های گوناگون برای ایجاد التهاب در جامعه، نقشه‌های دشمنان بر آب شده است. به گفته وی، مردم با حضور پرشکوه خود در این برنامه‌ها و گذر از سختی‌ها، باتجربه‌تر، قوی‌تر و محکم‌تر شده و در برابر این تحرکات ایستادگی کرده‌اند.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52767634425-15",
+      "sequence": 15,
+      "updated_at": "2026-12-30T14:36:14.975661+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -39,7 +51,7 @@
     "segments_transcribed": 11,
     "editor_attempts": 10,
     "editor_withheld": 8,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 1,
     "audio_ai_success": 1,
     "last_audio_at": "2026-12-30T14:36:06.871976+00:00"
