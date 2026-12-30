@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T14:42:39.144107+00:00",
+  "updated_at": "2026-12-30T14:43:14.731892+00:00",
   "items": [
-    {
-      "title": "پرسش درباره برنامه پاسخگویی به احکام شرعی در شبکه ولایت",
-      "summary": "در این بخش کارشناس برنامه درباره جدول پخش و روزهای پاسخگویی به مسائل شرعی توضیح می‌دهد. به گفته کارشناس، این برنامه سه روز در هفته شامل شنبه، دوشنبه و چهارشنبه به پاسخگویی به سؤالات و احکام شرعی بینندگان می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52767634425-8",
-      "sequence": 8,
-      "updated_at": "2026-12-30T14:33:37.109240+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -70,16 +58,29 @@
       "sequence": 27,
       "updated_at": "2026-12-30T14:41:07.639350+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره نماز",
+      "summary": "در این بخش از برنامه، موضوع «نماز» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52767634425-32",
+      "sequence": 32,
+      "updated_at": "2026-12-30T14:43:14.731869+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 32,
-    "segments_transcribed": 26,
-    "editor_attempts": 22,
-    "editor_withheld": 20,
-    "topics_published": 5,
+    "segments_captured": 33,
+    "segments_transcribed": 27,
+    "editor_attempts": 23,
+    "editor_withheld": 21,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T14:42:36.182396+00:00"
+    "last_audio_at": "2026-12-30T14:42:58.344124+00:00"
   }
 }
