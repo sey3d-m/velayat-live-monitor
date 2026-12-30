@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T14:14:58.457587+00:00",
-  "updated_at": "2026-12-30T15:02:40.049805+00:00",
+  "updated_at": "2026-12-30T15:02:46.330148+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52767634425-25",
-      "sequence": 25,
-      "updated_at": "2026-12-30T14:40:19.444580+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره روزه",
       "summary": "در این بخش از برنامه، موضوع «روزه» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -71,6 +58,18 @@
       "sequence": 71,
       "updated_at": "2026-12-30T14:58:45.905710+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی حکم فقهی فروش ماشین به شرط بازگرداندن",
+      "summary": "در این بخش کارشناس به پرسش بیننده‌ای از افغانستان درباره احکام معاملات پاسخ می‌دهد. پرسش مطرح‌شده درباره فردی است که ماشینی را به مبلغ دو هزار دلار می‌فروشد و شرط می‌کند که اگر خریدار پس از یک ماه خواست ماشین را بازگرداند، شرایط خاصی اعمال شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52767634425-81",
+      "sequence": 81,
+      "updated_at": "2026-12-30T15:02:46.330126+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -78,7 +77,7 @@
     "segments_transcribed": 76,
     "editor_attempts": 69,
     "editor_withheld": 65,
-    "topics_published": 8,
+    "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-30T15:02:33.473715+00:00"
