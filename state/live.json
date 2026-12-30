@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T15:44:47.460074+00:00",
-  "updated_at": "2026-12-30T17:07:53.666797+00:00",
+  "updated_at": "2026-12-30T17:08:37.216050+00:00",
   "items": [
     {
       "title": "بررسی سازماندهی فرهنگ بر اساس منافع سرمایه‌داران",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 170,
-    "segments_transcribed": 156,
-    "editor_attempts": 142,
-    "editor_withheld": 131,
+    "segments_captured": 172,
+    "segments_transcribed": 158,
+    "editor_attempts": 144,
+    "editor_withheld": 132,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T17:07:51.950506+00:00"
+    "last_audio_at": "2026-12-30T17:08:35.014199+00:00"
   }
 }
