@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-30",
   "started_at": "2026-12-30T17:15:12.979282+00:00",
-  "updated_at": "2026-12-30T17:46:40.294239+00:00",
+  "updated_at": "2026-12-30T17:46:59.234933+00:00",
   "items": [
     {
       "title": "پرسش درباره پناه بردن به خدا از علم غیرمفید",
@@ -19,16 +19,28 @@
       "sequence": 13,
       "updated_at": "2026-12-30T17:35:27.115978+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره امکان بازگشت روح به کالبدی دیگر پس از مرگ",
+      "summary": "در این بخش کارشناس به این پرسش جزئی می‌پردازد که آیا پس از مرگ و جدایی روح از کالبد، امکان حضور مجدد آن در کالبدی دیگر وجود دارد یا خیر. این پرسش درباره کیفیت حیات پس از مرگ و وضعیت ارواح مطرح شده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52800098705-42",
+      "sequence": 42,
+      "updated_at": "2026-12-30T17:46:59.234911+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 42,
-    "segments_transcribed": 37,
-    "editor_attempts": 32,
-    "editor_withheld": 30,
-    "topics_published": 1,
+    "segments_captured": 43,
+    "segments_transcribed": 38,
+    "editor_attempts": 33,
+    "editor_withheld": 31,
+    "topics_published": 2,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-30T17:46:36.043196+00:00"
+    "last_audio_at": "2026-12-30T17:46:54.468062+00:00"
   }
 }
