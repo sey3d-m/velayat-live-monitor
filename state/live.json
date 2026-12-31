@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T16:47:04.290078+00:00",
+  "updated_at": "2026-12-31T16:47:55.054341+00:00",
   "items": [
     {
       "title": "بررسی ناسازگاری تویت‌زدن و گوشی جواب‌دادن با غیبت",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 118,
-    "segments_transcribed": 106,
-    "editor_attempts": 90,
-    "editor_withheld": 85,
+    "segments_captured": 120,
+    "segments_transcribed": 108,
+    "editor_attempts": 92,
+    "editor_withheld": 87,
     "topics_published": 10,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T16:47:01.809219+00:00"
+    "last_audio_at": "2026-12-31T16:47:52.232414+00:00"
   }
 }
