@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:57:03.265517+00:00",
+  "updated_at": "2026-12-31T14:57:48.546181+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره قدرشناسی روزهای ماه رجب و سالروز بعثت",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 65,
-    "editor_attempts": 64,
-    "editor_withheld": 60,
+    "segments_captured": 70,
+    "segments_transcribed": 67,
+    "editor_attempts": 66,
+    "editor_withheld": 62,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T14:56:56.992726+00:00"
+    "last_audio_at": "2026-12-31T14:57:45.823633+00:00"
   }
 }
