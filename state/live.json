@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T16:08:37.309756+00:00",
+  "updated_at": "2026-12-31T16:08:38.547130+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -33,14 +33,27 @@
       "sequence": 9,
       "updated_at": "2026-12-31T16:04:02.835932+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52993059779-21",
+      "sequence": 21,
+      "updated_at": "2026-12-31T16:08:38.547108+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 22,
     "segments_transcribed": 19,
     "editor_attempts": 15,
-    "editor_withheld": 14,
-    "topics_published": 2,
+    "editor_withheld": 15,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-31T16:08:35.152785+00:00"
