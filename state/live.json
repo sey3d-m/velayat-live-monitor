@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:33:57.661998+00:00",
+  "updated_at": "2026-12-31T14:34:18.527207+00:00",
   "items": [
     {
       "title": "پرسش درباره حکمت الهی در هدایت انسان در گفتار کارشناس",
@@ -45,16 +45,29 @@
       "sequence": 9,
       "updated_at": "2026-12-31T14:33:57.661982+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره ولایت و غدیر",
+      "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52979712444-10",
+      "sequence": 10,
+      "updated_at": "2026-12-31T14:34:18.527182+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 10,
-    "segments_transcribed": 7,
-    "editor_attempts": 7,
-    "editor_withheld": 6,
-    "topics_published": 3,
+    "segments_captured": 11,
+    "segments_transcribed": 8,
+    "editor_attempts": 8,
+    "editor_withheld": 7,
+    "topics_published": 4,
     "audio_ai_calls": 2,
     "audio_ai_success": 2,
-    "last_audio_at": "2026-12-31T14:33:50.308273+00:00"
+    "last_audio_at": "2026-12-31T14:34:15.041871+00:00"
   }
 }
