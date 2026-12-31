@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T17:49:53.571184+00:00",
+  "updated_at": "2026-12-31T17:49:57.894218+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "53006400251-6",
-      "sequence": 6,
-      "updated_at": "2026-12-31T17:32:43.937284+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی ثبات دین اسلام با وجود مخالفت‌ها و عدم تحریف قرآن",
       "summary": "در این بخش کارشناس استدلال می‌کند که با وجود تمامی مخالفت‌ها و فتواها، دین اسلام همچنان پابرجاست. به گفته وی، به دلیل عدم تحریف قرآن کریم، خدای سبحان این مسیر را پیش برده است.",
@@ -69,14 +56,27 @@
       "sequence": 35,
       "updated_at": "2026-12-31T17:44:23.301149+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره زیارت",
+      "summary": "در این بخش از برنامه، موضوع «زیارت» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "53006400251-49",
+      "sequence": 49,
+      "updated_at": "2026-12-31T17:49:57.894198+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 50,
     "segments_transcribed": 49,
     "editor_attempts": 47,
-    "editor_withheld": 43,
-    "topics_published": 6,
+    "editor_withheld": 44,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-31T17:49:50.676927+00:00"
