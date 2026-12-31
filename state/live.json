@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:39:24.340370+00:00",
+  "updated_at": "2026-12-31T14:40:14.506881+00:00",
   "items": [
     {
       "title": "پرسش درباره حکمت الهی در هدایت انسان در گفتار کارشناس",
@@ -74,13 +74,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 24,
-    "segments_transcribed": 21,
-    "editor_attempts": 20,
-    "editor_withheld": 19,
+    "segments_captured": 26,
+    "segments_transcribed": 23,
+    "editor_attempts": 22,
+    "editor_withheld": 20,
     "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T14:39:22.627935+00:00"
+    "last_audio_at": "2026-12-31T14:40:11.670716+00:00"
   }
 }
