@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T16:03:51.555738+00:00",
+  "updated_at": "2026-12-31T16:04:02.835947+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -20,16 +20,29 @@
       "sequence": 6,
       "updated_at": "2026-12-31T16:02:47.234925+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره تسلیت ایام شهادت امام هادی در برنامه زنده",
+      "summary": "در این بخش، کارشناس برنامه ضمن عرض تسلیت به مناسبت ایام شهادت امام هادی، مقدمه بحث را مطرح کرد و به گفت‌وگو با آقا مسعود جعفرعلی پرداخت.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "52993059779-9",
+      "sequence": 9,
+      "updated_at": "2026-12-31T16:04:02.835932+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 10,
     "segments_transcribed": 7,
     "editor_attempts": 6,
-    "editor_withheld": 5,
-    "topics_published": 1,
-    "audio_ai_calls": 1,
-    "audio_ai_success": 1,
+    "editor_withheld": 6,
+    "topics_published": 2,
+    "audio_ai_calls": 2,
+    "audio_ai_success": 2,
     "last_audio_at": "2026-12-31T16:03:49.018999+00:00"
   }
 }
