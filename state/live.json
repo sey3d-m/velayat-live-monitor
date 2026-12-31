@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T15:22:34.295841+00:00",
+  "updated_at": "2026-12-31T15:23:22.997542+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام حسین و عاشورا",
@@ -71,13 +71,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 132,
-    "segments_transcribed": 118,
-    "editor_attempts": 115,
-    "editor_withheld": 109,
+    "segments_captured": 134,
+    "segments_transcribed": 120,
+    "editor_attempts": 117,
+    "editor_withheld": 111,
     "topics_published": 11,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T15:22:31.768077+00:00"
+    "last_audio_at": "2026-12-31T15:23:20.176211+00:00"
   }
 }
