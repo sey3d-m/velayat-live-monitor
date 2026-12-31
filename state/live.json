@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:35:26.118154+00:00",
+  "updated_at": "2026-12-31T14:35:29.534785+00:00",
   "items": [
     {
       "title": "پرسش درباره حکمت الهی در هدایت انسان در گفتار کارشناس",
@@ -58,16 +58,29 @@
       "sequence": 10,
       "updated_at": "2026-12-31T14:34:18.527182+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره قدرشناسی روزهای ماه رجب و سالروز بعثت",
+      "summary": "در این بخش کارشناس تأکید می‌کند که باید قدر روزها و دعاهای ماه رجب را دانست. همچنین اشاره می‌شود که در پیش رو سالروز بعثت رسول خدا صلی الله علیه و آله قرار دارد که روز بسیار بزرگی است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.9,
+      "editor_mode": "audio_grounded_topic",
+      "id": "52979712444-13",
+      "sequence": 13,
+      "updated_at": "2026-12-31T14:35:29.534755+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 14,
     "segments_transcribed": 11,
     "editor_attempts": 11,
-    "editor_withheld": 9,
-    "topics_published": 4,
-    "audio_ai_calls": 2,
-    "audio_ai_success": 2,
+    "editor_withheld": 10,
+    "topics_published": 5,
+    "audio_ai_calls": 3,
+    "audio_ai_success": 3,
     "last_audio_at": "2026-12-31T14:35:23.486937+00:00"
   }
 }
