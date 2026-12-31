@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:32:14.768849+00:00",
+  "updated_at": "2026-12-31T14:32:42.318452+00:00",
   "items": [
     {
       "title": "پرسش درباره حکمت الهی در هدایت انسان در گفتار کارشناس",
@@ -19,16 +19,29 @@
       "sequence": 0,
       "updated_at": "2026-12-31T14:30:16.460631+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره لزوم دوری از کینه و غنیمت‌شمردن فرصت‌ها",
+      "summary": "در این بخش کارشناس تأکید می‌کند که نباید با افراد نادان بحث کرد و فرصت‌ها مانند ابر می‌گذرند که باید آن‌ها را غنیمت شمرد. همچنین استدلال می‌شود که باید کینه را از دل بیرون کرد و دیگران را بخشید تا مورد بخشش الهی قرار گرفت و پیش از هر سخنی باید نیک اندیشید.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "editor_mode": "audio_grounded_topic",
+      "id": "52979712444-6",
+      "sequence": 6,
+      "updated_at": "2026-12-31T14:32:42.318431+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 6,
-    "segments_transcribed": 3,
-    "editor_attempts": 3,
-    "editor_withheld": 1,
-    "topics_published": 1,
-    "audio_ai_calls": 0,
-    "audio_ai_success": 0,
-    "last_audio_at": "2026-12-31T14:32:12.213888+00:00"
+    "segments_captured": 7,
+    "segments_transcribed": 4,
+    "editor_attempts": 4,
+    "editor_withheld": 3,
+    "topics_published": 2,
+    "audio_ai_calls": 1,
+    "audio_ai_success": 1,
+    "last_audio_at": "2026-12-31T14:32:36.911865+00:00"
   }
 }
