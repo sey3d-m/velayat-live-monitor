@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T16:31:54.229859+00:00",
+  "updated_at": "2026-12-31T16:32:39.207837+00:00",
   "items": [
     {
       "title": "پرسش درباره تسلیت ایام شهادت امام هادی در برنامه زنده",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 80,
-    "segments_transcribed": 73,
-    "editor_attempts": 61,
-    "editor_withheld": 59,
+    "segments_captured": 82,
+    "segments_transcribed": 75,
+    "editor_attempts": 63,
+    "editor_withheld": 60,
     "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T16:31:50.677088+00:00"
+    "last_audio_at": "2026-12-31T16:32:36.961768+00:00"
   }
 }
