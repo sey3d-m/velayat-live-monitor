@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T17:37:06.370921+00:00",
+  "updated_at": "2026-12-31T17:37:07.768410+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -33,6 +33,18 @@
       "sequence": 6,
       "updated_at": "2026-12-31T17:32:43.937284+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی ثبات دین اسلام با وجود مخالفت‌ها و عدم تحریف قرآن",
+      "summary": "در این بخش کارشناس استدلال می‌کند که با وجود تمامی مخالفت‌ها و فتواها، دین اسلام همچنان پابرجاست. به گفته وی، به دلیل عدم تحریف قرآن کریم، خدای سبحان این مسیر را پیش برده است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "53006400251-17",
+      "sequence": 17,
+      "updated_at": "2026-12-31T17:37:07.768391+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -40,7 +52,7 @@
     "segments_transcribed": 17,
     "editor_attempts": 15,
     "editor_withheld": 14,
-    "topics_published": 2,
+    "topics_published": 3,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-31T17:37:04.189893+00:00"
