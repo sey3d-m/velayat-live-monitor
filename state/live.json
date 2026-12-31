@@ -1,83 +1,21 @@
 {
   "version": 1,
-  "status": "ended",
+  "status": "starting",
   "network": "velayat_farsi",
-  "session": "52979712444",
-  "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
+  "session": "52993059779",
+  "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
-  "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T15:40:08.485360+00:00",
-  "items": [
-    {
-      "title": "گفت‌وگو درباره امام حسین و عاشورا",
-      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52979712444-40",
-      "sequence": 40,
-      "updated_at": "2026-12-31T14:46:18.284827+00:00",
-      "speaker": null
-    },
-    {
-      "title": "بررسی وضعیت و محدودیت زیارت شهدای فخ",
-      "summary": "در این بخش کارشناس ادعا می‌کند که در مسیر زیارت، قبر شهدای فخ به صورت خرابه است و اظهار می‌کند که در این محدوده اجازه بازسازی، ساخت‌وساز و زیارت این شهدا داده نمی‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52979712444-46",
-      "sequence": 46,
-      "updated_at": "2026-12-31T14:48:38.757773+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره میزان پرداختن به ابوطالب",
-      "summary": "در این بخش کارشناس به پرسش مطرح‌شده درباره اینکه آیا درباره ابوطالب کم شنیده‌ایم و کمتر به ایشان پرداخته شده است، اشاره می‌کند و با توجه به محدودیت فرصت برنامه، خواستار طرح مباحثی درباره مناسبت دیگر می‌شود.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52979712444-61",
-      "sequence": 61,
-      "updated_at": "2026-12-31T14:54:34.774691+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره تاریخ اسلام و جایگاه فاطمه بنت اسد",
-      "summary": "در این بخش، کارشناس درباره جایگاه فاطمه بنت اسد سخن می‌گوید و استدلال می‌کند که او پس از حضرت خدیجه (س) از نخستین زنان مسلمان بوده است. همچنین به گفته وی، او مادر حضرت علی (ع) است و در سال چهارم هجری در مدینه وفات یافته است.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.8,
-      "id": "52979712444-81",
-      "sequence": 81,
-      "updated_at": "2026-12-31T15:02:43.796120+00:00",
-      "speaker": null
-    },
-    {
-      "title": "پرسش درباره مطالبه خون عثمان و موضع خلفای پیشین",
-      "summary": "در این بخش کارشناس استدلال می‌کند که اگر قرار بود به امر قاتلان عثمان رسیدگی شود، خلیفه وقت باید این کار را انجام می‌داد؛ همچنین پرسش مطرح می‌شود که در آن زمان فرزندان عثمان و سایر افراد چه نقشی داشتند و این مسئله چگونه پیگیری می‌شد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52979712444-123",
-      "sequence": 123,
-      "updated_at": "2026-12-31T15:19:27.220763+00:00",
-      "speaker": null
-    }
-  ],
+  "started_at": "2026-12-31T15:45:15.000159+00:00",
+  "updated_at": "2026-12-31T16:00:00.000265+00:00",
+  "items": [],
   "progress": {
-    "segments_captured": 175,
-    "segments_transcribed": 151,
-    "editor_attempts": 138,
-    "editor_withheld": 133,
-    "topics_published": 11,
-    "audio_ai_calls": 3,
-    "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T15:39:49.753473+00:00"
+    "segments_captured": 0,
+    "segments_transcribed": 0,
+    "editor_attempts": 0,
+    "editor_withheld": 0,
+    "topics_published": 0,
+    "audio_ai_calls": 0,
+    "audio_ai_success": 0,
+    "last_audio_at": null
   }
 }
