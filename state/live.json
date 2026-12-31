@@ -6,20 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:42:39.957654+00:00",
+  "updated_at": "2026-12-31T14:42:41.319510+00:00",
   "items": [
-    {
-      "title": "پرسش درباره حکمت الهی در هدایت انسان در گفتار کارشناس",
-      "summary": "در این بخش، کارشناس استدلال می‌کند خدایی که برای ساختار بدن و اعضای انسان برنامه‌ریزی دقیقی داشته، چگونه ممکن است انسان را در مسیر زندگی بی‌پناه بگذارد؛ و در پایان پرسشی درباره این تدبیر و حکمت مطرح می‌کند.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "id": "52979712444-0",
-      "sequence": 0,
-      "updated_at": "2026-12-31T14:30:16.460631+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره لزوم دوری از کینه و غنیمت‌شمردن فرصت‌ها",
       "summary": "در این بخش کارشناس تأکید می‌کند که نباید با افراد نادان بحث کرد و فرصت‌ها مانند ابر می‌گذرند که باید آن‌ها را غنیمت شمرد. همچنین استدلال می‌شود که باید کینه را از دل بیرون کرد و دیگران را بخشید تا مورد بخشش الهی قرار گرفت و پیش از هر سخنی باید نیک اندیشید.",
@@ -71,14 +59,27 @@
       "sequence": 13,
       "updated_at": "2026-12-31T14:35:29.534755+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره اعتقادات اسلامی",
+      "summary": "در این بخش از برنامه، موضوع «اعتقادات اسلامی» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52979712444-31",
+      "sequence": 31,
+      "updated_at": "2026-12-31T14:42:41.319490+00:00",
+      "speaker": null
     }
   ],
   "progress": {
     "segments_captured": 32,
     "segments_transcribed": 29,
     "editor_attempts": 28,
-    "editor_withheld": 26,
-    "topics_published": 5,
+    "editor_withheld": 27,
+    "topics_published": 6,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-31T14:42:36.976195+00:00"
