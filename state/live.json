@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T17:53:52.481319+00:00",
+  "updated_at": "2026-12-31T17:54:40.434857+00:00",
   "items": [
     {
       "title": "بررسی ثبات دین اسلام با وجود مخالفت‌ها و عدم تحریف قرآن",
@@ -72,13 +72,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 60,
-    "segments_transcribed": 59,
-    "editor_attempts": 57,
-    "editor_withheld": 53,
+    "segments_captured": 62,
+    "segments_transcribed": 61,
+    "editor_attempts": 59,
+    "editor_withheld": 55,
     "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T17:53:49.578511+00:00"
+    "last_audio_at": "2026-12-31T17:54:37.696819+00:00"
   }
 }
