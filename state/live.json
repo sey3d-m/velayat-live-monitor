@@ -6,16 +6,16 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T16:01:28.464384+00:00",
+  "updated_at": "2026-12-31T16:02:13.852309+00:00",
   "items": [],
   "progress": {
-    "segments_captured": 4,
-    "segments_transcribed": 1,
-    "editor_attempts": 0,
-    "editor_withheld": 0,
+    "segments_captured": 6,
+    "segments_transcribed": 3,
+    "editor_attempts": 2,
+    "editor_withheld": 1,
     "topics_published": 0,
     "audio_ai_calls": 0,
     "audio_ai_success": 0,
-    "last_audio_at": "2026-12-31T16:01:27.270487+00:00"
+    "last_audio_at": "2026-12-31T16:02:11.591501+00:00"
   }
 }
