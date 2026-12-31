@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T17:07:30.174151+00:00",
+  "updated_at": "2026-12-31T17:07:49.481182+00:00",
   "items": [
     {
       "title": "بررسی کاربرد واژه توبه و حروف جر در قرآن",
@@ -70,13 +70,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 169,
-    "segments_transcribed": 155,
-    "editor_attempts": 131,
+    "segments_captured": 170,
+    "segments_transcribed": 156,
+    "editor_attempts": 132,
     "editor_withheld": 122,
     "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T17:07:27.163715+00:00"
+    "last_audio_at": "2026-12-31T17:07:47.577429+00:00"
   }
 }
