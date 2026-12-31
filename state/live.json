@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T17:07:04.904619+00:00",
+  "updated_at": "2026-12-31T17:07:30.174151+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره قرآن و تفسیر",
-      "summary": "در این بخش از برنامه، موضوع «قرآن و تفسیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_mode": "grounded_topic_fallback",
-      "editor_confidence": 0.0,
-      "id": "52993059779-103",
-      "sequence": 103,
-      "updated_at": "2026-12-31T16:41:31.116817+00:00",
-      "speaker": null
-    },
     {
       "title": "بررسی کاربرد واژه توبه و حروف جر در قرآن",
       "summary": "در این بخش، کارشناس استدلال می‌کند که واژه تواب و توبه در قرآن کریم هم برای انسان و هم برای خداوند به کار رفته و معنای بازگشت دارد. به گفته وی، بازگشت انسان در زبان قرآن با حروف خاصی استعمال می‌شود و در این زمینه به آیه‌ای شامل عبارت فتلق آدمو اشاره می‌کند.",
@@ -68,16 +55,28 @@
       "sequence": 161,
       "updated_at": "2026-12-31T17:04:40.190487+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی معنای وزن فعال در زبان قرآن و عربی",
+      "summary": "در این بخش درباره معنای وزن فعال در زبان قرآن و عربی گفتگو شد. کارشناس استدلال می‌کند که این وزن برای کسی به کار می‌رود که کاری را به مقدار زیاد انجام می‌دهد و معنایی لطیف و زیبا دارد.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52993059779-168",
+      "sequence": 168,
+      "updated_at": "2026-12-31T17:07:30.174125+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 168,
-    "segments_transcribed": 154,
-    "editor_attempts": 130,
-    "editor_withheld": 121,
-    "topics_published": 14,
+    "segments_captured": 169,
+    "segments_transcribed": 155,
+    "editor_attempts": 131,
+    "editor_withheld": 122,
+    "topics_published": 15,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T17:07:02.596729+00:00"
+    "last_audio_at": "2026-12-31T17:07:27.163715+00:00"
   }
 }
