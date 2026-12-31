@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T17:37:56.450673+00:00",
+  "updated_at": "2026-12-31T17:37:57.921735+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -45,6 +45,18 @@
       "sequence": 17,
       "updated_at": "2026-12-31T17:37:07.768391+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ویژگی عدم تحریف قرآن در مقایسه با سایر کتب آسمانی",
+      "summary": "در این بخش، کارشناس استدلال می‌کند که دیگران توانایی آوردن سوره‌ای مانند قرآن را ندارند و این کتاب، تنها کتاب آسمانی است که تحریف نشده است؛ به گفته وی، ادعای آوردن مانندی برای قرآن با ناتوانی مواجه است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "53006400251-19",
+      "sequence": 19,
+      "updated_at": "2026-12-31T17:37:57.921718+00:00",
+      "speaker": null
     }
   ],
   "progress": {
@@ -52,7 +64,7 @@
     "segments_transcribed": 19,
     "editor_attempts": 17,
     "editor_withheld": 15,
-    "topics_published": 3,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
     "last_audio_at": "2026-12-31T17:37:53.532432+00:00"
