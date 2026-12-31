@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:45:52.022733+00:00",
+  "updated_at": "2026-12-31T14:46:18.284856+00:00",
   "items": [
-    {
-      "title": "گفت‌وگو درباره لزوم دوری از کینه و غنیمت‌شمردن فرصت‌ها",
-      "summary": "در این بخش کارشناس تأکید می‌کند که نباید با افراد نادان بحث کرد و فرصت‌ها مانند ابر می‌گذرند که باید آن‌ها را غنیمت شمرد. همچنین استدلال می‌شود که باید کینه را از دل بیرون کرد و دیگران را بخشید تا مورد بخشش الهی قرار گرفت و پیش از هر سخنی باید نیک اندیشید.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "52979712444-6",
-      "sequence": 6,
-      "updated_at": "2026-12-31T14:32:42.318431+00:00",
-      "speaker": null
-    },
     {
       "title": "پرسش درباره توصیه‌های حضرت امیرالمومنین علیه‌السلام",
       "summary": "در این بخش، کارشناס به بیان و مرور برخی توصیه‌ها و نصایح منسوب به حضرت امیرالمومنین علیه‌السلام از جمله کم‌خوری، کم‌گویی، کم‌خوابی و یاد مرگ برای آمادگی فردا می‌پردازد.",
@@ -72,16 +59,29 @@
       "sequence": 31,
       "updated_at": "2026-12-31T14:42:41.319490+00:00",
       "speaker": null
+    },
+    {
+      "title": "گفت‌وگو درباره امام حسین و عاشورا",
+      "summary": "در این بخش از برنامه، موضوع «امام حسین و عاشورا» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_mode": "grounded_topic_fallback",
+      "editor_confidence": 0.0,
+      "id": "52979712444-40",
+      "sequence": 40,
+      "updated_at": "2026-12-31T14:46:18.284827+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 40,
-    "segments_transcribed": 37,
-    "editor_attempts": 36,
-    "editor_withheld": 34,
-    "topics_published": 6,
+    "segments_captured": 41,
+    "segments_transcribed": 38,
+    "editor_attempts": 37,
+    "editor_withheld": 36,
+    "topics_published": 7,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T14:45:49.577288+00:00"
+    "last_audio_at": "2026-12-31T14:46:14.263305+00:00"
   }
 }
