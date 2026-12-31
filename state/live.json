@@ -6,21 +6,8 @@
   "program": "برنامه شبکه ولایت فارسی | 18:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T14:14:42.502702+00:00",
-  "updated_at": "2026-12-31T14:48:12.890083+00:00",
+  "updated_at": "2026-12-31T14:48:38.757798+00:00",
   "items": [
-    {
-      "title": "پرسش درباره توصیه‌های حضرت امیرالمومنین علیه‌السلام",
-      "summary": "در این بخش، کارشناס به بیان و مرور برخی توصیه‌ها و نصایح منسوب به حضرت امیرالمومنین علیه‌السلام از جمله کم‌خوری، کم‌گویی، کم‌خوابی و یاد مرگ برای آمادگی فردا می‌پردازد.",
-      "kind": "edited_transcript",
-      "scope": "topic_only",
-      "verification_status": "machine_edited_unverified",
-      "editor_confidence": 0.85,
-      "editor_mode": "audio_grounded_topic",
-      "id": "52979712444-9",
-      "sequence": 9,
-      "updated_at": "2026-12-31T14:33:57.661982+00:00",
-      "speaker": null
-    },
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
       "summary": "در این بخش از برنامه، موضوع «ولایت و غدیر» در گفت‌وگو مطرح شده است. عنوان بر اساس واژه‌های تشخیص‌داده‌شده از صوت تهیه شده و به معنای تأیید جزئیات مطالب یا اعلام حکم شرعی نیست.",
@@ -72,16 +59,28 @@
       "sequence": 40,
       "updated_at": "2026-12-31T14:46:18.284827+00:00",
       "speaker": null
+    },
+    {
+      "title": "بررسی وضعیت و محدودیت زیارت شهدای فخ",
+      "summary": "در این بخش کارشناس ادعا می‌کند که در مسیر زیارت، قبر شهدای فخ به صورت خرابه است و اظهار می‌کند که در این محدوده اجازه بازسازی، ساخت‌وساز و زیارت این شهدا داده نمی‌شود.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52979712444-46",
+      "sequence": 46,
+      "updated_at": "2026-12-31T14:48:38.757773+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 46,
-    "segments_transcribed": 43,
-    "editor_attempts": 42,
-    "editor_withheld": 40,
-    "topics_published": 7,
+    "segments_captured": 47,
+    "segments_transcribed": 44,
+    "editor_attempts": 43,
+    "editor_withheld": 41,
+    "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T14:48:09.583512+00:00"
+    "last_audio_at": "2026-12-31T14:48:35.011492+00:00"
   }
 }
