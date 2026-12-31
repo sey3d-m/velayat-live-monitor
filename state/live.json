@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 19:30 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T15:45:15.000159+00:00",
-  "updated_at": "2026-12-31T16:27:04.799570+00:00",
+  "updated_at": "2026-12-31T16:27:30.333044+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره امام زمان",
@@ -46,16 +46,28 @@
       "sequence": 21,
       "updated_at": "2026-12-31T16:08:38.547108+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره اعتبار توئیت منسوب به امام عصر",
+      "summary": "در این بخش، کارشناس درباره نحوه تشخیص توئیت‌های منتسب به امام عصر (عج) پرسشی مطرح می‌کند و استدلال می‌کند که اگر فردی توئیتی بزند و ادعا کند امام عصر است، صرف این ادعا یا امضا اعتبار ندارد و قابل پذیرش نیست.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.85,
+      "id": "52993059779-68",
+      "sequence": 68,
+      "updated_at": "2026-12-31T16:27:30.333026+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 68,
-    "segments_transcribed": 61,
-    "editor_attempts": 49,
-    "editor_withheld": 48,
-    "topics_published": 3,
+    "segments_captured": 69,
+    "segments_transcribed": 62,
+    "editor_attempts": 50,
+    "editor_withheld": 49,
+    "topics_published": 4,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T16:27:01.642592+00:00"
+    "last_audio_at": "2026-12-31T16:27:27.017866+00:00"
   }
 }
