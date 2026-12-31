@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T18:26:03.157545+00:00",
+  "updated_at": "2026-12-31T18:26:44.874916+00:00",
   "items": [
     {
       "title": "پرسش درباره ثبت دقیق جزئیات زندگی پیامبر اسلام در منابع تاریخی",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 140,
-    "segments_transcribed": 134,
-    "editor_attempts": 130,
-    "editor_withheld": 126,
+    "segments_captured": 142,
+    "segments_transcribed": 136,
+    "editor_attempts": 132,
+    "editor_withheld": 127,
     "topics_published": 9,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T18:25:51.148711+00:00"
+    "last_audio_at": "2026-12-31T18:26:42.178914+00:00"
   }
 }
