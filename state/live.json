@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T17:37:57.921735+00:00",
+  "updated_at": "2026-12-31T17:38:22.067032+00:00",
   "items": [
     {
       "title": "گفت‌وگو درباره ولایت و غدیر",
@@ -57,16 +57,28 @@
       "sequence": 19,
       "updated_at": "2026-12-31T17:37:57.921718+00:00",
       "speaker": null
+    },
+    {
+      "title": "پرسش درباره ثبت دقیق جزئیات زندگی پیامبر اسلام در منابع تاریخی",
+      "summary": "در این بخش کارشناس استدلال می‌کند که تمام مراحل زندگی پیامبر اسلام ثبت شده و کتاب‌های زیادی درباره سیره نوشته شده است؛ از جمله اینکه پدر و مادر ایشان چه کسانی بوده و کجا از دنیا رفته‌اند یا دایی ایشان چه کسی بوده است. بر اساس این گفت‌وگو، شناسنامه و جزئیات زندگی آن حضرت مشخص است.",
+      "kind": "edited_transcript",
+      "scope": "topic_only",
+      "verification_status": "machine_edited_unverified",
+      "editor_confidence": 0.82,
+      "id": "53006400251-20",
+      "sequence": 20,
+      "updated_at": "2026-12-31T17:38:22.067009+00:00",
+      "speaker": null
     }
   ],
   "progress": {
-    "segments_captured": 20,
-    "segments_transcribed": 19,
-    "editor_attempts": 17,
+    "segments_captured": 21,
+    "segments_transcribed": 20,
+    "editor_attempts": 18,
     "editor_withheld": 15,
-    "topics_published": 4,
+    "topics_published": 5,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T17:37:53.532432+00:00"
+    "last_audio_at": "2026-12-31T17:38:17.335376+00:00"
   }
 }
