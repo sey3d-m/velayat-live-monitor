@@ -6,7 +6,7 @@
   "program": "برنامه شبکه ولایت فارسی | 21:00 (تهران)",
   "program_date": "2026-12-31",
   "started_at": "2026-12-31T17:14:45.139879+00:00",
-  "updated_at": "2026-12-31T18:01:06.144377+00:00",
+  "updated_at": "2026-12-31T18:01:49.782616+00:00",
   "items": [
     {
       "title": "پرسش درباره ویژگی عدم تحریف قرآن در مقایسه با سایر کتب آسمانی",
@@ -73,13 +73,13 @@
     }
   ],
   "progress": {
-    "segments_captured": 78,
-    "segments_transcribed": 77,
-    "editor_attempts": 75,
-    "editor_withheld": 71,
+    "segments_captured": 80,
+    "segments_transcribed": 79,
+    "editor_attempts": 77,
+    "editor_withheld": 73,
     "topics_published": 8,
     "audio_ai_calls": 3,
     "audio_ai_success": 3,
-    "last_audio_at": "2026-12-31T18:01:02.975080+00:00"
+    "last_audio_at": "2026-12-31T18:01:47.488601+00:00"
   }
 }
